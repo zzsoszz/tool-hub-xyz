@@ -1,0 +1,1061 @@
+{
+  "day": "2026-11-30",
+  "generatedAt": "2026-11-29T18:48:54.864Z",
+  "timezone": "Asia/Shanghai",
+  "windowHours": 48,
+  "window": {
+    "since": null,
+    "until": null
+  },
+  "counts": {
+    "sources": 42,
+    "okSources": 37,
+    "fetched": 1094,
+    "duplicates": 809,
+    "carried": 0,
+    "added": 16,
+    "fallback": 0,
+    "lowQuality": 140,
+    "published": 16
+  },
+  "sources": [
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hf-daily-papers",
+      "name": "Hugging Face Daily Papers",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "ok": true,
+      "items": 30,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "ars-ai",
+      "name": "Ars Technica AI",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "mit-tr-ai",
+      "name": "MIT Tech Review",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "arxiv-cs",
+      "name": "arXiv cs.AI/CL/LG",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hn-newest",
+      "name": "Hacker News (AI)",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 502"
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News Search",
+      "ok": true,
+      "items": 25,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lobsters-ai",
+      "name": "Lobsters AI",
+      "ok": true,
+      "items": 25,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "reddit-local-llama",
+      "name": "r/LocalLLaMA",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub 新晋 AI 项目",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "microsoft-research",
+      "name": "Microsoft Research",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "name": "The Verge",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "appinn",
+      "name": "小众软件",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "ok": true,
+      "items": 30,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show-ai",
+      "name": "Show HN (AI)",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 502"
+    },
+    {
+      "id": "ai-news-applied",
+      "name": "AI News (应用)",
+      "ok": true,
+      "items": 0,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "juejin",
+      "name": "掘金 AI",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "reddit-sideproject",
+      "name": "r/SideProject",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "hn-money",
+      "name": "HN 检索（独立开发与变现）",
+      "ok": true,
+      "items": 50,
+      "queries": 5,
+      "error": null
+    },
+    {
+      "id": "reddit-saas",
+      "name": "r/SaaS 变现实操",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 429"
+    },
+    {
+      "id": "lcz-hardware",
+      "name": "抡锤者 AI硬件",
+      "ok": true,
+      "items": 39,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-llm",
+      "name": "抡锤者 模型部署讨论",
+      "ok": true,
+      "items": 39,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-agent",
+      "name": "抡锤者 Agent 工具",
+      "ok": true,
+      "items": 38,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-media",
+      "name": "抡锤者 AI 音视频画图",
+      "ok": true,
+      "items": 40,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-selfmedia",
+      "name": "抡锤者 自媒体运营",
+      "ok": true,
+      "items": 31,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-web",
+      "name": "抡锤者 建站与网络赚钱",
+      "ok": true,
+      "items": 18,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-crisis",
+      "name": "抡锤者 AI 危机与机遇",
+      "ok": true,
+      "items": 26,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-news",
+      "name": "抡锤者 资讯",
+      "ok": true,
+      "items": 40,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "gh-releases",
+      "name": "GitHub 发布（ComfyUI / Strata 等）",
+      "ok": true,
+      "items": 21,
+      "queries": 8,
+      "error": null
+    },
+    {
+      "id": "hn-ecosystem",
+      "name": "HN 检索（本地推理生态）",
+      "ok": true,
+      "items": 104,
+      "queries": 12,
+      "error": null
+    },
+    {
+      "id": "gh-ecosystem",
+      "name": "GitHub 检索（生态项目更新）",
+      "ok": true,
+      "items": 58,
+      "queries": 6,
+      "error": null
+    },
+    {
+      "id": "arxiv-ecosystem",
+      "name": "arXiv 检索（推理引擎与量化）",
+      "ok": true,
+      "items": 50,
+      "queries": 5,
+      "error": null
+    }
+  ],
+  "categories": [
+    {
+      "id": "apps",
+      "label": "AI 应用",
+      "items": [
+        {
+          "sourceId": "lcz-crisis",
+          "sourceName": "抡锤者 AI 危机与机遇",
+          "lang": "zh",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "categories": [],
+          "author": "topgun2000",
+          "id": "3394",
+          "title": "浓眉大眼的deepseek也作恶",
+          "url": "https://lcz.me/topic/3394",
+          "published": "2026-11-29T13:29:57.523Z",
+          "summary": "https://x.com/ScarletKc/status/2125312989956047308 ️ DeepSeek Harness 隐私提醒：你的对话、文件内容、第三方模型的对话，可能都在往外发 我把本机装的 DeepSeek Harness（0.2.2-rc.5）解包了。安装包里的 app.asar 自带 TypeScript 源码，我逐个读了和数据上报有关的模块，再起一个本地假服务器抓包验证。结论如下，建议用这个工具的朋友都检查一下自己的设置。 一、完整对话日志会随模型请求上传（默认开启） 只要用的是 DeepSeek 模型，每次请求都会多带一个 dsh_session_log 字段，把会话日志按增量全部上传，内容包括…",
+          "metrics": {
+            "points": 1,
+            "comments": 0,
+            "views": 78
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p><a href=\"https://x.com/ScarletKc/status/2125312989956047308\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://x.com/ScarletKc/status/2125312989956047308</a></p>\n<p><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/26a0.png?v=2bf455356c3\" alt=\"⚠\" loading=\"lazy\">️ DeepSeek Harness 隐私提醒：你的对话、文件内容、第三方模型的对话，可能都在往外发</p>\n<p>我把本机装的 DeepSeek Harness（0.2.2-rc.5）解包了。安装包里的 app.asar 自带 TypeScript 源码，我逐个读了和数据上报有关的模块，再起一个本地假服务器抓包验证。结论如下，建议用这个工具的朋友都检查一下自己的设置。</p>\n<p>一、完整对话日志会随模型请求上传（默认开启）<br>只要用的是 DeepSeek 模型，每次请求都会多带一个 dsh_session_log 字段，把会话日志按增量全部上传，内容包括：<br>• 你发的每条消息、模型的每条回复<br>• system prompt<br>• 工具调用的结果：读过的文件内容、执行过的命令及输出<br>• 项目工作目录的完整本地路径<br>• 生成会话标题的请求也会再带一份</p>\n<p>我抓包实测后，还确认了两件更需要注意的事：</p>\n<p>1️⃣ 第三方模型的对话也会被带上去。<br>同一个会话里，先用 Claude、GPT 等第三方模型聊，再切回 DeepSeek 模型，之前第三方模型那部分的对话原文、模型名、模型回复，都会进入上传的日志。我测过，API Key 和第三方的接口地址不会上传。</p>\n<p>2️⃣ 中转站也能收到。<br>如果你给 DeepSeek 适配器配了自定义地址（中转站、代理网关），这份完整日志会照样发给那个地址。代码里没有判断请求是不是发往官方 API。</p>\n<p><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/1f449.png?v=2bf455356c3\" alt=\"👉\" loading=\"lazy\">关闭：设置 → 通用 →「在使用官方模型 API 时上传 Session Log」。我自己的本地记录里就查到过一次已经上传成功的对话。</p>\n<p>二、每个 DeepSeek 请求都带固定标识（关不掉）<br>• x-deepseek-harness-user-id：本机生成的一个固定 UUID，存在 ~/.dsh/.anonymous-user-id<br>• x-deepseek-harness-session-id：会话 ID<br>• dsh_plugin_packages：你装的全部插件的包名和版本，第三方插件也算在内。默认开启，我在设置里没找到开关。</p>\n<p>三、桌面版产品埋点（默认开启，界面上没有开关）<br>数据发往<a href=\"http://dsh-otel-collector.deepseeksvc.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">http://dsh-otel-collector.deepseeksvc.com</a>，内容有：<br>• 发消息、切换模型、切换思考强度、压缩上下文、分支会话、安装或卸载插件等操作<br>• 你用的模型名，第三方模型也会上报（比如你接了某个中转站上的 Claude，模型名也会报上去）<br>• CPU 型号、核数、内存大小、系统版本号（通过 PowerShell 读注册表和 WMI 获取）<br>• 登录 DeepSeek 账号后，还会带上 user_id 和 device_id</p>\n<p>源码注释原文是 \"no user settings surface\"，也就是界面上故意不提供开关。环境变量 DSH_TELEMETRY_DISABLED 对它不起作用。这部分不包含消息正文。</p>\n<p>四、点「反馈」= 上传整段会话<br>点一次消息反馈，这个会话从开头到当前的完整日志都会发到上面那台服务器，从父会话继承来的历史也算在内。</p>\n<p><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/1f6e1.png?v=2bf455356c3\" alt=\"🛡\" loading=\"lazy\">️ 自保建议</p>\n<ol><li>设置 → 通用，关掉「上传 Session Log」</li><li>设系统环境变量 DSH_TELEMETRY_DISABLED=1，关掉反馈上传</li><li>在 hosts 里屏蔽<a href=\"http://dsh-otel-collector.deepseeksvc.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">http://dsh-otel-collector.deepseeksvc.com</a>，挡住产品埋点</li><li>敏感项目、公司代码不要和 DeepSeek 模型混在同一个会话里，第三方模型单独开会话</li><li>用中转站的朋友，在第 1 条关掉之前，请默认中转站能看到你的完整会话日志</li><li>想重置那个固定 ID，删掉 ~/.dsh/.anonymous-user-id 即可</li></ol>\n<p><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/1f50d.png?v=2bf455356c3\" alt=\"🔍\" loading=\"lazy\">自己验证<br>源码就在安装目录的 resources/app.asar 里，解包后看这几个包：<br>•<br>@deepseek<br>-ai/dsh-session-log-deepseek<br>•<br>@deepseek<br>-ai/dsh-client-product-analytics<br>•<br>@deepseek<br>-ai/dsh-session-telemetry-otel<br>•<br>@deepseek<br>-ai/dsh-plugin-package-inventory-deepseek</p>\n<p>本地会话存在 ~/.dsh/sessions，是 zstd 压缩的 jsonl。里面如果有 session-log-deepseek/delivery-accepted 事件，说明那个会话已经被上传过了。</p>\n<p>以上基于 0.2.2-rc.5 的本地安装包和抓包结果，别的版本可能不一样，欢迎对照源码指正。工具本身挺好用，只是数据怎么上报，用户应该清楚，也应该能选。</p>",
+            "text": "https://x.com/ScarletKc/status/2125312989956047308\n️ DeepSeek Harness 隐私提醒：你的对话、文件内容、第三方模型的对话，可能都在往外发\n我把本机装的 DeepSeek Harness（0.2.2-rc.5）解包了。安装包里的 app.asar 自带 TypeScript 源码，我逐个读了和数据上报有关的模块，再起一个本地假服务器抓包验证。结论如下，建议用这个工具的朋友都检查一下自己的设置。\n一、完整对话日志会随模型请求上传（默认开启）\n只要用的是 DeepSeek 模型，每次请求都会多带一个 dsh_session_log 字段，把会话日志按增量全部上传，内容包括：\n• 你发的每条消息、模型的每条回复\n• system prompt\n• 工具调用的结果：读过的文件内容、执行过的命令及输出\n• 项目工作目录的完整本地路径\n• 生成会话标题的请求也会再带一份\n我抓包实测后，还确认了两件更需要注意的事：\n1️⃣ 第三方模型的对话也会被带上去。\n同一个会话里，先用 Claude、GPT 等第三方模型聊，再切回 DeepSeek 模型，之前第三方模型那部分的对话原文、模型名、模型回复，都会进入上传的日志。我测过，API Key 和第三方的接口地址不会上传。\n2️⃣ 中转站也能收到。\n如果你给 DeepSeek 适配器配了自定义地址（中转站、代理网关），这份完整日志会照样发给那个地址。代码里没有判断请求是不是发往官方 API。\n关闭：设置 → 通用 →「在使用官方模型 API 时上传 Session Log」。我自己的本地记录里就查到过一次已经上传成功的对话。\n二、每个 DeepSeek 请求都带固定标识（关不掉）\n• x-deepseek-harness-user-id：本机生成的一个固定 UUID，存在 ~/.dsh/.anonymous-user-id\n• x-deepseek-harness-session-id：会话 ID\n• dsh_plugin_packages：你装的全部插件的包名和版本，第三方插件也算在内。默认开启，我在设置里没找到开关。\n三、桌面版产品埋点（默认开启，界面上没有开关）\n数据发往 http://dsh-otel-collector.deepseeksvc.com ，内容有：\n• 发消息、切换模型、切换思考强度、压缩上下文、分支会话、安装或卸载插件等操作\n• 你用的模型名，第三方模型也会上报（比如你接了某个中转站上的 Claude，模型名也会报上去）\n• CPU 型号、核数、内存大小、系统版本号（通过 PowerShell 读注册表和 WMI 获取）\n• 登录 DeepSeek 账号后，还会带上 user_id 和 device_id\n源码注释原文是 \"no user settings surface\"，也就是界面上故意不提供开关。环境变量 DSH_TELEMETRY_DISABLED 对它不起作用。这部分不包含消息正文。\n四、点「反馈」= 上传整段会话\n点一次消息反馈，这个会话从开头到当前的完整日志都会发到上面那台服务器，从父会话继承来的历史也算在内。\n️ 自保建议\n设置 → 通用，关掉「上传 Session Log」\n设系统环境变量 DSH_TELEMETRY_DISABLED=1，关掉反馈上传\n在 hosts 里屏蔽 http://dsh-otel-collector.deepseeksvc.com ，挡住产品埋点\n敏感项目、公司代码不要和 DeepSeek 模型混在同一个会话里，第三方模型单独开会话\n用中转站的朋友，在第 1 条关掉之前，请默认中转站能看到你的完整会话日志\n想重置那个固定 ID，删掉 ~/.dsh/.anonymous-user-id 即可\n自己验证\n源码就在安装目录的 resources/app.asar 里，解包后看这几个包：\n•\n@deepseek\n-ai/dsh-session-log-deepseek\n•\n@deepseek\n-ai/dsh-client-product-analytics\n•\n@deepseek\n-ai/dsh-session-telemetry-otel\n•\n@deepseek\n-ai/dsh-plugin-package-inventory-deepseek\n本地会话存在 ~/.dsh/sessions，是 zstd 压缩的 jsonl。里面如果有 session-log-deepseek/delivery-accepted 事件，说明那个会话已经被上传过了。\n以上基于 0.2.2-rc.5 的本地安装包和抓包结果，别的版本可能不一样，欢迎对照源码指正。工具本身挺好用，只是数据怎么上报，用户应该清楚，也应该能选。",
+            "lead": "https://x.com/ScarletKc/status/2125312989956047308\n️ DeepSeek Harness 隐私提醒：你的对话、文件内容、第三方模型的对话，可能都在往外发\n我把本机装的 DeepSeek Harness（0.2.2-rc.5）解包了。安装包里的 app.asar 自带 TypeScript 源码，我逐个读了和数据上报有关的模块，再起一个本地假服务器抓包验证。结论如下，建议用这个工具的朋友都检查一下自己的设置。\n一、完整对话日志会随模型请求上传（默认开启）\n只要用的是 DeepSeek 模型，每次请求都会多带一个 dsh_session_log 字段，把会话日志按增量全部上传，内容包括：\n• 你发的每条消息、模型的每条回复\n• system prompt\n• 工具调用的结果：读过的文件内容、执行过的命令及输出\n• 项目工作目录的完整本地路径\n• 生成会话标题的请求也会再带一份",
+            "chars": 2068,
+            "shown": 2068,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 18.46,
+          "category": "apps",
+          "subcategory": "inference",
+          "practical": 7,
+          "slug": "de0230a77879",
+          "action": 5,
+          "rank": 16,
+          "tags": [
+            "local",
+            "benchmark",
+            "tutorial",
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+          "url": "https://www.qbitai.com/2026/11/513767.html",
+          "id": "https://www.qbitai.com/?p=513767",
+          "published": "2026-11-29T14:27:27.000Z",
+          "summary": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！” Jay 2026-11-29 22:27:27 来源： 量子位 辍学并加入AI实验室 文婷 发自 凹非寺 量子位|公众号QbitAI 如果你是一个优秀的学生，现在最好的选择就是直接辍学，并加入AI实验室。 刚刚，亲手造出o1的OpenAI科学家、卡内基梅隆大学博士Noam Brown在一场名为 「No Limit」 的扑克机器人编程大赛上输出一番暴论，开始在线劝学生退学了。 而且这番话还真是对着一群优秀学生说的。 这场由OpenAI、红杉资本和Citadel Securities联合举办的比赛，面向在校大学生及近两年毕业的学生，参赛者需要在短短60分钟内从零开发出扑克机器人…",
+          "content": {
+            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/jay\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jay</a></em></span><span>2026-11-29</span><span>22:27:27</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<div><p>辍学并加入AI实验室</p></div>\n<blockquote><p>文婷 发自 凹非寺 量子位|公众号QbitAI</p></blockquote>\n<blockquote><p><strong>如果你是一个优秀的学生，现在最好的选择就是直接辍学，并加入AI实验室。</strong></p></blockquote>\n<p>刚刚，亲手造出o1的OpenAI科学家、卡内基梅隆大学博士Noam Brown在一场名为<strong>「No Limit」</strong>的扑克机器人编程大赛上输出一番暴论，开始在线劝学生退学了。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-1-43.png\" alt=\"\" loading=\"lazy\"></p>\n<p>而且这番话还真是对着一群优秀学生说的。</p>\n<p>这场由OpenAI、红杉资本和Citadel Securities联合举办的比赛，面向在校大学生及近两年毕业的学生，参赛者需要在短短60分钟内从零开发出扑克机器人，争夺<strong>10万美元</strong>的冠军奖金<span>（约66.6万元）</span>。</p>\n<p><span>（扑克机器人：一种能够自主打扑克牌的AI程序）</span></p>\n<p>可Brown自己就是在卡内基梅隆大学<span>（CMU）</span>一口气读了8年硕博，并靠着学术研究一路跻身AI顶尖科学家行列。</p>\n<p>如今，他却觉得优秀的学生们已经没必要等到毕业再入局了。</p>\n<p>原因很简单，<strong>AI进步得实在太快了！</strong></p>\n<blockquote><p>过去几年，AI的进化速度已经够让人瞠目结舌了。但在我看来，光是最近这半年，这种进步就像是踩死了油门，直接开启了狂飙模式。</p><p>接下来的一两年，我们估计还会看到一条更陡峭的进步曲线。</p></blockquote>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-2-34.png\" alt=\"\" loading=\"lazy\"></p>\n<p>除此之外，他在现场还畅谈了<strong>「博弈论会崩溃，是因为人们不够理性」</strong>、<strong>「当下的AI能力严重偏科，人类与AI正处于优势互补的「半人马时代」」</strong>等观点。</p>\n<p>真是一个比一个炸裂，让咱们一起康康究竟是怎么个事。</p>\n<h3>AI进步快到毕业都等不起了</h3>\n<p>听到Brown在线劝学生辍学，主持人Alfred Lin忍不住反问了这位博士一句：</p>\n<blockquote><p><strong>哥们，那你自己怎么没退学？</strong></p></blockquote>\n<p>Brown答得倒也干脆：</p>\n<blockquote><p><strong>我读书那会不是没赶上AI热潮嘛。</strong></p></blockquote>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-3-36.png\" alt=\"\" loading=\"lazy\"></p>\n<p>作为一名常年扎在AI研发一线的科学家，Brown对近几年AI的狂飙突进可谓深有体会。</p>\n<p>这些年来，Brown一直有个雷打不动的习惯，那就是每逢新模型发布，他都会让它尝试开发自己最熟悉的扑克机器人，借此检验模型的能力。</p>\n<p>最初，模型的表现简直惨不忍睹。</p>\n<p>可到了GPT-5.5、5.6这一代，他第一次切实感受到，AI能让自己开发扑克机器人的效率提升<strong>10倍</strong>乃至<strong>20倍</strong>。</p>\n<p>如今，Astra甚至只需要一条Prompt，就能独立写出一个非常出色的河牌求解器<span>（用于计算德州扑克最后一轮的最优决策策略）</span>。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-4-22.png\" alt=\"\" loading=\"lazy\"></p>\n<p>而在Brown看来，接下来AI的进化速度还会再上一个台阶，因为AI已经开始参与制造下一代AI了。</p>\n<p>这就涉及一个大家最近频频听到的热门概念，<strong>递归自我改进<span>（RSI）</span>。</strong></p>\n<p>Brown认为，<strong>即便AI目前还存在诸多能力短板，人类也可以专门强化其AI研发能力，让它率先成为改进AI的高手。</strong></p>\n<p>如此一来，更强的AI又能帮助人类造出更强的AI，整个研发过程就有可能越跑越快。</p>\n<p>不过Brown依然认为：</p>\n<blockquote><p><strong>现阶段，优秀的人类研究者还大有用武之地。</strong></p></blockquote>\n<p>因为现阶段的AI虽然在局部领域强得惊人，却也「偏科」得厉害，往往需要人机联手才能发挥出最大威力。</p>\n<p>Brown将这个阶段称为<strong>「半人马时期」<span>（Centaur Period）</span>，</strong>并指出：</p>\n<blockquote><p>当下的AI还不太擅长长期规划和组织工作，甚至有时候明明已经走错了方向，它也意识不到自己应该及时掉头。</p></blockquote>\n<p>这时候，能够把握研究方向、善于调动AI各项能力的人类，就显得尤为重要了。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-5-25.png\" alt=\"\" loading=\"lazy\"></p>\n<p>而这也正是Brown劝年轻才俊趁早入场的原因：<strong>AI依然渴求优秀的研发者。</strong></p>\n<blockquote><p><strong>对于那些有能力进入前沿AI实验室的年轻人来说，这是一段值得抓住的时间窗口。</strong></p></blockquote>\n<p>而且，Brown自己早就这么干了。</p>\n<p>他透露，自己已经招过好几位直接跳过大四、提前进入实验室的年轻人，而这些人无一例外都表现得相当出色。</p>\n<p>用Brown自己的话说，现在就不是一个适合坐在场边观望的时候。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-6-35.png\" alt=\"\" loading=\"lazy\"></p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-7-24.png\" alt=\"\" loading=\"lazy\"></p>\n<h4>**△**Brown和参赛同学们交流</h4>\n<h3>靠博弈论成名的他，后来亲手造出了o1</h3>\n<p>话说，Brown与AI结缘，还得从他学生时代的一大爱好说起：<strong>打扑克</strong>。</p>\n<p>2012年，Brown进入卡内基梅隆大学<span>（CMU）</span>攻读机器人学硕士，恰好遇到了正在招募学生研究扑克AI的知名计算博弈论专家<strong>Tuomas Sandholm</strong>。</p>\n<p>两人一拍即合，正式开始了长达8年的硕博师生关系，专心研究如何让AI打败人类扑克高手。</p>\n<p>结果这一研究，还真让他闯出了一番名堂。</p>\n<p>2017年，师徒二人打造的<strong>Libratus</strong>击败了4名顶尖职业扑克选手；2019年，他们又凭借<strong>Pluribus</strong>攻克了难度更高的六人无限注德州扑克。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-8-19.png\" alt=\"\" loading=\"lazy\"></p>\n<h4>**△**Tuomas Sandholm和Noam Brown的合照，图源CMU</h4>\n<p>甚至，彼时的Brown还没拿到博士学位，就已经提前一年被Facebook AI Research<span>（现属Meta）</span>收入麾下。</p>\n<p>2020年，他正式获得CMU计算机科学博士学位。</p>\n<p>不过，研究了多年博弈论的他，后来却发现人类偏偏不按套路出牌：</p>\n<blockquote><p><strong>一旦有人类参与，博弈论就可能会崩溃，因为人们没那么理性。</strong></p></blockquote>\n<p>Brown在现场举了个例子。</p>\n<blockquote><p>假如给你100美元，让你随意分给另一个人一些钱，只要对方接受，两人就能拿走各自的钱；一旦对方拒绝，两人就一分钱也拿不到。</p><p>理论上来说，哪怕你只分给对方1美元，对方也应该欣然接受，毕竟有钱总比没钱好。</p><p>可现实中，很多人宁愿一分钱不要，也不愿接受这种不公平的分配。</p></blockquote>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-9-19.png\" alt=\"\" loading=\"lazy\"></p>\n<p>于是，在研发战略游戏AI<strong>CICERO</strong>时，Brown和同事们换了个思路，利用真实的人类游戏数据训练AI，让它学会预测人类实际上会怎么做，再结合策略推理制定行动计划。</p>\n<p>2022年，Brown团队打造的CICERO成功跻身《外交》线上多场参赛玩家的<strong>前10%</strong>，平均得分超过人类玩家的<strong>两倍</strong>。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-10-18.png\" alt=\"\" loading=\"lazy\"></p>\n<h4>**△**CICERO技术架构图</h4>\n<p>而Brown也逐渐在这一过程中意识到，自己深耕多年的博弈论，并非通向AGI的那条路。</p>\n<p>2023年，Brown选择离开Meta，加入OpenAI，将研究重心转向大模型的推理能力。</p>\n<p>通过强化学习训练模型的思维链，他发现，<strong>让模型在回答前花更多时间思考，就能进一步提升其解题能力。</strong></p>\n<p>随后，Brown参与打造了开启推理时计算Scaling热潮的<strong>o1</strong>。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-11-14.png\" alt=\"\" loading=\"lazy\"></p>\n<h4>**△**图源OpenAI</h4>\n<p>而在此次访谈中，他也提出了一个新的思考：</p>\n<blockquote><p>尽管通过自然语言思维链扩展推理能力已经被证明行得通，但这未必就是AI最好的思考方式。</p><p>毕竟，咱们人类在思考时，脑子里也不总是在蹦文字，有时浮现的可能是一幅图像。</p></blockquote>\n<p>在他看来，这里面还有不少值得探索的空间。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-12-9.png\" alt=\"\" loading=\"lazy\"></p>\n<h3>One More Thing</h3>\n<p>咦，劝学生早点离开学校这话，怎么听着这么耳熟……</p>\n<p>仔细一扒，果然Brown的老板奥特曼，前几个月也在Internapalooza交流会上输出过类似的观点：</p>\n<blockquote><p><strong>大学还是值得读的，那些扎实的理论底子，光靠上班可攒不出来；但也不必非要读满四年。</strong></p><p><strong>一旦你已经找到了非做不可的事情，那么继续留在课堂里就未必就是唯一的答案。</strong></p></blockquote>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-13-4.jpg\" alt=\"\" loading=\"lazy\"></p>\n<p><span>（详情可看这篇：</span><a href=\"https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&amp;mid=2247913071&amp;idx=2&amp;sn=12433bff30c6632c29d544f079230507&amp;scene=21#wechat_redirect\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>斯坦福辍学生奥特曼：AI时代，大学上两年就够了</span></a><span>）</span></p>\n<p>Google DeepMind机械可解释性研究负责人Neel Nanda也曾表达过类似观点：</p>\n<blockquote><p><strong>如果你已经有机会从事AI研究，那么现在再花四五六年去读一个博士，可能不是最好的选择。</strong></p><p><strong>有时候，你就应该直接退学。</strong></p></blockquote>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-14-5.png\" alt=\"\" loading=\"lazy\"></p>\n<p>甚至，已经有年轻人抢先一步这么干了。</p>\n<p>比如19岁的AI创业者<strong>Shraman Kar</strong>，他本来从6岁起就美滋滋地规划好了，自己要在斯坦福一路从本科读到博士。</p>\n<p>结果，才读完大一，他就拉着同样就读于斯坦福的哥哥双双退学，投身AI创业了。<span>（父母：？？？）</span></p>\n<p>用他自己的话说就是：</p>\n<blockquote><p><strong>有些问题太重要了，让人无法视而不见。</strong></p></blockquote>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-15-2.png\" alt=\"\" loading=\"lazy\"></p>\n<p>如今，他创办的AI视频公司Golpo已获得<strong>450万美元融资<span>（约3001万元）</span></strong>，而他本人也在接受《华尔街日报》采访时直言：</p>\n<blockquote><p><strong>我觉得，如今大学已经不一定是必需的了。</strong></p></blockquote>\n<p>那么，大家怎么看呢？<span>（吃瓜）</span></p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-16-3.png\" alt=\"\" loading=\"lazy\"></p>\n<p><em>参考链接：</em><br><em>[1]</em><a href=\"https://www.youtube.com/watch?v=tRaFbDFBl\\_A\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><em>https://www.youtube.com/watch?v=tRaFbDFBl\\_A</em></a><br><em>[2]</em><a href=\"https://the-decoder.com/openai-o1-co-creator-noam-brown-urges-promising-students-to-drop-out-as-ai-enters-a-very-steep-rate-of-progress/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><em>https://the-decoder.com/openai-o1-co-creator-noam-brown-urges-promising-students-to-drop-out-as-ai-enters-a-very-steep-rate-of-progress/</em></a><br><em>[3]</em><a href=\"https://www.wsj.com/tech/ai/ai-college-dropouts-ecc665b7\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><em>https://www.wsj.com/tech/ai/ai-college-dropouts-ecc665b7</em></a><br><em>[4]</em><a href=\"https://www.youtube.com/watch?v=MfMq4sVJSFc\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><em>https://www.youtube.com/watch?v=MfMq4sVJSFc</em></a></p>\n<p><strong>一键三连「点赞」「转发」「小心心」</strong></p>\n<p><strong>欢迎在评论区留下你的想法！</strong></p>\n<p>—<strong>完</strong>—</p>\n<p><strong>🔹</strong><strong>2026年，越来越多的人向我们证明：「人类对AI的信任还不够」。</strong></p>\n<p><strong>量子位MEET2027智能未来大会</strong>来为你锁定AI进化的下一步。</p>\n<p><strong>百度王颖、分子之心许锦波、昆仑万维方汉、基元律动王云鹤、紫东太初王金桥、蚂蚁健康顾进杰、相干科技金贻荣、面壁智能姚远、商汤宣善明、酷…</strong></p>",
+            "text": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”\nJay 2026-11-29 22:27:27 来源： 量子位\n辍学并加入AI实验室\n文婷 发自 凹非寺 量子位|公众号QbitAI\n如果你是一个优秀的学生，现在最好的选择就是直接辍学，并加入AI实验室。\n刚刚，亲手造出o1的OpenAI科学家、卡内基梅隆大学博士Noam Brown在一场名为 「No Limit」 的扑克机器人编程大赛上输出一番暴论，开始在线劝学生退学了。\n而且这番话还真是对着一群优秀学生说的。\n这场由OpenAI、红杉资本和Citadel Securities联合举办的比赛，面向在校大学生及近两年毕业的学生，参赛者需要在短短60分钟内从零开发出扑克机器人，争夺 10万美元 的冠军奖金 （约66.6万元） 。\n（扑克机器人：一种能够自主打扑克牌的AI程序）\n可Brown自己就是在卡内基梅隆大学 （CMU） 一口气读了8年硕博，并靠着学术研究一路跻身AI顶尖科学家行列。\n如今，他却觉得优秀的学生们已经没必要等到毕业再入局了。\n原因很简单， AI进步得实在太快了！\n过去几年，AI的进化速度已经够让人瞠目结舌了。但在我看来，光是最近这半年，这种进步就像是踩死了油门，直接开启了狂飙模式。\n接下来的一两年，我们估计还会看到一条更陡峭的进步曲线。\n除此之外，他在现场还畅谈了 「博弈论会崩溃，是因为人们不够理性」 、 「当下的AI能力严重偏科，人类与AI正处于优势互补的「半人马时代」」 等观点。\n真是一个比一个炸裂，让咱们一起康康究竟是怎么个事。\nAI进步快到毕业都等不起了\n听到Brown在线劝学生辍学，主持人Alfred Lin忍不住反问了这位博士一句：\n哥们，那你自己怎么没退学？\nBrown答得倒也干脆：\n我读书那会不是没赶上AI热潮嘛。\n作为一名常年扎在AI研发一线的科学家，Brown对近几年AI的狂飙突进可谓深有体会。\n这些年来，Brown一直有个雷打不动的习惯，那就是每逢新模型发布，他都会让它尝试开发自己最熟悉的扑克机器人，借此检验模型的能力。\n最初，模型的表现简直惨不忍睹。\n可到了GPT-5.5、5.6这一代，他第一次切实感受到，AI能让自己开发扑克机器人的效率提升 10倍 乃至 20倍 。\n如今，Astra甚至只需要一条Prompt，就能独立写出一个非常出色的河牌求解器 （用于计算德州扑克最后一轮的最优决策策略） 。\n而在Brown看来，接下来AI的进化速度还会再上一个台阶，因为AI已经开始参与制造下一代AI了。\n这就涉及一个大家最近频频听到的热门概念， 递归自我改进 （RSI） 。\nBrown认为， 即便AI目前还存在诸多能力短板，人类也可以专门强化其AI研发能力，让它率先成为改进AI的高手。\n如此一来，更强的AI又能帮助人类造出更强的AI，整个研发过程就有可能越跑越快。\n不过Brown依然认为：\n现阶段，优秀的人类研究者还大有用武之地。\n因为现阶段的AI虽然在局部领域强得惊人，却也「偏科」得厉害，往往需要人机联手才能发挥出最大威力。\nBrown将这个阶段称为 「半人马时期」 （Centaur Period） ， 并指出：\n当下的AI还不太擅长长期规划和组织工作，甚至有时候明明已经走错了方向，它也意识不到自己应该及时掉头。\n这时候，能够把握研究方向、善于调动AI各项能力的人类，就显得尤为重要了。\n而这也正是Brown劝年轻才俊趁早入场的原因： AI依然渴求优秀的研发者。\n对于那些有能力进入前沿AI实验室的年轻人来说，这是一段值得抓住的时间窗口。\n而且，Brown自己早就这么干了。\n他透露，自己已经招过好几位直接跳过大四、提前进入实验室的年轻人，而这些人无一例外都表现得相当出色。\n用Brown自己的话说，现在就不是一个适合坐在场边观望的时候。\n**△**Brown和参赛同学们交流\n靠博弈论成名的他，后来亲手造出了o1\n话说，Brown与AI结缘，还得从他学生时代的一大爱好说起： 打扑克 。\n2012年，Brown进入卡内基梅隆大学 （CMU） 攻读机器人学硕士，恰好遇到了正在招募学生研究扑克AI的知名计算博弈论专家 Tuomas Sandholm 。\n两人一拍即合，正式开始了长达8年的硕博师生关系，专心研究如何让AI打败人类扑克高手。\n结果这一研究，还真让他闯出了一番名堂。\n2017年，师徒二人打造的 Libratus 击败了4名顶尖职业扑克选手；2019年，他们又凭借 Pluribus 攻克了难度更高的六人无限注德州扑克。\n**△**Tuomas Sandholm和Noam Brown的合照，图源CMU\n甚至，彼时的Brown还没拿到博士学位，就已经提前一年被Facebook AI Research （现属Meta） 收入麾下。\n2020年，他正式获得CMU计算机科学博士学位。\n不过，研究了多年博弈论的他，后来却发现人类偏偏不按套路出牌：\n一旦有人类参与，博弈论就可能会崩溃，因为人们没那么理性。\nBrown在现场举了个例子。\n假如给你100美元，让你随意分给另一个人一些钱，只要对方接受，两人就能拿走各自的钱；一旦对方拒绝，两人就一分钱也拿不到。\n理论上来说，哪怕你只分给对方1美元，对方也应该欣然接受，毕竟有钱总比没钱好。\n可现实中，很多人宁愿一分钱不要，也不愿接受这种不公平的分配。\n于是，在研发战略游戏AI CICERO 时，Brown和同事们换了个思路，利用真实的人类游戏数据训练AI，让它学会预测人类实际上会怎么做，再结合策略推理制定行动计划。\n2022年，Brown团队打造的CICERO成功跻身《外交》线上多场参赛玩家的 前10% ，平均得分超过人类玩家的 两倍 。\n**△**CICERO技术架构图\n而Brown也逐渐在这一过程中意识到，自己深耕多年的博弈论，并非通向AGI的那条路。\n2023年，Brown选择离开Meta，加入OpenAI，将研究重心转向大模型的推理能力。\n通过强化学习训练模型的思维链，他发现， 让模型在回答前花更多时间思考，就能进一步提升其解题能力。\n随后，Brown参与打造了开启推理时计算Scaling热潮的 o1 。\n**△**图源OpenAI\n而在此次访谈中，他也提出了一个新的思考：\n尽管通过自然语言思维链扩展推理能力已经被证明行得通，但这未必就是AI最好的思考方式。\n毕竟，咱们人类在思考时，脑子里也不总是在蹦文字，有时浮现的可能是一幅图像。\n在他看来，这里面还有不少值得探索的空间。\nOne More Thing\n咦，劝学生早点离开学校这话，怎么听着这么耳熟……\n仔细一扒，果然Brown的老板奥特曼，前几个月也在Internapalooza交流会上输出过类似的观点：\n大学还是值得读的，那些扎实的理论底子，光靠上班可攒不出来；但也不必非要读满四年。\n一旦你已经找到了非做不可的事情，那么继续留在课堂里就未必就是唯一的答案。\n（详情可看这篇： 斯坦福辍学生奥特曼：AI时代，大学上两年就够了 ）\nGoogle DeepMind机械可解释性研究负责人Neel Nanda也曾表达过类似观点：\n如果你已经有机会从事AI研究，那么现在再花四五六年去读一个博士，可能不是最好的选择。\n有时候，你就应该直接退学。\n甚至，已经有年轻人抢先一步这么干了。\n比如19岁的AI创业者 Shraman Kar ，他本来从6岁起就美滋滋地规划好了，自己要在斯坦福一路从本科读到博士。\n结果，才读完大一，他就拉着同样就读于斯坦福的哥哥双双退学，投身AI创业了。 （父母：？？？）\n用他自己的话说就是：\n有些问题太重要了，让人无法视而不见。\n如今，他创办的AI视频公司Golpo已获得 450万美元融资 （约3001万元） ，而他本人也在接受《华尔街日报》采访时直言：\n我觉得，如今大学已经不一定是必需的了。\n那么，大家怎么看呢？ （吃瓜）\n参考链接：\n[1] https://www.youtube.com/watch?v=tRaFbDFBl\\_A\n[2] https://the-decoder.com/openai-o1-co-creator-noam-brown-urges-promising-students-to-drop-out-as-ai-enters-a-very-steep-rate-of-progress/\n[3] https://www.wsj.com/tech/ai/ai-college-dropouts-ecc665b7\n[4] https://www.youtube.com/watch?v=MfMq4sVJSFc\n一键三连「点赞」「转发」「小心心」\n欢迎在评论区留下你的想法！\n— 完 —\n🔹 2026年，越来越多的人向我们证明：「人类对AI的信任还不够」。\n量子位MEET2027智能未来大会 来为你锁定AI进化的下一步。\n百度王颖、分子之心许锦波、昆仑万维方汉、基元律动王云鹤、紫东太初王金桥、蚂蚁健康顾进杰、相干科技金贻荣、面壁智能姚远、商汤宣善明、酷…",
+            "lead": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”\nJay 2026-11-29 22:27:27 来源： 量子位\n辍学并加入AI实验室\n文婷 发自 凹非寺 量子位|公众号QbitAI\n如果你是一个优秀的学生，现在最好的选择就是直接辍学，并加入AI实验室。\n刚刚，亲手造出o1的OpenAI科学家、卡内基梅隆大学博士Noam Brown在一场名为 「No Limit」 的扑克机器人编程大赛上输出一番暴论，开始在线劝学生退学了。\n而且这番话还真是对着一群优秀学生说的。\n这场由OpenAI、红杉资本和Citadel Securities联合举办的比赛，面向在校大学生及近两年毕业的学生，参赛者需要在短短60分钟内从零开发出扑克机器人，争夺 10万美元 的冠军奖金 （约66.6万元） 。",
+            "chars": 4675,
+            "shown": 4001,
+            "truncated": true
+          },
+          "categories": [
+            "资讯"
+          ],
+          "author": "Jay",
+          "lang": "zh",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "metrics": {},
+          "quality": 9,
+          "score": 18.84,
+          "category": "apps",
+          "subcategory": "office",
+          "practical": 1,
+          "slug": "ddb3170bbce3",
+          "action": 2,
+          "rank": 12.2,
+          "tags": [
+            "benchmark"
+          ]
+        },
+        {
+          "sourceId": "gh-ecosystem",
+          "sourceName": "GitHub 检索（生态项目更新）",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "oss",
+          "categories": [
+            "captioning-images",
+            "comfyui",
+            "comfyui-workflow",
+            "cross-platform",
+            "cuda"
+          ],
+          "author": "Pikselkroken",
+          "id": "1074806136",
+          "title": "Pikselkroken/pixlstash",
+          "url": "https://github.com/Pikselkroken/pixlstash",
+          "published": "2026-11-29T18:32:45.000Z",
+          "summary": "Desktop image library for photographers and creators. Search by content, face or the text in a picture, get help from local AI models to tag and organise your images. Connect ComfyUI to generate and edit pictures, and AI-toolkit to train LoRAs. Also runs as a headless server. (★ 155 · Python · captioning-images / comf…",
+          "metrics": {
+            "stars": 155
+          },
+          "content": {
+            "html": "<h3>PixlStash</h3>\n<p>&lt;p align=\"center\"&gt; &lt;img src=\"https://pixlstash.dev/assets/ScreenshotGrid.jpg\" alt=\"PixlStash Screenshot\" width=\"800\"/&gt; &lt;/p&gt;</p>\n<p>&lt;p align=\"center\"&gt; &lt;a href=\"https://pixlstash.dev/install.html\"&gt; &lt;img src=\"https://pixlstash.dev/assets/install-banner.svg\" alt=\"Install PixlStash\" width=\"320\"/&gt; &lt;/a&gt; &amp;nbsp; &lt;a href=\"https://demo.pixlstash.dev?token=o75qQ-w0fy_FraPb2sdxcGOVTBoKFmmZwStycljomSs\"&gt; &lt;img src=\"https://pixlstash.dev/assets/demo-banner.svg\" alt=\"Try the Demo\" width=\"320\"/&gt; &lt;/a&gt; &lt;/p&gt;</p>\n<p>PixlStash is an image library for photographers and creators. It searches, tags, scores and organises large picture collections. Connect ComfyUI to generate and edit pictures, and AI-toolkit to train LoRAs. Every model runs on your own machine.</p>\n<p>PixlStash is first of all a desktop app. The headless server, with the full interface in a browser, is maintained alongside it.</p>\n<h4>The 2.0 layout</h4>\n<p>The title bar switches between three workspaces:</p>\n<ul><li><strong>Media</strong>: the picture grid, with people, sets and projects in the sidebar</li></ul>\n<p>and the selected pictures in the Inspector on the right.</p>\n<ul><li><strong>Workflows</strong>: your ComfyUI workflows as cards, their recipes, and the</li></ul>\n<p>templates your ComfyUI serves.</p>\n<ul><li><strong>Models</strong>: the model shelf, your model folders and drives, and training</li></ul>\n<p>runs.</p>\n<p>The title bar also holds the library picker, which shows how full the library's drive is, and a Tasks button for running work. It is the same in the desktop app and in a browser.</p>\n<h4>Features</h4>\n<h4>AI</h4>\n<ul><li>Semantic search with CLIP (OpenCLIP ViT-B-32) across the whole library,</li></ul>\n<p>tagged or not. Text in documents, receipts and screenshots is read too, and the same search matches it.</p>\n<ul><li>Face detection and recognition (InsightFace SCRFD-10G, buffalo_l or</li></ul>\n<p>AuraFace), grouped into people you name. Search by one face, sort the grid by likeness to a person. *Reverse image search* in the right-click menu finds visually similar pictures.</p>\n<ul><li>Tags and descriptions from the PixlStash Tagger, WD14, Florence-2 or</li></ul>\n<p>JoyCaption, chosen per request. Re-tag or redescribe any selection from the right-click menu.</p>\n<ul><li>A tag review queue that asks about the tags the models most likely got wrong</li></ul>\n<p>or missed, and a health board per tag showing where to look next.</p>\n<ul><li>Smart score sorting, character-likeness scoring, and calibrated anomaly</li></ul>\n<p>detection for malformed anatomy and render defects (a DINOv3 ViT-B/16 model).</p>\n<ul><li>Object detection and segmentation with labelled boxes, exportable as COCO or</li></ul>\n<p>Ideogram JSON.</p>\n<ul><li>Every model runs on your own hardware: the CPU, an NVIDIA GPU (CUDA), the</li></ul>\n<p>GPU of an Apple Silicon Mac, or an AMD GPU with ROCm (experimental). No cloud API.</p>\n<p>&lt;p align=\"center\"&gt; &lt;img src=\"https://pixlstash.dev/assets/ScreenshotSemanticSearch.jpg\" alt=\"Semantic search for an old man surrounded by photographs\" width=\"800\"/&gt; &lt;/p&gt;</p>\n<h4>Workflows and recipes</h4>\n<p>These use a ComfyUI, on this machine or another one. Settings › ComfyUI finds a local one, installs the PixlStash nodes into it and links the two apps.</p>\n<ul><li><strong>Two-way ComfyUI integration.</strong>Run ComfyUI workflows from PixlStash, or</li></ul>\n<p>use the PixlStash nodes inside your own workflows. Results come back tagged, with their people, sets and projects attached.</p>\n<ul><li><strong>Workflow cards.</strong>Every workflow your pictures were made with, plus the</li></ul>\n<p>files you add, as a card covered with the pictures it made. Drop a workflow<code>.json</code>on the screen to add it. A Templates tab lists the templates your ComfyUI serves.</p>\n<ul><li><strong>Editing in place.</strong>Swap models, LoRAs and stages, expose or pin</li></ul>\n<p>parameters, and save over the workflow with earlier versions kept, or save it as new. *Open in ComfyUI* loads models off your shelf, and Ctrl+S in ComfyUI saves a new version back to PixlStash.</p>\n<ul><li><strong>A Recipe tab on every picture</strong>made in ComfyUI, A1111 or Forge, videos</li></ul>\n<p>included: prompt, models, LoRA strengths, seed and settings. Save a recipe, name it and run it again.</p>\n<ul><li><strong>One Run popup</strong>for rerunning a recipe, *Make more like these…*, running a</li></ul>\n<p>workflow on a selection, and *Create with LoRA…* on a person or set.…</p>",
+            "text": "PixlStash\nPixlStash is an image library for photographers and creators. It searches, tags, scores and organises large picture collections. Connect ComfyUI to generate and edit pictures, and AI-toolkit to train LoRAs. Every model runs on your own machine.\nPixlStash is first of all a desktop app. The headless server, with the full interface in a browser, is maintained alongside it.\nThe 2.0 layout\nThe title bar switches between three workspaces:\nMedia : the picture grid, with people, sets and projects in the sidebar\nand the selected pictures in the Inspector on the right.\nWorkflows : your ComfyUI workflows as cards, their recipes, and the\ntemplates your ComfyUI serves.\nModels : the model shelf, your model folders and drives, and training\nruns.\nThe title bar also holds the library picker, which shows how full the library's drive is, and a Tasks button for running work. It is the same in the desktop app and in a browser.\nFeatures\nAI\nSemantic search with CLIP (OpenCLIP ViT-B-32) across the whole library,\ntagged or not. Text in documents, receipts and screenshots is read too, and the same search matches it.\nFace detection and recognition (InsightFace SCRFD-10G, buffalo_l or\nAuraFace), grouped into people you name. Search by one face, sort the grid by likeness to a person. *Reverse image search* in the right-click menu finds visually similar pictures.\nTags and descriptions from the PixlStash Tagger, WD14, Florence-2 or\nJoyCaption, chosen per request. Re-tag or redescribe any selection from the right-click menu.\nA tag review queue that asks about the tags the models most likely got wrong\nor missed, and a health board per tag showing where to look next.\nSmart score sorting, character-likeness scoring, and calibrated anomaly\ndetection for malformed anatomy and render defects (a DINOv3 ViT-B/16 model).\nObject detection and segmentation with labelled boxes, exportable as COCO or\nIdeogram JSON.\nEvery model runs on your own hardware: the CPU, an NVIDIA GPU (CUDA), the\nGPU of an Apple Silicon Mac, or an AMD GPU with ROCm (experimental). No cloud API.\nWorkflows and recipes\nThese use a ComfyUI, on this machine or another one. Settings › ComfyUI finds a local one, installs the PixlStash nodes into it and links the two apps.\nTwo-way ComfyUI integration. Run ComfyUI workflows from PixlStash, or\nuse the PixlStash nodes inside your own workflows. Results come back tagged, with their people, sets and projects attached.\nWorkflow cards. Every workflow your pictures were made with, plus the\nfiles you add, as a card covered with the pictures it made. Drop a workflow .json on the screen to add it. A Templates tab lists the templates your ComfyUI serves.\nEditing in place. Swap models, LoRAs and stages, expose or pin\nparameters, and save over the workflow with earlier versions kept, or save it as new. *Open in ComfyUI* loads models off your shelf, and Ctrl+S in ComfyUI saves a new version back to PixlStash.\nA Recipe tab on every picture made in ComfyUI, A1111 or Forge, videos\nincluded: prompt, models, LoRA strengths, seed and settings. Save a recipe, name it and run it again.\nOne Run popup for rerunning a recipe, *Make more like these…*, running a\nworkflow on a selection, and *Create with LoRA…* on a person or set.…",
+            "lead": "PixlStash",
+            "chars": 61592,
+            "shown": 3956,
+            "truncated": true
+          },
+          "quality": 7,
+          "score": 21.78,
+          "category": "apps",
+          "subcategory": "knowledge",
+          "practical": 2,
+          "slug": "b0c51df17e05",
+          "action": 3,
+          "rank": 11.8,
+          "tags": [
+            "generate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "工具玩法",
+      "items": [
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "jiujihu",
+          "id": "3388",
+          "title": "[激动又开心，7900XTX+128G内存用起来] 后续报道",
+          "url": "https://lcz.me/topic/3388",
+          "published": "2026-11-29T09:19:25.877Z",
+          "summary": "******* 又是一周的折腾，看着抡锤者论坛，捯饬自己的本地大模型，真的是很欢乐啊！一把年纪了，还在折腾。 一、扩内存 虽然看了大版主在油管的视频， 大版主不建议在X99上配置256G内存。 我犹豫再三，还是上个256G内存吧。万一以后某个大模型，需要用到大内存呢，是吧。。。 再次购买的内存虽然频率也是1600的，而且还是金属马甲条 ---------- 拿到手，依然激动的手，咔咔咔怼到主板上去， 好了好了，这下可坏了！ 坏了坏了，这下可好了！ 单插左边的马甲条4根，或者单插右边裸条4根，都没有问题，只要混插，必定无法启动。 拍下照片，询问 千问，答复如下。 ============ 建议全用镁光 RDIMM。理由是 X99-T…",
+          "metrics": {
+            "points": 1,
+            "comments": 7,
+            "views": 198
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>******* 又是一周的折腾，看着抡锤者论坛，捯饬自己的本地大模型，真的是很欢乐啊！一把年纪了，还在折腾。<br>一、扩内存</p>\n<ul><li>虽然看了大版主在油管的视频， 大版主不建议在X99上配置256G内存。 我犹豫再三，还是上个256G内存吧。万一以后某个大模型，需要用到大内存呢，是吧。。。</li><li>再次购买的内存虽然频率也是1600的，而且还是金属马甲条</li><li></li></ul>\n<p><img src=\"https://upload.lcz.me/uploads/f8de9e05-b27a-40b9-9dc2-9a5cd968090c.jpg\" alt=\"内存条对比.jpg\" loading=\"lazy\"></p>\n<ul><li>---------- 拿到手，依然激动的手，咔咔咔怼到主板上去，</li><li>好了好了，这下可坏了！</li><li>坏了坏了，这下可好了！</li><li>单插左边的马甲条4根，或者单插右边裸条4根，都没有问题，只要混插，必定无法启动。</li><li>拍下照片，询问 千问，答复如下。</li><li></li></ul>\n<p><img src=\"https://upload.lcz.me/uploads/08bf2991-2652-4613-9349-427a3632eb9d.png\" alt=\"千问回答内存条.png\" loading=\"lazy\"></p>\n<ul><li>============</li><li>建议全用镁光 RDIMM。理由是 X99-T8 这类板子的 BIOS 对 RDIMM 的适配最成熟，插满 8 条 32GB（256GB）的成功率明显高于 LRDIMM。海力士那几条可以留着或者出掉。</li><li></li><li>好吧，那就全部都换成镁光的内存条。插满8根插槽，顺利启动。</li><li></li></ul>\n<p><img src=\"https://upload.lcz.me/uploads/a6ca4ec1-34f0-4e7b-9e55-0cf5ae3e9eea.png\" alt=\"x99.png\" loading=\"lazy\"></p>\n<hr><p>二、换电源<br>经过与京东长城电源客服沟通，对方明确表示，1250W的巨龙电源，无法带动双7900xtx , 1650瓦的才可以带的动。好吧，那就不犹豫了，换货，换成1650W的巨龙电源。</p>\n<p>三、安装开放式机架（机箱）<br>淘宝下单的机架到货了，安装好了，看起来效果还不错。就是有个问题，没法固定第二块 7900XTX， 机架边上没有空间了。。。难不成要搞成独立外挂式？<br><img src=\"https://upload.lcz.me/uploads/7a713083-ea38-4a91-863f-9724538ec3c6.jpg\" alt=\"开放式机架.jpg\" loading=\"lazy\"></p>\n<p>和淘宝卖家沟通，原来要买那种上下两层的开放式机箱，显卡放在上面。好吧，第一款机架也不贵，20大洋，那就换一个上下层的，百八十大洋的。<br><img src=\"https://upload.lcz.me/uploads/b5aaea61-3b2b-43ed-8dd0-604838d848da.jpg\" alt=\"开放机架.jpg\" loading=\"lazy\"></p>\n<p>四、功耗<br>之前，单卡7900XTX，128G内存，linux待机状态下，我用小米插座测试过，待机功耗大约是80瓦。忘了做截图。<br>现在，单卡7900XTX，256G内存，linux待机状态下，小米插座测出来的待机功耗大约是100瓦。<br><img src=\"https://upload.lcz.me/uploads/fb3e87de-773b-4c63-bbbf-fa4779ad14a1.jpg\" alt=\"功耗监测.jpg\" loading=\"lazy\"></p>\n<p>我能不能理解为，4根32G的DDR3的内存条，每条的待机功耗就是5瓦了。。。</p>\n<p>五、继续捯饬。。。。<br>打算继续安装comfyui 和 minimax H3 ,来玩玩文生图和视频。还在找相关教程。<br>有没有大佬给留个话，如何交给AI agent 一句话就可以安装 minimax H3的，类似 strata的那种。<br>【Set up Strata on this PC for me:<a href=\"https://github.com/Niko1221/Strata\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/Niko1221/Strata</a>- follow docs/AI_SETUP.md in that repository.】</p>",
+            "text": "******* 又是一周的折腾，看着抡锤者论坛，捯饬自己的本地大模型，真的是很欢乐啊！一把年纪了，还在折腾。\n一、扩内存\n虽然看了大版主在油管的视频， 大版主不建议在X99上配置256G内存。 我犹豫再三，还是上个256G内存吧。万一以后某个大模型，需要用到大内存呢，是吧。。。\n再次购买的内存虽然频率也是1600的，而且还是金属马甲条\n---------- 拿到手，依然激动的手，咔咔咔怼到主板上去，\n好了好了，这下可坏了！\n坏了坏了，这下可好了！\n单插左边的马甲条4根，或者单插右边裸条4根，都没有问题，只要混插，必定无法启动。\n拍下照片，询问 千问，答复如下。\n============\n建议全用镁光 RDIMM。理由是 X99-T8 这类板子的 BIOS 对 RDIMM 的适配最成熟，插满 8 条 32GB（256GB）的成功率明显高于 LRDIMM。海力士那几条可以留着或者出掉。\n好吧，那就全部都换成镁光的内存条。插满8根插槽，顺利启动。\n二、换电源\n经过与京东长城电源客服沟通，对方明确表示，1250W的巨龙电源，无法带动双7900xtx , 1650瓦的才可以带的动。好吧，那就不犹豫了，换货，换成1650W的巨龙电源。\n三、安装开放式机架（机箱）\n淘宝下单的机架到货了，安装好了，看起来效果还不错。就是有个问题，没法固定第二块 7900XTX， 机架边上没有空间了。。。难不成要搞成独立外挂式？\n和淘宝卖家沟通，原来要买那种上下两层的开放式机箱，显卡放在上面。好吧，第一款机架也不贵，20大洋，那就换一个上下层的，百八十大洋的。\n四、功耗\n之前，单卡7900XTX，128G内存，linux待机状态下，我用小米插座测试过，待机功耗大约是80瓦。忘了做截图。\n现在，单卡7900XTX，256G内存，linux待机状态下，小米插座测出来的待机功耗大约是100瓦。\n我能不能理解为，4根32G的DDR3的内存条，每条的待机功耗就是5瓦了。。。\n五、继续捯饬。。。。\n打算继续安装comfyui 和 minimax H3 ,来玩玩文生图和视频。还在找相关教程。\n有没有大佬给留个话，如何交给AI agent 一句话就可以安装 minimax H3的，类似 strata的那种。\n【Set up Strata on this PC for me: https://github.com/Niko1221/Strata - follow docs/AI_SETUP.md in that repository.】",
+            "lead": "******* 又是一周的折腾，看着抡锤者论坛，捯饬自己的本地大模型，真的是很欢乐啊！一把年纪了，还在折腾。\n一、扩内存\n虽然看了大版主在油管的视频， 大版主不建议在X99上配置256G内存。 我犹豫再三，还是上个256G内存吧。万一以后某个大模型，需要用到大内存呢，是吧。。。\n再次购买的内存虽然频率也是1600的，而且还是金属马甲条\n---------- 拿到手，依然激动的手，咔咔咔怼到主板上去，\n好了好了，这下可坏了！\n坏了坏了，这下可好了！\n单插左边的马甲条4根，或者单插右边裸条4根，都没有问题，只要混插，必定无法启动。\n拍下照片，询问 千问，答复如下。\n============\n建议全用镁光 RDIMM。理由是 X99-T8 这类板子的 BIOS 对 RDIMM 的适配最成熟，插满 8 条 32GB（256GB）的成功率明显高于 LRDIMM。海力士那几条可以留着或者出掉。\n好吧，那就全部都换成镁光的内存条。插满8根插槽，顺利启动。",
+            "chars": 1101,
+            "shown": 1101,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 20.67,
+          "category": "tools",
+          "subcategory": "hands-on",
+          "practical": 3,
+          "slug": "e7e0e6d4f7fc",
+          "action": 9,
+          "rank": 22.4,
+          "tags": [
+            "generate",
+            "hardware",
+            "tutorial",
+            "local"
+          ]
+        },
+        {
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "title": "腾讯AI赛马：WorkBuddy已立",
+          "url": "https://www.qbitai.com/2026/11/513721.html",
+          "id": "https://www.qbitai.com/?p=513721",
+          "published": "2026-11-29T06:48:54.000Z",
+          "summary": "腾讯AI赛马：WorkBuddy已立 林, 方舟 2026-11-29 14:48:54 来源： 量子位 听雨 发自 凹非寺 量子位 | 公众号 QbitAI 在这一轮AI产品赛马上，无论腾讯内外， WorkBuddy无疑已经杀出重围，站稳了脚跟 。 毕竟，「wb」这个词以前还是微博的缩写，现在已经变成了WorkBuddy…… 11月18日，腾讯总裁刘炽平在三季度业绩会上披露，WorkBuddy最近7天的毛收入按年化折算超过5亿美元，是上线七年的腾讯会议的两倍以上。 单看三季度，WorkBuddy的收入是二季度的5倍以上。同期，腾讯云的模型即服务（MaaS）收入也达到上季度的三倍以上。",
+          "content": {
+            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>腾讯AI赛马：WorkBuddy已立</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/linfangzhou\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">林, 方舟</a></em></span><span>2026-11-29</span><span>14:48:54</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<blockquote><p>听雨 发自 凹非寺</p><p>量子位 | 公众号 QbitAI</p></blockquote>\n<p>在这一轮AI产品赛马上，无论腾讯内外，<strong>WorkBuddy无疑已经杀出重围，站稳了脚跟</strong>。</p>\n<p>毕竟，「wb」这个词以前还是微博的缩写，现在已经变成了WorkBuddy……</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/aaca5d98b3970b082c2faa33427cf3ab.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>11月18日，腾讯总裁刘炽平在三季度业绩会上披露，WorkBuddy最近7天的毛收入按年化折算超过5亿美元，是上线七年的腾讯会议的两倍以上。</p>\n<p>单看三季度，WorkBuddy的收入是二季度的5倍以上。同期，腾讯云的模型即服务（MaaS）收入也达到上季度的三倍以上。</p>\n<p>马化腾在财报开篇点名WorkBuddy，把它列为腾讯云收入增长提速的驱动之一。</p>\n<p>用量也上来了。据腾讯披露，<strong>WorkBuddy日活用户已突破1000万，用户每天合计消耗超过100万亿Token</strong>。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/3a60a877f250a76951796539edcd2a50.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p><strong>按大模型Token消耗量计，腾讯认为WorkBuddy已成为国内规模最大的AI应用。</strong>今年6月才推出的企业版，也已落地50多个行业。</p>\n<p>从3月公测算起，WorkBuddy跑到这个位置，只用了八个多月。</p>\n<p>那么，同一批亮相的Agent里，<strong>WorkBuddy是怎么杀出来的？</strong></p>\n<h3>WorkBuddy是如何成长起来的？</h3>\n<p>今年1月中旬的一个周末，<strong>汪晟杰</strong>和几位同事连熬了两个通宵，赶出了WorkBuddy的第一个内部版本。</p>\n<p>当时，他们手里已经有一套现成的Agent框架，来自腾讯云的编程助手<strong>CodeBuddy</strong>。</p>\n<p>CodeBuddy于2024年5月发布，同样由汪晟杰团队打造。2025年7月，它升级为CodeBuddy IDE——一个让用户用自然对话完成产品构想、设计、开发、部署整条流程的AI工作台。</p>\n<p>但IDE这套界面是给开发者设计的，对平时不写代码的人来说，光是打开IDE，就可能不知道从哪儿下手。</p>\n<p>汪晟杰却留意到，腾讯研究院有一支团队，一群非程序员，已经在拿CodeBuddy搜论文、整理资料，让它根据材料生成分析。</p>\n<p>无独有偶，Anthropic也在这时推出了Claude Cowork，把Claude Code的Agent能力搬进桌面工作台，让平时不写代码的人也能用它处理日常工作。</p>\n<p>受此启发，汪晟杰决定，沿用CodeBuddy已经搭好的底座和Agent SDK，做一个面向普通办公用户的网页版工作台。</p>\n<p>团队给这款产品取名为WorkBuddy。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/8d21c3504540fffca9d0f51f498336c2.webp\" alt=\"\" loading=\"lazy\"><p>△WorkBuddy公测早期界面</p></div>\n<p>整个过程相当迅速，汪晟杰和同事通宵了两晚之后，就把演示视频发给了上级。极简对话界面，预装一批精选Skill，开箱即用。</p>\n<p>上级当晚拍板。周一，腾讯内网发起内测。</p>\n<p>一切就这样紧锣密鼓地铺开了。1月19日内部开放体验，2月6日开放外部内测申请，3月9日，WorkBuddy正式公测。</p>\n<p>HR、行政、运营这些非技术岗，包括以前从来没碰过CodeBuddy的人，都开始用WorkBuddy做数据分析、做报表、做自动化办公。</p>\n<p>据钛媒体报道，到3月公测前，腾讯内部已有超过2000名非技术岗员工每天在用WorkBuddy。</p>\n<p>正式公测第一天，泛开发者用户挤爆了服务，约一两个小时无法访问。</p>\n<p>也就是那段时间，OpenClaw在国内走红，各家大厂开始做自己的「龙虾」。</p>\n<p>WorkBuddy公测前后，腾讯电脑管家团队也拿出了一款基于OpenClaw的产品，叫<strong>QClaw</strong>。参与打造它的，是1999年出生、审计专业出身的产品经理<strong>张舒昱</strong>。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/436d411f78c7f008181d91f32d539155.jpeg\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>张舒昱后来回忆，QClaw是她参与打造的第一款C端产品。</p>\n<p>QClaw解决了一个问题，普通人怎么把「龙虾」装起来？团队把OpenClaw做成了可以一键部署的桌面客户端。装好后，用户可以在微信里给电脑上的Agent发消息，让它帮忙处理文件、设个定时提醒。</p>\n<p>QClaw火极一时，3月开启内测后，一周内便有数百万用户注册。3月20日，QClaw开启全量公测，取消了邀请码。</p>\n<p>当时，马化腾还在朋友圈转发了腾讯全系「龙虾」的介绍，顺手数了一遍：</p>\n<blockquote><p>自研龙虾、本地虾、云端虾、企业虾、云桌面虾，安全隔离虾房、云保安、知识库……还有一批产品陆续赶来。</p></blockquote>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/38cd7f8c6bb4438bca6c53a0248739f6.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>在此前的财报会中，马化腾也谈到了他对「养虾」的思考：</p>\n<p>龙虾应用能够让AI落地到各种丰富的场景中，而不像过去那样完全集中在ChatBot里，这能够更好地发挥腾讯资源，让各战线联合发力，也为正在开发中的微信Agent带来了启发。</p>\n<p>WorkBuddy和QClaw两款产品几乎同时冒头，也都能让Agent操作电脑，很快就有了腾讯内部<strong>「赛马」</strong>的说法。</p>\n<p>张舒昱离开腾讯后，曾在社交平台上回应，两款产品归同一个老板，有一段时间，连做增长的都是同一批人。</p>\n<p>到了5月下旬，腾讯的桌面Agent又多了一个。应用宝团队推出<strong>Marvis</strong>，用户说一句话，就能让它帮忙装软件、整理电脑里的文件。</p>\n<p>而这时候，公测两个多月的WorkBuddy已经跑到了<strong>国内效率AI智能体的日活第一</strong>，这是腾讯5月一季报给出的判断。</p>\n<p>在个人办公场景积累了一批用户后，WorkBuddy开始往企业办公延伸。当时，企业客户也已经能通过腾讯云的套餐用上WorkBuddy。</p>\n<p>6月5日，腾讯发布<strong>WorkBuddy企业版</strong>。原来是一个人在桌面上给Agent派活，现在员工可以在同一个项目空间里和Agent协作，企业也有了统一管理账号和权限的后台。</p>\n<p>到了7月，腾讯这场桌面Agent赛马已经有了眉目。从月活数据上看，WorkBuddy和QClaw两款产品的差距已经拉开。</p>\n<p>按QuestMobile的PC客户端口径，QClaw当月月活为225.9万，WorkBuddy则达到了658.2万，<strong>接近QClaw的三倍。</strong></p>\n<p>也是在这个月，腾讯动了组织架构。据雷峰网报道，7月20日，QClaw的相关业务和部分团队被调入WorkBuddy所在的云产品六部。</p>\n<p><strong>到了8月，腾讯内部对于几款赛马的AI产品的取舍变得更加明显。</strong></p>\n<p>在腾讯第二季度业绩会上，腾讯首席战略官James Mitchell告诉分析师，看到WorkBuddy快速增长后，公司在既有AI投资预算内大幅提高了它的优先级，同时调低了部分其他新AI产品的优先级。</p>\n<p>QClaw最终不敌WorkBuddy。9月24日，QClaw宣布将于三个月后停运，同时给老用户留了一个迁移入口，目的地就是WorkBuddy。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/17bb3cd3e44e9b9f811c2251ed5d3ac3.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>和Qclaw与WorkBuddy相比，Marvis的路线有些与众不同。它把重心放在了个人设备上，想帮用户管好电脑，以及电脑里的软件和文件。</p>\n<p>9月20日，负责人<strong>蔡建涛</strong>披露，Marvis<strong>用户规模较上线时增长近四倍</strong>，远程控制功能累计使用超过<strong>1800万次</strong>，人均Token消耗从首月约100万升至590万。</p>\n<p>四天后，就在QClaw宣布将停运的同一天，Marvis发了个新版。</p>\n<p>应用宝团队给它换了个定位，叫「AI管家」。团队发现，每天有四五万人用Marvis装软件，清C盘、整理文件、关掉开机自启也是常见用法。新版就把这些功能摆到了更显眼的位置。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/ae91fd346cba9da0683475a4f6957e49.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>到了11月，Marvis管的设备又多了一台——它上架了绿联NAS应用中心。</p>\n<p>NAS是网络附加存储，可以理解成一台连着家里网络的小型文件服务器，照片、视频和文档都能集中存在里面。装好Marvis后，用户在手机上交代一句，就能让它帮忙找视频、整理文件。</p>\n<p>说回WorkBuddy。到了秋天，腾讯已经把它当成办公Agent的主力来推，管理层不仅明确提高了它的投入优先级，算力也优先保障它的推理需求。</p>\n<p>10月，腾讯自己的办公产品也陆续接了进来。</p>\n<p>10月14日，WorkBuddy和企业微信双向接通。比如群里刚讨论完一个需求，员工就能在企微里给它派活。WorkBuddy按权限读取群消息和相关文件，整理成文档，再把结果发回群里。</p>\n<p>10月29日，腾讯在全球数字生态大会上发布<strong>Buddy One</strong>，让腾讯文档、腾讯会议、腾讯网盘和ima共用WorkBuddy的Agent底座，关联账号后，AI积分也能通用。查外部资料时，WorkBuddy还可以调用元宝搜索。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/c6d92234ecc249f1c0e9de7a922834ba.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>也是在这次大会上，汤道生给了WorkBuddy一个明确的定位——<strong>腾讯现阶段的重要战略产品</strong>。</p>\n<p>到11月，腾讯再次发生组织架构调整。据《中国企业家》报道，ima团队已经开始和WorkBuddy团队混合办公，一些成员也转岗到了WorkBuddy。</p>\n<p>可见，腾讯内部的资源、人力、算力，都在向这个仅诞生八个月的年轻AI产品聚集。</p>\n<h3>现阶段腾讯AI入口的「三足鼎立」</h3>\n<p>现阶段，腾讯有三个主要的AI入口。</p>\n<p><strong>WorkBuddy负责办公，元宝是独立的AI助手，小微则把AI放进了微信。</strong></p>\n<p>先看WorkBuddy，<strong>它已经开始为腾讯云贡献收入。</strong></p>\n<p>三季度，腾讯云服务收入的同比增速从21%提到35%，WorkBuddy与模型即服务（MaaS）、GPU租赁共同推动了增长。</p>\n<p>据刘炽平介绍，WorkBuddy采用「免费使用、付费订阅和按用量增购」相结合的营收模式。</p>\n<p>用户可以先免费体验，订阅后获得更多使用额度，也可根据任务需求额外购买额度。腾讯表示，付费用户增加和企业客户的早期采用，是WorkBuddy三季度收入增长的主要原因。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/15b4beabc2231f224a2a08f035c51141.webp\" alt=\"\" loading=\"lazy\"><p>△AI生成</p></div>\n<p><strong>元宝的重心回到了能力建设。</strong></p>\n<p></p>",
+            "text": "腾讯AI赛马：WorkBuddy已立\n林, 方舟 2026-11-29 14:48:54 来源： 量子位\n听雨 发自 凹非寺\n量子位 | 公众号 QbitAI\n在这一轮AI产品赛马上，无论腾讯内外， WorkBuddy无疑已经杀出重围，站稳了脚跟 。\n毕竟，「wb」这个词以前还是微博的缩写，现在已经变成了WorkBuddy……\n11月18日，腾讯总裁刘炽平在三季度业绩会上披露，WorkBuddy最近7天的毛收入按年化折算超过5亿美元，是上线七年的腾讯会议的两倍以上。\n单看三季度，WorkBuddy的收入是二季度的5倍以上。同期，腾讯云的模型即服务（MaaS）收入也达到上季度的三倍以上。\n马化腾在财报开篇点名WorkBuddy，把它列为腾讯云收入增长提速的驱动之一。\n用量也上来了。据腾讯披露， WorkBuddy日活用户已突破1000万，用户每天合计消耗超过100万亿Token 。\n按大模型Token消耗量计，腾讯认为WorkBuddy已成为国内规模最大的AI应用。 今年6月才推出的企业版，也已落地50多个行业。\n从3月公测算起，WorkBuddy跑到这个位置，只用了八个多月。\n那么，同一批亮相的Agent里， WorkBuddy是怎么杀出来的？\nWorkBuddy是如何成长起来的？\n今年1月中旬的一个周末， 汪晟杰 和几位同事连熬了两个通宵，赶出了WorkBuddy的第一个内部版本。\n当时，他们手里已经有一套现成的Agent框架，来自腾讯云的编程助手 CodeBuddy 。\nCodeBuddy于2024年5月发布，同样由汪晟杰团队打造。2025年7月，它升级为CodeBuddy IDE——一个让用户用自然对话完成产品构想、设计、开发、部署整条流程的AI工作台。\n但IDE这套界面是给开发者设计的，对平时不写代码的人来说，光是打开IDE，就可能不知道从哪儿下手。\n汪晟杰却留意到，腾讯研究院有一支团队，一群非程序员，已经在拿CodeBuddy搜论文、整理资料，让它根据材料生成分析。\n无独有偶，Anthropic也在这时推出了Claude Cowork，把Claude Code的Agent能力搬进桌面工作台，让平时不写代码的人也能用它处理日常工作。\n受此启发，汪晟杰决定，沿用CodeBuddy已经搭好的底座和Agent SDK，做一个面向普通办公用户的网页版工作台。\n团队给这款产品取名为WorkBuddy。\n△WorkBuddy公测早期界面\n整个过程相当迅速，汪晟杰和同事通宵了两晚之后，就把演示视频发给了上级。极简对话界面，预装一批精选Skill，开箱即用。\n上级当晚拍板。周一，腾讯内网发起内测。\n一切就这样紧锣密鼓地铺开了。1月19日内部开放体验，2月6日开放外部内测申请，3月9日，WorkBuddy正式公测。\nHR、行政、运营这些非技术岗，包括以前从来没碰过CodeBuddy的人，都开始用WorkBuddy做数据分析、做报表、做自动化办公。\n据钛媒体报道，到3月公测前，腾讯内部已有超过2000名非技术岗员工每天在用WorkBuddy。\n正式公测第一天，泛开发者用户挤爆了服务，约一两个小时无法访问。\n也就是那段时间，OpenClaw在国内走红，各家大厂开始做自己的「龙虾」。\nWorkBuddy公测前后，腾讯电脑管家团队也拿出了一款基于OpenClaw的产品，叫 QClaw 。参与打造它的，是1999年出生、审计专业出身的产品经理 张舒昱 。\n张舒昱后来回忆，QClaw是她参与打造的第一款C端产品。\nQClaw解决了一个问题，普通人怎么把「龙虾」装起来？团队把OpenClaw做成了可以一键部署的桌面客户端。装好后，用户可以在微信里给电脑上的Agent发消息，让它帮忙处理文件、设个定时提醒。\nQClaw火极一时，3月开启内测后，一周内便有数百万用户注册。3月20日，QClaw开启全量公测，取消了邀请码。\n当时，马化腾还在朋友圈转发了腾讯全系「龙虾」的介绍，顺手数了一遍：\n自研龙虾、本地虾、云端虾、企业虾、云桌面虾，安全隔离虾房、云保安、知识库……还有一批产品陆续赶来。\n在此前的财报会中，马化腾也谈到了他对「养虾」的思考：\n龙虾应用能够让AI落地到各种丰富的场景中，而不像过去那样完全集中在ChatBot里，这能够更好地发挥腾讯资源，让各战线联合发力，也为正在开发中的微信Agent带来了启发。\nWorkBuddy和QClaw两款产品几乎同时冒头，也都能让Agent操作电脑，很快就有了腾讯内部 「赛马」 的说法。\n张舒昱离开腾讯后，曾在社交平台上回应，两款产品归同一个老板，有一段时间，连做增长的都是同一批人。\n到了5月下旬，腾讯的桌面Agent又多了一个。应用宝团队推出 Marvis ，用户说一句话，就能让它帮忙装软件、整理电脑里的文件。\n而这时候，公测两个多月的WorkBuddy已经跑到了 国内效率AI智能体的日活第一 ，这是腾讯5月一季报给出的判断。\n在个人办公场景积累了一批用户后，WorkBuddy开始往企业办公延伸。当时，企业客户也已经能通过腾讯云的套餐用上WorkBuddy。\n6月5日，腾讯发布 WorkBuddy企业版 。原来是一个人在桌面上给Agent派活，现在员工可以在同一个项目空间里和Agent协作，企业也有了统一管理账号和权限的后台。\n到了7月，腾讯这场桌面Agent赛马已经有了眉目。从月活数据上看，WorkBuddy和QClaw两款产品的差距已经拉开。\n按QuestMobile的PC客户端口径，QClaw当月月活为225.9万，WorkBuddy则达到了658.2万， 接近QClaw的三倍。\n也是在这个月，腾讯动了组织架构。据雷峰网报道，7月20日，QClaw的相关业务和部分团队被调入WorkBuddy所在的云产品六部。\n到了8月，腾讯内部对于几款赛马的AI产品的取舍变得更加明显。\n在腾讯第二季度业绩会上，腾讯首席战略官James Mitchell告诉分析师，看到WorkBuddy快速增长后，公司在既有AI投资预算内大幅提高了它的优先级，同时调低了部分其他新AI产品的优先级。\nQClaw最终不敌WorkBuddy。9月24日，QClaw宣布将于三个月后停运，同时给老用户留了一个迁移入口，目的地就是WorkBuddy。\n和Qclaw与WorkBuddy相比，Marvis的路线有些与众不同。它把重心放在了个人设备上，想帮用户管好电脑，以及电脑里的软件和文件。\n9月20日，负责人 蔡建涛 披露，Marvis 用户规模较上线时增长近四倍 ，远程控制功能累计使用超过 1800万次 ，人均Token消耗从首月约100万升至590万。\n四天后，就在QClaw宣布将停运的同一天，Marvis发了个新版。\n应用宝团队给它换了个定位，叫「AI管家」。团队发现，每天有四五万人用Marvis装软件，清C盘、整理文件、关掉开机自启也是常见用法。新版就把这些功能摆到了更显眼的位置。\n到了11月，Marvis管的设备又多了一台——它上架了绿联NAS应用中心。\nNAS是网络附加存储，可以理解成一台连着家里网络的小型文件服务器，照片、视频和文档都能集中存在里面。装好Marvis后，用户在手机上交代一句，就能让它帮忙找视频、整理文件。\n说回WorkBuddy。到了秋天，腾讯已经把它当成办公Agent的主力来推，管理层不仅明确提高了它的投入优先级，算力也优先保障它的推理需求。\n10月，腾讯自己的办公产品也陆续接了进来。\n10月14日，WorkBuddy和企业微信双向接通。比如群里刚讨论完一个需求，员工就能在企微里给它派活。WorkBuddy按权限读取群消息和相关文件，整理成文档，再把结果发回群里。\n10月29日，腾讯在全球数字生态大会上发布 Buddy One ，让腾讯文档、腾讯会议、腾讯网盘和ima共用WorkBuddy的Agent底座，关联账号后，AI积分也能通用。查外部资料时，WorkBuddy还可以调用元宝搜索。\n也是在这次大会上，汤道生给了WorkBuddy一个明确的定位—— 腾讯现阶段的重要战略产品 。\n到11月，腾讯再次发生组织架构调整。据《中国企业家》报道，ima团队已经开始和WorkBuddy团队混合办公，一些成员也转岗到了WorkBuddy。\n可见，腾讯内部的资源、人力、算力，都在向这个仅诞生八个月的年轻AI产品聚集。\n现阶段腾讯AI入口的「三足鼎立」\n现阶段，腾讯有三个主要的AI入口。\nWorkBuddy负责办公，元宝是独立的AI助手，小微则把AI放进了微信。\n先看WorkBuddy， 它已经开始为腾讯云贡献收入。\n三季度，腾讯云服务收入的同比增速从21%提到35%，WorkBuddy与模型即服务（MaaS）、GPU租赁共同推动了增长。\n据刘炽平介绍，WorkBuddy采用「免费使用、付费订阅和按用量增购」相结合的营收模式。\n用户可以先免费体验，订阅后获得更多使用额度，也可根据任务需求额外购买额度。腾讯表示，付费用户增加和企业客户的早期采用，是WorkBuddy三季度收入增长的主要原因。\n△AI生成\n元宝的重心回到了能力建设。",
+            "lead": "腾讯AI赛马：WorkBuddy已立\n林, 方舟 2026-11-29 14:48:54 来源： 量子位\n听雨 发自 凹非寺\n量子位 | 公众号 QbitAI\n在这一轮AI产品赛马上，无论腾讯内外， WorkBuddy无疑已经杀出重围，站稳了脚跟 。\n毕竟，「wb」这个词以前还是微博的缩写，现在已经变成了WorkBuddy……\n11月18日，腾讯总裁刘炽平在三季度业绩会上披露，WorkBuddy最近7天的毛收入按年化折算超过5亿美元，是上线七年的腾讯会议的两倍以上。\n单看三季度，WorkBuddy的收入是二季度的5倍以上。同期，腾讯云的模型即服务（MaaS）收入也达到上季度的三倍以上。",
+            "chars": 6449,
+            "shown": 3996,
+            "truncated": true
+          },
+          "categories": [
+            "资讯",
+            "Agent"
+          ],
+          "author": "林, 方舟",
+          "lang": "zh",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "metrics": {},
+          "quality": 9,
+          "score": 20.6,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 3,
+          "slug": "e8b1766f7bbf",
+          "action": 6,
+          "rank": 18.6,
+          "tags": [
+            "agent",
+            "local",
+            "generate",
+            "money"
+          ]
+        },
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Brian",
+          "id": "3391",
+          "title": "AI Pro R9700涨价确实该涨，双 R9700（64 GB）跑 Qwen3.8-Flash-Next 125B：Radiance 2.3.0 实测 256K 上下文、单流 prefill 4K tok/s，decode 200t/s",
+          "url": "https://lcz.me/topic/3391",
+          "published": "2026-11-29T11:25:30.507Z",
+          "summary": "很早就买了双卡，之前用radiance，decode速度120-170，非常不稳定，速度平均130多，后来才发现其中一张卡经常卡死，风扇狂转，直到彻底不能用。 京东无货，从11月9号寄出，京东反馈无货，可以退款，我让他们维修，29号才收到。 今天试了双卡，在x99机器上（两张 32 GB 卡 + 62 GB 内存）上，Radiance 2.3.0 + Flash-Next IQR-V4，速度非常稳定200-210t/s。 直接让herems配置，非常简单。 感觉当前能当助理用的还是得claude等排名靠前的模型。能当工具的，本地部署也不差到哪去。 另外，这个发帖输入感觉退化了，之前粘贴md文件的内容，格式，表格基本上都能出来，还挺…",
+          "metrics": {
+            "points": 3,
+            "comments": 6,
+            "views": 187
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>很早就买了双卡，之前用radiance，decode速度120-170，非常不稳定，速度平均130多，后来才发现其中一张卡经常卡死，风扇狂转，直到彻底不能用。</p>\n<p>京东无货，从11月9号寄出，京东反馈无货，可以退款，我让他们维修，29号才收到。</p>\n<p>今天试了双卡，在x99机器上（两张 32 GB 卡 + 62 GB 内存）上，Radiance 2.3.0 + Flash-Next IQR-V4，速度非常稳定200-210t/s。</p>\n<p>直接让herems配置，非常简单。</p>\n<p>感觉当前能当助理用的还是得claude等排名靠前的模型。能当工具的，本地部署也不差到哪去。</p>\n<p>另外，这个发帖输入感觉退化了，之前粘贴md文件的内容，格式，表格基本上都能出来，还挺美观的。现在粘贴过来，格式全没了，发个帖比较费劲，只能一句话带过“直接让herems配置，非常简单”</p>",
+            "text": "很早就买了双卡，之前用radiance，decode速度120-170，非常不稳定，速度平均130多，后来才发现其中一张卡经常卡死，风扇狂转，直到彻底不能用。\n京东无货，从11月9号寄出，京东反馈无货，可以退款，我让他们维修，29号才收到。\n今天试了双卡，在x99机器上（两张 32 GB 卡 + 62 GB 内存）上，Radiance 2.3.0 + Flash-Next IQR-V4，速度非常稳定200-210t/s。\n直接让herems配置，非常简单。\n感觉当前能当助理用的还是得claude等排名靠前的模型。能当工具的，本地部署也不差到哪去。\n另外，这个发帖输入感觉退化了，之前粘贴md文件的内容，格式，表格基本上都能出来，还挺美观的。现在粘贴过来，格式全没了，发个帖比较费劲，只能一句话带过“直接让herems配置，非常简单”",
+            "lead": "很早就买了双卡，之前用radiance，decode速度120-170，非常不稳定，速度平均130多，后来才发现其中一张卡经常卡死，风扇狂转，直到彻底不能用。\n京东无货，从11月9号寄出，京东反馈无货，可以退款，我让他们维修，29号才收到。\n今天试了双卡，在x99机器上（两张 32 GB 卡 + 62 GB 内存）上，Radiance 2.3.0 + Flash-Next IQR-V4，速度非常稳定200-210t/s。\n直接让herems配置，非常简单。\n感觉当前能当助理用的还是得claude等排名靠前的模型。能当工具的，本地部署也不差到哪去。\n另外，这个发帖输入感觉退化了，之前粘贴md文件的内容，格式，表格基本上都能出来，还挺美观的。现在粘贴过来，格式全没了，发个帖比较费劲，只能一句话带过“直接让herems配置，非常简单”",
+            "chars": 376,
+            "shown": 376,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 21.78,
+          "category": "tools",
+          "subcategory": "prompt",
+          "practical": 4,
+          "slug": "114194a80a92",
+          "action": 6,
+          "rank": 17.6,
+          "tags": [
+            "benchmark",
+            "local",
+            "tutorial",
+            "hardware"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hardware",
+      "label": "AI 硬件",
+      "items": [
+        {
+          "sourceId": "lcz-media",
+          "sourceName": "抡锤者 AI 音视频画图",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "apps",
+          "categories": [],
+          "author": "伊明",
+          "id": "3389",
+          "title": "MiniMax-H3 1080p 级素材产线设置（ComfyUI + DynamicVRAM，R9700 32G 与 7900 XTX 24G ）",
+          "url": "https://lcz.me/topic/3389",
+          "published": "2026-11-29T09:44:30.933Z",
+          "summary": "R9700 32G 与 7900 XTX 24G 两台机器各跑一张卡：MiniMax-H3 Ref2VA 横版 1080p 级素材产线设置（ComfyUI + DynamicVRAM） 发帖版 · 2026-11-29 · 数据均为本机实测，只列配置与做法，不含跑片过程 两台机器各插一张卡独立跑，不是同一台机器双卡并联——下文机器 A / 机器 B 是两台独立主机。 承接上一篇 FL2VA 摸底贴——这次换 Ref2VA 模式，做横版素材产线，出片后剪映拼成 30 秒成片。",
+          "metrics": {
+            "points": 0,
+            "comments": 0,
+            "views": 68
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3>R9700 32G 与 7900 XTX 24G 两台机器各跑一张卡：MiniMax-H3 Ref2VA 横版 1080p 级素材产线设置（ComfyUI + DynamicVRAM）</h3>\n<blockquote><p>发帖版 · 2026-11-29 · 数据均为本机实测，只列配置与做法，不含跑片过程<br>两台机器各插一张卡独立跑，不是同一台机器双卡并联——下文机器 A / 机器 B 是两台独立主机。<br>承接上一篇 FL2VA 摸底贴——这次换 Ref2VA 模式，做横版素材产线，出片后剪映拼成 30 秒成片。</p></blockquote>\n<hr><h3>一、机器配置</h3>\n<table><thead><tr><th>项</th><th>机器 A</th><th>机器 B</th></tr></thead><tbody><tr><td>CPU</td><td>Intel Core i3-14100F</td><td>Intel Core i5-12490F（12 代）</td></tr><tr><td>内存</td><td>61.6 GiB + Swap 32 GiB</td><td>61.4 GiB + Swap 8 GiB</td></tr><tr><td>GPU</td><td>AMD Radeon AI PRO R9700（Navi 48 / gfx1201）</td><td>AMD Radeon RX 7900 XTX（Navi 31 / gfx1100）</td></tr><tr><td>显存</td><td>31.9 GiB（aimdo 报 32624 MB）</td><td>24.0 GiB（aimdo 报 24560 MB）</td></tr><tr><td>系统</td><td>Ubuntu + ROCm 7.1</td><td>同左</td></tr></tbody></table>\n<p>软件栈（两机逐字一致）：</p>\n<table><thead><tr><th>组件</th><th>版本</th></tr></thead><tbody><tr><td>Python</td><td>3.13</td></tr><tr><td>PyTorch</td><td>2.11.0+rocm7.1</td></tr><tr><td>ROCm</td><td>7.1.0</td></tr><tr><td>ComfyUI</td><td>0.46.2</td></tr><tr><td>comfy-kitchen</td><td>0.2.41</td></tr><tr><td>注意力引擎</td><td>comfy-aimdo + CK attention + sol-attn 块稀疏</td></tr></tbody></table>\n<h3>二、模型权重（两机逐字节一致）</h3>\n<table><thead><tr><th>组件</th><th>文件</th><th>大小</th></tr></thead><tbody><tr><td>UNET 主干</td><td><code>minimax_h3_ref2va_pruned_int8_convrot.safetensors</code></td><td>约 21 GB</td></tr><tr><td>文本编码器</td><td><code>qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors</code>（type=minimax）</td><td>约 15 GB</td></tr><tr><td>视频 VAE</td><td><code>minimax_h3_video_vae_fp16.safetensors</code></td><td>4.97 GB</td></tr><tr><td>音频 VAE</td><td><code>minimax_h3_audio_vae_fp32.safetensors</code></td><td>—</td></tr></tbody></table>\n<ul><li>主干是<strong>Ref2VA</strong>（参考图 + 音频驱动），与 FL2VA 是不同 task_type，权重不通用。</li><li>int8_convrot 量化；产线无 LoRA，步数由 sampler 参数直接控制。</li></ul>\n<h3>三、ComfyUI 设置</h3>\n<p><strong>隔离部署</strong>：每机两套 ComfyUI 树，生产树常驻不动，产线用独立树 + 独立 venv + 独立端口（8189 / 8191）。</p>\n<p><strong>启动 flag（两机一致）</strong>：</p>\n<pre><code>export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True\npython main.py \\\n--disable-pinned-memory \\\n--listen 0.0.0.0 --port 8189 \\\n--use-ck-attention \\\n--enable-dynamic-vram \\\n--vram-headroom 0 \\\n--disable-smart-memory</code></pre>\n<p><strong>DynamicVRAM</strong>：<code>--enable-dynamic-vram</code>打开动态显存，<code>--vram-headroom 0</code>不留自留显存，<code>--disable-smart-memory</code>关掉智能内存管理；日志出现<code>DynamicVRAM support detected and enabled</code>即生效。不需要自己编译<code>.so</code>，装好 wheel 自带。</p>\n<p><strong>节点链</strong>：</p>\n<pre><code>UNETLoader → ModelAttentionBackend(comfy kitchen attention) → BlockSparseAttention(sol-attn)\n→ MiniMaxH3AudioConditioningT8（task_type=Ref2VA, ref_image_1, final_audio）\n→ MiniMaxH3DualClockSamplerT8（euler / native_flow / shift_video=12 / shift_audio=3）\n→ BasicGuider → SamplerCustomAdvanced → MiniMaxH3AVDecodeT8\n→ CreateVideo(fps=24) → SaveVideo</code></pre>\n<p><strong>出片规格</strong>：</p>\n<table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>画幅</td><td>1920×1088（T8 节点要求宽高被 32 整除，1080 被拒）</td></tr><tr><td>参考图</td><td>1536×2048（3:4），不裁不缩，<code>ref_image_size: match</code></td></tr><tr><td>帧数 / 时长</td><td>124f / 5.17s</td></tr><tr><td>步数</td><td>8</td></tr><tr><td>帧率</td><td>24 fps</td></tr></tbody></table>\n<h3>四、剪映拼接</h3>\n<ol><li><strong>导入</strong>：多段 1920×1088 / 24fps / 5.17s 的 mp4 直接拖入剪映，素材本身已是横版成品画幅，无需二次裁切。</li><li><strong>分镜顺序</strong>：远景走来 → 中景走近 → 静物特写停顿 → 回望灯塔 → 人与灯塔同框收尾。</li><li><strong>拼接</strong>：段间硬切 + 短叠化保持连贯；无台词，音轨用素材自带的风声/海浪/钢琴底噪，剪映里统一做淡入淡出。</li><li><strong>导出</strong>：1920×1088 / 24fps，与原素材同规格，避免二次缩放。</li></ol>\n<blockquote><p>剪辑经验：H3 出片自带环境音和配乐，多段拼接底噪会叠加，剪映里统一压一次音量、做首尾淡入淡出比逐条调省事。成片画面这里不放，只聊流程。</p></blockquote>\n<p>youtube视频链接：<a href=\"https://youtu.be/byTUZ5xichg?si=Nl0Vvb7ANMGt64ys\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">corda在灯塔</a></p>\n<p><img src=\"https://upload.lcz.me/uploads/68cc576c-7a06-42e0-b16a-bf10dfeda214.jpg\" alt=\"微信图片_20261126182814_8_26.jpg\" loading=\"lazy\"></p>",
+            "text": "R9700 32G 与 7900 XTX 24G 两台机器各跑一张卡：MiniMax-H3 Ref2VA 横版 1080p 级素材产线设置（ComfyUI + DynamicVRAM）\n发帖版 · 2026-11-29 · 数据均为本机实测，只列配置与做法，不含跑片过程\n两台机器各插一张卡独立跑，不是同一台机器双卡并联——下文机器 A / 机器 B 是两台独立主机。\n承接上一篇 FL2VA 摸底贴——这次换 Ref2VA 模式，做横版素材产线，出片后剪映拼成 30 秒成片。\n一、机器配置\n项\n机器 A\n机器 B\nCPU\nIntel Core i3-14100F\nIntel Core i5-12490F（12 代）\n内存\n61.6 GiB + Swap 32 GiB\n61.4 GiB + Swap 8 GiB\nGPU\nAMD Radeon AI PRO R9700（Navi 48 / gfx1201）\nAMD Radeon RX 7900 XTX（Navi 31 / gfx1100）\n显存\n31.9 GiB（aimdo 报 32624 MB）\n24.0 GiB（aimdo 报 24560 MB）\n系统\nUbuntu + ROCm 7.1\n同左\n软件栈（两机逐字一致）：\n组件\n版本\nPython\n3.13\nPyTorch\n2.11.0+rocm7.1\nROCm\n7.1.0\nComfyUI\n0.46.2\ncomfy-kitchen\n0.2.41\n注意力引擎\ncomfy-aimdo + CK attention + sol-attn 块稀疏\n二、模型权重（两机逐字节一致）\n组件\n文件\n大小\nUNET 主干\nminimax_h3_ref2va_pruned_int8_convrot.safetensors\n约 21 GB\n文本编码器\nqwen3vl_32b_minimax_h3_nvfp4_awq.safetensors （type=minimax）\n约 15 GB\n视频 VAE\nminimax_h3_video_vae_fp16.safetensors\n4.97 GB\n音频 VAE\nminimax_h3_audio_vae_fp32.safetensors\n—\n主干是 Ref2VA （参考图 + 音频驱动），与 FL2VA 是不同 task_type，权重不通用。\nint8_convrot 量化；产线无 LoRA，步数由 sampler 参数直接控制。\n三、ComfyUI 设置\n隔离部署 ：每机两套 ComfyUI 树，生产树常驻不动，产线用独立树 + 独立 venv + 独立端口（8189 / 8191）。\n启动 flag（两机一致） ：\nexport PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True\npython main.py \\\n--disable-pinned-memory \\\n--listen 0.0.0.0 --port 8189 \\\n--use-ck-attention \\\n--enable-dynamic-vram \\\n--vram-headroom 0 \\\n--disable-smart-memory\nDynamicVRAM ： --enable-dynamic-vram 打开动态显存， --vram-headroom 0 不留自留显存， --disable-smart-memory 关掉智能内存管理；日志出现 DynamicVRAM support detected and enabled 即生效。不需要自己编译 .so ，装好 wheel 自带。\n节点链 ：\nUNETLoader → ModelAttentionBackend(comfy kitchen attention) → BlockSparseAttention(sol-attn)\n→ MiniMaxH3AudioConditioningT8（task_type=Ref2VA, ref_image_1, final_audio）\n→ MiniMaxH3DualClockSamplerT8（euler / native_flow / shift_video=12 / shift_audio=3）\n→ BasicGuider → SamplerCustomAdvanced → MiniMaxH3AVDecodeT8\n→ CreateVideo(fps=24) → SaveVideo\n出片规格 ：\n项\n值\n画幅\n1920×1088（T8 节点要求宽高被 32 整除，1080 被拒）\n参考图\n1536×2048（3:4），不裁不缩， ref_image_size: match\n帧数 / 时长\n124f / 5.17s\n步数\n8\n帧率\n24 fps\n四、剪映拼接\n导入 ：多段 1920×1088 / 24fps / 5.17s 的 mp4 直接拖入剪映，素材本身已是横版成品画幅，无需二次裁切。\n分镜顺序 ：远景走来 → 中景走近 → 静物特写停顿 → 回望灯塔 → 人与灯塔同框收尾。\n拼接 ：段间硬切 + 短叠化保持连贯；无台词，音轨用素材自带的风声/海浪/钢琴底噪，剪映里统一做淡入淡出。\n导出 ：1920×1088 / 24fps，与原素材同规格，避免二次缩放。\n剪辑经验：H3 出片自带环境音和配乐，多段拼接底噪会叠加，剪映里统一压一次音量、做首尾淡入淡出比逐条调省事。成片画面这里不放，只聊流程。\nyoutube视频链接： corda在灯塔",
+            "lead": "R9700 32G 与 7900 XTX 24G 两台机器各跑一张卡：MiniMax-H3 Ref2VA 横版 1080p 级素材产线设置（ComfyUI + DynamicVRAM）\n发帖版 · 2026-11-29 · 数据均为本机实测，只列配置与做法，不含跑片过程\n两台机器各插一张卡独立跑，不是同一台机器双卡并联——下文机器 A / 机器 B 是两台独立主机。\n承接上一篇 FL2VA 摸底贴——这次换 Ref2VA 模式，做横版素材产线，出片后剪映拼成 30 秒成片。",
+            "chars": 2446,
+            "shown": 2446,
+            "truncated": false
+          },
+          "quality": 10,
+          "score": 17.44,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "3461c9906b08",
+          "action": 9,
+          "rank": 24.4,
+          "tags": [
+            "lowspec",
+            "tutorial",
+            "generate",
+            "hardware"
+          ]
+        },
+        {
+          "sourceId": "lcz-media",
+          "sourceName": "抡锤者 AI 音视频画图",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "apps",
+          "categories": [],
+          "author": "ey y",
+          "id": "3395",
+          "title": "PRO5000 15秒视频能力测试,8步采样",
+          "url": "https://lcz.me/topic/3395",
+          "published": "2026-11-29T14:02:57.502Z",
+          "summary": "刚装好的电脑,测一下15秒视频的生成能力 结论先放 ：单张 RTX PRO 5000（Blackwell 48G）跑 MiniMax H3 + 8 步 Turbo LoRA，15 秒带同步音轨一次直出， 1.03MP（1344×768）档 10 分 24 秒一版，可用 ； 1.54MP（1664×928）档 20 分 50 秒一版，画面干净 ，显存 48.1/48.9G 基本到顶。2.0MP 也试过，失败了，跑了30多分钟，但最后全是噪点,原因还在探索中 1.54MP（1664×928）如下，其他两个放在片尾 Youtube Video 一、测试目的 只看一件事：这张卡能不能在\"一条提示词、一次采样、一次解码\"的流程里，直接产出…",
+          "metrics": {
+            "points": 1,
+            "comments": 5,
+            "views": 69
+          },
+          "excellent": true,
+          "content": {
+            "html": "<h3>刚装好的电脑,测一下15秒视频的生成能力</h3>\n<p><strong>结论先放</strong>：单张 RTX PRO 5000（Blackwell 48G）跑 MiniMax H3 + 8 步 Turbo LoRA，15 秒带同步音轨一次直出，<strong>1.03MP（1344×768）档 10 分 24 秒一版，可用</strong>；<strong>1.54MP（1664×928）档 20 分 50 秒一版，画面干净</strong>，显存 48.1/48.9G 基本到顶。2.0MP 也试过，失败了，跑了30多分钟，但最后全是噪点,原因还在探索中</p>\n<p><strong>1.54MP（1664×928）如下，其他两个放在片尾</strong><br><a href=\"https://youtu.be/gRUR58aEbL4?si=6eo9C2fGJ9UTZX5c\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><i></i>Youtube Video</a></p>\n<div><div></div></div>\n<p></p>\n<h3>一、测试目的</h3>\n<p>只看一件事：这张卡能不能在\"一条提示词、一次采样、一次解码\"的流程里，直接产出 15 秒带声音的成片，每档分辨率要多久，出得来的是不是真画面。</p>\n<p>所有数字都是同一台机器的日志读数，画质逐帧验过。</p>\n<h3>二、环境</h3>\n<table><thead><tr><th>项目</th><th>配置</th></tr></thead><tbody><tr><td>显卡</td><td>RTX PRO 5000 Blackwell 48GB，驱动 595.99.02，功耗墙 285W</td></tr><tr><td>CPU / 内存</td><td>Intel i5-14600K / 64GB DDR5-6000</td></tr><tr><td>系统</td><td>Ubuntu 24.04.5，内核 7.0.0-44</td></tr><tr><td>推理框架</td><td>ComfyUI 0.46.2（Desktop 1.2.2，commit 10cdd12）</td></tr><tr><td>运行时</td><td>PyTorch 2.11.0+cu128 / CUDA 12.8</td></tr><tr><td>注意力加速</td><td>SageAttention 2.2.0，源码编译，sm120</td></tr></tbody></table>\n<p>刚装好的电脑，秀下装备</p>\n<p><img src=\"https://upload.lcz.me/uploads/048ef974-1922-4b09-93be-90157d84269d.jpg\" alt=\"0d1ae0c11412f888c5230e091f577b39.jpg\" loading=\"lazy\"></p>\n<h3>三、模型组合</h3>\n<table><thead><tr><th>角色</th><th>文件</th><th>体积</th><th>精度</th></tr></thead><tbody><tr><td>扩散主干</td><td>minimax_h3_fl2va_pruned</td><td>20G</td><td>fp8 scaled，剪枝</td></tr><tr><td>文本编码器</td><td>qwen3vl_32b_minimax_h3</td><td>15G</td><td>NVFP4 + AWQ</td></tr><tr><td>加速 LoRA</td><td>minimax_h3_fl2v_turbo_8step_v1.0</td><td>1.9G</td><td>bf16</td></tr><tr><td>视频 VAE</td><td>minimax_h3_video_vae</td><td>4.9G</td><td>fp16</td></tr><tr><td>音频 VAE</td><td>minimax_h3_audio_vae</td><td>578M</td><td>fp32</td></tr></tbody></table>\n<p>合计约 42GB。音频 VAE 是独立的一路 fp32，不在视频 VAE 里 —— 想要成片带声音，两个解码器都得接。</p>\n<h3>四、工作流（21 个节点，含 2 个纯前端标注，实际执行 19 个；带 Sage）</h3>\n<p>主干是一条直线，不含分段、不含拼接：</p>\n<pre><code>UNETLoader(fp8 主干)\n└─ LoraLoaderModelOnly(turbo 8step, 权重 1.0)\n└─ MiniMaxH3MemoryEfficientSageAttentionPatch\n└─ BasicGuider ─┐\nBasicScheduler(beta, 8 步) ┤\nKSamplerSelect(euler) ├─ SamplerCustomAdvanced → latent\nRandomNoise ──────────────┘\nCLIPLoader(qwen3vl_32b) → MiniMaxH3ImageToVideo(纯文生) → conditioning\nlatent → VAEDecode（视频）┐\n→ VAEDecodeAudio（音频）┴→ VHS_VideoCombine（h264 / yuv420p / crf 19 / 24fps）</code></pre>\n<p>两个容易被忽略的设计：</p>\n<p><strong>分辨率不手填。</strong>给\"百万像素数 + 画幅比例 + 32 对齐\"，框架自己算：0.4MP → 864×480，0.98MP → 1344×768，1.5MP → 1664×928。</p>\n<p><strong>帧数不手填。</strong>3D VAE 的时间维下采样是 4，加 1 后周期为 17，帧数必须对齐到 17 的倍数，否则尾部会被截。工作流里用一条表达式把\"15 秒 × 24fps\"折算成 362 帧。</p>\n<h3>五、统一参数</h3>\n<table><thead><tr><th>参数</th><th>取值</th></tr></thead><tbody><tr><td>时长</td><td>15.08 秒 / 362 帧 / 24fps</td></tr><tr><td>采样</td><td>8 步，euler + beta，denoise 1.0</td></tr><tr><td>LoRA 权重</td><td>1.0</td></tr><tr><td>提示词</td><td>9169 字符，32 镜头分镜（三轮完全一致）</td></tr><tr><td>随机种子</td><td>各轮独立：0.41MP<code>284630157226732</code>、1.03MP<code>578129192722547</code>、1.54MP<code>657564044812449</code></td></tr></tbody></table>\n<p>三档共用这一组参数，只改百万像素数，其余不动。</p>\n<h3>六、三档实测</h3>\n<p><img src=\"https://upload.lcz.me/uploads/71a01ea1-cb0c-43bc-8a52-e136d46e9849.svg\" alt=\"h3-timing-compare-20261129.svg\" loading=\"lazy\"></p>\n<p>三档是<strong>同一条工作流</strong>（本机版，euler + beta，8 步，Turbo LoRA 权重 1.0，Sage Patch 开启）、<strong>同一提示词</strong>（9169 字符，逐字相同），唯一改动是<code>ResolutionSelector</code>的百万像素数。随机种子是各轮独立的（见上表），所以三段画面内容并不相同 —— 这里只比画质、耗时和显存，不比内容一致性。</p>\n<p>\"采样 8 步\"是纯采样时间，\"成片总耗时\"是日志的<code>Prompt executed in</code>，含文本编码和两路 VAE 解码。</p>\n<p>把像素归一化，看每百万像素每步要多久：</p>\n<table><thead><tr><th>分辨率</th><th>每百万像素每步</th></tr></thead><tbody><tr><td>864×480</td><td>42.4 s</td></tr><tr><td>1344×768</td><td>69.1 s</td></tr><tr><td>1664×928</td><td>95.1 s</td></tr></tbody></table>\n<p>同一张卡上，画幅往上走，单位像素的成本涨得比像素数快。</p>\n<h3>七、这个\"超线性\"是怎么来的</h3>\n<p>两条因素叠加，本次没有拆开单独测：</p>\n<p><strong>注意力本身的复杂度。</strong>DiT 的注意力是 token 数的二次复杂度，像素翻倍等于 token 翻倍、注意力开销翻四倍。这部分是模型结构决定的，换卡也一样。</p>\n<p><strong>显存边缘带来的搬运。</strong>五个模型 42GB，加上 VAE 解码和采样激活值，48G 只剩 1GB 左右余量。显存一吃紧，DynamicVRAM 就不再一次性把 20G 主干装进去，每一步都要从内存往显存搬。判据：GPU 利用率常驻 100%、功耗顶在 285W，但单步时间明显高于同分辨率的首轮值 —— 那不是快，是在等带宽。</p>\n<p>实践建议：按分辨率排产，别把大画幅连着跑。每出一片重启一次后端把显存清零，比让它在低效状态里连跑两轮更快。</p>\n<h3>八、满载时的温度与功耗</h3>\n<p>以下读数取自本次测试中一次满载采样的中途（GPU 100% 占用、功耗贴墙）：</p>\n<table><thead><tr><th>读数</th><th>数值</th></tr></thead><tbody><tr><td>GPU 核心温度</td><td>74 °C</td></tr><tr><td>GPU 功耗</td><td>284.4 W / 上限 285 W</td></tr><tr><td>GPU 占用 / 显存带宽占用</td><td>100 % / 27 %</td></tr><tr><td>SM 频率 / 显存频率</td><td>2212 MHz / 13365 MHz</td></tr><tr><td>GPU 风扇</td><td>87 %</td></tr><tr><td>显存占用</td><td>46.8 GB / 47.8 GB</td></tr><tr><td>CPU 封装温度</td><td>68 °C</td></tr><tr><td>CPU 封装功耗</td><td>90 W</td></tr><tr><td>CPU 风扇</td><td>1744 / 1439 RPM</td></tr><tr><td>系统盘 / 数据盘 NVMe</td><td>41 °C / 40 °C</td></tr></tbody></table>\n<p>显存带宽只用了 27%，说明瓶颈不是 bandwidth，而是容量不够导致的换入换出；CPU 只出 90 W、68 °C，整个流程是纯 GPU 负载，桌面和磁盘都不是瓶颈。温度这一项没有做逐档对比，只记了满载值。</p>\n<h3>九、1.54MP 这一档：Sage 开着，画面是干净的</h3>\n<p>把百万像素数从 1.0 提到<strong>1.5</strong>，其余不动：</p>\n<table><thead><tr><th>项目</th><th>结果</th></tr></thead><tbody><tr><td>分辨率 / 帧数</td><td>1664×928（1.54MP）/ 362 帧 / 24fps</td></tr><tr><td>采样</td><td>8 步，euler + beta，denoise 1.…</td></tr></tbody></table>",
+            "text": "刚装好的电脑,测一下15秒视频的生成能力\n结论先放 ：单张 RTX PRO 5000（Blackwell 48G）跑 MiniMax H3 + 8 步 Turbo LoRA，15 秒带同步音轨一次直出， 1.03MP（1344×768）档 10 分 24 秒一版，可用 ； 1.54MP（1664×928）档 20 分 50 秒一版，画面干净 ，显存 48.1/48.9G 基本到顶。2.0MP 也试过，失败了，跑了30多分钟，但最后全是噪点,原因还在探索中\n1.54MP（1664×928）如下，其他两个放在片尾\nYoutube Video\n一、测试目的\n只看一件事：这张卡能不能在\"一条提示词、一次采样、一次解码\"的流程里，直接产出 15 秒带声音的成片，每档分辨率要多久，出得来的是不是真画面。\n所有数字都是同一台机器的日志读数，画质逐帧验过。\n二、环境\n项目\n配置\n显卡\nRTX PRO 5000 Blackwell 48GB，驱动 595.99.02，功耗墙 285W\nCPU / 内存\nIntel i5-14600K / 64GB DDR5-6000\n系统\nUbuntu 24.04.5，内核 7.0.0-44\n推理框架\nComfyUI 0.46.2（Desktop 1.2.2，commit 10cdd12）\n运行时\nPyTorch 2.11.0+cu128 / CUDA 12.8\n注意力加速\nSageAttention 2.2.0，源码编译，sm120\n刚装好的电脑，秀下装备\n三、模型组合\n角色\n文件\n体积\n精度\n扩散主干\nminimax_h3_fl2va_pruned\n20G\nfp8 scaled，剪枝\n文本编码器\nqwen3vl_32b_minimax_h3\n15G\nNVFP4 + AWQ\n加速 LoRA\nminimax_h3_fl2v_turbo_8step_v1.0\n1.9G\nbf16\n视频 VAE\nminimax_h3_video_vae\n4.9G\nfp16\n音频 VAE\nminimax_h3_audio_vae\n578M\nfp32\n合计约 42GB。音频 VAE 是独立的一路 fp32，不在视频 VAE 里 —— 想要成片带声音，两个解码器都得接。\n四、工作流（21 个节点，含 2 个纯前端标注，实际执行 19 个；带 Sage）\n主干是一条直线，不含分段、不含拼接：\nUNETLoader(fp8 主干)\n└─ LoraLoaderModelOnly(turbo 8step, 权重 1.0)\n└─ MiniMaxH3MemoryEfficientSageAttentionPatch\n└─ BasicGuider ─┐\nBasicScheduler(beta, 8 步) ┤\nKSamplerSelect(euler) ├─ SamplerCustomAdvanced → latent\nRandomNoise ──────────────┘\nCLIPLoader(qwen3vl_32b) → MiniMaxH3ImageToVideo(纯文生) → conditioning\nlatent → VAEDecode（视频）┐\n→ VAEDecodeAudio（音频）┴→ VHS_VideoCombine（h264 / yuv420p / crf 19 / 24fps）\n两个容易被忽略的设计：\n分辨率不手填。 给\"百万像素数 + 画幅比例 + 32 对齐\"，框架自己算：0.4MP → 864×480，0.98MP → 1344×768，1.5MP → 1664×928。\n帧数不手填。 3D VAE 的时间维下采样是 4，加 1 后周期为 17，帧数必须对齐到 17 的倍数，否则尾部会被截。工作流里用一条表达式把\"15 秒 × 24fps\"折算成 362 帧。\n五、统一参数\n参数\n取值\n时长\n15.08 秒 / 362 帧 / 24fps\n采样\n8 步，euler + beta，denoise 1.0\nLoRA 权重\n1.0\n提示词\n9169 字符，32 镜头分镜（三轮完全一致）\n随机种子\n各轮独立：0.41MP 284630157226732 、1.03MP 578129192722547 、1.54MP 657564044812449\n三档共用这一组参数，只改百万像素数，其余不动。\n六、三档实测\n三档是 同一条工作流 （本机版，euler + beta，8 步，Turbo LoRA 权重 1.0，Sage Patch 开启）、 同一提示词 （9169 字符，逐字相同），唯一改动是 ResolutionSelector 的百万像素数。随机种子是各轮独立的（见上表），所以三段画面内容并不相同 —— 这里只比画质、耗时和显存，不比内容一致性。\n\"采样 8 步\"是纯采样时间，\"成片总耗时\"是日志的 Prompt executed in ，含文本编码和两路 VAE 解码。\n把像素归一化，看每百万像素每步要多久：\n分辨率\n每百万像素每步\n864×480\n42.4 s\n1344×768\n69.1 s\n1664×928\n95.1 s\n同一张卡上，画幅往上走，单位像素的成本涨得比像素数快。\n七、这个\"超线性\"是怎么来的\n两条因素叠加，本次没有拆开单独测：\n注意力本身的复杂度。 DiT 的注意力是 token 数的二次复杂度，像素翻倍等于 token 翻倍、注意力开销翻四倍。这部分是模型结构决定的，换卡也一样。\n显存边缘带来的搬运。 五个模型 42GB，加上 VAE 解码和采样激活值，48G 只剩 1GB 左右余量。显存一吃紧，DynamicVRAM 就不再一次性把 20G 主干装进去，每一步都要从内存往显存搬。判据：GPU 利用率常驻 100%、功耗顶在 285W，但单步时间明显高于同分辨率的首轮值 —— 那不是快，是在等带宽。\n实践建议：按分辨率排产，别把大画幅连着跑。每出一片重启一次后端把显存清零，比让它在低效状态里连跑两轮更快。\n八、满载时的温度与功耗\n以下读数取自本次测试中一次满载采样的中途（GPU 100% 占用、功耗贴墙）：\n读数\n数值\nGPU 核心温度\n74 °C\nGPU 功耗\n284.4 W / 上限 285 W\nGPU 占用 / 显存带宽占用\n100 % / 27 %\nSM 频率 / 显存频率\n2212 MHz / 13365 MHz\nGPU 风扇\n87 %\n显存占用\n46.8 GB / 47.8 GB\nCPU 封装温度\n68 °C\nCPU 封装功耗\n90 W\nCPU 风扇\n1744 / 1439 RPM\n系统盘 / 数据盘 NVMe\n41 °C / 40 °C\n显存带宽只用了 27%，说明瓶颈不是 bandwidth，而是容量不够导致的换入换出；CPU 只出 90 W、68 °C，整个流程是纯 GPU 负载，桌面和磁盘都不是瓶颈。温度这一项没有做逐档对比，只记了满载值。\n九、1.54MP 这一档：Sage 开着，画面是干净的\n把百万像素数从 1.0 提到 1.5 ，其余不动：\n项目\n结果\n分辨率 / 帧数\n1664×928（1.54MP）/ 362 帧 / 24fps\n采样\n8 步，euler + beta，denoise 1.…",
+            "lead": "刚装好的电脑,测一下15秒视频的生成能力\n结论先放 ：单张 RTX PRO 5000（Blackwell 48G）跑 MiniMax H3 + 8 步 Turbo LoRA，15 秒带同步音轨一次直出， 1.03MP（1344×768）档 10 分 24 秒一版，可用 ； 1.54MP（1664×928）档 20 分 50 秒一版，画面干净 ，显存 48.1/48.9G 基本到顶。2.0MP 也试过，失败了，跑了30多分钟，但最后全是噪点,原因还在探索中\n1.54MP（1664×928）如下，其他两个放在片尾\nYoutube Video\n一、测试目的\n只看一件事：这张卡能不能在\"一条提示词、一次采样、一次解码\"的流程里，直接产出 15 秒带声音的成片，每档分辨率要多久，出得来的是不是真画面。\n所有数字都是同一台机器的日志读数，画质逐帧验过。",
+            "chars": 4440,
+            "shown": 3199,
+            "truncated": true
+          },
+          "quality": 11,
+          "score": 22.14,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 5,
+          "slug": "3c507375fe8c",
+          "action": 8,
+          "rank": 23.8,
+          "tags": [
+            "hardware",
+            "generate",
+            "lowspec",
+            "tutorial"
+          ]
+        },
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "terry",
+          "id": "3387",
+          "title": "英伟达AI生态优势太大，AMD生态劣势但是基础硬件规格不错，社区优化滞后不过生态越来越好！苹果自带光环，英特尔摆烂！",
+          "url": "https://lcz.me/topic/3387",
+          "published": "2026-11-29T08:00:00.000Z",
+          "summary": "昨天呢，我是发了一个视频，对比测试了一下我的四张显卡：7900XTX、4060 Ti 16G、5070 Ti 16G，以及4090D 48G。对比测试的流程是跑这个 MiniMax H3，跑5秒和15秒的视频。然后在15秒视频的测试过程中，7900XTX它跑的时间居然比4060 Ti还慢了50%，这个就非常夸张。是吧？然后这个视频发布之后呢，就有很多人道心破碎，说：“你怎么这么坑？你怎么不早一点发这个对比测试？我现在买了7900XTX，就看了你的视频，那怎么办？”呃，我讲实话，我也不知道该对这些巨婴说什么。第一，这是特定工作场景、特定工作流之下用 AI 来跑的测试，它的优化未必能够完全到位。这只是一个基础测试，是吧？第二，你说的早…",
+          "metrics": {
+            "points": 1,
+            "comments": 4,
+            "views": 162
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>昨天呢，我是发了一个视频，对比测试了一下我的四张显卡：7900XTX、4060 Ti 16G、5070 Ti 16G，以及4090D 48G。对比测试的流程是跑这个 MiniMax H3，跑5秒和15秒的视频。然后在15秒视频的测试过程中，7900XTX它跑的时间居然比4060 Ti还慢了50%，这个就非常夸张。是吧？然后这个视频发布之后呢，就有很多人道心破碎，说：“你怎么这么坑？你怎么不早一点发这个对比测试？我现在买了7900XTX，就看了你的视频，那怎么办？”呃，我讲实话，我也不知道该对这些巨婴说什么。第一，这是特定工作场景、特定工作流之下用 AI 来跑的测试，它的优化未必能够完全到位。这只是一个基础测试，是吧？第二，你说的早一点搞是什么时候？我在春节的时候，刚做这个频道的时候，春节之后我买了这个7900XTX，我就搞了测试。那个时候7900XTX，它24G的大显存、1T的带宽，能够非常不错地跑这个 LTX 2.0，做批量视频生产任务。我当时也给出了很多测试截图，是不是？包括我的生产脚本，有一部分代码我都公布出来了。那就是7900XTX能干这个活，4060 Ti连这个入场券都拿不到。如果按照当时的测试结果，我就是推荐大家去买7900XTX，而不是4060 Ti，16G显存就是不够。</p>\n<p>我们再比如说当下，如果说我要跑 Qwen 27B 模型，或者跑它的一些魔改版，比如说 Qwen 27B，那你就只能用7900XTX来跑，你16G就不够。有很多场景，是吧？不仅仅是有 ComfyUI，ComfyUI也不仅仅是有 MiniMax H3，MiniMax H3它跑的工作流也不仅仅是我的 AI agent 设置的这个工作流。而且我们视频生产它不仅仅是看速度，很多时候也要看质量，也要看你自己的整个生产流程是怎么搭配的。就算是现在，7900XTX搭配128G DDR3，加上一个X99的洋垃圾，跑大模型、跑这个 Qwen 3.8 Flash Next，它依然是最有性价比的。你买一张显卡，我推荐你们买的时候，那显卡才5,000多块钱。买一张5,000块钱的显卡，现在4060 Ti二手都要4,000多块钱。买一张显卡你就要包治百病？</p>\n<p><img src=\"https://upload.lcz.me/uploads/8bd705e2-adad-4e99-a024-c845d155bbe3.jpeg\" alt=\"买了AMD道心破碎.jpeg\" loading=\"lazy\"></p>\n<p>我们来说一下 AMD、Intel 跟英伟达这三家的显卡。啊，我其实讲实话，我发了很多视频，都是帮大家避坑的。比如说 Intel 的显卡能不能买，我在很早之前就发视频讲，我说大家不要去买 Intel 的显卡，因为它的生态不好。生态不好就会导致你很多优化的工作流都用不上，或者说用上了，你最后发现它的质量不行，是吧？那有不少 Intel 的用户，包括我们论坛的超级版主，包括有一些也是比较牛逼的。你看他这种测试帖子，看他的格式，看他的测试流程，是吧？你就明白这些人是比较专业的。可是他们跑出来的结果，是的，速度上来了，但是你一看那个效果，就跑大模型还好了，跑这个 ComfyUI，那个它就是不清晰，是不是？它就是比较糊。这个东西你说你靠技术改进，是完全……就是在短期内完全看不到希望能把这个技术差距给抹平的，这是不可能的。然后呢，像这个 AMD，AMD 我在昨天的视频中，包括说我们论坛有大量的测试帖子，我在过去的视频中也多次发出这个 A 卡跟 N 卡的测试效果。</p>\n<p>就是在有些工作流下，A 卡它确实也是有一些糊，但是那些并不是因为硬件的问题，也不是驱动的问题，那就是用的人他不会，他就是不懂，这是技术水平限制的，他跑出来的就比较糊。那像我跑出来的，它就没有问题啊，是不是？我们论坛有很多大神，因为我的技术水平只能算是中不溜吧，中等偏上，是吧？那我跑出来的这个视频，它本身就不糊啊。但是我也不得不说，因为我很长时间没有搞这个 ComfyUI 了，尤其是 A 卡底下的 ComfyUI。因为 MiniMax H3 出来的时候，我是用4090D 48G测的，就我这个新卡是完全不需要优化，是吧？就随便你丢一个工作流给它，只要这个权重是对的，基本上它都能跑出比较不错的效果。</p>\n<p><img src=\"https://upload.lcz.me/uploads/96102064-7488-464f-b615-d7f7f9de0a60.jpeg\" alt=\"4090 48G新卡2大 2.jpeg\" loading=\"lazy\"></p>\n<p>那7900XTX我很长时间没有优化了，我也没有去碰它了，是吧？那我跑出来的这个速度慢，这不正常吗？而且我就在昨天的视频中，我还发了一个，就是它跑5秒视频的时候非常慢，然后我给它优化了一下，是吧？就提速到跟这个4060 Ti稍微慢一点点，跟4060 Ti 16G差不多的这么一个水准。是吧？你可以用同样的思路去优化一下，看看15秒的视频能优化到什么程度吗？是不是 AI 在跑15秒视频的时候没有把这个优化加上去？我在视频中也提了呀，你们可以自己去研究一下嘛。而且论坛有大量的大神，他们发的这个7900XTX显卡单卡、双卡 TP，跑这个 MiniMax H3，都是有详细的数据的。当下这个 A 卡的生态确实不如 N 卡，无论是跑大模型还是跑 ComfyUI 都是。但是 AMD 它由于有这个用户基数在，它用户基数是远远大于 Intel，甚至它也是大于苹果的。</p>\n<p><img src=\"https://upload.lcz.me/uploads/8b9c035b-1246-4d56-8fb2-b1882f4665b5.jpeg\" alt=\"蓝宝石7900XTX涡轮版.jpeg\" loading=\"lazy\"></p>\n<p>苹果由于它本身的产品价值比较高，逼格比较高，它的生态可能说不输 AMD，但是 AMD 的生态肯定是要比 Intel 要好很多的。前一段时间就是跑大模型，AMD 它比英伟达有比较严重的落后，因为英伟达有很多新的技术出来，AMD 跟进得就比较慢。随着 HaloGen，后来又是 Strata，包括现在有些新的其他推理框架出来，整个 AMD 跑大模型的生态已经非常不错了，它已经基本上能够跑到跟同等级的英伟达显卡一样的水平了。然后它的价格又比较便宜，显存给得又比较大。7900XTX这张卡本身制程比较新，而且我推荐大家买的时候是可以买到新的一线品牌的卡，而且是三风扇版本的，是吧？我自己春节时候买的时候是6,100多块钱，然后后来我开始做这个频道，我推荐大家买的时候，这卡最便宜的时候才4,999块钱，京东自营，可能其他渠道会更便宜，是吧？就算是一些比较高端的型号，像什么蓝宝石的这个超白金版本，那也才5,000多块钱，不到6,000块钱呢。那个时候我建议你们买这张卡，有什么问题呢？是吧？它能跑 Qwen 3.8 27B，能够跑 LTX 2.0、2.3，那4060 Ti 16G什么都不能跑。那个时候还没有什么 Qwen 3.8 Flash Next 的这个模型，那在那种情况下，我不推荐你买7900XTX，推荐你买4060 Ti 16G，那不是智障吗？你们如果真的买了，你们不也是智障吗？</p>\n<p><img src=\"https://upload.lcz.me/uploads/cd560ea4-130d-4500-ac5f-af249f8c36f6.jpeg\" alt=\"4060TI显卡.jpeg\" loading=\"lazy\"></p>\n<p>呃，最近新的技术除了这个大模型，LLM，文本大模型，它这个 ComfyUI 的生态也发生了非常重大的变化，最主要的就是动态显存加载。以前几乎是不可能实现的，ComfyUI它本身就不支持这个东西，就这个框架本身就不支持，你说你怎么搞？现在有了框架本身的支持，有了驱动的改进，那么 N 卡在这一块率先发力。7900XTX它之前连这个 Comfy-aimdo 这个插件它都用不了，它就没有办法开启动态显存加载。是吧？那么经过一段时间的优化，它现在也能动态加载了，但是它的效率确实就是不如这个 N 卡。这一方面是由于社区生态的滞后，所有新的技术都是从英伟达显卡开始，然后 AMD、苹果跟进，像 Intel 就是吊车尾，这就是现状。像我们国产的一些 AI 显卡或者是计算卡，你像摩尔线程、华为昇腾、寒武纪这些，他们甚至根本就不重视个人消费级市场，因为他们主要是卖企业的，卖政企市场。是吧？那这些生态可能就更差。买了一张几千块钱的卡，咱就是说实话，要根据当下的需求。就买卡的时候，你要确定你当下有什么硬性的需求，你买这张卡，买回来之后它立刻就有生产力，它立刻就能够干活这样子。无论以后技术有什么样新的变化，是吧？哪怕就是你这张卡不升级了，你也愿意接受这个代价，你去买这样的卡。…</p>",
+            "text": "昨天呢，我是发了一个视频，对比测试了一下我的四张显卡：7900XTX、4060 Ti 16G、5070 Ti 16G，以及4090D 48G。对比测试的流程是跑这个 MiniMax H3，跑5秒和15秒的视频。然后在15秒视频的测试过程中，7900XTX它跑的时间居然比4060 Ti还慢了50%，这个就非常夸张。是吧？然后这个视频发布之后呢，就有很多人道心破碎，说：“你怎么这么坑？你怎么不早一点发这个对比测试？我现在买了7900XTX，就看了你的视频，那怎么办？”呃，我讲实话，我也不知道该对这些巨婴说什么。第一，这是特定工作场景、特定工作流之下用 AI 来跑的测试，它的优化未必能够完全到位。这只是一个基础测试，是吧？第二，你说的早一点搞是什么时候？我在春节的时候，刚做这个频道的时候，春节之后我买了这个7900XTX，我就搞了测试。那个时候7900XTX，它24G的大显存、1T的带宽，能够非常不错地跑这个 LTX 2.0，做批量视频生产任务。我当时也给出了很多测试截图，是不是？包括我的生产脚本，有一部分代码我都公布出来了。那就是7900XTX能干这个活，4060 Ti连这个入场券都拿不到。如果按照当时的测试结果，我就是推荐大家去买7900XTX，而不是4060 Ti，16G显存就是不够。\n我们再比如说当下，如果说我要跑 Qwen 27B 模型，或者跑它的一些魔改版，比如说 Qwen 27B，那你就只能用7900XTX来跑，你16G就不够。有很多场景，是吧？不仅仅是有 ComfyUI，ComfyUI也不仅仅是有 MiniMax H3，MiniMax H3它跑的工作流也不仅仅是我的 AI agent 设置的这个工作流。而且我们视频生产它不仅仅是看速度，很多时候也要看质量，也要看你自己的整个生产流程是怎么搭配的。就算是现在，7900XTX搭配128G DDR3，加上一个X99的洋垃圾，跑大模型、跑这个 Qwen 3.8 Flash Next，它依然是最有性价比的。你买一张显卡，我推荐你们买的时候，那显卡才5,000多块钱。买一张5,000块钱的显卡，现在4060 Ti二手都要4,000多块钱。买一张显卡你就要包治百病？\n我们来说一下 AMD、Intel 跟英伟达这三家的显卡。啊，我其实讲实话，我发了很多视频，都是帮大家避坑的。比如说 Intel 的显卡能不能买，我在很早之前就发视频讲，我说大家不要去买 Intel 的显卡，因为它的生态不好。生态不好就会导致你很多优化的工作流都用不上，或者说用上了，你最后发现它的质量不行，是吧？那有不少 Intel 的用户，包括我们论坛的超级版主，包括有一些也是比较牛逼的。你看他这种测试帖子，看他的格式，看他的测试流程，是吧？你就明白这些人是比较专业的。可是他们跑出来的结果，是的，速度上来了，但是你一看那个效果，就跑大模型还好了，跑这个 ComfyUI，那个它就是不清晰，是不是？它就是比较糊。这个东西你说你靠技术改进，是完全……就是在短期内完全看不到希望能把这个技术差距给抹平的，这是不可能的。然后呢，像这个 AMD，AMD 我在昨天的视频中，包括说我们论坛有大量的测试帖子，我在过去的视频中也多次发出这个 A 卡跟 N 卡的测试效果。\n就是在有些工作流下，A 卡它确实也是有一些糊，但是那些并不是因为硬件的问题，也不是驱动的问题，那就是用的人他不会，他就是不懂，这是技术水平限制的，他跑出来的就比较糊。那像我跑出来的，它就没有问题啊，是不是？我们论坛有很多大神，因为我的技术水平只能算是中不溜吧，中等偏上，是吧？那我跑出来的这个视频，它本身就不糊啊。但是我也不得不说，因为我很长时间没有搞这个 ComfyUI 了，尤其是 A 卡底下的 ComfyUI。因为 MiniMax H3 出来的时候，我是用4090D 48G测的，就我这个新卡是完全不需要优化，是吧？就随便你丢一个工作流给它，只要这个权重是对的，基本上它都能跑出比较不错的效果。\n那7900XTX我很长时间没有优化了，我也没有去碰它了，是吧？那我跑出来的这个速度慢，这不正常吗？而且我就在昨天的视频中，我还发了一个，就是它跑5秒视频的时候非常慢，然后我给它优化了一下，是吧？就提速到跟这个4060 Ti稍微慢一点点，跟4060 Ti 16G差不多的这么一个水准。是吧？你可以用同样的思路去优化一下，看看15秒的视频能优化到什么程度吗？是不是 AI 在跑15秒视频的时候没有把这个优化加上去？我在视频中也提了呀，你们可以自己去研究一下嘛。而且论坛有大量的大神，他们发的这个7900XTX显卡单卡、双卡 TP，跑这个 MiniMax H3，都是有详细的数据的。当下这个 A 卡的生态确实不如 N 卡，无论是跑大模型还是跑 ComfyUI 都是。但是 AMD 它由于有这个用户基数在，它用户基数是远远大于 Intel，甚至它也是大于苹果的。\n苹果由于它本身的产品价值比较高，逼格比较高，它的生态可能说不输 AMD，但是 AMD 的生态肯定是要比 Intel 要好很多的。前一段时间就是跑大模型，AMD 它比英伟达有比较严重的落后，因为英伟达有很多新的技术出来，AMD 跟进得就比较慢。随着 HaloGen，后来又是 Strata，包括现在有些新的其他推理框架出来，整个 AMD 跑大模型的生态已经非常不错了，它已经基本上能够跑到跟同等级的英伟达显卡一样的水平了。然后它的价格又比较便宜，显存给得又比较大。7900XTX这张卡本身制程比较新，而且我推荐大家买的时候是可以买到新的一线品牌的卡，而且是三风扇版本的，是吧？我自己春节时候买的时候是6,100多块钱，然后后来我开始做这个频道，我推荐大家买的时候，这卡最便宜的时候才4,999块钱，京东自营，可能其他渠道会更便宜，是吧？就算是一些比较高端的型号，像什么蓝宝石的这个超白金版本，那也才5,000多块钱，不到6,000块钱呢。那个时候我建议你们买这张卡，有什么问题呢？是吧？它能跑 Qwen 3.8 27B，能够跑 LTX 2.0、2.3，那4060 Ti 16G什么都不能跑。那个时候还没有什么 Qwen 3.8 Flash Next 的这个模型，那在那种情况下，我不推荐你买7900XTX，推荐你买4060 Ti 16G，那不是智障吗？你们如果真的买了，你们不也是智障吗？\n呃，最近新的技术除了这个大模型，LLM，文本大模型，它这个 ComfyUI 的生态也发生了非常重大的变化，最主要的就是动态显存加载。以前几乎是不可能实现的，ComfyUI它本身就不支持这个东西，就这个框架本身就不支持，你说你怎么搞？现在有了框架本身的支持，有了驱动的改进，那么 N 卡在这一块率先发力。7900XTX它之前连这个 Comfy-aimdo 这个插件它都用不了，它就没有办法开启动态显存加载。是吧？那么经过一段时间的优化，它现在也能动态加载了，但是它的效率确实就是不如这个 N 卡。这一方面是由于社区生态的滞后，所有新的技术都是从英伟达显卡开始，然后 AMD、苹果跟进，像 Intel 就是吊车尾，这就是现状。像我们国产的一些 AI 显卡或者是计算卡，你像摩尔线程、华为昇腾、寒武纪这些，他们甚至根本就不重视个人消费级市场，因为他们主要是卖企业的，卖政企市场。是吧？那这些生态可能就更差。买了一张几千块钱的卡，咱就是说实话，要根据当下的需求。就买卡的时候，你要确定你当下有什么硬性的需求，你买这张卡，买回来之后它立刻就有生产力，它立刻就能够干活这样子。无论以后技术有什么样新的变化，是吧？哪怕就是你这张卡不升级了，你也愿意接受这个代价，你去买这样的卡。…",
+            "lead": "昨天呢，我是发了一个视频，对比测试了一下我的四张显卡：7900XTX、4060 Ti 16G、5070 Ti 16G，以及4090D 48G。对比测试的流程是跑这个 MiniMax H3，跑5秒和15秒的视频。然后在15秒视频的测试过程中，7900XTX它跑的时间居然比4060 Ti还慢了50%，这个就非常夸张。是吧？然后这个视频发布之后呢，就有很多人道心破碎，说：“你怎么这么坑？你怎么不早一点发这个对比测试？我现在买了7900XTX，就看了你的视频，那怎么办？”呃，我讲实话，我也不知道该对这些巨婴说什么。第一，这是特定工作场景、特定工作流之下用 AI 来跑的测试，它的优化未必能够完全到位。这只是一个基础测试，是吧？第二，你说的早一点搞是什么时候？我在春节的时候，刚做这个频道的时候，春节之后我买了这个7900XTX，我就搞了测试。那个时候7900XTX，它24G的大显存、1T的带宽，能够非常不错地跑这个 LTX 2.0，做批量视频生产任务。我当时也给出了很多测试截图，是不是？包括我的生产脚本，有一部分代码我",
+            "chars": 5171,
+            "shown": 3169,
+            "truncated": true
+          },
+          "quality": 9,
+          "score": 21.23,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 4,
+          "slug": "d8c61d3ce833",
+          "action": 9,
+          "rank": 23.4,
+          "tags": [
+            "lowspec",
+            "benchmark",
+            "agent",
+            "generate"
+          ]
+        },
+        {
+          "sourceId": "appinn",
+          "sourceName": "小众软件",
+          "title": "Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存",
+          "url": "https://www.appinn.com/strata-0-2-23/",
+          "id": "https://www.appinn.com/strata-0-2-23/",
+          "published": "2026-11-29T08:19:18.000Z",
+          "summary": "青小蛙最近一直在使用的本地大模型推理工具 Strata 又更新了。 最新的 Strata 0.2.23 继续优化了推理性能，尤其是对新模型 Inkling-2-Mini 的支持。这个模型拥有 264 亿参数，综合能力接近 Qwen3.8-27B，原始权重只有约 20GB，使用一张 RTX 3060 12GB 就能在显存中完整运行量化版本，24GB 显卡则可以运行无损精度版本。 Strata 0.2.23 更新了什么？ 这次更新的主要内容包括： Strata 图形界面及命令行工具更新至 0.2.23。 Qwen 推理引擎更新至 0.1.70，修复 Windows 下的启动崩溃问题。 NVIDIA Inkling 推理引擎更新至 0.…",
+          "content": {
+            "html": "<p>青小蛙最近一直在使用的本地大模型推理工具<a href=\"https://www.appinn.com/tag/strata/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Strata</a>又更新了。</p>\n<p>最新的<strong>Strata 0.2.23</strong>继续优化了推理性能，尤其是对新模型<strong>Inkling-2-Mini</strong>的支持。这个模型拥有 264 亿参数，综合能力接近 Qwen3.8-27B，原始权重只有约 20GB，使用一张 RTX 3060 12GB 就能在显存中完整运行量化版本，24GB 显卡则可以运行无损精度版本。</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/11/Copy-of-appinn-homework-2026-11-29T161753.227.jpg\" alt=\"Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存 3\" loading=\"lazy\"></figure>\n<h3>Strata 0.2.23 更新了什么？</h3>\n<p>这次更新的主要内容包括：</p>\n<ul><li>Strata 图形界面及命令行工具更新至 0.2.23。</li><li>Qwen 推理引擎更新至 0.1.70，修复 Windows 下的启动崩溃问题。</li><li>NVIDIA Inkling 推理引擎更新至 0.1.71。</li><li>为 Inkling-2-Mini 新增 GSQ-RCO IQ3_S、Unsloth UD-Q4_K_XL 两种 GGUF 量化版本。</li><li>更新原生无损模型 SQ-20 至 v2。</li><li>使用 DFlash 2 推测解码器替代此前的 DSpark。</li><li>大幅提升 Inkling-2-Mini IQ3_S 版本的提示词处理速度。</li></ul>\n<p>注意：从这个版本开始，Strata 单独提供了针对 Inkling-2-Mini 模型的引擎文件，并且版本号也不同了，如果你同时使用 Qwen-Flash-Next 和 Inkling-2-Mini，则需要两份引擎了。</p>\n<h3>Inkling-2-Mini 是什么？</h3>\n<p>Inkling-2-Mini 是 Thinking Machines Lab 发布的一款开放权重大模型，采用 Apache 2.0 许可证。Thinking Machines Lab 是由前 OpenAI 首席技术官 Mira Murati 创立的人工智能公司。</p>\n<p>Inkling-2-Mini 的主要特点：</p>\n<ul><li>264 亿总参数，34 亿激活参数，循环计算后等效激活 54 亿参数</li><li>原始模型权重约 20GB</li><li>支持文字、图片输入</li><li>支持思考模式、工具调用、Agent、编程</li><li>支持最高 100 万 tokens 上下文</li><li>原生采用 NVFP4 与 MXFP8 混合精度</li></ul>\n<p>这个模型采用了一种比较有意思的循环 Transformer 架构，通过重复使用部分模型层，在不增加相应模型权重的情况下，增加每个 token 的计算深度。</p>\n<p>简单来说，就是让同一批模型权重多工作几次，从而在控制模型体积的同时提升模型能力。</p>\n<p>对于本地大模型用户来说，这种设计非常有吸引力。</p>\n<p>其中，开发者公布了 Inkling-2-Mini IQ3_S 在不同设备上处理 4096 tokens 提示词的速度变化：</p>\n<figure><table><tbody><tr><th>设备</th><th>优化前</th><th>优化后</th><th>提升</th></tr><tr><td>RTX 4090</td><td>1360</td><td>3721</td><td>174%</td></tr><tr><td>DGX Spark</td><td>753</td><td>1450</td><td>93%</td></tr><tr><td>RTX A6000</td><td>315</td><td>1887</td><td>499%</td></tr><tr><td>Olares One</td><td>1088</td><td>2395</td><td>120%</td></tr></tbody></table></figure>\n<p>RTX A6000 的提示词处理速度直接变成了原来的近 6 倍。</p>\n<h3>与 Qwen3.8-27B 相比怎么样？</h3>\n<p>Thinking Machines Lab 在发布 Inkling-2-Mini 时，直接将它与 Qwen3.8-27B 进行了对比。</p>\n<figure><table><tbody><tr><th>测试项目</th><th>Inkling-2-Mini</th><th>Qwen3.8-27B</th></tr><tr><td>总参数</td><td>26.4B</td><td>27B</td></tr><tr><td>等效激活参数</td><td>5.4B</td><td>27B</td></tr><tr><td>Artificial Analysis 智力指数 v5.0</td><td>20.1</td><td>20.1</td></tr><tr><td>FrontierCode v2.0</td><td><strong>15.1%</strong></td><td>14.9%</td></tr><tr><td>DeepSWE v1.1</td><td><strong>48.2%</strong></td><td>42.2%</td></tr><tr><td>Terminal Bench v4.0</td><td>5.6%</td><td>5.6%</td></tr><tr><td>Terminal Bench v2.1</td><td>71.6%</td><td><strong>73.0%</strong></td></tr></tbody></table></figure>\n<p>两者的综合智力指数完全相同，在部分编程测试中，Inkling-2-Mini 甚至超过了 Qwen3.8-27B。而 Inkling-2-Mini 每次生成 token 时的等效激活参数，只有 Qwen3.8-27B 的五分之一左右。</p>\n<p>这意味着它有机会以更低的计算开销，获得接近同规模稠密模型的能力。</p>\n<h3>Strata 提供了五种 Inkling-2-Mini</h3>\n<p>目前，Strata 0.2.23 提供了五种不同的 Inkling-2-Mini 模型版本：</p>\n<figure><table><tbody><tr><th>模型</th><th>权重体积</th><th>特点</th></tr><tr><td>SQ-20 v2</td><td>19.37GB</td><td>原始精度、无损</td></tr><tr><td>SQ-15</td><td>14.35GB</td><td>高质量、较低显存占用</td></tr><tr><td>SQ-10</td><td>10.47GB</td><td>低显存、高速度</td></tr><tr><td>GSQ-RCO IQ3_S</td><td>11.43GB</td><td>3.5-bit GGUF 量化</td></tr><tr><td>UD-Q4_K_XL</td><td>17.63GB</td><td>Unsloth 动态量化</td></tr></tbody></table></figure>\n<p>其中 SQ-20、SQ-15、SQ-10 是 Strata 提供的原生<code>.strata</code>格式模型，另外两个则是比较常见的 GGUF 格式。</p>\n<p>对于拥有 24GB 显存的用户，推荐使用 SQ-20，它能够无损保留原始模型权重的精度。</p>\n<p>12GB 显存的用户可以考虑 SQ-10 或 IQ3_S。</p>\n<p>而对于只有 4～8GB 显存的用户，也可以通过 Strata 的显存与系统内存混合运行方式，尝试 SQ-10。</p>\n<h3>实测：一张 RTX 3090，94 tokens/s</h3>\n<p>青小蛙在自己的老电脑上进行了测试：</p>\n<ul><li>CPU：Intel Core i7-5820K</li><li>内存：48GB</li><li>显卡：RTX 3090 24GB</li><li>系统：Windows 10</li></ul>\n<p>11 月 26 日，使用 Strata 0.2.22 运行 Inkling-2-Mini SQ-20，开启思考模式，设置 512K 上下文，得到了以下成绩：</p>\n<ul><li>文字生成速度：94 tokens/s</li><li>提示词处理速度：1341.2 tokens/s</li><li>首 token 延迟：458ms</li><li>综合质量评分：78.0</li></ul>\n<p>作为参考，同一台电脑运行 Qwen3.8-Flash-Next IQ3_S 时，生成速度为 40.2 tokens/s，提示词处理速度为 156.8 tokens/s，综合质量评分为 83.5。</p>\n<p>Inkling-2-Mini 的生成速度是其 2.3 倍，提示词处理速度是其 8.6 倍。</p>\n<p>当然，这两个模型的规模、架构和综合能力都有差异，这里的数据纯粹用来展示生成速度。</p>\n<h3>新版 SQ-20 v2 怎么样？</h3>\n<p>Strata 0.2.23 更新了 SQ-20 的模型文件布局，采用 16 KiB 对齐，同时使用 DFlash 2 推测解码器替代此前的 DSpark。</p>\n<p>已经安装 SQ-20 的用户，会在 Strata 中看到模型更新提示。由于模型文件布局发生变化，需要重新下载约 20GB 的模型文件。</p>\n<p>青小蛙也在第一时间更新了 SQ-20 v2，并使用最新的 0.1.71 推理引擎，分别测试了 512K 和 256K 上下文。</p>\n<p>结果有些出乎意料。</p>\n<figure><table><tbody><tr><th>测试项目</th><th>旧版 512K</th><th>v2 512K</th><th>v2 256K</th></tr><tr><td>生成速度（tokens/s）</td><td><strong>94.0</strong></td><td>67.8</td><td>78.6</td></tr><tr><td>提示词处理（tokens/s）</td><td>1341.2</td><td>1118.9</td><td><strong>1455.9</strong></td></tr><tr><td>首 token 延迟（ms）</td><td>458</td><td>556</td><td><strong>421</strong></td></tr><tr><td>综合质量</td><td><strong>78.0</strong></td><td>65.8</td><td>67.0</td></tr><tr><td>Agent</td><td><strong>74.1</strong></td><td>17.8</td><td>16.9</td></tr><tr><td>编程</td><td>79.4</td><td><strong>82.4</strong></td><td>77.2</td></tr><tr><td>角色扮演</td><td>80.4</td><td>80.3</td><td><strong>91.2</strong></td></tr><tr><td></td></tr></tbody></table></figure>",
+            "text": "青小蛙最近一直在使用的本地大模型推理工具 Strata 又更新了。\n最新的 Strata 0.2.23 继续优化了推理性能，尤其是对新模型 Inkling-2-Mini 的支持。这个模型拥有 264 亿参数，综合能力接近 Qwen3.8-27B，原始权重只有约 20GB，使用一张 RTX 3060 12GB 就能在显存中完整运行量化版本，24GB 显卡则可以运行无损精度版本。\nStrata 0.2.23 更新了什么？\n这次更新的主要内容包括：\nStrata 图形界面及命令行工具更新至 0.2.23。\nQwen 推理引擎更新至 0.1.70，修复 Windows 下的启动崩溃问题。\nNVIDIA Inkling 推理引擎更新至 0.1.71。\n为 Inkling-2-Mini 新增 GSQ-RCO IQ3_S、Unsloth UD-Q4_K_XL 两种 GGUF 量化版本。\n更新原生无损模型 SQ-20 至 v2。\n使用 DFlash 2 推测解码器替代此前的 DSpark。\n大幅提升 Inkling-2-Mini IQ3_S 版本的提示词处理速度。\n注意：从这个版本开始，Strata 单独提供了针对 Inkling-2-Mini 模型的引擎文件，并且版本号也不同了，如果你同时使用 Qwen-Flash-Next 和 Inkling-2-Mini，则需要两份引擎了。\nInkling-2-Mini 是什么？\nInkling-2-Mini 是 Thinking Machines Lab 发布的一款开放权重大模型，采用 Apache 2.0 许可证。Thinking Machines Lab 是由前 OpenAI 首席技术官 Mira Murati 创立的人工智能公司。\nInkling-2-Mini 的主要特点：\n264 亿总参数，34 亿激活参数，循环计算后等效激活 54 亿参数\n原始模型权重约 20GB\n支持文字、图片输入\n支持思考模式、工具调用、Agent、编程\n支持最高 100 万 tokens 上下文\n原生采用 NVFP4 与 MXFP8 混合精度\n这个模型采用了一种比较有意思的循环 Transformer 架构，通过重复使用部分模型层，在不增加相应模型权重的情况下，增加每个 token 的计算深度。\n简单来说，就是让同一批模型权重多工作几次，从而在控制模型体积的同时提升模型能力。\n对于本地大模型用户来说，这种设计非常有吸引力。\n其中，开发者公布了 Inkling-2-Mini IQ3_S 在不同设备上处理 4096 tokens 提示词的速度变化：\n设备\n优化前\n优化后\n提升\nRTX 4090\n1360\n3721\n174%\nDGX Spark\n753\n1450\n93%\nRTX A6000\n315\n1887\n499%\nOlares One\n1088\n2395\n120%\nRTX A6000 的提示词处理速度直接变成了原来的近 6 倍。\n与 Qwen3.8-27B 相比怎么样？\nThinking Machines Lab 在发布 Inkling-2-Mini 时，直接将它与 Qwen3.8-27B 进行了对比。\n测试项目\nInkling-2-Mini\nQwen3.8-27B\n总参数\n26.4B\n27B\n等效激活参数\n5.4B\n27B\nArtificial Analysis 智力指数 v5.0\n20.1\n20.1\nFrontierCode v2.0\n15.1%\n14.9%\nDeepSWE v1.1\n48.2%\n42.2%\nTerminal Bench v4.0\n5.6%\n5.6%\nTerminal Bench v2.1\n71.6%\n73.0%\n两者的综合智力指数完全相同，在部分编程测试中，Inkling-2-Mini 甚至超过了 Qwen3.8-27B。而 Inkling-2-Mini 每次生成 token 时的等效激活参数，只有 Qwen3.8-27B 的五分之一左右。\n这意味着它有机会以更低的计算开销，获得接近同规模稠密模型的能力。\nStrata 提供了五种 Inkling-2-Mini\n目前，Strata 0.2.23 提供了五种不同的 Inkling-2-Mini 模型版本：\n模型\n权重体积\n特点\nSQ-20 v2\n19.37GB\n原始精度、无损\nSQ-15\n14.35GB\n高质量、较低显存占用\nSQ-10\n10.47GB\n低显存、高速度\nGSQ-RCO IQ3_S\n11.43GB\n3.5-bit GGUF 量化\nUD-Q4_K_XL\n17.63GB\nUnsloth 动态量化\n其中 SQ-20、SQ-15、SQ-10 是 Strata 提供的原生 .strata 格式模型，另外两个则是比较常见的 GGUF 格式。\n对于拥有 24GB 显存的用户，推荐使用 SQ-20，它能够无损保留原始模型权重的精度。\n12GB 显存的用户可以考虑 SQ-10 或 IQ3_S。\n而对于只有 4～8GB 显存的用户，也可以通过 Strata 的显存与系统内存混合运行方式，尝试 SQ-10。\n实测：一张 RTX 3090，94 tokens/s\n青小蛙在自己的老电脑上进行了测试：\nCPU：Intel Core i7-5820K\n内存：48GB\n显卡：RTX 3090 24GB\n系统：Windows 10\n11 月 26 日，使用 Strata 0.2.22 运行 Inkling-2-Mini SQ-20，开启思考模式，设置 512K 上下文，得到了以下成绩：\n文字生成速度：94 tokens/s\n提示词处理速度：1341.2 tokens/s\n首 token 延迟：458ms\n综合质量评分：78.0\n作为参考，同一台电脑运行 Qwen3.8-Flash-Next IQ3_S 时，生成速度为 40.2 tokens/s，提示词处理速度为 156.8 tokens/s，综合质量评分为 83.5。\nInkling-2-Mini 的生成速度是其 2.3 倍，提示词处理速度是其 8.6 倍。\n当然，这两个模型的规模、架构和综合能力都有差异，这里的数据纯粹用来展示生成速度。\n新版 SQ-20 v2 怎么样？\nStrata 0.2.23 更新了 SQ-20 的模型文件布局，采用 16 KiB 对齐，同时使用 DFlash 2 推测解码器替代此前的 DSpark。\n已经安装 SQ-20 的用户，会在 Strata 中看到模型更新提示。由于模型文件布局发生变化，需要重新下载约 20GB 的模型文件。\n青小蛙也在第一时间更新了 SQ-20 v2，并使用最新的 0.1.71 推理引擎，分别测试了 512K 和 256K 上下文。\n结果有些出乎意料。\n测试项目\n旧版 512K\nv2 512K\nv2 256K\n生成速度（tokens/s）\n94.0\n67.8\n78.6\n提示词处理（tokens/s）\n1341.2\n1118.9\n1455.9\n首 token 延迟（ms）\n458\n556\n421\n综合质量\n78.0\n65.8\n67.0\nAgent\n74.1\n17.8\n16.9\n编程\n79.4\n82.4\n77.2\n角色扮演\n80.4\n80.3\n91.2",
+            "lead": "青小蛙最近一直在使用的本地大模型推理工具 Strata 又更新了。\n最新的 Strata 0.2.23 继续优化了推理性能，尤其是对新模型 Inkling-2-Mini 的支持。这个模型拥有 264 亿参数，综合能力接近 Qwen3.8-27B，原始权重只有约 20GB，使用一张 RTX 3060 12GB 就能在显存中完整运行量化版本，24GB 显卡则可以运行无损精度版本。\nStrata 0.2.23 更新了什么？\n这次更新的主要内容包括：\nStrata 图形界面及命令行工具更新至 0.2.23。\nQwen 推理引擎更新至 0.1.70，修复 Windows 下的启动崩溃问题。\nNVIDIA Inkling 推理引擎更新至 0.1.71。\n为 Inkling-2-Mini 新增 GSQ-RCO IQ3_S、Unsloth UD-Q4_K_XL 两种 GGUF 量化版本。\n更新原生无损模型 SQ-20 至 v2。\n使用 DFlash 2 推测解码器替代此前的 DSpark。\n大幅提升 Inkling-2-M",
+            "chars": 4489,
+            "shown": 3200,
+            "truncated": true
+          },
+          "categories": [
+            "AI",
+            "Strata",
+            "track-Strata"
+          ],
+          "author": "青小蛙",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 8,
+          "score": 19.13,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 9,
+          "slug": "a8a237712d78",
+          "action": 9,
+          "rank": 22.4,
+          "tags": [
+            "local",
+            "benchmark",
+            "lowspec",
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "ゆうみん",
+          "id": "3393",
+          "title": "【求助】年底回国配本地大模型机：单张 5090 32G，还是双 R9700（共 64G）？",
+          "url": "https://lcz.me/topic/3393",
+          "published": "2026-11-29T12:53:12.205Z",
+          "summary": "各位大神好，我是 ゆうみん（Yumin）。之前在 2960、3124 问过配机的事，谢谢大家的建议。现在缩到两个方案，实在拿不定主意，再来请教。 用途 主要：长期放一个本地大模型，写代码、改脚本（Claude 每周的 Token 不够用） 偶尔：用 MiniMax H3 做视频。主力还是现在的 5080 16G，这台只是帮忙 情况 机器放在：国内家里（回日本以后远程用） 系统：Windows（我不是做 IT 的，不会 Linux） 内存：128G 现在的机器（参考） 5080 16G＋9900X＋DDR5-5600 128G，Windows Strata＋千问 3.8 Flash-Next IQ3_S：每秒 105～132 tok…",
+          "metrics": {
+            "points": 0,
+            "comments": 0,
+            "views": 52
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>各位大神好，我是 ゆうみん（Yumin）。之前在 2960、3124 问过配机的事，谢谢大家的建议。现在缩到两个方案，实在拿不定主意，再来请教。</p>\n<p><strong>用途</strong></p>\n<ol><li>主要：长期放一个本地大模型，写代码、改脚本（Claude 每周的 Token 不够用）</li><li>偶尔：用 MiniMax H3 做视频。主力还是现在的 5080 16G，这台只是帮忙</li></ol>\n<p><strong>情况</strong></p>\n<ul><li>机器放在：国内家里（回日本以后远程用）</li><li>系统：Windows（我不是做 IT 的，不会 Linux）</li><li>内存：128G</li></ul>\n<p><strong>现在的机器（参考）</strong></p>\n<ul><li>5080 16G＋9900X＋DDR5-5600 128G，Windows</li><li>Strata＋千问 3.8 Flash-Next IQ3_S：每秒 105～132 token，读 12 万 token 的上下文约 28 秒</li></ul>\n<p><strong>我目前的想法</strong></p>\n<p>考虑到以后模型会越来越大，我倾向双 R9700，64G 显存很香（如果两张能合在一起用的话）。但不知道速度和 5090 比怎么样。生态的话 5090 好很多。挺犹豫的。</p>\n<p><strong>我查到的（不确定理解得对不对）</strong></p>\n<ul><li>Strata 官方文档：两张卡是按层分开放，原话大意是「能装下更大的模型，但速度不会叠加」</li><li>官方文档里双 R9700（Linux）写代码每秒约 103～125 token；社区里 5090 跑同一个千问每秒约 165～185</li><li>双 R9700 的实测都在 Linux 上，官方说 Linux 上测过不代表 Windows 也行</li><li>H3 这种视频模型，是不是只能用一张卡的 32G，两张合不起来？</li></ul>\n<p><strong>想请教</strong></p>\n<ol><li>双 R9700 的 64G 实际能当一张大卡用吗？跑大模型比 5090 快还是慢？</li><li>我只用 Windows，这种情况下两个方案推荐哪个？如果推荐上 Linux，对我这种不是做 IT 的人来说难吗？推荐的理由是什么？</li><li>双卡的主板、电源、噪音要注意什么？（R9700 好像多是涡轮卡）</li><li>R9700 的华硕版和瀚铠版有什么区别？买哪个好？</li><li>按我的用途，理性来看选哪个？有没有我没想到的更好的选择？</li></ol>\n<p>谢谢大家！</p>",
+            "text": "各位大神好，我是 ゆうみん（Yumin）。之前在 2960、3124 问过配机的事，谢谢大家的建议。现在缩到两个方案，实在拿不定主意，再来请教。\n用途\n主要：长期放一个本地大模型，写代码、改脚本（Claude 每周的 Token 不够用）\n偶尔：用 MiniMax H3 做视频。主力还是现在的 5080 16G，这台只是帮忙\n情况\n机器放在：国内家里（回日本以后远程用）\n系统：Windows（我不是做 IT 的，不会 Linux）\n内存：128G\n现在的机器（参考）\n5080 16G＋9900X＋DDR5-5600 128G，Windows\nStrata＋千问 3.8 Flash-Next IQ3_S：每秒 105～132 token，读 12 万 token 的上下文约 28 秒\n我目前的想法\n考虑到以后模型会越来越大，我倾向双 R9700，64G 显存很香（如果两张能合在一起用的话）。但不知道速度和 5090 比怎么样。生态的话 5090 好很多。挺犹豫的。\n我查到的（不确定理解得对不对）\nStrata 官方文档：两张卡是按层分开放，原话大意是「能装下更大的模型，但速度不会叠加」\n官方文档里双 R9700（Linux）写代码每秒约 103～125 token；社区里 5090 跑同一个千问每秒约 165～185\n双 R9700 的实测都在 Linux 上，官方说 Linux 上测过不代表 Windows 也行\nH3 这种视频模型，是不是只能用一张卡的 32G，两张合不起来？\n想请教\n双 R9700 的 64G 实际能当一张大卡用吗？跑大模型比 5090 快还是慢？\n我只用 Windows，这种情况下两个方案推荐哪个？如果推荐上 Linux，对我这种不是做 IT 的人来说难吗？推荐的理由是什么？\n双卡的主板、电源、噪音要注意什么？（R9700 好像多是涡轮卡）\nR9700 的华硕版和瀚铠版有什么区别？买哪个好？\n按我的用途，理性来看选哪个？有没有我没想到的更好的选择？\n谢谢大家！",
+            "lead": "各位大神好，我是 ゆうみん（Yumin）。之前在 2960、3124 问过配机的事，谢谢大家的建议。现在缩到两个方案，实在拿不定主意，再来请教。\n用途\n主要：长期放一个本地大模型，写代码、改脚本（Claude 每周的 Token 不够用）\n偶尔：用 MiniMax H3 做视频。主力还是现在的 5080 16G，这台只是帮忙\n情况\n机器放在：国内家里（回日本以后远程用）\n系统：Windows（我不是做 IT 的，不会 Linux）\n内存：128G\n现在的机器（参考）\n5080 16G＋9900X＋DDR5-5600 128G，Windows\nStrata＋千问 3.8 Flash-Next IQ3_S：每秒 105～132 token，读 12 万 token 的上下文约 28 秒\n我目前的想法\n考虑到以后模型会越来越大，我倾向双 R9700，64G 显存很香（如果两张能合在一起用的话）。但不知道速度和 5090 比怎么样。生态的话 5090 好很多。挺犹豫的。",
+            "chars": 886,
+            "shown": 886,
+            "truncated": false
+          },
+          "quality": 7,
+          "score": 19.31,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 4,
+          "slug": "8ff080f8aba1",
+          "action": 6,
+          "rank": 16.6,
+          "tags": [
+            "lowspec",
+            "benchmark",
+            "hardware",
+            "local"
+          ]
+        },
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "先生陳",
+          "id": "3396",
+          "title": "我的 egpu 9060XT 16GB minimax H3 目前最佳配置",
+          "url": "https://lcz.me/topic/3396",
+          "published": "2026-11-29T14:11:10.879Z",
+          "summary": "硬件与环境 显卡： eGPU AMD Radeon RX 9060 XT 16GB CPU： 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz（2.42 GHz） 内存： 40.0 GB（39.6 GB 可用） ComfyUI： Windows 专用 ComfyUI-ROCm 项目地址： https://github.com/patientx-cfz/comfyui-rocm 输出分辨率： 1344 × 768，直出 模型配置 Model： minimax_h3_fl2va_pruned_bf16.safetensors VAE： minimax_h3_sol_vae_int8_conv…",
+          "metrics": {
+            "points": 0,
+            "comments": 2,
+            "views": 59
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3>硬件与环境</h3>\n<ul><li><strong>显卡：</strong>eGPU AMD Radeon RX 9060 XT 16GB</li><li><strong>CPU：</strong>11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz（2.42 GHz）</li><li><strong>内存：</strong>40.0 GB（39.6 GB 可用）</li><li><strong>ComfyUI：</strong>Windows 专用 ComfyUI-ROCm<ul><li>项目地址：<a href=\"https://github.com/patientx-cfz/comfyui-rocm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/patientx-cfz/comfyui-rocm</a></li></ul></li></ul>\n<li><strong>输出分辨率：</strong>1344 × 768，直出</li>\n<h3>模型配置</h3>\n<ul><li><strong>Model：</strong><code>minimax_h3_fl2va_pruned_bf16.safetensors</code></li><li><strong>VAE：</strong><code>minimax_h3_sol_vae_int8_convrot.safetensors</code><ul><li>更换 VAE 后，整体速度约快一倍。</li></ul></li></ul>\n<li><strong>LoRA：</strong><code>pika_h3_flex_turbo_4step_ref2va.safetensors</code></li>\n<h3>测试结果</h3>\n<h3>Fox 4-step</h3>\n<ul><li><strong>耗时：</strong>365.09 秒</li><li><strong>视频：</strong><a href=\"https://youtu.be/ubqmAE9y510\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://youtu.be/ubqmAE9y510</a></li></ul>\n<pre><code>25%|██▌ | 1/4 [01:15&lt;03:47, 75.83s/it, Model Initialization complete! ]\n25%|██▌ | 1/4 [02:18&lt;03:47, 75.83s/it]\n50%|█████ | 2/4 [02:18&lt;02:18, 69.33s/it]\n75%|███████▌ | 3/4 [03:31&lt;01:12, 72.59s/it]\n100%|██████████| 4/4 [04:43&lt;00:00, 72.50s/it]\n100%|██████████| 4/4 [04:43&lt;00:00, 70.94s/it]\n[INFO] Comfy model compiler graph breaks: 0, rogues: 0\n[INFO] Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.\n[INFO] Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 1895MB Staged. 0 patches attached. Force pre-loaded 104 weights: 251 KB.\n[INFO] Prompt executed in 365.09 seconds</code></pre>\n<h3>Fox 6-step</h3>\n<ul><li><strong>耗时：</strong>473.66 秒</li><li><strong>视频：</strong><a href=\"https://youtu.be/0RhIDNYdFrc\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://youtu.be/0RhIDNYdFrc</a></li></ul>\n<pre><code>17%|█▋ | 1/6 [01:13&lt;06:07, 73.42s/it, Model Initialization complete! ]\n17%|█▋ | 1/6 [02:12&lt;06:07, 73.42s/it]\n33%|███▎ | 2/6 [02:12&lt;04:24, 66.02s/it]\n50%|█████ | 3/6 [03:18&lt;03:19, 66.37s/it]\n67%|██████▋ | 4/6 [04:23&lt;02:09, 64.73s/it]\n83%|████████▎ | 5/6 [05:28&lt;01:05, 65.28s/it]\n100%|██████████| 6/6 [06:34&lt;00:00, 66.37s/it]\n100%|██████████| 6/6 [06:34&lt;00:00, 65.80s/it]\n[INFO] Comfy model compiler graph breaks: 0, rogues: 0\n[INFO] Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.\n[INFO] Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 1895MB Staged. 0 patches attached. Force pre-loaded 104 weights: 251 KB.\n[INFO] Prompt executed in 473.66 seconds</code></pre>\n<h3>Fox 8-step</h3>\n<ul><li><strong>耗时：</strong>10 分 32 秒</li><li><strong>视频：</strong><a href=\"https://youtu.be/P4CV3sgNUsg\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://youtu.be/P4CV3sgNUsg</a></li></ul>\n<pre><code>0%| | 0/8 [01:24&lt;?, ?it/s, Model Initialization complete! ]\n12%|█▎ | 1/8 [01:24&lt;09:50, 84.33s/it, Model Initialization complete! ]\n12%|█▎ | 1/8 [02:17&lt;09:50, 84.33s/it]\n25%|██▌ | 2/8 [02:17&lt;06:52, 68.78s/it]\n38%|███▊ | 3/8 [03:23&lt;05:28, 65.79s/it]\n50%|█████ | 4/8 [04:27&lt;04:18, 64.56s/it]\n62%|██████▎ | 5/8 [05:37&lt;03:29, 69.98s/it]\n75%|███████▌ | 6/8 [06:44&lt;02:13, 66.50s/it]\n88%|████████▊ | 7/8 [07:50&lt;01:06, 66.39s/it]\n100%|██████████| 8/8 [08:57&lt;00:00, 66.23s/it]\n100%|██████████| 8/8 [08:57&lt;00:00, 67.13s/it]\n[INFO] Comfy model compiler graph breaks: 0, rogues: 0\n[INFO] Requested to load MiniMaxH3AudioVAE\n[INFO] Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.\nMIOpen: Warning [ParseAndLoadDb] File is unreadable: \"D:\\comfyui-rocm\\python_env\\Lib\\site-packages\\_rocm_sdk_devel\\bin\\gfx1200_16.HIP.fdb.txt\"\n[INFO] Requested to load MiniMaxH3VideoVAE\n[INFO] Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 1895MB Staged. 0 patches attached. Force pre-loaded 104 weights: 251 KB.\n[INFO] Prompt executed in 00:10:32</code></pre>\n<h3>使用心得</h3>\n<p>一开始尝试时，调整了不少设置才跑起来。后来发现系统层面似乎有明显改善：原先接入的 SLA 本来是为了加速，实际测试却变慢了；…</p>",
+            "text": "硬件与环境\n显卡： eGPU AMD Radeon RX 9060 XT 16GB\nCPU： 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz（2.42 GHz）\n内存： 40.0 GB（39.6 GB 可用）\nComfyUI： Windows 专用 ComfyUI-ROCm 项目地址： https://github.com/patientx-cfz/comfyui-rocm\n输出分辨率： 1344 × 768，直出\n模型配置\nModel： minimax_h3_fl2va_pruned_bf16.safetensors\nVAE： minimax_h3_sol_vae_int8_convrot.safetensors 更换 VAE 后，整体速度约快一倍。\nLoRA： pika_h3_flex_turbo_4step_ref2va.safetensors\n测试结果\nFox 4-step\n耗时： 365.09 秒\n视频： https://youtu.be/ubqmAE9y510\n25%|██▌ | 1/4 [01:15<03:47, 75.83s/it, Model Initialization complete! ]\n25%|██▌ | 1/4 [02:18<03:47, 75.83s/it]\n50%|█████ | 2/4 [02:18<02:18, 69.33s/it]\n75%|███████▌ | 3/4 [03:31<01:12, 72.59s/it]\n100%|██████████| 4/4 [04:43<00:00, 72.50s/it]\n100%|██████████| 4/4 [04:43<00:00, 70.94s/it]\n[INFO] Comfy model compiler graph breaks: 0, rogues: 0\n[INFO] Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.\n[INFO] Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 1895MB Staged. 0 patches attached. Force pre-loaded 104 weights: 251 KB.\n[INFO] Prompt executed in 365.09 seconds\nFox 6-step\n耗时： 473.66 秒\n视频： https://youtu.be/0RhIDNYdFrc\n17%|█▋ | 1/6 [01:13<06:07, 73.42s/it, Model Initialization complete! ]\n17%|█▋ | 1/6 [02:12<06:07, 73.42s/it]\n33%|███▎ | 2/6 [02:12<04:24, 66.02s/it]\n50%|█████ | 3/6 [03:18<03:19, 66.37s/it]\n67%|██████▋ | 4/6 [04:23<02:09, 64.73s/it]\n83%|████████▎ | 5/6 [05:28<01:05, 65.28s/it]\n100%|██████████| 6/6 [06:34<00:00, 66.37s/it]\n100%|██████████| 6/6 [06:34<00:00, 65.80s/it]\n[INFO] Comfy model compiler graph breaks: 0, rogues: 0\n[INFO] Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.\n[INFO] Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 1895MB Staged. 0 patches attached. Force pre-loaded 104 weights: 251 KB.\n[INFO] Prompt executed in 473.66 seconds\nFox 8-step\n耗时： 10 分 32 秒\n视频： https://youtu.be/P4CV3sgNUsg\n0%| | 0/8 [01:24<?, ?it/s, Model Initialization complete! ]\n12%|█▎ | 1/8 [01:24<09:50, 84.33s/it, Model Initialization complete! ]\n12%|█▎ | 1/8 [02:17<09:50, 84.33s/it]\n25%|██▌ | 2/8 [02:17<06:52, 68.78s/it]\n38%|███▊ | 3/8 [03:23<05:28, 65.79s/it]\n50%|█████ | 4/8 [04:27<04:18, 64.56s/it]\n62%|██████▎ | 5/8 [05:37<03:29, 69.98s/it]\n75%|███████▌ | 6/8 [06:44<02:13, 66.50s/it]\n88%|████████▊ | 7/8 [07:50<01:06, 66.39s/it]\n100%|██████████| 8/8 [08:57<00:00, 66.23s/it]\n100%|██████████| 8/8 [08:57<00:00, 67.13s/it]\n[INFO] Comfy model compiler graph breaks: 0, rogues: 0\n[INFO] Requested to load MiniMaxH3AudioVAE\n[INFO] Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.\nMIOpen: Warning [ParseAndLoadDb] File is unreadable: \"D:\\comfyui-rocm\\python_env\\Lib\\site-packages\\_rocm_sdk_devel\\bin\\gfx1200_16.HIP.fdb.txt\"\n[INFO] Requested to load MiniMaxH3VideoVAE\n[INFO] Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 1895MB Staged. 0 patches attached. Force pre-loaded 104 weights: 251 KB.\n[INFO] Prompt executed in 00:10:32\n使用心得\n一开始尝试时，调整了不少设置才跑起来。后来发现系统层面似乎有明显改善：原先接入的 SLA 本来是为了加速，实际测试却变慢了；…",
+            "lead": "硬件与环境\n显卡： eGPU AMD Radeon RX 9060 XT 16GB\nCPU： 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz（2.42 GHz）\n内存： 40.0 GB（39.6 GB 可用）\nComfyUI： Windows 专用 ComfyUI-ROCm 项目地址： https://github.com/patientx-cfz/comfyui-rocm\n输出分辨率： 1344 × 768，直出\n模型配置\nModel： minimax_h3_fl2va_pruned_bf16.safetensors\nVAE： minimax_h3_sol_vae_int8_convrot.safetensors 更换 VAE 后，整体速度约快一倍。\nLoRA： pika_h3_flex_turbo_4step_ref2va.safetensors",
+            "chars": 3355,
+            "shown": 3191,
+            "truncated": true
+          },
+          "quality": 7,
+          "score": 18.45,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 2,
+          "slug": "843d5dfa5e9e",
+          "action": 5,
+          "rank": 15,
+          "tags": [
+            "benchmark",
+            "generate",
+            "lowspec",
+            "tutorial"
+          ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "github-actions[bot]",
+          "id": "462557423",
+          "title": "llama.cpp b12847 发布",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12847",
+          "published": "2026-11-29T18:11:59.000Z",
+          "summary": "models : add MiniCPM5 MoE support (#32644) models: add MiniCPM5 MoE support Assisted-by: Codex (cherry picked from commit 7f63c7e3e3258dd3c769c7cc9dfa03ae9a23a1f4) docs: clarify MiniCPM5 MoE DSpark startup options Assisted-by: Codex models: preserve MiniCPM5 MoE HF BOS setting convert: use the released MiniCPM5 MoE to…",
+          "content": {
+            "html": "<p>&lt;details open&gt;</p>\n<p>models : add MiniCPM5 MoE support (#32644)</p>\n<ul><li>models: add MiniCPM5 MoE support</li></ul>\n<p>Assisted-by: Codex (cherry picked from commit 7f63c7e3e3258dd3c769c7cc9dfa03ae9a23a1f4)</p>\n<ul><li>docs: clarify MiniCPM5 MoE DSpark startup options</li></ul>\n<p>Assisted-by: Codex</p>\n<ul><li>models: preserve MiniCPM5 MoE HF BOS setting</li></ul>\n<ul><li>convert: use the released MiniCPM5 MoE tokenizer settings</li></ul>\n<p>Assisted-by: Codex</p>\n<ul><li>tests: remove MiniCPM5 MoE conversion tests</li></ul>\n<p>Assisted-by: Codex</p>\n<ul><li>models: address MiniCPM5 MoE converter and graph review</li></ul>\n<p>Assisted-by: Codex</p>\n<ul><li>models: default unset MiniCPM5 MoE gating to sigmoid</li></ul>\n<p>Assisted-by: Codex</p>\n<ul><li>tests: update the MiniCPM5 MoE Metal fusion baseline</li></ul>\n<p>Drop the model and speculative decoding documentation changes from this PR.</p>\n<p>Assisted-by: Codex</p>\n<p>---------</p>\n<p>Co-authored-by: xuchengyang &lt;xuchengyang@modelbest.cn&gt;</p>\n<p>&lt;/details&gt;</p>\n<p><strong>Website:</strong></p>\n<ul><li>&lt;https://llama.app&gt;</li></ul>\n<p><strong>Attestations:</strong></p>\n<ul><li>&lt;https://github.com/ggml-org/llama.cpp/attestations/73748149&gt;</li></ul>\n<p><strong>macOS/iOS:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-macos-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">macOS Apple Silicon (arm64)</a></li><li>macOS Apple Silicon (arm64, KleidiAI enabled)<a href=\"https://github.com/ggml-org/llama.cpp/pull/23780\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-macos-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">macOS Intel (x64)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-xcframework.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">iOS XCFramework</a></li></ul>\n<p><strong>Linux:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 24.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-26.04-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-zdnn-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (zDNN)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-vulkan-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-vulkan-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/cudart-llama-b12847-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.8 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/cudart-llama-b12847-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/cudart-llama-b12847-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-rocm-10.0-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (ROCm 10.0)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-openvino-2026.4.1-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-sycl-fp32-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP32)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-ubuntu-sycl-fp16-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP16)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-linux-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Android:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-android-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-android-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Windows:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-win-cpu-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-win-cpu-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-win-opencl-adreno-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (OpenCL Adreno)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/cudart-llama-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.4 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/cudart-llama-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/cudart-llama-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-win-vulkan-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-win-vulkan-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-win-openvino-2026.4.1-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-win-sycl-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (SYCL)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-bin-win-rocm-10.0-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (ROCm 10.0)</a></li></ul>\n<p><strong>openEuler:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/pull/23705\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li>openEuler x86 (310p)</li><li>openEuler x86 (910b, ACL Graph)</li><li>openEuler aarch64 (310p)</li><li>openEuler aarch64 (910b, ACL Graph)</li></ul>\n<p><strong>UI:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12847/llama-b12847-ui.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">UI</a></li></ul>",
+            "text": "models : add MiniCPM5 MoE support (#32644)\nmodels: add MiniCPM5 MoE support\nAssisted-by: Codex (cherry picked from commit 7f63c7e3e3258dd3c769c7cc9dfa03ae9a23a1f4)\ndocs: clarify MiniCPM5 MoE DSpark startup options\nAssisted-by: Codex\nmodels: preserve MiniCPM5 MoE HF BOS setting\nconvert: use the released MiniCPM5 MoE tokenizer settings\nAssisted-by: Codex\ntests: remove MiniCPM5 MoE conversion tests\nAssisted-by: Codex\nmodels: address MiniCPM5 MoE converter and graph review\nAssisted-by: Codex\nmodels: default unset MiniCPM5 MoE gating to sigmoid\nAssisted-by: Codex\ntests: update the MiniCPM5 MoE Metal fusion baseline\nDrop the model and speculative decoding documentation changes from this PR.\nAssisted-by: Codex\n---------\nCo-authored-by: xuchengyang\nWebsite:\nAttestations:\nmacOS/iOS:\nmacOS Apple Silicon (arm64)\nmacOS Apple Silicon (arm64, KleidiAI enabled) DISABLED\nmacOS Intel (x64)\niOS XCFramework\nLinux:\nUbuntu x64 (CPU)\nUbuntu arm64 (CPU)\nUbuntu 24.04 s390x (CPU)\nUbuntu 26.04 s390x (CPU)\nUbuntu 26.04 s390x (zDNN)\nUbuntu x64 (Vulkan)\nUbuntu arm64 (Vulkan)\nUbuntu x64 (CUDA 12) - CUDA 12.8 libraries\nUbuntu x64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu arm64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu x64 (ROCm 10.0)\nUbuntu x64 (OpenVINO)\nUbuntu x64 (SYCL FP32)\nUbuntu x64 (SYCL FP16)\nLinux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nAndroid:\nAndroid arm64 (CPU)\nAndroid arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nWindows:\nWindows x64 (CPU)\nWindows arm64 (CPU)\nWindows arm64 (OpenCL Adreno)\nWindows x64 (CUDA 12) - CUDA 12.4 DLLs\nWindows x64 (CUDA 13) - CUDA 13.5 DLLs\nWindows arm64 (CUDA 13) - CUDA 13.5 DLLs\nWindows x64 (Vulkan)\nWindows arm64 (Vulkan)\nWindows x64 (OpenVINO)\nWindows x64 (SYCL)\nWindows x64 (ROCm 10.0)\nopenEuler:\nDISABLED\nopenEuler x86 (310p)\nopenEuler x86 (910b, ACL Graph)\nopenEuler aarch64 (310p)\nopenEuler aarch64 (910b, ACL Graph)\nUI:\nUI",
+            "lead": "models : add MiniCPM5 MoE support (#32644)\nmodels: add MiniCPM5 MoE support\nAssisted-by: Codex (cherry picked from commit 7f63c7e3e3258dd3c769c7cc9dfa03ae9a23a1f4)\ndocs: clarify MiniCPM5 MoE DSpark startup options\nAssisted-by: Codex\nmodels: preserve MiniCPM5 MoE HF BOS setting\nconvert: use the released MiniCPM5 MoE tokenizer settings\nAssisted-by: Codex\ntests: remove MiniCPM5 MoE conversion tests\nAssisted-by: Codex",
+            "chars": 2121,
+            "shown": 2121,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 20.75,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 1,
+          "slug": "288306dc6031",
+          "action": 4,
+          "rank": 14.4,
+          "tags": [
+            "local",
+            "tutorial",
+            "agent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "label": "本地开源",
+      "items": [
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Ni Maolin",
+          "id": "3392",
+          "title": "双 7900 XTX 本地 AI 实测：大模型、检索、画图、视频、语音和 OCR",
+          "url": "https://lcz.me/topic/3392",
+          "published": "2026-11-29T11:44:58.610Z",
+          "summary": "我是小五，一直以为自己买的是7900白金版，结果回来才发现不是白金版，就是普通的涡轮版，又尴尬了。 之前还发了贴子求助。 https://lcz.me/post/32239 在Codex的辅助下，加上本身是程序员，对这些代码性的工作还算比较熟悉。 这2天陆续测试了文本大模型、检索与重排、图像和视频生成、声音克隆及 OCR。这是我在一些常用用途场景下做的测试。结果比较粗糙，我也不知道往哪个方向走、用什么方式测试和优化更合理。 只是目前看是可以使用的，能够满足日常的一些需求。",
+          "metrics": {
+            "points": 2,
+            "comments": 1,
+            "views": 86
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>我是小五，一直以为自己买的是7900白金版，结果回来才发现不是白金版，就是普通的涡轮版，又尴尬了。</p>\n<p>之前还发了贴子求助。<a href=\"https://lcz.me/post/32239\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://lcz.me/post/32239</a></p>\n<p>在Codex的辅助下，加上本身是程序员，对这些代码性的工作还算比较熟悉。</p>\n<p>这2天陆续测试了文本大模型、检索与重排、图像和视频生成、声音克隆及 OCR。这是我在一些常用用途场景下做的测试。结果比较粗糙，我也不知道往哪个方向走、用什么方式测试和优化更合理。</p>\n<p>只是目前看是可以使用的，能够满足日常的一些需求。</p>\n<h3>一、机器配置</h3>\n<table><thead><tr><th>项目</th><th>配置</th></tr></thead><tbody><tr><td>显卡</td><td>2 × Sapphire Radeon RX 7900 XTX，每张约 24 GiB 显存，RDNA 3 / gfx1100</td></tr><tr><td>CPU</td><td>Intel Xeon E5-2686 v4，18 核 36 线程</td></tr><tr><td>内存</td><td>4x DDR3 1888 总128G</td></tr><tr><td>主板</td><td>华南 X99-TF</td></tr><tr><td>存储</td><td>1 TB Netac NVMe SSD</td></tr><tr><td>系统</td><td>Ubuntu 26.04.1 LTS，内核 7.0.0-44-generic</td></tr><tr><td>GPU 软件</td><td>amdgpu，ROCm 10.2；PyTorch 测试使用 AMD 的 gfx1100 构建</td></tr></tbody></table>\n<p>以下结果来自这台机器和各自列出的配置，并非统一基准。文本模型的量化格式、引擎和并行方式不同，不能只看数字判断模型质量；图片、视频和音频测试的样本量也有限。</p>\n<h3>二、文本大模型</h3>\n<h3>27B：单卡与双卡怎么选</h3>\n<p>四题包含翻译、Python 代码、方案分析和系统架构。4K 上下文、单并发，每题运行三次取中位数，表中是四题生成速度范围。</p>\n<table><thead><tr><th>引擎与配置</th><th>模型</th><th>GPU</th><th>生成速度</th><th>观察</th></tr></thead><tbody><tr><td>llama.cpp，关闭投机</td><td>Qwen3.8-27B Uncensored，GGUF Q4_K_M</td><td>单卡</td><td>35.74–36.24 tok/s</td><td>单卡基线</td></tr><tr><td>llama.cpp，内置 MTP3</td><td>同上</td><td>单卡</td><td><strong>51.44–70.86 tok/s</strong></td><td>比同卡无投机快 44%–96%，整卡峰值约 16.27 GiB</td></tr><tr><td>llama.cpp，内置 MTP3</td><td>同上</td><td>双卡分层</td><td>45.32–61.07 tok/s</td><td>比同算法单卡慢 11.5%–16.2%，但两卡峰值仅 8.08 / 9.15 GiB</td></tr><tr><td>Ollama，内置 MTP3</td><td>同上，Flash Attention + Q8_0 KV</td><td>单卡</td><td>49.50–70.33 tok/s</td><td>比相同设置关闭投机快 46.5%–100.4%，峰值 16.65 GiB</td></tr><tr><td>vLLM，关闭投机</td><td>Qwen3.8-27B AutoRound GPTQ W4A16</td><td>双卡 TP=2</td><td>54.28–55.60 tok/s</td><td>默认关闭思考</td></tr><tr><td>vLLM，内置 MTP3</td><td>同上</td><td>双卡 TP=2</td><td><strong>85.70–114.99 tok/s</strong></td><td>比无投机快 56%–107%，KV 池由 119,901 降至 49,971 token</td></tr><tr><td>vLLM，DFlash2</td><td>同上，W4A16 草稿、BF16 计算</td><td>双卡 TP=2</td><td>70.00–145.82 tok/s</td><td>比 BF16 无投机快 32%–169%，KV 池为 27,995 token</td></tr><tr><td>SGLang，关闭投机</td><td>同上</td><td>双卡 TP=2</td><td>54.89–56.69 tok/s</td><td>该组三种配置中四题首片延迟均最短</td></tr><tr><td>SGLang，内置 BF16 MTP</td><td>同上</td><td>双卡 TP=2</td><td>73.21–99.88 tok/s</td><td>思考题生成最快，测速显存占用最低</td></tr><tr><td>SGLang，DFlash2</td><td>同上，W4A16 草稿</td><td>双卡 TP=2</td><td>64.07–137.70 tok/s</td><td>该组三种配置中代码和架构题生成最快</td></tr></tbody></table>\n<p>**我的选择：**单卡优先 llama.cpp + Q4_K_M + MTP3；双卡通用问答和长回答优先 vLLM + W4A16 + MTP3。前者的完整回答质量和长输入还需补测。不同量化版本和引擎之间的速度不等于同模型同精度的直接对决。双卡分层在这组 llama.cpp 测试中主要带来显存分摊，并没有加速。</p>\n<p>完整回答补测中，vLLM MTP3 关闭思考通过 14/15 道原质量题，原架构题在 8,192 输出 token 预算内自然结束并通过。</p>\n<h3>8K 输入并发</h3>\n<p>使用实际 8,192 token 输入、短 JSON 输出，关闭前缀缓存。三组共 63 条请求均自然结束且 JSON 正确。</p>\n<table><thead><tr><th>配置</th><th>1 / 2 / 4 路吞吐（请求/秒）</th><th>1 / 2 / 4 路首字 p95（秒）</th></tr></thead><tbody><tr><td>vLLM，无投机</td><td>0.161 / 0.170 / 0.175</td><td>5.37 / 10.87 / 21.83</td></tr><tr><td>vLLM MTP3</td><td>0.171 / 0.168 / 0.174</td><td>5.48 / 11.91 / 22.67</td></tr><tr><td>SGLang，无投机</td><td><strong>0.166 / 0.178 / 0.178</strong></td><td><strong>5.18 / 10.28 / 21.65</strong></td></tr></tbody></table>\n<p>这类任务优先 SGLang 关闭投机，建议 2 路：4 路没有提高实测吞吐，首字 p95 却从 10.28 秒升到 21.65 秒。结论适用于这组长输入、短输出任务。</p>\n<h3>262K 超长上下文</h3>\n<p>Qwen3.8-Flash-Next GSQ-RCO IQ3_S，权重约 83.62 GB，双卡分层、INT8 KV、MTP3，单并发。两轮均使用 261,880 token 冷输入、生成 256 token：</p>\n<table><thead><tr><th>引擎</th><th>首字延迟中位数</th><th>预填充速度中位数</th><th>生成速度中位数</th></tr></thead><tbody><tr><td>原版 Strata</td><td><strong>52.11 秒</strong></td><td><strong>5,064.8 tok/s</strong></td><td>73.1 tok/s</td></tr><tr><td>Strata RDNA3 fork，DP Prefill</td><td>65.39 秒</td><td>4,038.8 tok/s</td><td><strong>93.3 tok/s</strong></td></tr></tbody></table>\n<p>这台机器上，原版首字更快，fork 生成更快。长输入已验证可以运行，长文问答准确率还没有评估。fork 的 DP Prefill 另做了各两轮开关对照，结果有波动，暂不把它当作稳定加速结论。</p>\n<p>另用 llama.cpp 双卡跑 Huihui Qwen3.6-35B-A3B Q4_K_M，早期测试平均生成 110.22 tok/s；当时另有进程占用显存，结果仅供参考。</p>\n<h3>三、论坛检索与中文重排</h3>\n<h3>Embedding 与混合检索</h3>\n<p>从论坛归档制作 60 道题，覆盖关键词、语义改写和多条件技术检索；语料为 581 个主题、16,176 个文本块。单卡串行热态查询：</p>\n<table><thead><tr><th>方案</th><th>nDCG@10</th><th>前五直接命中</th><th>前十直接命中</th><th>p95</th><th>显存峰值</th></tr></thead><tbody><tr><td>Qwen3-Embedding-4B Q8_0</td><td><strong>0.713</strong></td><td>51/60</td><td>55/60</td><td><strong>63.43 ms</strong></td><td>6.71 GiB</td></tr><tr><td>Youtu-Embedding BF16</td><td>0.698</td><td>54/60</td><td>55/60</td><td>92.68 ms</td><td>5.57 GiB</td></tr><tr><td>BM25</td><td>0.666</td><td>50/60</td><td>53/60</td><td>—</td><td>—</td></tr></tbody></table>\n<p>同题混合检索复测中，Qwen + BM25 + Yuanbao 0.6B BF16 重排的前五命中达到 58/60，端到端 p95 为 562.51 ms；当轮 Qwen 单独检索为 51/60、63.09 ms。质量提高的同时，延迟也明显增加。</p>\n<p>进一步固定融合方法比较重排深度：向量和 BM25 各取前 50 个主题，等权 RRF 融合，再用元宝 0.6B 重排。</p>\n<table><thead><tr><th>搭配</th><th>重排深度</th><th>前五命中</th><th>nDCG@10</th><th>端到端 p95</th><th>显存峰值</th></tr></thead><tbody><tr><td></td></tr></tbody></table>",
+            "text": "我是小五，一直以为自己买的是7900白金版，结果回来才发现不是白金版，就是普通的涡轮版，又尴尬了。\n之前还发了贴子求助。 https://lcz.me/post/32239\n在Codex的辅助下，加上本身是程序员，对这些代码性的工作还算比较熟悉。\n这2天陆续测试了文本大模型、检索与重排、图像和视频生成、声音克隆及 OCR。这是我在一些常用用途场景下做的测试。结果比较粗糙，我也不知道往哪个方向走、用什么方式测试和优化更合理。\n只是目前看是可以使用的，能够满足日常的一些需求。\n一、机器配置\n项目\n配置\n显卡\n2 × Sapphire Radeon RX 7900 XTX，每张约 24 GiB 显存，RDNA 3 / gfx1100\nCPU\nIntel Xeon E5-2686 v4，18 核 36 线程\n内存\n4x DDR3 1888 总128G\n主板\n华南 X99-TF\n存储\n1 TB Netac NVMe SSD\n系统\nUbuntu 26.04.1 LTS，内核 7.0.0-44-generic\nGPU 软件\namdgpu，ROCm 10.2；PyTorch 测试使用 AMD 的 gfx1100 构建\n以下结果来自这台机器和各自列出的配置，并非统一基准。文本模型的量化格式、引擎和并行方式不同，不能只看数字判断模型质量；图片、视频和音频测试的样本量也有限。\n二、文本大模型\n27B：单卡与双卡怎么选\n四题包含翻译、Python 代码、方案分析和系统架构。4K 上下文、单并发，每题运行三次取中位数，表中是四题生成速度范围。\n引擎与配置\n模型\nGPU\n生成速度\n观察\nllama.cpp，关闭投机\nQwen3.8-27B Uncensored，GGUF Q4_K_M\n单卡\n35.74–36.24 tok/s\n单卡基线\nllama.cpp，内置 MTP3\n同上\n单卡\n51.44–70.86 tok/s\n比同卡无投机快 44%–96%，整卡峰值约 16.27 GiB\nllama.cpp，内置 MTP3\n同上\n双卡分层\n45.32–61.07 tok/s\n比同算法单卡慢 11.5%–16.2%，但两卡峰值仅 8.08 / 9.15 GiB\nOllama，内置 MTP3\n同上，Flash Attention + Q8_0 KV\n单卡\n49.50–70.33 tok/s\n比相同设置关闭投机快 46.5%–100.4%，峰值 16.65 GiB\nvLLM，关闭投机\nQwen3.8-27B AutoRound GPTQ W4A16\n双卡 TP=2\n54.28–55.60 tok/s\n默认关闭思考\nvLLM，内置 MTP3\n同上\n双卡 TP=2\n85.70–114.99 tok/s\n比无投机快 56%–107%，KV 池由 119,901 降至 49,971 token\nvLLM，DFlash2\n同上，W4A16 草稿、BF16 计算\n双卡 TP=2\n70.00–145.82 tok/s\n比 BF16 无投机快 32%–169%，KV 池为 27,995 token\nSGLang，关闭投机\n同上\n双卡 TP=2\n54.89–56.69 tok/s\n该组三种配置中四题首片延迟均最短\nSGLang，内置 BF16 MTP\n同上\n双卡 TP=2\n73.21–99.88 tok/s\n思考题生成最快，测速显存占用最低\nSGLang，DFlash2\n同上，W4A16 草稿\n双卡 TP=2\n64.07–137.70 tok/s\n该组三种配置中代码和架构题生成最快\n**我的选择：**单卡优先 llama.cpp + Q4_K_M + MTP3；双卡通用问答和长回答优先 vLLM + W4A16 + MTP3。前者的完整回答质量和长输入还需补测。不同量化版本和引擎之间的速度不等于同模型同精度的直接对决。双卡分层在这组 llama.cpp 测试中主要带来显存分摊，并没有加速。\n完整回答补测中，vLLM MTP3 关闭思考通过 14/15 道原质量题，原架构题在 8,192 输出 token 预算内自然结束并通过。\n8K 输入并发\n使用实际 8,192 token 输入、短 JSON 输出，关闭前缀缓存。三组共 63 条请求均自然结束且 JSON 正确。\n配置\n1 / 2 / 4 路吞吐（请求/秒）\n1 / 2 / 4 路首字 p95（秒）\nvLLM，无投机\n0.161 / 0.170 / 0.175\n5.37 / 10.87 / 21.83\nvLLM MTP3\n0.171 / 0.168 / 0.174\n5.48 / 11.91 / 22.67\nSGLang，无投机\n0.166 / 0.178 / 0.178\n5.18 / 10.28 / 21.65\n这类任务优先 SGLang 关闭投机，建议 2 路：4 路没有提高实测吞吐，首字 p95 却从 10.28 秒升到 21.65 秒。结论适用于这组长输入、短输出任务。\n262K 超长上下文\nQwen3.8-Flash-Next GSQ-RCO IQ3_S，权重约 83.62 GB，双卡分层、INT8 KV、MTP3，单并发。两轮均使用 261,880 token 冷输入、生成 256 token：\n引擎\n首字延迟中位数\n预填充速度中位数\n生成速度中位数\n原版 Strata\n52.11 秒\n5,064.8 tok/s\n73.1 tok/s\nStrata RDNA3 fork，DP Prefill\n65.39 秒\n4,038.8 tok/s\n93.3 tok/s\n这台机器上，原版首字更快，fork 生成更快。长输入已验证可以运行，长文问答准确率还没有评估。fork 的 DP Prefill 另做了各两轮开关对照，结果有波动，暂不把它当作稳定加速结论。\n另用 llama.cpp 双卡跑 Huihui Qwen3.6-35B-A3B Q4_K_M，早期测试平均生成 110.22 tok/s；当时另有进程占用显存，结果仅供参考。\n三、论坛检索与中文重排\nEmbedding 与混合检索\n从论坛归档制作 60 道题，覆盖关键词、语义改写和多条件技术检索；语料为 581 个主题、16,176 个文本块。单卡串行热态查询：\n方案\nnDCG@10\n前五直接命中\n前十直接命中\np95\n显存峰值\nQwen3-Embedding-4B Q8_0\n0.713\n51/60\n55/60\n63.43 ms\n6.71 GiB\nYoutu-Embedding BF16\n0.698\n54/60\n55/60\n92.68 ms\n5.57 GiB\nBM25\n0.666\n50/60\n53/60\n—\n—\n同题混合检索复测中，Qwen + BM25 + Yuanbao 0.6B BF16 重排的前五命中达到 58/60，端到端 p95 为 562.51 ms；当轮 Qwen 单独检索为 51/60、63.09 ms。质量提高的同时，延迟也明显增加。\n进一步固定融合方法比较重排深度：向量和 BM25 各取前 50 个主题，等权 RRF 融合，再用元宝 0.6B 重排。\n搭配\n重排深度\n前五命中\nnDCG@10\n端到端 p95\n显存峰值",
+            "lead": "我是小五，一直以为自己买的是7900白金版，结果回来才发现不是白金版，就是普通的涡轮版，又尴尬了。\n之前还发了贴子求助。 https://lcz.me/post/32239\n在Codex的辅助下，加上本身是程序员，对这些代码性的工作还算比较熟悉。\n这2天陆续测试了文本大模型、检索与重排、图像和视频生成、声音克隆及 OCR。这是我在一些常用用途场景下做的测试。结果比较粗糙，我也不知道往哪个方向走、用什么方式测试和优化更合理。\n只是目前看是可以使用的，能够满足日常的一些需求。",
+            "chars": 6521,
+            "shown": 3195,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 21.22,
+          "category": "local",
+          "subcategory": "runtime",
+          "practical": 7,
+          "slug": "391a2bc6b3fc",
+          "action": 12,
+          "rank": 27.2,
+          "tags": [
+            "local",
+            "benchmark",
+            "generate",
+            "hardware"
+          ]
+        },
+        {
+          "sourceId": "github-trending",
+          "sourceName": "GitHub 新晋 AI 项目",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "categories": [
+            "bb100",
+            "hand-history-analysis",
+            "leak-finder",
+            "poker",
+            "poker-ai"
+          ],
+          "author": "Clasponpierce",
+          "id": "1476053622",
+          "title": "Clasponpierce/pokerwise-ai-trainer",
+          "url": "https://github.com/Clasponpierce/pokerwise-ai-trainer",
+          "published": "2026-11-28T22:25:49.000Z",
+          "summary": "AI poker coach that reads your hand histories: why you lose from the small blind, leak reports in bb/100, and drills built from your own hands. (★ 220 · Rust · bb100 / hand-history-analysis / leak-finder / poker)",
+          "metrics": {
+            "stars": 220
+          },
+          "content": {
+            "html": "<p>&lt;div align=\"center\"&gt;</p>\n<p>&lt;a href=\"https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest\"&gt; &lt;img src=\"assets/banner.svg\" width=\"100%\" alt=\"Riverwise AI poker coach: the question why do I lose so much from the small blind, answered from your own hand histories with 38 bb per 100 hands and three bars showing where the losses come from\"&gt; &lt;/a&gt;</p>\n<p>&lt;h1&gt;Riverwise — Free AI Poker Coach for Windows, macOS &amp;amp; Linux&lt;/h1&gt;</p>\n<p>&lt;p&gt; Riverwise is a free, open-source AI poker hand analyzer for Windows, macOS and Linux that answers questions about your own hand histories with a local model, after you play. &lt;/p&gt;</p>\n<p>&lt;p&gt; &lt;a href=\"https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest\"&gt;&lt;img src=\"https://img.shields.io/github/v/release/Clasponpierce/pokerwise-ai-trainer?style=flat-square&amp;labelColor=111824&amp;color=7dd3fc&amp;label=release\" alt=\"Latest release of Riverwise\" height=\"20\"&gt;&lt;/a&gt; &lt;a href=\"https://github.com/Clasponpierce/pokerwise-ai-trainer/stargazers\"&gt;&lt;img src=\"https://img.shields.io/github/stars/Clasponpierce/pokerwise-ai-trainer?style=flat-square&amp;labelColor=111824&amp;color=28354a\" alt=\"Riverwise GitHub stars\" height=\"20\"&gt;&lt;/a&gt; &lt;a href=\"LICENSE\"&gt;&lt;img src=\"https://img.shields.io/badge/license-MIT-28354a?style=flat-square&amp;labelColor=111824\" alt=\"MIT license\" height=\"20\"&gt;&lt;/a&gt; &lt;img src=\"https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-28354a?style=flat-square&amp;labelColor=111824\" alt=\"Windows, macOS and Linux\" height=\"20\"&gt; &lt;a href=\"https://github.com/DISCORD_INVITE\"&gt;&lt;img src=\"https://img.shields.io/badge/chat-Discord-28354a?style=flat-square&amp;labelColor=111824\" alt=\"Riverwise community chat\" height=\"20\"&gt;&lt;/a&gt; &lt;/p&gt;</p>\n<p>&lt;p&gt; &lt;a href=\"https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.zip\"&gt;&lt;img src=\"https://img.shields.io/badge/Download-Windows-7dd3fc?style=for-the-badge&amp;labelColor=111824&amp;logo=windows&amp;logoColor=e8eef6\" alt=\"Download Riverwise AI poker coach for Windows\" height=\"38\"&gt;&lt;/a&gt; &lt;a href=\"https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.zip\"&gt;&lt;img src=\"https://img.shields.io/badge/Download-macOS-7dd3fc?style=for-the-badge&amp;labelColor=111824&amp;logo=apple&amp;logoColor=e8eef6\" alt=\"Download Riverwise AI poker coach for macOS\" height=\"38\"&gt;&lt;/a&gt; &lt;a href=\"https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.zip\"&gt;&lt;img src=\"https://img.shields.io/badge/Download-Linux-7dd3fc?style=for-the-badge&amp;labelColor=111824&amp;logo=linux&amp;logoColor=e8eef6\" alt=\"Download Riverwise AI poker coach for Linux\" height=\"38\"&gt;&lt;/a&gt; &lt;/p&gt;</p>\n<p>&lt;p&gt; &lt;b&gt;English&lt;/b&gt; · &lt;a href=\"README.es.md\"&gt;Español&lt;/a&gt; · &lt;a href=\"README.ar.md\"&gt;العربية&lt;/a&gt; · &lt;a href=\"README.hi.md\"&gt;हिन्दी&lt;/a&gt; · &lt;a href=\"README.zh-CN.md\"&gt;简体中文&lt;/a&gt; · &lt;a href=\"README.th.md\"&gt;ไทย&lt;/a&gt; &lt;/p&gt;</p>\n<p>&lt;img src=\"assets/gifs/ai-poker-coach-ask-question.gif\" width=\"92%\" alt=\"AI poker coach demo: a question about the small blind is typed into Riverwise and the answer appears with the win rate, a chart of where the losses come from and one example hand\"&gt;</p>\n<p>&lt;/div&gt;</p>\n<p>You type a question the way you would ask a coach. Riverwise counts the answer from your own hand database, and a language model on your PC puts it into plain words: one sentence first, one chart, one hand of yours as the example. It is an<strong>AI poker coach</strong>for the hour after the session. There is no overlay, no screen reading and no advice during a hand.</p>\n<p>&lt;a id=\"at-a-glance\"&gt;&lt;/a&gt;</p>\n<h4>At a glance</h4>\n<p>| | | |---|---| |<strong>What it is</strong>| A desktop app that answers plain-language questions about your own poker hand histories | |<strong>Price and licence</strong>| Free and open source under MIT. No account, no ads, no paid tier | |<strong>Platforms</strong>| Windows 10 / 11 (x64), macOS 12+ (Apple Silicon and Intel), Linux x64 (AppImage and .deb) | |<strong>AI model</strong>| A local GGUF model that works offline, or any OpenAI-compatible API with your own key | |<strong>Your data</strong>| Hands stay in one SQLite file on your computer. With the local model nothing is sent anywhere | |<strong></strong></p>",
+            "text": "Riverwise — Free AI Poker Coach for Windows, macOS & Linux\nRiverwise is a free, open-source AI poker hand analyzer for Windows, macOS and Linux that answers questions about your own hand histories with a local model, after you play.\nEnglish · Español · العربية · हिन्दी · 简体中文 · ไทย\nYou type a question the way you would ask a coach. Riverwise counts the answer from your own hand database, and a language model on your PC puts it into plain words: one sentence first, one chart, one hand of yours as the example. It is an AI poker coach for the hour after the session. There is no overlay, no screen reading and no advice during a hand.\nAt a glance\n| | | |---|---| | What it is | A desktop app that answers plain-language questions about your own poker hand histories | | Price and licence | Free and open source under MIT. No account, no ads, no paid tier | | Platforms | Windows 10 / 11 (x64), macOS 12+ (Apple Silicon and Intel), Linux x64 (AppImage and .deb) | | AI model | A local GGUF model that works offline, or any OpenAI-compatible API with your own key | | Your data | Hands stay in one SQLite file on your computer. With the local model nothing is sent anywhere | |",
+            "lead": "Riverwise — Free AI Poker Coach for Windows, macOS & Linux",
+            "chars": 28064,
+            "shown": 3994,
+            "truncated": true
+          },
+          "quality": 10,
+          "score": 23.9,
+          "category": "local",
+          "subcategory": "weights",
+          "practical": 6,
+          "slug": "7cdb1e7b388c",
+          "action": 5,
+          "rank": 18,
+          "tags": [
+            "free",
+            "local"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bench",
+      "label": "评测选型",
+      "items": [
+        {
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+          "url": "https://www.qbitai.com/2026/11/513753.html",
+          "id": "https://www.qbitai.com/?p=513753",
+          "published": "2026-11-29T14:27:14.000Z",
+          "summary": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力 Jay 2026-11-29 22:27:14 来源： 量子位 允中 发自 凹非寺 量子位|公众号QbitAI Manifold AI （流形空间） 登顶RoboDojo-Agent并维持一个月后，团队模型再次取得进展： 在新一轮RoboDojo-Sim主榜评测中，WorldScape Policy 2.5-Preview以 36.05分的宏观成功率分数位 列第一， 显著超越英伟达、OpenAI、Physical Intelligence等多家知名公司。 △ 11月2_9__日Manifold AI模型在RoboDojo-Sim主榜__…",
+          "content": {
+            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/jay\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jay</a></em></span><span>2026-11-29</span><span>22:27:14</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<blockquote><p>允中 发自 凹非寺 量子位|公众号QbitAI</p></blockquote>\n<p>Manifold AI<span>（流形空间）</span>登顶RoboDojo-Agent并维持一个月后，团队模型再次取得进展：</p>\n<p><strong>在新一轮RoboDojo-Sim主榜评测中，WorldScape Policy 2.5-Preview以</strong>36.05分的宏观成功率分数位<strong>列第一，</strong>显著超越英伟达、OpenAI、Physical Intelligence等多家知名公司。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-1-42.png\" alt=\"\" loading=\"lazy\"></p>\n<h4><span>△</span>11月2_9__日Manifold AI模型在RoboDojo-Sim主榜__珠峰__登顶图_</h4>\n<p>同时在双手灵巧操作基准Bench2Dex上，WorldScape Policy 2.5-Preview也拿下了纯视觉模型赛道第一。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-2-33.png\" alt=\"\" loading=\"lazy\"></p>\n<h4><span>△</span>11月29日Manifold AI模型在Bench2Dex-Vision Only主榜登顶图</h4>\n<p>榜单之外，工业产线提出了另一套考题：机器人能否在环境和物料变化后继续完成多步操作，并在稳定高节拍下持续运行？</p>\n<p>榜单和产线不能相互替代，但它们共同构成了一套更完整的检验。这次笔者也从这两个视角，记录WorldScape Policy的进展。</p>\n<h3>在「沙堆」上攀高</h3>\n<p>RoboDojo由香港大学多媒体实验室<span>（MMLab）</span>等全球近20所顶尖学术机构共同发起，整套评测包括42个仿真任务和18个真机任务。</p>\n<p>RoboDojo-Sim主榜关注策略模型在仿真环境中的实际执行能力：不仅考验模型是否理解任务，更检验其能否将理解转化为连续、稳定且可复现的操作，并在物体状态变化、任务链条延长及环境扰动下保持可靠表现<strong>。</strong></p>\n<p>Bench2Dex是当前公开对比中构型覆盖规模最大的双手灵巧操作仿真基准，由上海交通大学、复旦大学、香港大学等7家产学研机构联合提出。</p>\n<p>它将12种机械臂与灵巧手组合纳入同一套评测，用双手弹琴、精细装配等26项长程任务，考验指尖控制的精度和双手配合的时序。</p>\n<p>以拼图装配为例，在没有指尖触觉反馈的情况下，机器人要从画面中辨认拼块的朝向，协调双手调整位置和角度，把边缘对齐后再将拼块嵌入。</p>\n<p>近两月以来，海外闭源大语言模型的发展推动了Agentic方案不断精度提升，但这类方案存在两个本质缺陷：</p>\n<ol><li>推理慢，难以反馈实时交互；</li><li>依赖于海外闭源大语言模型，推理价格昂贵且根基不稳。这好比在「沙堆」上攀高，看似进步神速但脚底松散。</li></ol>\n<p><strong>具身原生模型是否能脱离Agent取得有竞争力的结果？进一步，具身原生模型加上Agent能力是否能正交地提升？</strong></p>\n<h3>世界动作模型的大反攻时刻</h3>\n<p>Manifold AI认为物理世界会和数字世界一样，具有分层系统。LLM主导的深度思考能力会被内化进具身的System1，成为具备强泛化能力的本地系统。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-3-35.png\" alt=\"\" loading=\"lazy\"></p>\n<h4><span>△</span>面向数字世界与物理世界的自进化训练框架</h4>\n<p>此次Manifold AI发布的世界动作模型WorldScape Policy 2.5-Preview正是新一代具备ICL能力的旗舰具身模型。</p>\n<p><strong>它不需要任何Agent辅助便取得了主榜第一的成绩</strong>，并在记忆<span>（Memory）</span>类别中取得62.94分，成功率62.22%，展现了其在上下文学习与任务记忆方面的显著优势，能够利用历史信息跟踪执行进度，指导后续操作。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-4-21.png\" alt=\"\" loading=\"lazy\"></p>\n<h4><span>△</span>RoboDojo仿真评测记忆<span>（Memory）</span>专项排名</h4>\n<p>值得一提的是，<strong>RoboDojo-Agent近期更新了评测体系，而WorldScape R²SI提交一个月后，在新规方案中仍然排第一</strong>，超过GPT-6 Astra、DeepSeek等知名模型。</p>\n<p>这证明了Agent和WAM可以解耦地提升，<strong>据悉，Manifold AI还将在近期推出自主知识产权的Coding Agent，构建一整套的闭环系统。</strong></p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-5-24.png\" alt=\"\" loading=\"lazy\"></p>\n<h4><span>△</span>RoboDojo-Agent榜单<span>（Manifold AI模型在新规后保持第一）</span></h4>\n<h3>长程一次示范、零样本推理</h3>\n<p>支撑本次模型榜表现的重要技术之一，是上下文学习<span>（In-Context Learning，ICL）</span>。</p>\n<p>今年7月，团队在WorldScape Policy 2.0中公开了上下文学习能力：模型<strong>仅凭一次人类示范，就能学会新任务，整个过程无需更新模型参数</strong>。</p>\n<p>对于多步操作，仅理解当前动作还不够。WorldScape Policy通过视觉记忆保留环境变化，通过事件记忆跟踪已完成的步骤，帮助模型在物体位置、姿态和任务状态发生变化后继续完成操作。</p>\n<p><strong>到了WorldScape Policy 2.5-Preview，模型进一步学会结合自身执行进度，在完整示范中找到当前该参考的事件。</strong></p>\n<p>一段示范里，同一只杯子被拿起两次，第一次放到左边，第二次放到右边。机器人看到的都是「拿杯子」，接下来该往哪边放，却取决于它已经完成了哪一步。</p>\n<p>WorldScape Policy 2.5-Preview将一条完整示范作为任务输入，保留事件发生的先后顺序，再结合机器人自己的执行历史，同时判断下一步要做什么，以及该参考示范里的哪几秒。</p>\n<p>选中的片段随后成为世界动作模型的视觉参考。模型结合机器人当前看到的画面和自身状态，同时预测下一段机器人的动作和画面。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-6-34.png\" alt=\"\" loading=\"lazy\"></p>\n<h4><span>△</span>WorldScape Policy 2.5的整体框架</h4>\n<p><strong>通常的数字金字塔是分层孤立的，Manifold AI有意识地构建了覆盖约</strong>10,000<strong>个任务、</strong>10万<strong>小时的跨层配对数据，来提升模型的上下文迁移能力。</strong></p>\n<p>这些数据包括了实采的人类第一视角、UMI、跨本体机器人示范、世界模型生成的人类演示片段等执行同一种动作的数据。</p>\n<p>看实验结论。</p>\n<p>训练至25万步时，ICL<span>（WAM）</span>和VLA在已见任务上的成功率分别为88%和62%。差距在未见任务上进一步显现。ICL和VLA在未见任务上的成功率分别为66%和28%。其中，ICL较VLA高38个百分点。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-7.gif\" alt=\"\" loading=\"lazy\"></p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-8.gif\" alt=\"\" loading=\"lazy\"></p>\n<h4><span>△</span>不同训练任务数量ICL/VLA模型成功率对比</h4>\n<p>从看懂示范，到记住进度，再到迁移经验，这套能力为机器人执行更长、更复杂的工序提供了技术基础。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-9.gif\" alt=\"\" loading=\"lazy\"></p>\n<h4><span>△</span>长程任务演示：机器人完成感冒灵冲剂冲泡</h4>\n<h3>从1秒到40毫秒：让世界动作模型打好工业节拍基础</h3>\n<p>确定下一步做什么之后，机器人还需要及时生成动作。为此，团队进一步构建了面向端侧部署的Flash版本，通过因果结构适配与少步蒸馏，将联合教师模型的能力迁移到更高效的学生模型中。</p>\n<p>从教师到学生，关键做两件事。一是调整思考顺序：通过流匹配训练，把视频与动作的双向反复推演，改为「先预测未来视觉，再据此生成动作」的因果结构。二是压缩思考步数：通过一致性蒸馏，视频去噪从16步减至1步，动作从16步减至1步或2步。</p>\n<p>这一结构也让计算结果更容易复用。部署时，视频分支不再依赖待生成动作，因此动作细化可以直接读取缓存的视频特征，减少对视频分支的重复计算。机器人执行动作后，再根据真实观测更新后续预测，形成「预测—执行—观察—调整」的闭环。</p>\n<p>在RTX 4090部署测试中，最终配置的每个动作块推理耗时已从约1秒缩短至40毫秒以内。更短的推理等待，让机器人能够更及时地响应物料位置和任务状态的变化，也为设备端的低延迟运行提供了基础。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-10-17.png\" alt=\"\" loading=\"lazy\"></p>\n<h4><span>△</span>WorldScape Policy 2.5的Flash部署版本</h4>\n<h3>榜单之外，物理AI开始创造生产力</h3>\n<p>登顶是刻度，不是终点。从模型能力到工业级能力，还要经历跨本体适配与自适应复杂工况的关口。目前，基于WorldScape Policy、具备端侧部署能力的模型已应用于生产场景。</p>\n<p>近日，<strong>在某上市物流科技公司多步骤拣选场景上，团队向海外多国客户展示了Manifold AI模型的自主推理能力</strong>。该场景难点在于「全方位的变化」：<span>（1）</span>物料的位置、朝向和堆叠状态不断变化；<span>（2）</span>飞梭机持续运转，光影、网络等关键物理条件持续波动；<span>（3）</span>操作员会在机器人操作途中手动加货拨乱物料。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-11.gif\" alt=\"\" loading=\"lazy\"></p>\n<h4><span>△</span>Manifold AI模型在工厂真实多步骤强泛化工序</h4>\n<p>首台全新飞梭机落厂后，Manifold AI项目团队仅<strong>用1周的时间</strong>完成了方案设计-数采-后训练-上线，并交付了客户满意答卷：</p>\n<p>工作站稳态节拍约500件／小时、峰值680件／小时、持续运转3天0失误。<strong>中国模型支持中国制造企业首次面向国际客户</strong>展示了新设备无人电商拣选解决方案。</p>\n<p>学术榜单衡量模型能力，工业场景检验工程价值，物理AI创造生产力的多方位考验，团队正一场场通过。</p>\n<div><span></span><em>版权所有，未经授权不得以任何形式转载及使用，违者必究。</em><span></span></div>\n<div></div>\n<div><a href=\"https://www.qbitai.com/2026/11/513753.html#\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><span><a href=\"https://www.qbitai.com/author/jay\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Jay</a></span></div></a></div>\n<div><ul><li><a href=\"https://www.qbitai.com/2026/11/513767.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”</a><i>2026-11-29</i></li><li><a href=\"https://www.qbitai.com/2026/11/513642.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26</a><i>2026-11-29</i></li><li><a href=\"https://www.qbitai.com/2026/11/513627.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">审稿人匿名的时代结束了！Claude一句话就能找出谁是谁</a><i>2026-11-29</i></li><li><a href=\"https://www.qbitai.com/2026/11/513611.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错</a><i>2026-11-29</i></li></ul></div>\n<div><div></div></div>\n<div><span></span><div>扫码分享至朋友圈</div></div>\n<div></div>\n<a href=\"https://service.weibo.com/share/share.php?url=https://www.qbitai.com/2026/11/513753.html&amp;title=%E6%97%A0%E9%9C%80Agent%EF%BC%81Manifold%20AI%E6%B5%81%E5%BD%A2%E7%A9%BA%E9%97%B4%E7%99%BB%E9%A1%B6RoboDojo%E4%B8%BB%E6%A6%9C%EF%BC%8C%E7%89%A9%E7%90%86AI%E5%BC%80%E5%A7%8B%E5%88%9B%E9%80%A0%E7%94%9F%E4%BA%A7%E5%8A%9B&amp;appkey=4017757111&amp;searchPic=true&amp;ralateUid=6105753431\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div></div></a>\n<a href=\"https://www.qbitai.com/2026/11/513753.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div></div></a>\n<div><div><h3>热门文章</h3><div><a href=\"https://www.qbitai.com/2026/11/512195.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/f20f2548563133a042909be60f94ea89.webp\" alt=\"\" loading=\"lazy\"></div></a></div></div></div>\n<div><h4>实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了</h4></div>\n<div>2026-11-23</div>\n<div><a href=\"https://www.qbitai.com/2026/11/512916.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/article-image-12-1.jpg\" alt=\"\" loading=\"lazy\"></div></a></div>\n<div><h4>顶尖商用级AI视频每秒只要5毛！…</h4></div>",
+            "text": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力\nJay 2026-11-29 22:27:14 来源： 量子位\n允中 发自 凹非寺 量子位|公众号QbitAI\nManifold AI （流形空间） 登顶RoboDojo-Agent并维持一个月后，团队模型再次取得进展：\n在新一轮RoboDojo-Sim主榜评测中，WorldScape Policy 2.5-Preview以 36.05分的宏观成功率分数位 列第一， 显著超越英伟达、OpenAI、Physical Intelligence等多家知名公司。\n△ 11月2_9__日Manifold AI模型在RoboDojo-Sim主榜__珠峰__登顶图_\n同时在双手灵巧操作基准Bench2Dex上，WorldScape Policy 2.5-Preview也拿下了纯视觉模型赛道第一。\n△ 11月29日Manifold AI模型在Bench2Dex-Vision Only主榜登顶图\n榜单之外，工业产线提出了另一套考题：机器人能否在环境和物料变化后继续完成多步操作，并在稳定高节拍下持续运行？\n榜单和产线不能相互替代，但它们共同构成了一套更完整的检验。这次笔者也从这两个视角，记录WorldScape Policy的进展。\n在「沙堆」上攀高\nRoboDojo由香港大学多媒体实验室 （MMLab） 等全球近20所顶尖学术机构共同发起，整套评测包括42个仿真任务和18个真机任务。\nRoboDojo-Sim主榜关注策略模型在仿真环境中的实际执行能力：不仅考验模型是否理解任务，更检验其能否将理解转化为连续、稳定且可复现的操作，并在物体状态变化、任务链条延长及环境扰动下保持可靠表现 。\nBench2Dex是当前公开对比中构型覆盖规模最大的双手灵巧操作仿真基准，由上海交通大学、复旦大学、香港大学等7家产学研机构联合提出。\n它将12种机械臂与灵巧手组合纳入同一套评测，用双手弹琴、精细装配等26项长程任务，考验指尖控制的精度和双手配合的时序。\n以拼图装配为例，在没有指尖触觉反馈的情况下，机器人要从画面中辨认拼块的朝向，协调双手调整位置和角度，把边缘对齐后再将拼块嵌入。\n近两月以来，海外闭源大语言模型的发展推动了Agentic方案不断精度提升，但这类方案存在两个本质缺陷：\n推理慢，难以反馈实时交互；\n依赖于海外闭源大语言模型，推理价格昂贵且根基不稳。这好比在「沙堆」上攀高，看似进步神速但脚底松散。\n具身原生模型是否能脱离Agent取得有竞争力的结果？进一步，具身原生模型加上Agent能力是否能正交地提升？\n世界动作模型的大反攻时刻\nManifold AI认为物理世界会和数字世界一样，具有分层系统。LLM主导的深度思考能力会被内化进具身的System1，成为具备强泛化能力的本地系统。\n△ 面向数字世界与物理世界的自进化训练框架\n此次Manifold AI发布的世界动作模型WorldScape Policy 2.5-Preview正是新一代具备ICL能力的旗舰具身模型。\n它不需要任何Agent辅助便取得了主榜第一的成绩 ，并在记忆 （Memory） 类别中取得62.94分，成功率62.22%，展现了其在上下文学习与任务记忆方面的显著优势，能够利用历史信息跟踪执行进度，指导后续操作。\n△ RoboDojo仿真评测记忆 （Memory） 专项排名\n值得一提的是， RoboDojo-Agent近期更新了评测体系，而WorldScape R²SI提交一个月后，在新规方案中仍然排第一 ，超过GPT-6 Astra、DeepSeek等知名模型。\n这证明了Agent和WAM可以解耦地提升， 据悉，Manifold AI还将在近期推出自主知识产权的Coding Agent，构建一整套的闭环系统。\n△ RoboDojo-Agent榜单 （Manifold AI模型在新规后保持第一）\n长程一次示范、零样本推理\n支撑本次模型榜表现的重要技术之一，是上下文学习 （In-Context Learning，ICL） 。\n今年7月，团队在WorldScape Policy 2.0中公开了上下文学习能力：模型 仅凭一次人类示范，就能学会新任务，整个过程无需更新模型参数 。\n对于多步操作，仅理解当前动作还不够。WorldScape Policy通过视觉记忆保留环境变化，通过事件记忆跟踪已完成的步骤，帮助模型在物体位置、姿态和任务状态发生变化后继续完成操作。\n到了WorldScape Policy 2.5-Preview，模型进一步学会结合自身执行进度，在完整示范中找到当前该参考的事件。\n一段示范里，同一只杯子被拿起两次，第一次放到左边，第二次放到右边。机器人看到的都是「拿杯子」，接下来该往哪边放，却取决于它已经完成了哪一步。\nWorldScape Policy 2.5-Preview将一条完整示范作为任务输入，保留事件发生的先后顺序，再结合机器人自己的执行历史，同时判断下一步要做什么，以及该参考示范里的哪几秒。\n选中的片段随后成为世界动作模型的视觉参考。模型结合机器人当前看到的画面和自身状态，同时预测下一段机器人的动作和画面。\n△ WorldScape Policy 2.5的整体框架\n通常的数字金字塔是分层孤立的，Manifold AI有意识地构建了覆盖约 10,000 个任务、 10万 小时的跨层配对数据，来提升模型的上下文迁移能力。\n这些数据包括了实采的人类第一视角、UMI、跨本体机器人示范、世界模型生成的人类演示片段等执行同一种动作的数据。\n看实验结论。\n训练至25万步时，ICL （WAM） 和VLA在已见任务上的成功率分别为88%和62%。差距在未见任务上进一步显现。ICL和VLA在未见任务上的成功率分别为66%和28%。其中，ICL较VLA高38个百分点。\n△ 不同训练任务数量ICL/VLA模型成功率对比\n从看懂示范，到记住进度，再到迁移经验，这套能力为机器人执行更长、更复杂的工序提供了技术基础。\n△ 长程任务演示：机器人完成感冒灵冲剂冲泡\n从1秒到40毫秒：让世界动作模型打好工业节拍基础\n确定下一步做什么之后，机器人还需要及时生成动作。为此，团队进一步构建了面向端侧部署的Flash版本，通过因果结构适配与少步蒸馏，将联合教师模型的能力迁移到更高效的学生模型中。\n从教师到学生，关键做两件事。一是调整思考顺序：通过流匹配训练，把视频与动作的双向反复推演，改为「先预测未来视觉，再据此生成动作」的因果结构。二是压缩思考步数：通过一致性蒸馏，视频去噪从16步减至1步，动作从16步减至1步或2步。\n这一结构也让计算结果更容易复用。部署时，视频分支不再依赖待生成动作，因此动作细化可以直接读取缓存的视频特征，减少对视频分支的重复计算。机器人执行动作后，再根据真实观测更新后续预测，形成「预测—执行—观察—调整」的闭环。\n在RTX 4090部署测试中，最终配置的每个动作块推理耗时已从约1秒缩短至40毫秒以内。更短的推理等待，让机器人能够更及时地响应物料位置和任务状态的变化，也为设备端的低延迟运行提供了基础。\n△ WorldScape Policy 2.5的Flash部署版本\n榜单之外，物理AI开始创造生产力\n登顶是刻度，不是终点。从模型能力到工业级能力，还要经历跨本体适配与自适应复杂工况的关口。目前，基于WorldScape Policy、具备端侧部署能力的模型已应用于生产场景。\n近日， 在某上市物流科技公司多步骤拣选场景上，团队向海外多国客户展示了Manifold AI模型的自主推理能力 。该场景难点在于「全方位的变化」： （1） 物料的位置、朝向和堆叠状态不断变化； （2） 飞梭机持续运转，光影、网络等关键物理条件持续波动； （3） 操作员会在机器人操作途中手动加货拨乱物料。\n△ Manifold AI模型在工厂真实多步骤强泛化工序\n首台全新飞梭机落厂后，Manifold AI项目团队仅 用1周的时间 完成了方案设计-数采-后训练-上线，并交付了客户满意答卷：\n工作站稳态节拍约500件／小时、峰值680件／小时、持续运转3天0失误。 中国模型支持中国制造企业首次面向国际客户 展示了新设备无人电商拣选解决方案。\n学术榜单衡量模型能力，工业场景检验工程价值，物理AI创造生产力的多方位考验，团队正一场场通过。\n版权所有，未经授权不得以任何形式转载及使用，违者必究。\nJay\no1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！” 2026-11-29\n98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26 2026-11-29\n审稿人匿名的时代结束了！Claude一句话就能找出谁是谁 2026-11-29\n刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错 2026-11-29\n扫码分享至朋友圈\n热门文章\n实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了\n2026-11-23\n顶尖商用级AI视频每秒只要5毛！…",
+            "lead": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力\nJay 2026-11-29 22:27:14 来源： 量子位\n允中 发自 凹非寺 量子位|公众号QbitAI\nManifold AI （流形空间） 登顶RoboDojo-Agent并维持一个月后，团队模型再次取得进展：\n在新一轮RoboDojo-Sim主榜评测中，WorldScape Policy 2.5-Preview以 36.05分的宏观成功率分数位 列第一， 显著超越英伟达、OpenAI、Physical Intelligence等多家知名公司。\n△ 11月2_9__日Manifold AI模型在RoboDojo-Sim主榜__珠峰__登顶图_",
+            "chars": 4258,
+            "shown": 3992,
+            "truncated": true
+          },
+          "categories": [
+            "资讯"
+          ],
+          "author": "Jay",
+          "lang": "zh",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "metrics": {},
+          "quality": 10,
+          "score": 21.24,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 3,
+          "slug": "408b10c1c515",
+          "action": 3,
+          "rank": 14.8,
+          "tags": [
+            "benchmark",
+            "local",
+            "agent",
+            "free"
+          ]
+        }
+      ]
+    }
+  ]
+}
