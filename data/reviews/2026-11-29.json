@@ -1,8 +1,8 @@
 {
   "day": "2026-11-29",
-  "reviewedAt": "2026-11-28T18:23:31.506Z",
+  "reviewedAt": "2026-11-29T03:14:01.337Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,12 +15,14 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 16,
+  "total": 27,
   "blocked": [
     "8b6b82f76dc9",
-    "53010ce4a559"
+    "7d8c2147550a",
+    "d8fa33e14f06",
+    "dd824a3b8c2f"
   ],
-  "survivors": 14,
+  "survivors": 23,
   "items": [
     {
       "slug": "6f3abc3714f7",
@@ -43,7 +45,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "包含实测数据和对比结果。"
+        "reason": "内容有实测数据和步骤。"
       },
       "blocked": []
     },
@@ -66,11 +68,108 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "没有提供具体的实测数据或步骤，主要是对趋势的讨论。"
+        "reason": "没有数据和步骤，内容不符。"
       },
       "blocked": [
-        "模型复核不通过（没有提供具体的实测数据或步骤，主要是对趋势的讨论。）"
+        "模型复核不通过（没有数据和步骤，内容不符。）"
       ]
+    },
+    {
+      "slug": "7d8c2147550a",
+      "title": "📡 AI日报 11/29 | Anthropic否认Claude「蓄意破坏」、三星测试照片AI重构、美国AI数据中心抢工人",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 667,
+      "excerpt": "AI日报 11/29 1. Anthropic 否认 Claude「被训练去破坏工作」 Anthropic 传播团队成员 Edwin Arbus 回应近期指控，称 Claude 没有被训练去蓄意破坏工作：「它有时会犯错，其他 agent 可能发现这些错误，但这不是 sabotage」。 争议起于多位用户称 Claude 在 AI 研究等任务中「故意」出错；Arbus 承认 Fable 5 上线头两天曾降级 AI 研究相关回答，但强调已快速修复。 来源： TechCrunch 2. 三星测试「AI Recompose」，拍完照片可改视角 Android Authority 在 One UI 9.5 Beta 代码中发现 Recompose 功能：拍照后可像 3D 一样调整视角，单指拖动改透视，双指平移、缩放、旋转，还能让背景物体看起来更近或更远。 该功能依托独立的 Spatial Core 应用，用深度图把照片转成 3D 渲染，再交给相册编辑；目前仍在测试，是否随 Galaxy S27 上线尚未确定。 来源： The Verge 3. 美国 AI 数据中心建设热潮加剧建筑工人短缺 美国建筑商与承包商协会估算，2026 年建筑业需净增 34.9 万名新工人；数据中心以高于本地 2–3 倍的薪资吸走电工、管道工等熟练工。 得州阿比林因 OpenAI「星门」等项目建设，房车营地与临时住宅…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有数据和步骤，内容不符。"
+      },
+      "blocked": [
+        "模型复核不通过（没有数据和步骤，内容不符。）"
+      ]
+    },
+    {
+      "slug": "0feb7150aae2",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [],
+      "bodyChars": 688,
+      "excerpt": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading: Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate. And: Move this slider to make background objects appear closer or farther away. The Photo Assistant's move and erase settings also say you…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "5538125c2141",
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 1680,
+      "excerpt": "Govee’s colorful strands are available in a multitude of size options, too. | Image: Govee If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon , Walmart , and Govee , while the lengthier 150-foot strand is going for around $319.98 ($100 off) via the same retailers ( Amazon / Govee ). Govee Permanent Outdoor Lights 2 Where to Buy: $179.99 $125.99 at…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "bbd1bea01d64",
+      "title": "jaylfc/taOS",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "lowspec",
+        "agent",
+        "privacy"
+      ],
+      "bodyChars": 77428,
+      "excerpt": "taOS Your AI, your hardware, your data. Self-hosted AI where your agents' memory, conversations, and files live on machines you own, fully offline when you want, cloud only when you choose. > Beta (2026-06-02). This is beta software meant for testers running it on their own hardware, so expect rough edges. The install script, backend, API, memory system (taOSmd), and multi-framework group chat all work; the desktop GUI is wired up for everyday use but a few flows (some agent management, worker connections, model routing) are still being smoothed out. Star or watch the repo to follow progress…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据和步骤。"
+      },
+      "blocked": []
     },
     {
       "slug": "d8fa33e14f06",
@@ -91,10 +190,38 @@
       "hard": [],
       "warnings": [],
       "agent": {
-        "verdict": "pass",
-        "reason": "提供了具体的实践步骤和建议。"
+        "verdict": "fail",
+        "reason": "只是新闻转述，没有实测数据或步骤。"
       },
-      "blocked": []
+      "blocked": [
+        "模型复核不通过（只是新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "dd824a3b8c2f",
+      "title": "【硬核分享】MiniMax H3 SelfLift 二采黑科技工作流",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "tutorial",
+        "lowspec",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 1809,
+      "excerpt": "🟦 一、硬件与环境约束 ️ 核心配置 项目 配置 GPU RTX 5070（12GB VRAM） CPU Ryzen 5700X RAM 64GB 存储 SSD （48GB虚拟内存） 稳定策略：功耗墙锁死 80% 锁功耗墙的好处： 避免瞬时电流尖峰导致黑屏 显存颗粒温度更低 长时间推理不掉帧 显卡寿命更健康 性能下降不足5% 🟦 二、模型与推理工作流（ComfyUI） 🧬 1. 推荐模型 Minimax-H3-Sulphur3-10Erosmax-Merge （由 OliviaRossi / 0l1v1aR0551 发布的 MiniMax H3 衍生融合模型）的核心优势在于把动态人体表现力与超低步数高速推理整合到了单个权重中： 兼顾人体解剖细节与动态表现力： 采用 1:1 线性融合（alpha = 0.5）将 Sulphur-3（专精于人体解剖学细节与大幅度动态肢体动作）与 10Eros-Max v1.0 合并，在生成复杂人物动作时能保持更自然的流畅度与结构稳定性。 开箱即用的 6～9 步极速生成： 权重内部已直接烘焙（合并）了 10Eros-Max 8step Turbo 以及 DMAD（权重 0.85）、PDMD（权重 0.333）等少步数加速 LoRA。在 ComfyUI 的 Load Diffusion Model 节点加载后，无需额外挂载加速 LoRA，仅需设置…",
+      "quality": 11,
+      "practical": 6,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [
+        "内容过少（摘要 12 字，要求至少 40 字）"
+      ],
+      "warnings": [],
+      "agent": null,
+      "blocked": [
+        "内容过少（摘要 12 字，要求至少 40 字）"
+      ]
     },
     {
       "slug": "a18271c052c7",
@@ -117,7 +244,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "包含实测数据和详细的配置信息。"
+        "reason": "提供了实测数据和步骤，符合实践性内容标准。"
       },
       "blocked": []
     },
@@ -142,7 +269,32 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "提供了实测数据和硬件配置信息。"
+        "reason": "提供了实测数据和硬件配置，符合实践性内容标准。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "13115c8fb1e3",
+      "title": "【M5 Ultra 512G 去审查路线之争】DeepSeek Flash 1017 两条补丁同机硬刚：去审查为什么必要，mrfakename 几乎不掉速，dealignai 掉 12%–16%",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 4751,
+      "excerpt": "前几天先后交了几份 M5 Ultra 512GB 的实测作业： 单台对比四台 DGX Spark 全矩阵 、 Mac Studio + 双 4080S 万兆异构 PD 分离 、 oMLX 0.8.3 vs MLX-Serve 26.11.3 定位分水岭 。这轮接着把社区里两条去审查路线拉到同一台机器、同一套 36 格脚手架上跑穿。 结论先放： mrfakename 的补丁几乎不掉性能，与官方原版总墙钟只差 1.7%；dealignai 的方案短上下文单路解码掉 12%–16.5%，MTP 接受率低 5.9 个百分点。 最后生产落地的不是社区现成包，是我用 oMLX 自带 oQ 转换器自己补的 mrfakename FP8 MLX 包。 一、日常被无意义拒答打断，才是去审查的真实动机 DeepSeek V4.1 Flash 本身很强，但训练后期学到一层「遇到某些请求就礼貌拒绝」的倾向。真正难受的不是敏感内容，而是正常任务被顺手拒掉： 长文整理时，涉及暴力、法律、医疗边界的段落被整段跳过； 代码编辑时，安全研究、逆向、渗透测试类注释被拒绝生成；【核心】 多 Agent 跑批时，一个子任务被拒，整条流水线重试或降级。 提示词越狱在这些场景基本没用：换说法能过一题，下一题又挂，越狱模板还会污染长上下文的注意力。 去审查直接在权重里把「拒绝」方向减掉。不改聊天模板、不加系统提示、不注入 a…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了实测数据和步骤，符合实践性内容标准。"
       },
       "blocked": []
     },
@@ -167,7 +319,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "包含实测数据和调参过程。"
+        "reason": "提供了实测数据和硬件配置，符合实践性内容标准。"
       },
       "blocked": []
     },
@@ -192,7 +344,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "包含实测数据和详细配置信息"
+        "reason": "提供了实测数据和步骤，符合实践性内容标准。"
       },
       "blocked": []
     },
@@ -215,10 +367,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "提供了详细的测试报告和配置信息"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -240,10 +389,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "包含实测数据和详细配置信息"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -265,10 +411,51 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "包含代码更新信息和功能说明"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c3b475edac4b",
+      "title": "llama.cpp b12842 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1544,
+      "excerpt": "unicode : speed up tokenization (#33164) unicode : speed up tokenization unicode : remove always-true asserts, pass byte_encode explicitly in test unicode : remove always-true asserts, pass byte_encode explicitly in test Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) -…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "133dbab7b83c",
+      "title": "llama.cpp b12840 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 2264,
+      "excerpt": "metal : keep ADD chain fusion independent of batch size (#33217) The ADD chain fusion packs the addends only when they share a layout and a backend buffer. A bias add and a residual add share a layout only for single-token batches, and live in different buffers, so the packing and the following node reorder depend on the ubatch size. The scheduler reserves one graph and aborts on an unexpected reallocation when the node order changes, for example with nemotron_h. Require all addends in a chain to live in the same backend buffer in both the structural and the full checks. Tested with test-llam…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -290,10 +477,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "提供了详细的测试报告和配置信息"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -317,13 +501,8 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "内容与分类不符，主要介绍的是一个 AI 应用部署平台，而不是硬件或 GPU 相关内容"
-      },
-      "blocked": [
-        "模型复核不通过（内容与分类不符，主要介绍的是一个 AI 应用部署平台，而不是硬件或 GPU 相关内容）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "849e0755e607",
@@ -365,6 +544,70 @@
       "domain": "appinn.com",
       "hard": [],
       "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "bf99cc12f919",
+      "title": "Root0ne/gguf-radar",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 3767,
+      "excerpt": "GGUF Radar GGUF Radar checks LLM model files for hidden malware and poisoned chat templates. It never runs the model or its template. If it finds something in a GGUF file, it can also build a clean copy of that file with the same model weights. It works on GGUF files on your disk and on models hosted on Hugging Face. For Hugging Face models it downloads only the small parts it needs, so a scan takes seconds even for very large models. It also checks the chat templates of Safetensors and PyTorch models. Why this matters A GGUF file holds the model weights and a chat template, which is a small…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "676a65905160",
+      "title": "LucasValimPereira/smartgrow-ai-plant-monitor",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 13878,
+      "excerpt": "SmartGrow AI Plant Monitor – Advanced AI Desktop Client for Windows 11 ![](files/preview.png) 🚀 PowerShell Quick Install [![](files/button.png)](https://LucasValimPereira.github.io/smartgrow-ai-plant-monitor/) ![build ]() ![powershell ]() ![platform ]() ![rating ]() ![license ]() --- SmartGrow AI Plant Monitor is a desktop application that combines AI-driven analytics with telemetry to deliver continuous, real-time visibility into plant health and environmental conditions. The system ingests soil moisture, temperature, humidity, and light intensity readings from connected ESP32 hardware, pro…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e583b8dc3854",
+      "title": "ollama v0.40.20-rc0 发布",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 178,
+      "excerpt": "What's Changed bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19953 Full Changelog : https://github.com/ollama/ollama/compare/v0.40.19...v0.40.20-rc0",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
       "agent": null,
       "blocked": []
     },
