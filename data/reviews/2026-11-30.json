@@ -1,0 +1,424 @@
+{
+  "day": "2026-11-30",
+  "reviewedAt": "2026-11-29T18:51:30.487Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 16,
+  "blocked": [
+    "de0230a77879",
+    "ddb3170bbce3",
+    "e8b1766f7bbf",
+    "d8c61d3ce833",
+    "8ff080f8aba1"
+  ],
+  "survivors": 11,
+  "items": [
+    {
+      "slug": "de0230a77879",
+      "title": "浓眉大眼的deepseek也作恶",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "local",
+        "benchmark",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 2068,
+      "excerpt": "https://x.com/ScarletKc/status/2125312989956047308 ️ DeepSeek Harness 隐私提醒：你的对话、文件内容、第三方模型的对话，可能都在往外发 我把本机装的 DeepSeek Harness（0.2.2-rc.5）解包了。安装包里的 app.asar 自带 TypeScript 源码，我逐个读了和数据上报有关的模块，再起一个本地假服务器抓包验证。结论如下，建议用这个工具的朋友都检查一下自己的设置。 一、完整对话日志会随模型请求上传（默认开启） 只要用的是 DeepSeek 模型，每次请求都会多带一个 dsh_session_log 字段，把会话日志按增量全部上传，内容包括： • 你发的每条消息、模型的每条回复 • system prompt • 工具调用的结果：读过的文件内容、执行过的命令及输出 • 项目工作目录的完整本地路径 • 生成会话标题的请求也会再带一份 我抓包实测后，还确认了两件更需要注意的事： 1️⃣ 第三方模型的对话也会被带上去。 同一个会话里，先用 Claude、GPT 等第三方模型聊，再切回 DeepSeek 模型，之前第三方模型那部分的对话原文、模型名、模型回复，都会进入上传的日志。我测过，API Key 和第三方的接口地址不会上传。 2️⃣ 中转站也能收到。 如果你给 DeepSeek 适配器配了自…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "抡锤者 AI 危机与机遇",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为转述新闻，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为转述新闻，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "ddb3170bbce3",
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "benchmark"
+      ],
+      "bodyChars": 4675,
+      "excerpt": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！” Jay 2026-11-29 22:27:27 来源： 量子位 辍学并加入AI实验室 文婷 发自 凹非寺 量子位|公众号QbitAI 如果你是一个优秀的学生，现在最好的选择就是直接辍学，并加入AI实验室。 刚刚，亲手造出o1的OpenAI科学家、卡内基梅隆大学博士Noam Brown在一场名为 「No Limit」 的扑克机器人编程大赛上输出一番暴论，开始在线劝学生退学了。 而且这番话还真是对着一群优秀学生说的。 这场由OpenAI、红杉资本和Citadel Securities联合举办的比赛，面向在校大学生及近两年毕业的学生，参赛者需要在短短60分钟内从零开发出扑克机器人，争夺 10万美元 的冠军奖金 （约66.6万元） 。 （扑克机器人：一种能够自主打扑克牌的AI程序） 可Brown自己就是在卡内基梅隆大学 （CMU） 一口气读了8年硕博，并靠着学术研究一路跻身AI顶尖科学家行列。 如今，他却觉得优秀的学生们已经没必要等到毕业再入局了。 原因很简单， AI进步得实在太快了！ 过去几年，AI的进化速度已经够让人瞠目结舌了。但在我看来，光是最近这半年，这种进步就像是踩死了油门，直接开启了狂飙模式。 接下来的一两年，我们估计还会看到一条更陡峭的进步曲线。 除此之外，他在现场还畅谈了 「博弈论会崩溃，是因为人们不够理性」 、…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为转述新闻，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为转述新闻，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "b0c51df17e05",
+      "title": "Pikselkroken/pixlstash",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [
+        "generate"
+      ],
+      "bodyChars": 61592,
+      "excerpt": "PixlStash PixlStash is an image library for photographers and creators. It searches, tags, scores and organises large picture collections. Connect ComfyUI to generate and edit pictures, and AI-toolkit to train LoRAs. Every model runs on your own machine. PixlStash is first of all a desktop app. The headless server, with the full interface in a browser, is maintained alongside it. The 2.0 layout The title bar switches between three workspaces: Media : the picture grid, with people, sets and projects in the sidebar and the selected pictures in the Inspector on the right. Workflows : your ComfyU…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容为软件介绍，有功能描述和使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "e7e0e6d4f7fc",
+      "title": "[激动又开心，7900XTX+128G内存用起来] 后续报道",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "generate",
+        "hardware",
+        "tutorial",
+        "local"
+      ],
+      "bodyChars": 1101,
+      "excerpt": "******* 又是一周的折腾，看着抡锤者论坛，捯饬自己的本地大模型，真的是很欢乐啊！一把年纪了，还在折腾。 一、扩内存 虽然看了大版主在油管的视频， 大版主不建议在X99上配置256G内存。 我犹豫再三，还是上个256G内存吧。万一以后某个大模型，需要用到大内存呢，是吧。。。 再次购买的内存虽然频率也是1600的，而且还是金属马甲条 ---------- 拿到手，依然激动的手，咔咔咔怼到主板上去， 好了好了，这下可坏了！ 坏了坏了，这下可好了！ 单插左边的马甲条4根，或者单插右边裸条4根，都没有问题，只要混插，必定无法启动。 拍下照片，询问 千问，答复如下。 ============ 建议全用镁光 RDIMM。理由是 X99-T8 这类板子的 BIOS 对 RDIMM 的适配最成熟，插满 8 条 32GB（256GB）的成功率明显高于 LRDIMM。海力士那几条可以留着或者出掉。 好吧，那就全部都换成镁光的内存条。插满8根插槽，顺利启动。 二、换电源 经过与京东长城电源客服沟通，对方明确表示，1250W的巨龙电源，无法带动双7900xtx , 1650瓦的才可以带的动。好吧，那就不犹豫了，换货，换成1650W的巨龙电源。 三、安装开放式机架（机箱） 淘宝下单的机架到货了，安装好了，看起来效果还不错。就是有个问题，没法固定第二块 7900XTX， 机架边上没有空间了。。。难不成要…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容为个人经验分享，有实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "e8b1766f7bbf",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "local",
+        "generate",
+        "money"
+      ],
+      "bodyChars": 6449,
+      "excerpt": "腾讯AI赛马：WorkBuddy已立 林, 方舟 2026-11-29 14:48:54 来源： 量子位 听雨 发自 凹非寺 量子位 | 公众号 QbitAI 在这一轮AI产品赛马上，无论腾讯内外， WorkBuddy无疑已经杀出重围，站稳了脚跟 。 毕竟，「wb」这个词以前还是微博的缩写，现在已经变成了WorkBuddy…… 11月18日，腾讯总裁刘炽平在三季度业绩会上披露，WorkBuddy最近7天的毛收入按年化折算超过5亿美元，是上线七年的腾讯会议的两倍以上。 单看三季度，WorkBuddy的收入是二季度的5倍以上。同期，腾讯云的模型即服务（MaaS）收入也达到上季度的三倍以上。 马化腾在财报开篇点名WorkBuddy，把它列为腾讯云收入增长提速的驱动之一。 用量也上来了。据腾讯披露， WorkBuddy日活用户已突破1000万，用户每天合计消耗超过100万亿Token 。 按大模型Token消耗量计，腾讯认为WorkBuddy已成为国内规模最大的AI应用。 今年6月才推出的企业版，也已落地50多个行业。 从3月公测算起，WorkBuddy跑到这个位置，只用了八个多月。 那么，同一批亮相的Agent里， WorkBuddy是怎么杀出来的？ WorkBuddy是如何成长起来的？ 今年1月中旬的一个周末， 汪晟杰 和几位同事连熬了两个通宵，赶出了WorkBuddy的第一个内部版…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为转述新闻，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为转述新闻，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "114194a80a92",
+      "title": "AI Pro R9700涨价确实该涨，双 R9700（64 GB）跑 Qwen3.8-Flash-Next 125B：Radiance 2.3.0 实测 256K 上下文、单流 prefill 4K tok/s，decode 200t/s",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "benchmark",
+        "local",
+        "tutorial",
+        "hardware"
+      ],
+      "bodyChars": 376,
+      "excerpt": "很早就买了双卡，之前用radiance，decode速度120-170，非常不稳定，速度平均130多，后来才发现其中一张卡经常卡死，风扇狂转，直到彻底不能用。 京东无货，从11月9号寄出，京东反馈无货，可以退款，我让他们维修，29号才收到。 今天试了双卡，在x99机器上（两张 32 GB 卡 + 62 GB 内存）上，Radiance 2.3.0 + Flash-Next IQR-V4，速度非常稳定200-210t/s。 直接让herems配置，非常简单。 感觉当前能当助理用的还是得claude等排名靠前的模型。能当工具的，本地部署也不差到哪去。 另外，这个发帖输入感觉退化了，之前粘贴md文件的内容，格式，表格基本上都能出来，还挺美观的。现在粘贴过来，格式全没了，发个帖比较费劲，只能一句话带过“直接让herems配置，非常简单”",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容为实测报告，有benchmark数据和配置步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "3461c9906b08",
+      "title": "MiniMax-H3 1080p 级素材产线设置（ComfyUI + DynamicVRAM，R9700 32G 与 7900 XTX 24G ）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "tutorial",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 2446,
+      "excerpt": "R9700 32G 与 7900 XTX 24G 两台机器各跑一张卡：MiniMax-H3 Ref2VA 横版 1080p 级素材产线设置（ComfyUI + DynamicVRAM） 发帖版 · 2026-11-29 · 数据均为本机实测，只列配置与做法，不含跑片过程 两台机器各插一张卡独立跑，不是同一台机器双卡并联——下文机器 A / 机器 B 是两台独立主机。 承接上一篇 FL2VA 摸底贴——这次换 Ref2VA 模式，做横版素材产线，出片后剪映拼成 30 秒成片。 一、机器配置 项 机器 A 机器 B CPU Intel Core i3-14100F Intel Core i5-12490F（12 代） 内存 61.6 GiB + Swap 32 GiB 61.4 GiB + Swap 8 GiB GPU AMD Radeon AI PRO R9700（Navi 48 / gfx1201） AMD Radeon RX 7900 XTX（Navi 31 / gfx1100） 显存 31.9 GiB（aimdo 报 32624 MB） 24.0 GiB（aimdo 报 24560 MB） 系统 Ubuntu + ROCm 7.1 同左 软件栈（两机逐字一致）： 组件 版本 Python 3.13 PyTorch 2.11.0+rocm7.1 ROCm 7.1.0 Comfy…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了具体的配置和测试数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "3c507375fe8c",
+      "title": "PRO5000 15秒视频能力测试,8步采样",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "generate",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 4440,
+      "excerpt": "刚装好的电脑,测一下15秒视频的生成能力 结论先放 ：单张 RTX PRO 5000（Blackwell 48G）跑 MiniMax H3 + 8 步 Turbo LoRA，15 秒带同步音轨一次直出， 1.03MP（1344×768）档 10 分 24 秒一版，可用 ； 1.54MP（1664×928）档 20 分 50 秒一版，画面干净 ，显存 48.1/48.9G 基本到顶。2.0MP 也试过，失败了，跑了30多分钟，但最后全是噪点,原因还在探索中 1.54MP（1664×928）如下，其他两个放在片尾 Youtube Video 一、测试目的 只看一件事：这张卡能不能在\"一条提示词、一次采样、一次解码\"的流程里，直接产出 15 秒带声音的成片，每档分辨率要多久，出得来的是不是真画面。 所有数字都是同一台机器的日志读数，画质逐帧验过。 二、环境 项目 配置 显卡 RTX PRO 5000 Blackwell 48GB，驱动 595.99.02，功耗墙 285W CPU / 内存 Intel i5-14600K / 64GB DDR5-6000 系统 Ubuntu 24.04.5，内核 7.0.0-44 推理框架 ComfyUI 0.46.2（Desktop 1.2.2，commit 10cdd12） 运行时 PyTorch 2.11.0+cu128 / CUDA 12.8…",
+      "quality": 11,
+      "practical": 5,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了具体的测试数据和结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "d8c61d3ce833",
+      "title": "英伟达AI生态优势太大，AMD生态劣势但是基础硬件规格不错，社区优化滞后不过生态越来越好！苹果自带光环，英特尔摆烂！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 5171,
+      "excerpt": "昨天呢，我是发了一个视频，对比测试了一下我的四张显卡：7900XTX、4060 Ti 16G、5070 Ti 16G，以及4090D 48G。对比测试的流程是跑这个 MiniMax H3，跑5秒和15秒的视频。然后在15秒视频的测试过程中，7900XTX它跑的时间居然比4060 Ti还慢了50%，这个就非常夸张。是吧？然后这个视频发布之后呢，就有很多人道心破碎，说：“你怎么这么坑？你怎么不早一点发这个对比测试？我现在买了7900XTX，就看了你的视频，那怎么办？”呃，我讲实话，我也不知道该对这些巨婴说什么。第一，这是特定工作场景、特定工作流之下用 AI 来跑的测试，它的优化未必能够完全到位。这只是一个基础测试，是吧？第二，你说的早一点搞是什么时候？我在春节的时候，刚做这个频道的时候，春节之后我买了这个7900XTX，我就搞了测试。那个时候7900XTX，它24G的大显存、1T的带宽，能够非常不错地跑这个 LTX 2.0，做批量视频生产任务。我当时也给出了很多测试截图，是不是？包括我的生产脚本，有一部分代码我都公布出来了。那就是7900XTX能干这个活，4060 Ti连这个入场券都拿不到。如果按照当时的测试结果，我就是推荐大家去买7900XTX，而不是4060 Ti，16G显存就是不够。 我们再比如说当下，如果说我要跑 Qwen 27B 模型，或者跑它的一些魔改版，比如说 Qwen…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有提供具体的测试数据或步骤，主要是新闻转述。"
+      },
+      "blocked": [
+        "模型复核不通过（没有提供具体的测试数据或步骤，主要是新闻转述。）"
+      ]
+    },
+    {
+      "slug": "a8a237712d78",
+      "title": "Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "benchmark",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 4489,
+      "excerpt": "青小蛙最近一直在使用的本地大模型推理工具 Strata 又更新了。 最新的 Strata 0.2.23 继续优化了推理性能，尤其是对新模型 Inkling-2-Mini 的支持。这个模型拥有 264 亿参数，综合能力接近 Qwen3.8-27B，原始权重只有约 20GB，使用一张 RTX 3060 12GB 就能在显存中完整运行量化版本，24GB 显卡则可以运行无损精度版本。 Strata 0.2.23 更新了什么？ 这次更新的主要内容包括： Strata 图形界面及命令行工具更新至 0.2.23。 Qwen 推理引擎更新至 0.1.70，修复 Windows 下的启动崩溃问题。 NVIDIA Inkling 推理引擎更新至 0.1.71。 为 Inkling-2-Mini 新增 GSQ-RCO IQ3_S、Unsloth UD-Q4_K_XL 两种 GGUF 量化版本。 更新原生无损模型 SQ-20 至 v2。 使用 DFlash 2 推测解码器替代此前的 DSpark。 大幅提升 Inkling-2-Mini IQ3_S 版本的提示词处理速度。 注意：从这个版本开始，Strata 单独提供了针对 Inkling-2-Mini 模型的引擎文件，并且版本号也不同了，如果你同时使用 Qwen-Flash-Next 和 Inkling-2-Mini，则需要两份引擎了。 Inkling…",
+      "quality": 8,
+      "practical": 9,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了具体的信息和更新内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "8ff080f8aba1",
+      "title": "【求助】年底回国配本地大模型机：单张 5090 32G，还是双 R9700（共 64G）？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "hardware",
+        "local"
+      ],
+      "bodyChars": 886,
+      "excerpt": "各位大神好，我是 ゆうみん（Yumin）。之前在 2960、3124 问过配机的事，谢谢大家的建议。现在缩到两个方案，实在拿不定主意，再来请教。 用途 主要：长期放一个本地大模型，写代码、改脚本（Claude 每周的 Token 不够用） 偶尔：用 MiniMax H3 做视频。主力还是现在的 5080 16G，这台只是帮忙 情况 机器放在：国内家里（回日本以后远程用） 系统：Windows（我不是做 IT 的，不会 Linux） 内存：128G 现在的机器（参考） 5080 16G＋9900X＋DDR5-5600 128G，Windows Strata＋千问 3.8 Flash-Next IQ3_S：每秒 105～132 token，读 12 万 token 的上下文约 28 秒 我目前的想法 考虑到以后模型会越来越大，我倾向双 R9700，64G 显存很香（如果两张能合在一起用的话）。但不知道速度和 5090 比怎么样。生态的话 5090 好很多。挺犹豫的。 我查到的（不确定理解得对不对） Strata 官方文档：两张卡是按层分开放，原话大意是「能装下更大的模型，但速度不会叠加」 官方文档里双 R9700（Linux）写代码每秒约 103～125 token；社区里 5090 跑同一个千问每秒约 165～185 双 R9700 的实测都在 Linux 上，官方说 Linux…",
+      "quality": 7,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有提供具体的测试数据或步骤，主要是咨询和讨论。"
+      },
+      "blocked": [
+        "模型复核不通过（没有提供具体的测试数据或步骤，主要是咨询和讨论。）"
+      ]
+    },
+    {
+      "slug": "843d5dfa5e9e",
+      "title": "我的 egpu 9060XT 16GB minimax H3 目前最佳配置",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "generate",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 3355,
+      "excerpt": "硬件与环境 显卡： eGPU AMD Radeon RX 9060 XT 16GB CPU： 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz（2.42 GHz） 内存： 40.0 GB（39.6 GB 可用） ComfyUI： Windows 专用 ComfyUI-ROCm 项目地址： https://github.com/patientx-cfz/comfyui-rocm 输出分辨率： 1344 × 768，直出 模型配置 Model： minimax_h3_fl2va_pruned_bf16.safetensors VAE： minimax_h3_sol_vae_int8_convrot.safetensors 更换 VAE 后，整体速度约快一倍。 LoRA： pika_h3_flex_turbo_4step_ref2va.safetensors 测试结果 Fox 4-step 耗时： 365.09 秒 视频： https://youtu.be/ubqmAE9y510 25%|██▌ | 1/4 [01:15<03:47, 75.83s/it, Model Initialization complete! ] 25%|██▌ | 1/4 [02:18<03:47, 75.83s/it] 50%|█████ | 2/4 [02:18…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了具体的配置和测试结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "288306dc6031",
+      "title": "llama.cpp b12847 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 2121,
+      "excerpt": "models : add MiniCPM5 MoE support (#32644) models: add MiniCPM5 MoE support Assisted-by: Codex (cherry picked from commit 7f63c7e3e3258dd3c769c7cc9dfa03ae9a23a1f4) docs: clarify MiniCPM5 MoE DSpark startup options Assisted-by: Codex models: preserve MiniCPM5 MoE HF BOS setting convert: use the released MiniCPM5 MoE tokenizer settings Assisted-by: Codex tests: remove MiniCPM5 MoE conversion tests Assisted-by: Codex models: address MiniCPM5 MoE converter and graph review Assisted-by: Codex models: default unset MiniCPM5 MoE gating to sigmoid Assisted-by: Codex tests: update the MiniCPM5 MoE Met…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "391a2bc6b3fc",
+      "title": "双 7900 XTX 本地 AI 实测：大模型、检索、画图、视频、语音和 OCR",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local",
+        "benchmark",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 6521,
+      "excerpt": "我是小五，一直以为自己买的是7900白金版，结果回来才发现不是白金版，就是普通的涡轮版，又尴尬了。 之前还发了贴子求助。 https://lcz.me/post/32239 在Codex的辅助下，加上本身是程序员，对这些代码性的工作还算比较熟悉。 这2天陆续测试了文本大模型、检索与重排、图像和视频生成、声音克隆及 OCR。这是我在一些常用用途场景下做的测试。结果比较粗糙，我也不知道往哪个方向走、用什么方式测试和优化更合理。 只是目前看是可以使用的，能够满足日常的一些需求。 一、机器配置 项目 配置 显卡 2 × Sapphire Radeon RX 7900 XTX，每张约 24 GiB 显存，RDNA 3 / gfx1100 CPU Intel Xeon E5-2686 v4，18 核 36 线程 内存 4x DDR3 1888 总128G 主板 华南 X99-TF 存储 1 TB Netac NVMe SSD 系统 Ubuntu 26.04.1 LTS，内核 7.0.0-44-generic GPU 软件 amdgpu，ROCm 10.2；PyTorch 测试使用 AMD 的 gfx1100 构建 以下结果来自这台机器和各自列出的配置，并非统一基准。文本模型的量化格式、引擎和并行方式不同，不能只看数字判断模型质量；图片、视频和音频测试的样本量也有限。 二、文本大模型 27B：…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7cdb1e7b388c",
+      "title": "Clasponpierce/pokerwise-ai-trainer",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free",
+        "local"
+      ],
+      "bodyChars": 28064,
+      "excerpt": "Riverwise — Free AI Poker Coach for Windows, macOS & Linux Riverwise is a free, open-source AI poker hand analyzer for Windows, macOS and Linux that answers questions about your own hand histories with a local model, after you play. English · Español · العربية · हिन्दी · 简体中文 · ไทย You type a question the way you would ask a coach. Riverwise counts the answer from your own hand database, and a language model on your PC puts it into plain words: one sentence first, one chart, one hand of yours as the example. It is an AI poker coach for the hour after the session. There is no overlay, no scree…",
+      "quality": 10,
+      "practical": 6,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "408b10c1c515",
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "local",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 4258,
+      "excerpt": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力 Jay 2026-11-29 22:27:14 来源： 量子位 允中 发自 凹非寺 量子位|公众号QbitAI Manifold AI （流形空间） 登顶RoboDojo-Agent并维持一个月后，团队模型再次取得进展： 在新一轮RoboDojo-Sim主榜评测中，WorldScape Policy 2.5-Preview以 36.05分的宏观成功率分数位 列第一， 显著超越英伟达、OpenAI、Physical Intelligence等多家知名公司。 △ 11月2_9__日Manifold AI模型在RoboDojo-Sim主榜__珠峰__登顶图_ 同时在双手灵巧操作基准Bench2Dex上，WorldScape Policy 2.5-Preview也拿下了纯视觉模型赛道第一。 △ 11月29日Manifold AI模型在Bench2Dex-Vision Only主榜登顶图 榜单之外，工业产线提出了另一套考题：机器人能否在环境和物料变化后继续完成多步操作，并在稳定高节拍下持续运行？ 榜单和产线不能相互替代，但它们共同构成了一套更完整的检验。这次笔者也从这两个视角，记录WorldScape Policy的进展。 在「沙堆」上攀高 RoboDojo由香港大学多媒体实验室 （MMLab）…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
