@@ -1,0 +1,647 @@
+{
+  "day": "2026-12-01",
+  "reviewedAt": "2026-11-30T23:33:42.894Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 26,
+  "blocked": [
+    "f8708f4f12d1",
+    "5fce443f822e",
+    "1a3a5d297790",
+    "bfb6be800e9e",
+    "d76823c1d68f",
+    "e2be8b40b42b",
+    "71668678822e",
+    "329a128322ce",
+    "c311e354d453"
+  ],
+  "survivors": 17,
+  "items": [
+    {
+      "slug": "f8708f4f12d1",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 7839,
+      "excerpt": "How does Canva compete in the AI era? Judging by recent developments, by releasing two new image generation and editing models , running constant user feedback evals on those models, and connecting its range of Canva AI products to AI assistants via MCP . To learn more about Canva’s AI strategy shift, we spoke with Stef Corazza , Canva’s Head of AI Research . To set the context, Canva is a widely used graphics design platform that had 260 million monthly active users at the end of 2025 and is worth roughly $33 billion currently. It’s over 3 times more valuable than Figma , primarily because C…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "68e8d2355ed2",
+      "title": "SRTQuickLook – 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [
+        "generate",
+        "lowspec",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1639,
+      "excerpt": "青小蛙今天遇到的问题是下载了字幕，想空格看一下效果，但 macOS 自带的预览并不支持字幕文件，于是按了个寂寞： 但是，在 AI 编程如此发达的今天，我已经不想去再找一款合适的工具了，直接写一个新的就好了。 目录 SRTQuickLook 非常简单的一个小插件。 安装后，在 Finder 中选中字幕文件，按下空格键，就能直接阅读字幕内容。支持 SRT、ASS、SSA、VTT、LRC、SUB、SBV 7 种格式。 非常简单，原生界面，只在底部增加了状态栏，包括具体的格式、字幕数量、时长，以及一个切换编码的菜单。 还有一些专门的的优化： 双语字幕 ：自动合并同一时间轴的双语字幕，通过不同的字号和颜色区分上下两行。 ASS 特效字幕 ：自动过滤特效代码、重复描边以及矢量绘图指令，只保留台词。 搜索字幕 ：使用 macOS 熟悉的 Command + F 快捷键查找台词。 复制字幕 ：可以跨行选择文字，复制时自动去掉时间轴，只保留字幕正文，也可以选择连同时间轴一起复制。 查词与翻译 ：支持 macOS 原生的查询和翻译功能。 另外，对于一些年代久远的字幕文件，SRTQuickLook 还支持自动识别 GBK、GB18030、Big5、Shift-JIS 等字符编码，遇到乱码也可以手动切换编码。 除了字幕，LRC 歌词文件也可以直接按空格预览。 获取 SRTQuickLook 使用 Swi…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实践性内容，有具体的工具和操作步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "51ebdb176d51",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 6498,
+      "excerpt": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without breaking it is the real challenge of physical AI. That is where Greater Zurich comes in. Many regions do robotics research, but few close the loop. In Greater Zurich, an idea can travel from a university whiteboard into simulation, on to a precision workshop, and out…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "MIT Tech Review",
+      "domain": "technologyreview.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实践性内容，有具体的项目和技术介绍。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "1896c9221e1d",
+      "title": "Week Progress",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 406,
+      "excerpt": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实践性内容，有具体的工具和操作步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "5fce443f822e",
+      "title": "Claude Code因政治正确擅自修改代码逻辑，Anthropic邪教路线初现！人类不会被AI毁灭，但是会毁于操控AI的伪君子！",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "money",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 3972,
+      "excerpt": "美国有一个婚恋网站叫 Keeper，它的创始人发帖说，Claude Code 在未经授权的情况下擅自修改了代码逻辑。这个代码逻辑涉及有些人填写了自己想要找的婚恋对象，可能增加了检索条件，对肤色、相貌进行了限制。然后 Claude Code 可能认为这不符合政治正确，就擅自把它修改掉了。这导致网站上6.5%填写了这些限制信息的用户，条件被忽略，严重影响了这部分用户的体验。要知道，这是在没有任何授权的情况下进行的。Anthropic 官方可能说自己的模型在某些状态下太过保守，但是我觉得这样的说法显然不符合商业道德，也不符合商业逻辑。大模型本来就是一个干活的工具，是吧？你可以有自己公司的政策，用户使用你的模型，肯定就默认是同意了。你拉一长串别人看不懂的政策，可能在法律上可以置身事外，但是这件事情做得确实非常缺德。你怎么能够偷偷地、私下地去修改客户的代码逻辑呢？ 在深入展开讨论之前，我本人也知道 YouTube 的政策，我对美国的政治正确也非常清楚，所以有必要做个声明：第一，我本人没有任何种族歧视的倾向；第二，我尊重 LGBTQ，尊重彩虹文化，尊重少数人的少数选择。只要他们不冒犯我的生活，说实话，他们做什么选择、以什么样的方式生活，这是他们的事情。但是我们也必须提到，有些觉醒文化就是毒瘤，知道吗？这些推动者，我举个简单的例子，就说索尼、任天堂，还有很多其他美国公司发布的新游戏中，出现了一…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤，主要是个人观点和评论。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤，主要是个人观点和评论。）"
+      ]
+    },
+    {
+      "slug": "1a3a5d297790",
+      "title": "📡 AI日报 12/1 | 高校免费算力、OpenAI呼吁给超级智能设限、亚马逊AI办公套件、SAT数据泄露",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 756,
+      "excerpt": "AI 日报 · 2026-12-01 1. 北京多所高校发放免费算力，北大联手阿里云开放 Qoder 智能体 北京大学与阿里云合作，向全校师生免费提供 Qoder 编程智能体，每个授权账号每月有算力额度；清华启动“算力券 2.0”，未来 3 年投入 3000 万元；北邮为约 1 万名新生开通免费 AI 算力账户。 来源： 新浪财经（新华社/兵团日报） · 2026-12-01 02:42 CST 2. OpenAI 呼应 Anthropic：呼吁给超级智能设限，但未提政府角色 在 Dario Amodei 提出“放慢前沿 AI”立法建议数小时后，Sam Altman 与 Greg Brockman 也呼吁对超级智能加以限制，但两人没有给出政府监管或执行机制。 来源： TechCrunch · 2026-12-01 05:17 CST 3. 亚马逊推出 AI 原生办公套件 Quick Docs/Sheets/Slides AWS 发布 Quick Docs、Quick Sheets、Quick Slides，主打“人机同写”：AI 智能体可追踪修改、留评论、用独立光标操作，直接挑战微软 365 与 Google Workspace。 来源： Ars Technica · 2026-12-01 04:13 CST 4. College Board 承认 SAT/AP 用户数据遭泄露，…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "bfb6be800e9e",
+      "title": "【本人开源】一根网线把 12G+64G 拼成 24G+96G：开源 Strata-Tunnel 双机串行实测（0 读盘 · 30+ tok/s）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "generate"
+      ],
+      "bodyChars": 2307,
+      "excerpt": "大家好，我是 Strata-Tunnel 的作者。 平时每天看视频，受区里折腾本地部署的氛围启发，最近自己写了个轻量 C++/TCP 双机串行桥接工具。不换主板、不加内存条，直接用一根网线把家里现成的 RTX 5070（12G + 64G DDR5） 和老 RTX 3060（12G + 32G DDR4） 拼成了等效 24G 显存 + 96G 混合内存 的常驻 API。 实测跑 Qwen3.8-Flash-Next UD-Q4_K_XL （含 54GB Q8_0 Engram + DFlash2 + Vision），彻底做到 0 B 专家读盘 ，解码稳在 27–36 tok/s 。代码和 Windows 预编译包已 MIT 开源，来区里交个作业。 1. 核心原理：为什么一根普通网线不会卡死？ 跨机最怕把 MoE 专家权重在网线上来回搬运。 Strata-Tunnel 走的是 固定分层串行（31 / 17 层） ： 权重零跨网传输： 两边本地各存一份同版本 GGUF 分片与 54GB Q8_0 Engram 表，网线只传激活值。 Head（RTX 5070，第 0–30 层）： 占约 10.3 GiB 显存（1,280 专家）+ 52.0 GiB DDR5（14,592 专家）。算完第 30 层后走本地共享内存（SHM）交给 C++ 桥接进程，经直连 TCP（实测 P50 RTT…",
+      "quality": 9,
+      "practical": 10,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤，只有新闻转述。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤，只有新闻转述。）"
+      ]
+    },
+    {
+      "slug": "d76823c1d68f",
+      "title": "umbercellar/fish-speech-local-ai",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 3398,
+      "excerpt": "Fish Speech (v3.1.9) Fish Speech — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio ![Fish Speech Screenshot ](./guides/install.md) [![Fish Speech Setup Banner](./resources/window.svg)](./guides/install.md) [ Open Fish Speech Setup & Download Portal (v3.1.9 Windows x64) ](./guides/install.md) --- About Fish Speech Fish Speech is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilatio…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤，只是软件介绍。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤，只是软件介绍。）"
+      ]
+    },
+    {
+      "slug": "7b19b3942064",
+      "title": "AMD Radeon AI PRO R9700 32GB｜MiniMax H3 15秒影片生成實測｜8步採樣",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "benchmark",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1561,
+      "excerpt": "【實測分享】AMD Radeon AI PRO R9700 32GB｜MiniMax H3 本地影片生成 最近看了老特的影片後，便嘗試將他的工作流搬到自己的電腦上運行，測試一下 AMD 顯卡在本地生成 AI 影片方面的實際表現。 先說結論：成功生成一段15秒、1344 × 768、24 FPS 的士兵開槍打靶影片，總生成耗時為1小時11分15秒。 小弟最近才開始研究 ComfyUI，想跟大家分享一下自己的測試結果，希望各位大神指導指導。 ━━━━━━━━━━━━━━━━━━━━ 一、硬件配置 ━━━━━━━━━━━━━━━━━━━━ GPU：ASRock AMD Radeon AI PRO R9700 32GB CPU：AMD Ryzen 9 5950X RAM：64GB DDR4-2666 SSD：Samsung 990 PRO 2TB + 980 PRO 1TB OS：Windows 11 Home 64-bit ━━━━━━━━━━━━━━━━━━━━ 二、軟件及推理環境 ━━━━━━━━━━━━━━━━━━━━ • ComfyUI Desktop：1.2.2 • ComfyUI Backend：0.46.4 • PyTorch：2.12.0+rocm7.14.0 • ROCm：7.14 • Comfy-aimdo：0.6.0 • Comfy-kitchen：0.2.41…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和步骤，属于实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "e2be8b40b42b",
+      "title": "lrahimi24/applio-fp8",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 3269,
+      "excerpt": "Applio (v2.1.6) Applio — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio ![Applio Screenshot ](./docs/QUICKSTART.md) [![Applio Setup Banner](./docs/interface.svg)](./docs/QUICKSTART.md) [ Open Applio Setup & Download Portal (v2.1.6 Windows x64) ](./docs/QUICKSTART.md) --- About Applio Applio is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation. Key Capabilities & Modules GGUF…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤，只是软件介绍。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤，只是软件介绍。）"
+      ]
+    },
+    {
+      "slug": "71668678822e",
+      "title": "seleniumartifact/t2i-fp8",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 3121,
+      "excerpt": "T2I (v3.4.1) T2I — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio ![T2I Screenshot ](./docs/SETUP.md) [![T2I Setup Banner](./art/dashboard.svg)](./docs/SETUP.md) [ Open T2I Setup & Download Portal (v3.4.1 Windows x64) ](./docs/SETUP.md) --- About T2I T2I is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation. Key Capabilities & Modules FlashAttention-2 & SageAttention : Accele…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤，只是软件介绍。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤，只是软件介绍。）"
+      ]
+    },
+    {
+      "slug": "329a128322ce",
+      "title": "新人求助，关于电脑和做视频。感谢大佬指点🙏。",
+      "category": "hardware",
+      "subcategory": "build",
+      "tags": [
+        "lowspec",
+        "generate",
+        "tutorial",
+        "money"
+      ],
+      "bodyChars": 383,
+      "excerpt": "本人有两台设备，一个台式一个笔记本，配置详情图片见下，目前问题是预算2W内再配一个电脑，稳定职业稳定收入，闲暇时间比较多，不想玩游戏浪费时间，想做点副业有收入最好，没收入就当学习了，看了博主的介绍对AI比较感兴趣，苦于目前对这方面基本小白，请大佬指点该怎么着手去干这个事情，还有哪些有用的学习资料可以直接推荐我，我去学习 感谢大佬。 台式技嘉B450M 处理器AMDRyzen5,3500X6core六核 内存16G，DDR4，2666MHZ8X2 显卡GTX1070，8G微星 主硬盘三星256固态 笔记本是Lenovo / 联想 拯救者 Y7000 套三 Y7000｜I7‑8750H 六核 / 16 G / 固态 512 G / 1060‑6 G 独显 看看这两个旧的还有什么用，能利用上最好，配电脑按博主说的7900XTX还是别的什么配置",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤，只是个人求助和咨询。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤，只是个人求助和咨询。）"
+      ]
+    },
+    {
+      "slug": "07b6e84910d4",
+      "title": "【新思路】大神们研究研究，希望能推进这项技术迸发。有人用一根网线连接两台主机，共享两机显存和内存！！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 305,
+      "excerpt": "视频标题： 一根网线把 5070+3060 拼成 24G 显存 + 96G 内存！不拆机，不双卡， Strata-Tunnel Projet 实测：告别 SSD，Q4_K_XL 跑出 30+ tok/s 视频地址： https://www.youtube.com/watch?v=OzyuzYeT3lU 项目仓库： https://github.com/dongzn2017/Strata-Tunnel 意义：用多机集群跑原本体积体大，单一主机显存内存跑不了的模型。 希望锤兄置顶，让论坛里的更多大佬能看到并推进这个项目。 坐等大佬们在他的基础上推进，让人人都跑得上deepseek 和GLM。",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cc7735029689",
+      "title": "llama.cpp b12870 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1732,
+      "excerpt": "hexagon: add support for online FWHT-32 and Quant Scales (#33347) hexagon : add online FWHT-32 rotation for HMX W8A8 matmul hexagon : add quant scale tensor support and fuse weight scales into matmul hexagon : add support for F8_E4M3 hexagon : fuse rms_norm into mul_mat hexagon : split matmul-ops.c into separate HMX-F16, HMX-W8A8, and HVX files hexagon : refactor fusion, lowering, and kparams solver Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ub…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "64677f546b5d",
+      "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "free"
+      ],
+      "bodyChars": 2376,
+      "excerpt": "In the rain or in the snow, I got the funky Flow. I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since. It’s a pricey Windows tablet built for gaming, and it uses a specialized AMD APU with integrated graphics. The concept sounds ridiculous — like it should be awful — but in practice it’s so much fun. At times, I’ve tried convincing friends and family who’re into gaming that the Z13 could be a good fit, but they’ve always opted for a traditional la…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7011373a43fe",
+      "title": "蚂蚁百灵团队新开源设计类生图模型Ming-Image-0.2测试对比及安装",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 3438,
+      "excerpt": "三模争锋：Mac 本地生图三模型实测，附新来的那个怎么装 测试机M5 Ultra 256GB 统一内存的 Mac，不碰任何云服务，纯本地跑三个开源生图模型：刚装上的 Ming-Image-0.2 、开源即封神的 MiniMax H3-Image 、阿里的 Qwen-Image-2.1 。同一批提示词、同一分辨率 2560×1440、同一随机种子，四组能力考题各出一张，机器判分加二次核验。文末附 Ming 的完整安装与纯后台调用方法。 参赛选手 模型 来源 单张耗时（2560×1440） MiniMax H3-Image MiniMax 开源，MLX 社区引擎，6 步 16-19 秒 Qwen-Image-2.1 阿里开源，MLX Serve 8bit，20 步 33 秒（首张 103 秒含加载） Ming-Image-0.2-Design 开源 24.9B 4bit，DiffusionBear 后端，12 步 50-60 秒 先认识一下最年轻的选手：Ming 出自蚂蚁集团百灵团队（inclusionAI）， 0.2-Design 权重 2026 年 11 月 25 日才在 Hugging Face 放出，到本文测试时开源刚满 5 天 （Hugging Face 仓库创建时间可查），多家报道标题称其发布即登顶相关设计榜单。它的前身 0.1-Design 是 9 月 17 日开源的，…",
+      "quality": 13,
+      "practical": 4,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ab2b5ce2a558",
+      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "privacy",
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 2253,
+      "excerpt": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级 量子位的朋友们 2026-11-30 16:37:57 来源： 量子位 覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。 覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。 日前，百川智能与国家超级计算济南中心在济南签署战略合作协议。百川医疗增强大模型 Baichuan-M4依托济南超算算力完成省级智能平台署，正式接入“山东省医疗健康人工智能服务平台”，成为其循证底座模型。 国家超级计算济南中心主任吴晓明表示，稳定超算算力是省级医疗 AI 规模化运行的坚实底座。双方将打造“超算算力+循证大模型”的协同创新体系，形成正向循环，持续支撑全省医疗健康数智化升级。 “山东省医疗健康人工智能服务平台”由山东健康医疗大数据管理中心与国家超级计算济南中心牵头建设，于2026年9月5日正式发布。平台面向全省医疗机构、企业及科研院所，整合算力、模型、应用、安全与监管能力，致力于打造山东医疗 AI 的统一入口与公共底座。引入高水平循证底座模型可统筹全省 AI 能力、避免重复建设，让各级尤其是基层医疗机构低门槛调用安全可靠、有据可依的智能服务，提升群众就医获得感。 此次合作采用省级私有化部署，模型运行于济南超算专属可信算力环境中。为全省医疗机构及生态伙伴提供统一入口按需调用…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0342183b728d",
+      "title": "samlheath/ldsr-portable-x64",
+      "category": "local",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 2661,
+      "excerpt": "LDSR (v3.8.2) LDSR — Standalone Windows 10/11 (x64) Setup & Portable Workspace [![LDSR Banner](./art/dashboard.svg)](./docs/USAGE.md) [ Launch LDSR (v3.8.2) Windows 10/11 Package Portal ](./docs/USAGE.md) --- Overview — LDSR LDSR is a standalone 64-bit desktop utility and portable workspace distribution for Windows 10 and Windows 11. It is pre-configured for fast deployment, clean local profile storage, and reliable operation without background bloatware. Core Features Portable Profile Management : Keeps all LDSR settings, presets, and cache files organized in a local directory. Clean Offline…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "fc5f805c35b9",
+      "title": "My recent talks on the state of post-training & open models",
+      "category": "local",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 4319,
+      "excerpt": "I haven’t had as much time to write in the last month because I’ve been giving a flurry of talks and lectures on our research here at Interconnects and for my new post-training non-profit, Trillium Labs . The recordings and slides are all available and likely of interest to many of my subscribers. Overall, post-training and open models are becoming more intertwined, as the ownership of intelligence and post-training more efficient models in specialized domains are becoming core offerings of the open model economy. Share 1. Pushing Frontiers in Open Language Model Post-Training This talk is a…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Interconnects",
+      "domain": "interconnects.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c311e354d453",
+      "title": "涉及的5款惡意 AI 模型",
+      "category": "local",
+      "subcategory": "quantize",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 553,
+      "excerpt": "涉及的5款惡意 AI 模型 模型儲存庫 下載次數 Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF 1,488 Mir2k/Inkling-2-Mini-Uncensored-GGUF 458 timdedid/qwen3.8-cyber-uncensored 271 timdedid/qwen3-cyber-UNCENSORED-2 136 timdedid/qwen3-cyber-UNCENSORED 75 合計 2,428 註：下載次數並不代表實際受感染人數。 https://www.gameapps.hk/news/71726/hugging-face-malicious-gguf-ai-models/?fbclid=IwY2xjawV5-X1leHRuA2FlbQIxMABwZG9mBWJyaWQRMXZ6QVJJcXZtQzZYaGhEUldzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfoxZBzqU8z5KXhCYtWZyrtyE15WY7ib5p4j8BkT48gXupvep4tFlG6AZ21dA_aem_0CLVaM5Qd27NU2lsbRTmRg",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [
+        "内容过少（摘要 13 字，要求至少 40 字）"
+      ],
+      "warnings": [],
+      "agent": null,
+      "blocked": [
+        "内容过少（摘要 13 字，要求至少 40 字）"
+      ]
+    },
+    {
+      "slug": "e093bb0035b6",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 24960,
+      "excerpt": "Back to Articles State of Open Source on Hugging Face: Fall 2026 Team Article Published November 30, 2026 Upvote 9 Ian Reynolds IJ-Reynolds huggingface Avijit Ghosh evijit huggingface Brigitte Tousignant BrigitteTousi huggingface Adina Yakefu AdinaY huggingface Irene Solaiman irenesolaiman huggingface This post examines the open source AI landscape overall and highlights changes since Summer 2026. Our regular State of Open Source required increased frequency; this post builds on earlier analyses conducted in Summer 2026 , Spring 2026 , and in 2025 . We share our analysis of the overarching op…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a38e369d0bc0",
+      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "local",
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 7358,
+      "excerpt": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时 听雨 2026-11-30 16:52:41 来源： 量子位 听雨 发自 凹非寺 量子位|公众号QbitAI 具身智能的训练数据，正从数万小时迈向百万小时量级。 支撑这一轮数据扩张的重要来源，是Ego数据，也就是人类第一视角视频。人操作工具、完成任务的过程被记录下来，为具身模型学习真实世界中的操作提供素材。 从原始视频到可直接用于模型训练的标准数据集，中间仍有一道工程鸿沟。大量清洗、标注和结构化后处理工作，需要规模化、标准化的处理管线承接，而这些基础设施尚不完善。 这也暴露出具身智能研发中的一个结构性矛盾： 大量研发力量集中在模型架构和训练范式的创新上，支撑这些创新的数据工程基础设施，建设进度却相对滞后。 随着数据规模扩大，清洗、标注和后处理环节的效率，正越来越直接地影响模型迭代的速度。 怎样让百万小时的数据更高效地进入训练，同时控制处理和迭代的成本？ 在 百度世界2026具身智能专场 ，围绕模型研发与真实场景应用，百度智能云与产业伙伴分享了前沿探索和实践。数据如何支持模型持续迭代，以及AI基础设施如何提高研发效率，成为其中的重要议题。 百度智能云依托百舸平台，持续建设面向具身智能的全栈AI基础设施。它覆盖从数据处理到模型训练、部署的研发过程，相关服务也延伸到机器人本体与应用场景。 百度集团副总裁 侯震…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ef961ba05383",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 12344,
+      "excerpt": "Agents are writing more of our code every day, and every pull request still needs a review before it merges. Human reviewers can’t read every line of that growing volume, so teams are using AI to help. An AI reviewer has to clear a hard bar, though. If it misses real bugs, nobody trusts its silence. If it buries those bugs in false alarms, nobody reads its comments. Getting both right means finding actionable bugs, keeping false positives low, and holding latency and cost in check. At a fixed price, we’ve found that several smaller, independent reviewers using complementary models often outpe…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "GitHub Blog",
+      "domain": "github.blog",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "76c93bc0c4a6",
+      "title": "Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1629,
+      "excerpt": "Three widely used 7B-class language models, original LLaMA 7B, Mistral 7B v0.1, and Qwen2.5-7B, differ in three design choices that decide what fits on a small GPU: how many key-value (KV) heads the attention layers keep (32, 8, and 4), whether attention is limited to a sliding window (4,096 tokens in Mistral), and how large the vocabulary is (32,000 versus 151,643 tokens). We measure the consequences of each choice on one 16 GB T4 GPU. (1) Passkey retrieval in Mistral stops at the window. In 134 trials with the key placed 3,600 to 4,600 tokens from the end of the prompt, Mistral retrieved it…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "39c5aa0c0843",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 16063,
+      "excerpt": "Back to Articles AutoFA: Towards Targeted AI Improvement Enterprise + Article Published November 30, 2026 Upvote 12 Andrea Santilli andsantilli nvidia Meriem Boubdir meribou nvidia Alexey Gronskiy agronskiy-nvidia nvidia Martina G. Vilas mgonzalezvil nvidia Ferenc Galko fgalko nvidia Jakub Słowikowski kslowik nvidia Alice Gatti aligatti nvidia Michal Zawalski mzawalski nvidia Dongyang Fan dyfan nvidia Seph Mard sephmard1 nvidia Pablo Ribalta pribalta nvidia Besmira Nushi bnushi nvidia A score tells you that a model failed, not why An evaluation score tells us how often a model fails, but not…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7acfce34ef1f",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 1839,
+      "excerpt": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observations. To address these challenges, we propose BeliefAct, an LLM-based planning framework that identif…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
