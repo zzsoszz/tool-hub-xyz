@@ -1,6 +1,6 @@
 {
   "day": "2026-11-30",
-  "generatedAt": "2026-11-29T18:48:54.864Z",
+  "generatedAt": "2026-11-30T03:39:39.417Z",
   "timezone": "Asia/Shanghai",
   "windowHours": 48,
   "window": {
@@ -9,14 +9,14 @@
   },
   "counts": {
     "sources": 42,
-    "okSources": 37,
-    "fetched": 1094,
-    "duplicates": 809,
-    "carried": 0,
+    "okSources": 39,
+    "fetched": 1140,
+    "duplicates": 808,
+    "carried": 13,
     "added": 16,
-    "fallback": 0,
-    "lowQuality": 140,
-    "published": 16
+    "fallback": 1,
+    "lowQuality": 170,
+    "published": 32
   },
   "sources": [
     {
@@ -126,10 +126,10 @@
     {
       "id": "hn-newest",
       "name": "Hacker News (AI)",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 20,
       "queries": 1,
-      "error": "HTTP 502"
+      "error": null
     },
     {
       "id": "hn-algolia",
@@ -214,10 +214,10 @@
     {
       "id": "hn-show-ai",
       "name": "Show HN (AI)",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 20,
       "queries": 1,
-      "error": "HTTP 502"
+      "error": null
     },
     {
       "id": "ai-news-applied",
@@ -241,7 +241,7 @@
       "ok": false,
       "items": 0,
       "queries": 1,
-      "error": "HTTP 404"
+      "error": "HTTP 429"
     },
     {
       "id": "hn-money",
@@ -335,7 +335,7 @@
       "id": "hn-ecosystem",
       "name": "HN 检索（本地推理生态）",
       "ok": true,
-      "items": 104,
+      "items": 110,
       "queries": 12,
       "error": null
     },
@@ -402,6 +402,86 @@
             "benchmark",
             "tutorial",
             "agent"
+          ]
+        },
+        {
+          "sourceId": "lcz-media",
+          "sourceName": "抡锤者 AI 音视频画图",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "apps",
+          "categories": [],
+          "author": "roid isis",
+          "id": "3403",
+          "title": "【Minimax H3 深度研究】一高速运动，人物脸就变模糊了：用人为干预注意力分配问题解决肢体及面部溶解和撕裂问题。",
+          "url": "https://lcz.me/topic/3403",
+          "published": "2026-11-30T03:25:18.056Z",
+          "summary": "给 AI 一张人物照片，让照片里的人转身、跑动或者打一套拳，是生成视频时很常见的需求。我们希望动作可以变，人物始终应该保持清晰。虽然高速动作会有正常的动态模糊，但五官大幅度挪移，甚至分不清楚鼻子眼睛，而同时肢体大幅度撕裂，这本不应该是H3的问题。 而我们用久了H3的人都知道在实际生成动作片段时，视频开头还很像，一到快速转头、身体大幅移动，脸就糊了。很多人都在说这是模型本身的架构设计问题，这个我也同意，但我更倾向把问题转到注意力方面，线性层也许有缺陷。但注意力才是我最关心的部分，因为它才是决定最终视频如何将线性层里的信息以正确的方式呈现给你。 先来回顾以下wan2.2时代的视频，虽然打斗动作的还原很成问题，但我们似乎从来没有经历过H…",
+          "metrics": {
+            "points": 1,
+            "comments": 1,
+            "views": 12
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>给 AI 一张人物照片，让照片里的人转身、跑动或者打一套拳，是生成视频时很常见的需求。我们希望动作可以变，人物始终应该保持清晰。虽然高速动作会有正常的动态模糊，但五官大幅度挪移，甚至分不清楚鼻子眼睛，而同时肢体大幅度撕裂，这本不应该是H3的问题。</p>\n<p>而我们用久了H3的人都知道在实际生成动作片段时，视频开头还很像，一到快速转头、身体大幅移动，脸就糊了。很多人都在说这是模型本身的架构设计问题，这个我也同意，但我更倾向把问题转到注意力方面，线性层也许有缺陷。但注意力才是我最关心的部分，因为它才是决定最终视频如何将线性层里的信息以正确的方式呈现给你。</p>\n<p>先来回顾以下wan2.2时代的视频，虽然打斗动作的还原很成问题，但我们似乎从来没有经历过H3时代的肢体撕裂和五官挪移。</p>\n<p><strong>因为两者的注意力有着显著的区别。</strong></p>\n<p><strong>Wan2.2</strong>用的是两种打听模式：推理时有一个self-attention关注自身，外加每层有个\"专用通道\"（cross-attention）专门接收老师（文本）的指令。两件事分开进行作业，不存在相互打架的情况。</p>\n<p><strong>H3</strong>则完全不同，它的注意力像一间大教室：没有专用通道。文本、参考图、音频、要生成的视频全部拼成一条长队，每个人自己决定回头瞟谁拿信息。参考图就在队伍里站着，但没人规定必须看它，我的实测就是\"从来没人认真看参考图\"（注意力占比才 ~7%）这似乎也能解释在参考生成视频时，我们会发现只要距离一拉远，人物的一致性就很难保持了，当人物的脸几乎占满屏幕，一致性的保持还是很不错了，但是只要场景以便，有新的信息抢走了注意力，那么脸立马就不像了。</p>\n<p>要理解我的思路，得先看看：一张照片交给模型以后，到底发生了什么。</p>\n<p>我们看到的是眼睛、鼻子、头发，模型计算时用的却是一组组数字。照片先经过一个叫 VAE 的组件，被转换成更紧凑的数据。这些数据保留着画面的空间关系和许多视觉信息，技术文档把它叫作 latent。可以暂时把它理解为模型内部使用的画面表示；它经过了压缩，无法完整保留原图的所有细节。</p>\n<p>生成视频也要经过这种表示。模型先在内部数据上反复计算，逐渐形成画面，最后再由 VAE 把数据还原成能播放的视频。“还原成画面”这一步叫解码。</p>\n<p>因此，看到一张糊脸时，问题可能出在不同地方：生成阶段就没有形成足够清楚的五官，也可能是最后还原画面时，相邻时刻的信息混在一起，把本来还能辨认的内容弄糊了。两种情况看上去相似，处理办法却不一样。</p>\n<p>我的项目里曾对同一段出问题的视频做过一个实验：一份按照正常方式整段解码，另一份把某个时刻的内部数据单独取出来，不带前后文地解码。正常解码会参考之前一小段时间的信息，单独解码则去掉了这部分影响。如下图所示：</p>\n<p><img src=\"https://upload.lcz.me/uploads/7d558326-6896-4e1f-bef7-a5976a735599.png\" alt=\"e3_side_native_half.png\" loading=\"lazy\"></p>\n<p>左边是原生的H3官方实现方式，你可以发现它的肢体面部几乎是完全崩坏的，但在右侧切断前面的解码上下文后，肢体和五官有了明显改善，证明了一件事，相邻帧的上下文不仅没有帮助生成清晰的人体，反而生成了更模糊的视频帧。虽然这些结果说明，在测试的片段里，生成和解码两个环节都值得排查。换一种解码方式能减轻一部分问题，却未必能补回生成时就没形成的脸部细节。在另一次测试中我将真实拍摄的快速动作视频压缩后再还原，画面虽然有所变软，人物结构却没有出现同样的崩坏。这至少说明，不能把问题简单归结为“VAE 处理不了快动作”。也就是VAE虽然在解码中会丢失信息，但是崩坏这件事其实大概率在潜空间里就已经发生了。</p>\n<p>于是我做了一个叫H3MotionRefSteer（还在测试排除其他噪声，之后开源）选择干预生成阶段。它希望模型在生成动作画面时，就把人物的样子保留得更好。它不修改 VAE，也不能修复所有由解码造成的问题。</p>\n<p><strong>H3的注意力是怎么工作的？</strong></p>\n<p>模型生成时可以利用的材料很多：提示词、参考照片，以及正在生成的视频各个位置的信息。计算需要决定这些信息各占多大分量，这套分配机制叫“注意力”。这里的注意力只是一个数学名称，意思接近“这次计算参考哪部分信息，参考多少”。</p>\n<p>模型也不会把整张画面当成一个不可分割的东西。画面表示会被分成许多小份来计算，这些小份在技术文档里常被称为 token。视频还包含时间，所以同一时刻有很多小份，前后时刻又各有自己的小份。模型计算其中一份内容时，可以利用参考图，也可以利用视频里其他位置、其他时刻的信息。</p>\n<p>相邻时刻的信息通常很有用。一个人转头，前后画面的发型、衣服、姿态需要连贯，完全不参考彼此也不合理。但在项目检查过的一段异常视频里，动作出问题的地方，对相邻时刻的依赖明显增加了。某个严重出问题的位置，相邻时间片获得的注意力占比约为三分之一，而较平稳的位置约为十分之一。</p>\n<p>我们之前谈到过，H3的注意力机制像一间大教室，所有的信息都在排队，并且自己决定参考什么。而在高速动作中，参考图得到的份额则一直比较少，在那次测量里大约是百分之七。在我看来这件事很显然并不合理，我们试想以下，一段包含高速动作的视频，相邻帧的人物大致已经因为动态模糊崩解掉了，身份以及五官细节早已经没有了，理论上来讲，模型应该从参考图里去分一部分注意力补充已经崩坏的人物信息，但是事实上，相邻帧的注意力却比静帧拿到了更多的注意力，占到了三成，参考图的注意力基本上已经降为5%以下甚至是零。而静帧中参考图的注意力反而还有13%</p>\n<p>这些数字来自有限的实验条件，不能当成所有 H3 视频的固定规律，也不能单凭它们就认定换脸的全部原因。不过，它们给出了一个值得尝试的方向：在这些时刻提高参考图的分量，同时降低相邻时刻的分量，再看生成结果有没有改善。</p>\n<p>模型分配注意力之前，会先给各处的信息打分。在高动态动作时，构建一个参数给参考图的信息加分，让选中的动作片段在计算时更多地利用参考图。而给前后紧邻时间片的信息减分，降低对它们的依赖。这里仍然允许参考相邻时刻，只是改变了分配比例。这些调整在生成过程中执行，不需要重新训练模型，也不改写模型文件。</p>\n<p>参考图加分还有一个容易误会的地方：节点会给参考图里的全部视觉信息加分。照片里的背景、衣服也在里面，它并不会先找到眼睛和鼻子，再专门增强五官。如果参考照片中人脸本来就很小，或者输入时已经丢掉很多细节，加大这个参数也不能保证得到一张清楚、准确的脸。</p>\n<p>还有一个参数改的是参考信息参与计算时的强度。在同一次注意力计算里，它不改变各处信息分到的比例。因此，它做的事情不同。</p>\n<p>已有使用观察中，对参考权重开得很大，人物反而更不像参考。开始尝试我不额外放大参考信息，先观察前两个参数的影响。这样比较结果时，也更容易知道是哪一项改动起了作用。</p>\n<p>下面先展示以下动作片段的成果，暂时没有提高参考图的权重，而更多的是提升参考加分，降低相邻帧的参考分值。</p>\n<p><a href=\"https://file.garden/aveyOPt9Efn9o2cu/oooo_00045-audio.mp4\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">武打片段测试</a></p>",
+            "text": "给 AI 一张人物照片，让照片里的人转身、跑动或者打一套拳，是生成视频时很常见的需求。我们希望动作可以变，人物始终应该保持清晰。虽然高速动作会有正常的动态模糊，但五官大幅度挪移，甚至分不清楚鼻子眼睛，而同时肢体大幅度撕裂，这本不应该是H3的问题。\n而我们用久了H3的人都知道在实际生成动作片段时，视频开头还很像，一到快速转头、身体大幅移动，脸就糊了。很多人都在说这是模型本身的架构设计问题，这个我也同意，但我更倾向把问题转到注意力方面，线性层也许有缺陷。但注意力才是我最关心的部分，因为它才是决定最终视频如何将线性层里的信息以正确的方式呈现给你。\n先来回顾以下wan2.2时代的视频，虽然打斗动作的还原很成问题，但我们似乎从来没有经历过H3时代的肢体撕裂和五官挪移。\n因为两者的注意力有着显著的区别。\nWan2.2 用的是两种打听模式：推理时有一个self-attention关注自身，外加每层有个\"专用通道\"（cross-attention）专门接收老师（文本）的指令。两件事分开进行作业，不存在相互打架的情况。\nH3 则完全不同，它的注意力像一间大教室：没有专用通道。文本、参考图、音频、要生成的视频全部拼成一条长队，每个人自己决定回头瞟谁拿信息。参考图就在队伍里站着，但没人规定必须看它，我的实测就是\"从来没人认真看参考图\"（注意力占比才 ~7%）这似乎也能解释在参考生成视频时，我们会发现只要距离一拉远，人物的一致性就很难保持了，当人物的脸几乎占满屏幕，一致性的保持还是很不错了，但是只要场景以便，有新的信息抢走了注意力，那么脸立马就不像了。\n要理解我的思路，得先看看：一张照片交给模型以后，到底发生了什么。\n我们看到的是眼睛、鼻子、头发，模型计算时用的却是一组组数字。照片先经过一个叫 VAE 的组件，被转换成更紧凑的数据。这些数据保留着画面的空间关系和许多视觉信息，技术文档把它叫作 latent。可以暂时把它理解为模型内部使用的画面表示；它经过了压缩，无法完整保留原图的所有细节。\n生成视频也要经过这种表示。模型先在内部数据上反复计算，逐渐形成画面，最后再由 VAE 把数据还原成能播放的视频。“还原成画面”这一步叫解码。\n因此，看到一张糊脸时，问题可能出在不同地方：生成阶段就没有形成足够清楚的五官，也可能是最后还原画面时，相邻时刻的信息混在一起，把本来还能辨认的内容弄糊了。两种情况看上去相似，处理办法却不一样。\n我的项目里曾对同一段出问题的视频做过一个实验：一份按照正常方式整段解码，另一份把某个时刻的内部数据单独取出来，不带前后文地解码。正常解码会参考之前一小段时间的信息，单独解码则去掉了这部分影响。如下图所示：\n左边是原生的H3官方实现方式，你可以发现它的肢体面部几乎是完全崩坏的，但在右侧切断前面的解码上下文后，肢体和五官有了明显改善，证明了一件事，相邻帧的上下文不仅没有帮助生成清晰的人体，反而生成了更模糊的视频帧。虽然这些结果说明，在测试的片段里，生成和解码两个环节都值得排查。换一种解码方式能减轻一部分问题，却未必能补回生成时就没形成的脸部细节。在另一次测试中我将真实拍摄的快速动作视频压缩后再还原，画面虽然有所变软，人物结构却没有出现同样的崩坏。这至少说明，不能把问题简单归结为“VAE 处理不了快动作”。也就是VAE虽然在解码中会丢失信息，但是崩坏这件事其实大概率在潜空间里就已经发生了。\n于是我做了一个叫H3MotionRefSteer（还在测试排除其他噪声，之后开源）选择干预生成阶段。它希望模型在生成动作画面时，就把人物的样子保留得更好。它不修改 VAE，也不能修复所有由解码造成的问题。\nH3的注意力是怎么工作的？\n模型生成时可以利用的材料很多：提示词、参考照片，以及正在生成的视频各个位置的信息。计算需要决定这些信息各占多大分量，这套分配机制叫“注意力”。这里的注意力只是一个数学名称，意思接近“这次计算参考哪部分信息，参考多少”。\n模型也不会把整张画面当成一个不可分割的东西。画面表示会被分成许多小份来计算，这些小份在技术文档里常被称为 token。视频还包含时间，所以同一时刻有很多小份，前后时刻又各有自己的小份。模型计算其中一份内容时，可以利用参考图，也可以利用视频里其他位置、其他时刻的信息。\n相邻时刻的信息通常很有用。一个人转头，前后画面的发型、衣服、姿态需要连贯，完全不参考彼此也不合理。但在项目检查过的一段异常视频里，动作出问题的地方，对相邻时刻的依赖明显增加了。某个严重出问题的位置，相邻时间片获得的注意力占比约为三分之一，而较平稳的位置约为十分之一。\n我们之前谈到过，H3的注意力机制像一间大教室，所有的信息都在排队，并且自己决定参考什么。而在高速动作中，参考图得到的份额则一直比较少，在那次测量里大约是百分之七。在我看来这件事很显然并不合理，我们试想以下，一段包含高速动作的视频，相邻帧的人物大致已经因为动态模糊崩解掉了，身份以及五官细节早已经没有了，理论上来讲，模型应该从参考图里去分一部分注意力补充已经崩坏的人物信息，但是事实上，相邻帧的注意力却比静帧拿到了更多的注意力，占到了三成，参考图的注意力基本上已经降为5%以下甚至是零。而静帧中参考图的注意力反而还有13%\n这些数字来自有限的实验条件，不能当成所有 H3 视频的固定规律，也不能单凭它们就认定换脸的全部原因。不过，它们给出了一个值得尝试的方向：在这些时刻提高参考图的分量，同时降低相邻时刻的分量，再看生成结果有没有改善。\n模型分配注意力之前，会先给各处的信息打分。在高动态动作时，构建一个参数给参考图的信息加分，让选中的动作片段在计算时更多地利用参考图。而给前后紧邻时间片的信息减分，降低对它们的依赖。这里仍然允许参考相邻时刻，只是改变了分配比例。这些调整在生成过程中执行，不需要重新训练模型，也不改写模型文件。\n参考图加分还有一个容易误会的地方：节点会给参考图里的全部视觉信息加分。照片里的背景、衣服也在里面，它并不会先找到眼睛和鼻子，再专门增强五官。如果参考照片中人脸本来就很小，或者输入时已经丢掉很多细节，加大这个参数也不能保证得到一张清楚、准确的脸。\n还有一个参数改的是参考信息参与计算时的强度。在同一次注意力计算里，它不改变各处信息分到的比例。因此，它做的事情不同。\n已有使用观察中，对参考权重开得很大，人物反而更不像参考。开始尝试我不额外放大参考信息，先观察前两个参数的影响。这样比较结果时，也更容易知道是哪一项改动起了作用。\n下面先展示以下动作片段的成果，暂时没有提高参考图的权重，而更多的是提升参考加分，降低相邻帧的参考分值。\n武打片段测试",
+            "lead": "给 AI 一张人物照片，让照片里的人转身、跑动或者打一套拳，是生成视频时很常见的需求。我们希望动作可以变，人物始终应该保持清晰。虽然高速动作会有正常的动态模糊，但五官大幅度挪移，甚至分不清楚鼻子眼睛，而同时肢体大幅度撕裂，这本不应该是H3的问题。\n而我们用久了H3的人都知道在实际生成动作片段时，视频开头还很像，一到快速转头、身体大幅移动，脸就糊了。很多人都在说这是模型本身的架构设计问题，这个我也同意，但我更倾向把问题转到注意力方面，线性层也许有缺陷。但注意力才是我最关心的部分，因为它才是决定最终视频如何将线性层里的信息以正确的方式呈现给你。\n先来回顾以下wan2.2时代的视频，虽然打斗动作的还原很成问题，但我们似乎从来没有经历过H3时代的肢体撕裂和五官挪移。\n因为两者的注意力有着显著的区别。\nWan2.2 用的是两种打听模式：推理时有一个self-attention关注自身，外加每层有个\"专用通道\"（cross-attention）专门接收老师（文本）的指令。两件事分开进行作业，不存在相互打架的情况。",
+            "chars": 2771,
+            "shown": 2771,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 17.21,
+          "category": "apps",
+          "subcategory": "inference",
+          "practical": 2,
+          "slug": "de159d2b8dfb",
+          "action": 4,
+          "rank": 14.4,
+          "tags": [
+            "benchmark",
+            "generate",
+            "free"
+          ]
+        },
+        {
+          "sourceId": "hn-show-ai",
+          "sourceName": "Show HN (AI)",
+          "title": "Show HN: Archive95, an independent archive of the early web",
+          "url": "https://archive95.net/",
+          "id": "https://news.ycombinator.com/item?id=50682132",
+          "published": "2026-11-28T21:17:51.000Z",
+          "summary": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discov…",
+          "content": {
+            "html": "<p>Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.<p>While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by the Wayback Machine, or predate the collection entirely.<p>The website contains features such as a full-text search tool, a directory browser for archived domains, and the ability to see which pages link to a given URL. It also supports connections from extraordinarily early browsers, including Cello and (theoretically - I haven't managed to emulate it yet) the WorldWideWeb browser from 1991. As far as I know,<a href=\"http://www.floodgap.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">http://www.floodgap.com/</a>is the only other website capable of this.<p>I have been continuously iterating upon Archive95 since 2021, and I feel like I've finally achieved a solid foundation this past year. My ultimate goals with this project are to improve our collective understanding of the web's early days (especially the pre-1996 era, which has historically suffered preservation-wise), and to function as a viable companion/backup option to the Wayback Machine.<p>More information about the project and its data sources can be found at the website. The web server is open-source on GitHub and the full dataset is freely available to download on the Internet Archive (it's only a few gigabytes).<p>I hope you all will find Archive95 to be an interesting and maybe even useful project. I plan on expanding the archive well into the future; I have a large enough backlog to push it past the million mark.</p></p></p></p></p></p>\n<hr><p>Comments URL:<a href=\"https://news.ycombinator.com/item?id=50682132\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://news.ycombinator.com/item?id=50682132</a></p>\n<p>Points: 147</p>\n<p># Comments: 20</p>",
+            "text": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by the Wayback Machine, or predate the collection entirely. The website contains features such as a full-text search tool, a directory browser for archived domains, and the ability to see which pages link to a given URL. It also supports connections from extraordinarily early browsers, including Cello and (theoretically - I haven't managed to emulate it yet) the WorldWideWeb browser from 1991. As far as I know, http://www.floodgap.com/ is the only other website capable of this. I have been continuously iterating upon Archive95 since 2021, and I feel like I've finally achieved a solid foundation this past year. My ultimate goals with this project are to improve our collective understanding of the web's early days (especially the pre-1996 era, which has historically suffered preservation-wise), and to function as a viable companion/backup option to the Wayback Machine. More information about the project and its data sources can be found at the website. The web server is open-source on GitHub and the full dataset is freely available to download on the Internet Archive (it's only a few gigabytes). I hope you all will find Archive95 to be an interesting and maybe even useful project. I plan on expanding the archive well into the future; I have a large enough backlog to push it past the million mark.\nComments URL: https://news.ycombinator.com/item?id=50682132\nPoints: 147\n# Comments: 20",
+            "lead": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's format",
+            "chars": 1906,
+            "shown": 1906,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "WumboSpasm",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {
+            "points": 147,
+            "comments": 20
+          },
+          "quality": 9,
+          "score": 19.27,
+          "category": "apps",
+          "subcategory": "knowledge",
+          "practical": 3,
+          "slug": "55eee2de3d3f",
+          "action": 3,
+          "rank": 13.8,
+          "tags": [
+            "free"
           ]
         },
         {
@@ -483,6 +563,44 @@
           "tags": [
             "generate"
           ]
+        },
+        {
+          "sourceId": "hn-show-ai",
+          "sourceName": "Show HN (AI)",
+          "title": "Show HN: A free online PDF editor that runs in the browser",
+          "url": "https://pdfbop.com/",
+          "id": "https://news.ycombinator.com/item?id=50688015",
+          "published": "2026-11-29T14:06:26.000Z",
+          "summary": "Article URL: https://pdfbop.com/ Comments URL: https://news.ycombinator.com/item?id=50688015 Points: 31 # Comments: 26",
+          "content": {
+            "html": "<p>Article URL:<a href=\"https://pdfbop.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://pdfbop.com/</a></p>\n<p>Comments URL:<a href=\"https://news.ycombinator.com/item?id=50688015\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://news.ycombinator.com/item?id=50688015</a></p>\n<p>Points: 31</p>\n<p># Comments: 26</p>",
+            "text": "Article URL: https://pdfbop.com/\nComments URL: https://news.ycombinator.com/item?id=50688015\nPoints: 31\n# Comments: 26",
+            "lead": "Article URL: https://pdfbop.com/\nComments URL: https://news.ycombinator.com/item?id=50688015\nPoints: 31\n# Comments: 26",
+            "chars": 123,
+            "shown": 123,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "ulicaki8991",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {
+            "points": 31,
+            "comments": 26
+          },
+          "quality": 6,
+          "score": 17.56,
+          "category": "apps",
+          "subcategory": null,
+          "practical": 1,
+          "slug": "7eadb86e63b4",
+          "action": 2,
+          "rank": 9.2,
+          "tags": [
+            "free"
+          ]
         }
       ]
     },
@@ -511,7 +629,7 @@
           },
           "excellent": false,
           "content": {
-            "html": "<p>******* 又是一周的折腾，看着抡锤者论坛，捯饬自己的本地大模型，真的是很欢乐啊！一把年纪了，还在折腾。<br>一、扩内存</p>\n<ul><li>虽然看了大版主在油管的视频， 大版主不建议在X99上配置256G内存。 我犹豫再三，还是上个256G内存吧。万一以后某个大模型，需要用到大内存呢，是吧。。。</li><li>再次购买的内存虽然频率也是1600的，而且还是金属马甲条</li><li></li></ul>\n<p><img src=\"https://upload.lcz.me/uploads/f8de9e05-b27a-40b9-9dc2-9a5cd968090c.jpg\" alt=\"内存条对比.jpg\" loading=\"lazy\"></p>\n<ul><li>---------- 拿到手，依然激动的手，咔咔咔怼到主板上去，</li><li>好了好了，这下可坏了！</li><li>坏了坏了，这下可好了！</li><li>单插左边的马甲条4根，或者单插右边裸条4根，都没有问题，只要混插，必定无法启动。</li><li>拍下照片，询问 千问，答复如下。</li><li></li></ul>\n<p><img src=\"https://upload.lcz.me/uploads/08bf2991-2652-4613-9349-427a3632eb9d.png\" alt=\"千问回答内存条.png\" loading=\"lazy\"></p>\n<ul><li>============</li><li>建议全用镁光 RDIMM。理由是 X99-T8 这类板子的 BIOS 对 RDIMM 的适配最成熟，插满 8 条 32GB（256GB）的成功率明显高于 LRDIMM。海力士那几条可以留着或者出掉。</li><li></li><li>好吧，那就全部都换成镁光的内存条。插满8根插槽，顺利启动。</li><li></li></ul>\n<p><img src=\"https://upload.lcz.me/uploads/a6ca4ec1-34f0-4e7b-9e55-0cf5ae3e9eea.png\" alt=\"x99.png\" loading=\"lazy\"></p>\n<hr><p>二、换电源<br>经过与京东长城电源客服沟通，对方明确表示，1250W的巨龙电源，无法带动双7900xtx , 1650瓦的才可以带的动。好吧，那就不犹豫了，换货，换成1650W的巨龙电源。</p>\n<p>三、安装开放式机架（机箱）<br>淘宝下单的机架到货了，安装好了，看起来效果还不错。就是有个问题，没法固定第二块 7900XTX， 机架边上没有空间了。。。难不成要搞成独立外挂式？<br><img src=\"https://upload.lcz.me/uploads/7a713083-ea38-4a91-863f-9724538ec3c6.jpg\" alt=\"开放式机架.jpg\" loading=\"lazy\"></p>\n<p>和淘宝卖家沟通，原来要买那种上下两层的开放式机箱，显卡放在上面。好吧，第一款机架也不贵，20大洋，那就换一个上下层的，百八十大洋的。<br><img src=\"https://upload.lcz.me/uploads/b5aaea61-3b2b-43ed-8dd0-604838d848da.jpg\" alt=\"开放机架.jpg\" loading=\"lazy\"></p>\n<p>四、功耗<br>之前，单卡7900XTX，128G内存，linux待机状态下，我用小米插座测试过，待机功耗大约是80瓦。忘了做截图。<br>现在，单卡7900XTX，256G内存，linux待机状态下，小米插座测出来的待机功耗大约是100瓦。<br><img src=\"https://upload.lcz.me/uploads/fb3e87de-773b-4c63-bbbf-fa4779ad14a1.jpg\" alt=\"功耗监测.jpg\" loading=\"lazy\"></p>\n<p>我能不能理解为，4根32G的DDR3的内存条，每条的待机功耗就是5瓦了。。。</p>\n<p>五、继续捯饬。。。。<br>打算继续安装comfyui 和 minimax H3 ,来玩玩文生图和视频。还在找相关教程。<br>有没有大佬给留个话，如何交给AI agent 一句话就可以安装 minimax H3的，类似 strata的那种。<br>【Set up Strata on this PC for me:<a href=\"https://github.com/Niko1221/Strata\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/Niko1221/Strata</a>- follow docs/AI_SETUP.md in that repository.】</p>",
+            "html": "<p>******* 又是一周的折腾，看着抡锤者论坛，捯饬自己的本地大模型，真的是很欢乐啊！一把年纪了，还在折腾。<br>一、扩内存</p>\n<ul><li>虽然看了大版主在油管的视频， 大版主不建议在X99上配置256G内存。 我犹豫再三，还是上个256G内存吧。万一以后某个大模型，需要用到大内存呢，是吧。。。</li><li>再次购买的内存虽然频率也是1600的，而且还是金属马甲条</li></ul>\n<p><img src=\"https://upload.lcz.me/uploads/f8de9e05-b27a-40b9-9dc2-9a5cd968090c.jpg\" alt=\"内存条对比.jpg\" loading=\"lazy\"></p>\n<ul><li>---------- 拿到手，依然激动的手，咔咔咔怼到主板上去，</li><li>好了好了，这下可坏了！</li><li>坏了坏了，这下可好了！</li><li>单插左边的马甲条4根，或者单插右边裸条4根，都没有问题，只要混插，必定无法启动。</li><li>拍下照片，询问 千问，答复如下。</li></ul>\n<p><img src=\"https://upload.lcz.me/uploads/08bf2991-2652-4613-9349-427a3632eb9d.png\" alt=\"千问回答内存条.png\" loading=\"lazy\"></p>\n<ul><li>============</li><li>建议全用镁光 RDIMM。理由是 X99-T8 这类板子的 BIOS 对 RDIMM 的适配最成熟，插满 8 条 32GB（256GB）的成功率明显高于 LRDIMM。海力士那几条可以留着或者出掉。</li><li>好吧，那就全部都换成镁光的内存条。插满8根插槽，顺利启动。</li></ul>\n<p><img src=\"https://upload.lcz.me/uploads/a6ca4ec1-34f0-4e7b-9e55-0cf5ae3e9eea.png\" alt=\"x99.png\" loading=\"lazy\"></p>\n<hr><p>二、换电源<br>经过与京东长城电源客服沟通，对方明确表示，1250W的巨龙电源，无法带动双7900xtx , 1650瓦的才可以带的动。好吧，那就不犹豫了，换货，换成1650W的巨龙电源。</p>\n<p>三、安装开放式机架（机箱）<br>淘宝下单的机架到货了，安装好了，看起来效果还不错。就是有个问题，没法固定第二块 7900XTX， 机架边上没有空间了。。。难不成要搞成独立外挂式？<br><img src=\"https://upload.lcz.me/uploads/7a713083-ea38-4a91-863f-9724538ec3c6.jpg\" alt=\"开放式机架.jpg\" loading=\"lazy\"></p>\n<p>和淘宝卖家沟通，原来要买那种上下两层的开放式机箱，显卡放在上面。好吧，第一款机架也不贵，20大洋，那就换一个上下层的，百八十大洋的。<br><img src=\"https://upload.lcz.me/uploads/b5aaea61-3b2b-43ed-8dd0-604838d848da.jpg\" alt=\"开放机架.jpg\" loading=\"lazy\"></p>\n<p>四、功耗<br>之前，单卡7900XTX，128G内存，linux待机状态下，我用小米插座测试过，待机功耗大约是80瓦。忘了做截图。<br>现在，单卡7900XTX，256G内存，linux待机状态下，小米插座测出来的待机功耗大约是100瓦。<br><img src=\"https://upload.lcz.me/uploads/fb3e87de-773b-4c63-bbbf-fa4779ad14a1.jpg\" alt=\"功耗监测.jpg\" loading=\"lazy\"></p>\n<p>我能不能理解为，4根32G的DDR3的内存条，每条的待机功耗就是5瓦了。。。</p>\n<p>五、继续捯饬。。。。<br>打算继续安装comfyui 和 minimax H3 ,来玩玩文生图和视频。还在找相关教程。<br>有没有大佬给留个话，如何交给AI agent 一句话就可以安装 minimax H3的，类似 strata的那种。<br>【Set up Strata on this PC for me:<a href=\"https://github.com/Niko1221/Strata\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/Niko1221/Strata</a>- follow docs/AI_SETUP.md in that repository.】</p>",
             "text": "******* 又是一周的折腾，看着抡锤者论坛，捯饬自己的本地大模型，真的是很欢乐啊！一把年纪了，还在折腾。\n一、扩内存\n虽然看了大版主在油管的视频， 大版主不建议在X99上配置256G内存。 我犹豫再三，还是上个256G内存吧。万一以后某个大模型，需要用到大内存呢，是吧。。。\n再次购买的内存虽然频率也是1600的，而且还是金属马甲条\n---------- 拿到手，依然激动的手，咔咔咔怼到主板上去，\n好了好了，这下可坏了！\n坏了坏了，这下可好了！\n单插左边的马甲条4根，或者单插右边裸条4根，都没有问题，只要混插，必定无法启动。\n拍下照片，询问 千问，答复如下。\n============\n建议全用镁光 RDIMM。理由是 X99-T8 这类板子的 BIOS 对 RDIMM 的适配最成熟，插满 8 条 32GB（256GB）的成功率明显高于 LRDIMM。海力士那几条可以留着或者出掉。\n好吧，那就全部都换成镁光的内存条。插满8根插槽，顺利启动。\n二、换电源\n经过与京东长城电源客服沟通，对方明确表示，1250W的巨龙电源，无法带动双7900xtx , 1650瓦的才可以带的动。好吧，那就不犹豫了，换货，换成1650W的巨龙电源。\n三、安装开放式机架（机箱）\n淘宝下单的机架到货了，安装好了，看起来效果还不错。就是有个问题，没法固定第二块 7900XTX， 机架边上没有空间了。。。难不成要搞成独立外挂式？\n和淘宝卖家沟通，原来要买那种上下两层的开放式机箱，显卡放在上面。好吧，第一款机架也不贵，20大洋，那就换一个上下层的，百八十大洋的。\n四、功耗\n之前，单卡7900XTX，128G内存，linux待机状态下，我用小米插座测试过，待机功耗大约是80瓦。忘了做截图。\n现在，单卡7900XTX，256G内存，linux待机状态下，小米插座测出来的待机功耗大约是100瓦。\n我能不能理解为，4根32G的DDR3的内存条，每条的待机功耗就是5瓦了。。。\n五、继续捯饬。。。。\n打算继续安装comfyui 和 minimax H3 ,来玩玩文生图和视频。还在找相关教程。\n有没有大佬给留个话，如何交给AI agent 一句话就可以安装 minimax H3的，类似 strata的那种。\n【Set up Strata on this PC for me: https://github.com/Niko1221/Strata - follow docs/AI_SETUP.md in that repository.】",
             "lead": "******* 又是一周的折腾，看着抡锤者论坛，捯饬自己的本地大模型，真的是很欢乐啊！一把年纪了，还在折腾。\n一、扩内存\n虽然看了大版主在油管的视频， 大版主不建议在X99上配置256G内存。 我犹豫再三，还是上个256G内存吧。万一以后某个大模型，需要用到大内存呢，是吧。。。\n再次购买的内存虽然频率也是1600的，而且还是金属马甲条\n---------- 拿到手，依然激动的手，咔咔咔怼到主板上去，\n好了好了，这下可坏了！\n坏了坏了，这下可好了！\n单插左边的马甲条4根，或者单插右边裸条4根，都没有问题，只要混插，必定无法启动。\n拍下照片，询问 千问，答复如下。\n============\n建议全用镁光 RDIMM。理由是 X99-T8 这类板子的 BIOS 对 RDIMM 的适配最成熟，插满 8 条 32GB（256GB）的成功率明显高于 LRDIMM。海力士那几条可以留着或者出掉。\n好吧，那就全部都换成镁光的内存条。插满8根插槽，顺利启动。",
             "chars": 1101,
@@ -542,7 +660,7 @@
           "published": "2026-11-29T06:48:54.000Z",
           "summary": "腾讯AI赛马：WorkBuddy已立 林, 方舟 2026-11-29 14:48:54 来源： 量子位 听雨 发自 凹非寺 量子位 | 公众号 QbitAI 在这一轮AI产品赛马上，无论腾讯内外， WorkBuddy无疑已经杀出重围，站稳了脚跟 。 毕竟，「wb」这个词以前还是微博的缩写，现在已经变成了WorkBuddy…… 11月18日，腾讯总裁刘炽平在三季度业绩会上披露，WorkBuddy最近7天的毛收入按年化折算超过5亿美元，是上线七年的腾讯会议的两倍以上。 单看三季度，WorkBuddy的收入是二季度的5倍以上。同期，腾讯云的模型即服务（MaaS）收入也达到上季度的三倍以上。",
           "content": {
-            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>腾讯AI赛马：WorkBuddy已立</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/linfangzhou\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">林, 方舟</a></em></span><span>2026-11-29</span><span>14:48:54</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<blockquote><p>听雨 发自 凹非寺</p><p>量子位 | 公众号 QbitAI</p></blockquote>\n<p>在这一轮AI产品赛马上，无论腾讯内外，<strong>WorkBuddy无疑已经杀出重围，站稳了脚跟</strong>。</p>\n<p>毕竟，「wb」这个词以前还是微博的缩写，现在已经变成了WorkBuddy……</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/aaca5d98b3970b082c2faa33427cf3ab.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>11月18日，腾讯总裁刘炽平在三季度业绩会上披露，WorkBuddy最近7天的毛收入按年化折算超过5亿美元，是上线七年的腾讯会议的两倍以上。</p>\n<p>单看三季度，WorkBuddy的收入是二季度的5倍以上。同期，腾讯云的模型即服务（MaaS）收入也达到上季度的三倍以上。</p>\n<p>马化腾在财报开篇点名WorkBuddy，把它列为腾讯云收入增长提速的驱动之一。</p>\n<p>用量也上来了。据腾讯披露，<strong>WorkBuddy日活用户已突破1000万，用户每天合计消耗超过100万亿Token</strong>。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/3a60a877f250a76951796539edcd2a50.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p><strong>按大模型Token消耗量计，腾讯认为WorkBuddy已成为国内规模最大的AI应用。</strong>今年6月才推出的企业版，也已落地50多个行业。</p>\n<p>从3月公测算起，WorkBuddy跑到这个位置，只用了八个多月。</p>\n<p>那么，同一批亮相的Agent里，<strong>WorkBuddy是怎么杀出来的？</strong></p>\n<h3>WorkBuddy是如何成长起来的？</h3>\n<p>今年1月中旬的一个周末，<strong>汪晟杰</strong>和几位同事连熬了两个通宵，赶出了WorkBuddy的第一个内部版本。</p>\n<p>当时，他们手里已经有一套现成的Agent框架，来自腾讯云的编程助手<strong>CodeBuddy</strong>。</p>\n<p>CodeBuddy于2024年5月发布，同样由汪晟杰团队打造。2025年7月，它升级为CodeBuddy IDE——一个让用户用自然对话完成产品构想、设计、开发、部署整条流程的AI工作台。</p>\n<p>但IDE这套界面是给开发者设计的，对平时不写代码的人来说，光是打开IDE，就可能不知道从哪儿下手。</p>\n<p>汪晟杰却留意到，腾讯研究院有一支团队，一群非程序员，已经在拿CodeBuddy搜论文、整理资料，让它根据材料生成分析。</p>\n<p>无独有偶，Anthropic也在这时推出了Claude Cowork，把Claude Code的Agent能力搬进桌面工作台，让平时不写代码的人也能用它处理日常工作。</p>\n<p>受此启发，汪晟杰决定，沿用CodeBuddy已经搭好的底座和Agent SDK，做一个面向普通办公用户的网页版工作台。</p>\n<p>团队给这款产品取名为WorkBuddy。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/8d21c3504540fffca9d0f51f498336c2.webp\" alt=\"\" loading=\"lazy\"><p>△WorkBuddy公测早期界面</p></div>\n<p>整个过程相当迅速，汪晟杰和同事通宵了两晚之后，就把演示视频发给了上级。极简对话界面，预装一批精选Skill，开箱即用。</p>\n<p>上级当晚拍板。周一，腾讯内网发起内测。</p>\n<p>一切就这样紧锣密鼓地铺开了。1月19日内部开放体验，2月6日开放外部内测申请，3月9日，WorkBuddy正式公测。</p>\n<p>HR、行政、运营这些非技术岗，包括以前从来没碰过CodeBuddy的人，都开始用WorkBuddy做数据分析、做报表、做自动化办公。</p>\n<p>据钛媒体报道，到3月公测前，腾讯内部已有超过2000名非技术岗员工每天在用WorkBuddy。</p>\n<p>正式公测第一天，泛开发者用户挤爆了服务，约一两个小时无法访问。</p>\n<p>也就是那段时间，OpenClaw在国内走红，各家大厂开始做自己的「龙虾」。</p>\n<p>WorkBuddy公测前后，腾讯电脑管家团队也拿出了一款基于OpenClaw的产品，叫<strong>QClaw</strong>。参与打造它的，是1999年出生、审计专业出身的产品经理<strong>张舒昱</strong>。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/436d411f78c7f008181d91f32d539155.jpeg\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>张舒昱后来回忆，QClaw是她参与打造的第一款C端产品。</p>\n<p>QClaw解决了一个问题，普通人怎么把「龙虾」装起来？团队把OpenClaw做成了可以一键部署的桌面客户端。装好后，用户可以在微信里给电脑上的Agent发消息，让它帮忙处理文件、设个定时提醒。</p>\n<p>QClaw火极一时，3月开启内测后，一周内便有数百万用户注册。3月20日，QClaw开启全量公测，取消了邀请码。</p>\n<p>当时，马化腾还在朋友圈转发了腾讯全系「龙虾」的介绍，顺手数了一遍：</p>\n<blockquote><p>自研龙虾、本地虾、云端虾、企业虾、云桌面虾，安全隔离虾房、云保安、知识库……还有一批产品陆续赶来。</p></blockquote>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/38cd7f8c6bb4438bca6c53a0248739f6.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>在此前的财报会中，马化腾也谈到了他对「养虾」的思考：</p>\n<p>龙虾应用能够让AI落地到各种丰富的场景中，而不像过去那样完全集中在ChatBot里，这能够更好地发挥腾讯资源，让各战线联合发力，也为正在开发中的微信Agent带来了启发。</p>\n<p>WorkBuddy和QClaw两款产品几乎同时冒头，也都能让Agent操作电脑，很快就有了腾讯内部<strong>「赛马」</strong>的说法。</p>\n<p>张舒昱离开腾讯后，曾在社交平台上回应，两款产品归同一个老板，有一段时间，连做增长的都是同一批人。</p>\n<p>到了5月下旬，腾讯的桌面Agent又多了一个。应用宝团队推出<strong>Marvis</strong>，用户说一句话，就能让它帮忙装软件、整理电脑里的文件。</p>\n<p>而这时候，公测两个多月的WorkBuddy已经跑到了<strong>国内效率AI智能体的日活第一</strong>，这是腾讯5月一季报给出的判断。</p>\n<p>在个人办公场景积累了一批用户后，WorkBuddy开始往企业办公延伸。当时，企业客户也已经能通过腾讯云的套餐用上WorkBuddy。</p>\n<p>6月5日，腾讯发布<strong>WorkBuddy企业版</strong>。原来是一个人在桌面上给Agent派活，现在员工可以在同一个项目空间里和Agent协作，企业也有了统一管理账号和权限的后台。</p>\n<p>到了7月，腾讯这场桌面Agent赛马已经有了眉目。从月活数据上看，WorkBuddy和QClaw两款产品的差距已经拉开。</p>\n<p>按QuestMobile的PC客户端口径，QClaw当月月活为225.9万，WorkBuddy则达到了658.2万，<strong>接近QClaw的三倍。</strong></p>\n<p>也是在这个月，腾讯动了组织架构。据雷峰网报道，7月20日，QClaw的相关业务和部分团队被调入WorkBuddy所在的云产品六部。</p>\n<p><strong>到了8月，腾讯内部对于几款赛马的AI产品的取舍变得更加明显。</strong></p>\n<p>在腾讯第二季度业绩会上，腾讯首席战略官James Mitchell告诉分析师，看到WorkBuddy快速增长后，公司在既有AI投资预算内大幅提高了它的优先级，同时调低了部分其他新AI产品的优先级。</p>\n<p>QClaw最终不敌WorkBuddy。9月24日，QClaw宣布将于三个月后停运，同时给老用户留了一个迁移入口，目的地就是WorkBuddy。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/17bb3cd3e44e9b9f811c2251ed5d3ac3.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>和Qclaw与WorkBuddy相比，Marvis的路线有些与众不同。它把重心放在了个人设备上，想帮用户管好电脑，以及电脑里的软件和文件。</p>\n<p>9月20日，负责人<strong>蔡建涛</strong>披露，Marvis<strong>用户规模较上线时增长近四倍</strong>，远程控制功能累计使用超过<strong>1800万次</strong>，人均Token消耗从首月约100万升至590万。</p>\n<p>四天后，就在QClaw宣布将停运的同一天，Marvis发了个新版。</p>\n<p>应用宝团队给它换了个定位，叫「AI管家」。团队发现，每天有四五万人用Marvis装软件，清C盘、整理文件、关掉开机自启也是常见用法。新版就把这些功能摆到了更显眼的位置。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/ae91fd346cba9da0683475a4f6957e49.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>到了11月，Marvis管的设备又多了一台——它上架了绿联NAS应用中心。</p>\n<p>NAS是网络附加存储，可以理解成一台连着家里网络的小型文件服务器，照片、视频和文档都能集中存在里面。装好Marvis后，用户在手机上交代一句，就能让它帮忙找视频、整理文件。</p>\n<p>说回WorkBuddy。到了秋天，腾讯已经把它当成办公Agent的主力来推，管理层不仅明确提高了它的投入优先级，算力也优先保障它的推理需求。</p>\n<p>10月，腾讯自己的办公产品也陆续接了进来。</p>\n<p>10月14日，WorkBuddy和企业微信双向接通。比如群里刚讨论完一个需求，员工就能在企微里给它派活。WorkBuddy按权限读取群消息和相关文件，整理成文档，再把结果发回群里。</p>\n<p>10月29日，腾讯在全球数字生态大会上发布<strong>Buddy One</strong>，让腾讯文档、腾讯会议、腾讯网盘和ima共用WorkBuddy的Agent底座，关联账号后，AI积分也能通用。查外部资料时，WorkBuddy还可以调用元宝搜索。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/c6d92234ecc249f1c0e9de7a922834ba.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>也是在这次大会上，汤道生给了WorkBuddy一个明确的定位——<strong>腾讯现阶段的重要战略产品</strong>。</p>\n<p>到11月，腾讯再次发生组织架构调整。据《中国企业家》报道，ima团队已经开始和WorkBuddy团队混合办公，一些成员也转岗到了WorkBuddy。</p>\n<p>可见，腾讯内部的资源、人力、算力，都在向这个仅诞生八个月的年轻AI产品聚集。</p>\n<h3>现阶段腾讯AI入口的「三足鼎立」</h3>\n<p>现阶段，腾讯有三个主要的AI入口。</p>\n<p><strong>WorkBuddy负责办公，元宝是独立的AI助手，小微则把AI放进了微信。</strong></p>\n<p>先看WorkBuddy，<strong>它已经开始为腾讯云贡献收入。</strong></p>\n<p>三季度，腾讯云服务收入的同比增速从21%提到35%，WorkBuddy与模型即服务（MaaS）、GPU租赁共同推动了增长。</p>\n<p>据刘炽平介绍，WorkBuddy采用「免费使用、付费订阅和按用量增购」相结合的营收模式。</p>\n<p>用户可以先免费体验，订阅后获得更多使用额度，也可根据任务需求额外购买额度。腾讯表示，付费用户增加和企业客户的早期采用，是WorkBuddy三季度收入增长的主要原因。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/15b4beabc2231f224a2a08f035c51141.webp\" alt=\"\" loading=\"lazy\"><p>△AI生成</p></div>\n<p><strong>元宝的重心回到了能力建设。</strong></p>\n<p></p>",
+            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>腾讯AI赛马：WorkBuddy已立</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/linfangzhou\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">林, 方舟</a></em></span><span>2026-11-29</span><span>14:48:54</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<blockquote><p>听雨 发自 凹非寺</p><p>量子位 | 公众号 QbitAI</p></blockquote>\n<p>在这一轮AI产品赛马上，无论腾讯内外，<strong>WorkBuddy无疑已经杀出重围，站稳了脚跟</strong>。</p>\n<p>毕竟，「wb」这个词以前还是微博的缩写，现在已经变成了WorkBuddy……</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/aaca5d98b3970b082c2faa33427cf3ab.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>11月18日，腾讯总裁刘炽平在三季度业绩会上披露，WorkBuddy最近7天的毛收入按年化折算超过5亿美元，是上线七年的腾讯会议的两倍以上。</p>\n<p>单看三季度，WorkBuddy的收入是二季度的5倍以上。同期，腾讯云的模型即服务（MaaS）收入也达到上季度的三倍以上。</p>\n<p>马化腾在财报开篇点名WorkBuddy，把它列为腾讯云收入增长提速的驱动之一。</p>\n<p>用量也上来了。据腾讯披露，<strong>WorkBuddy日活用户已突破1000万，用户每天合计消耗超过100万亿Token</strong>。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/3a60a877f250a76951796539edcd2a50.webp\" alt=\"\" loading=\"lazy\"></div>\n<p><strong>按大模型Token消耗量计，腾讯认为WorkBuddy已成为国内规模最大的AI应用。</strong>今年6月才推出的企业版，也已落地50多个行业。</p>\n<p>从3月公测算起，WorkBuddy跑到这个位置，只用了八个多月。</p>\n<p>那么，同一批亮相的Agent里，<strong>WorkBuddy是怎么杀出来的？</strong></p>\n<h3>WorkBuddy是如何成长起来的？</h3>\n<p>今年1月中旬的一个周末，<strong>汪晟杰</strong>和几位同事连熬了两个通宵，赶出了WorkBuddy的第一个内部版本。</p>\n<p>当时，他们手里已经有一套现成的Agent框架，来自腾讯云的编程助手<strong>CodeBuddy</strong>。</p>\n<p>CodeBuddy于2024年5月发布，同样由汪晟杰团队打造。2025年7月，它升级为CodeBuddy IDE——一个让用户用自然对话完成产品构想、设计、开发、部署整条流程的AI工作台。</p>\n<p>但IDE这套界面是给开发者设计的，对平时不写代码的人来说，光是打开IDE，就可能不知道从哪儿下手。</p>\n<p>汪晟杰却留意到，腾讯研究院有一支团队，一群非程序员，已经在拿CodeBuddy搜论文、整理资料，让它根据材料生成分析。</p>\n<p>无独有偶，Anthropic也在这时推出了Claude Cowork，把Claude Code的Agent能力搬进桌面工作台，让平时不写代码的人也能用它处理日常工作。</p>\n<p>受此启发，汪晟杰决定，沿用CodeBuddy已经搭好的底座和Agent SDK，做一个面向普通办公用户的网页版工作台。</p>\n<p>团队给这款产品取名为WorkBuddy。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/8d21c3504540fffca9d0f51f498336c2.webp\" alt=\"\" loading=\"lazy\"><p>△WorkBuddy公测早期界面</p></div>\n<p>整个过程相当迅速，汪晟杰和同事通宵了两晚之后，就把演示视频发给了上级。极简对话界面，预装一批精选Skill，开箱即用。</p>\n<p>上级当晚拍板。周一，腾讯内网发起内测。</p>\n<p>一切就这样紧锣密鼓地铺开了。1月19日内部开放体验，2月6日开放外部内测申请，3月9日，WorkBuddy正式公测。</p>\n<p>HR、行政、运营这些非技术岗，包括以前从来没碰过CodeBuddy的人，都开始用WorkBuddy做数据分析、做报表、做自动化办公。</p>\n<p>据钛媒体报道，到3月公测前，腾讯内部已有超过2000名非技术岗员工每天在用WorkBuddy。</p>\n<p>正式公测第一天，泛开发者用户挤爆了服务，约一两个小时无法访问。</p>\n<p>也就是那段时间，OpenClaw在国内走红，各家大厂开始做自己的「龙虾」。</p>\n<p>WorkBuddy公测前后，腾讯电脑管家团队也拿出了一款基于OpenClaw的产品，叫<strong>QClaw</strong>。参与打造它的，是1999年出生、审计专业出身的产品经理<strong>张舒昱</strong>。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/436d411f78c7f008181d91f32d539155.jpeg\" alt=\"\" loading=\"lazy\"></div>\n<p>张舒昱后来回忆，QClaw是她参与打造的第一款C端产品。</p>\n<p>QClaw解决了一个问题，普通人怎么把「龙虾」装起来？团队把OpenClaw做成了可以一键部署的桌面客户端。装好后，用户可以在微信里给电脑上的Agent发消息，让它帮忙处理文件、设个定时提醒。</p>\n<p>QClaw火极一时，3月开启内测后，一周内便有数百万用户注册。3月20日，QClaw开启全量公测，取消了邀请码。</p>\n<p>当时，马化腾还在朋友圈转发了腾讯全系「龙虾」的介绍，顺手数了一遍：</p>\n<blockquote><p>自研龙虾、本地虾、云端虾、企业虾、云桌面虾，安全隔离虾房、云保安、知识库……还有一批产品陆续赶来。</p></blockquote>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/38cd7f8c6bb4438bca6c53a0248739f6.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>在此前的财报会中，马化腾也谈到了他对「养虾」的思考：</p>\n<p>龙虾应用能够让AI落地到各种丰富的场景中，而不像过去那样完全集中在ChatBot里，这能够更好地发挥腾讯资源，让各战线联合发力，也为正在开发中的微信Agent带来了启发。</p>\n<p>WorkBuddy和QClaw两款产品几乎同时冒头，也都能让Agent操作电脑，很快就有了腾讯内部<strong>「赛马」</strong>的说法。</p>\n<p>张舒昱离开腾讯后，曾在社交平台上回应，两款产品归同一个老板，有一段时间，连做增长的都是同一批人。</p>\n<p>到了5月下旬，腾讯的桌面Agent又多了一个。应用宝团队推出<strong>Marvis</strong>，用户说一句话，就能让它帮忙装软件、整理电脑里的文件。</p>\n<p>而这时候，公测两个多月的WorkBuddy已经跑到了<strong>国内效率AI智能体的日活第一</strong>，这是腾讯5月一季报给出的判断。</p>\n<p>在个人办公场景积累了一批用户后，WorkBuddy开始往企业办公延伸。当时，企业客户也已经能通过腾讯云的套餐用上WorkBuddy。</p>\n<p>6月5日，腾讯发布<strong>WorkBuddy企业版</strong>。原来是一个人在桌面上给Agent派活，现在员工可以在同一个项目空间里和Agent协作，企业也有了统一管理账号和权限的后台。</p>\n<p>到了7月，腾讯这场桌面Agent赛马已经有了眉目。从月活数据上看，WorkBuddy和QClaw两款产品的差距已经拉开。</p>\n<p>按QuestMobile的PC客户端口径，QClaw当月月活为225.9万，WorkBuddy则达到了658.2万，<strong>接近QClaw的三倍。</strong></p>\n<p>也是在这个月，腾讯动了组织架构。据雷峰网报道，7月20日，QClaw的相关业务和部分团队被调入WorkBuddy所在的云产品六部。</p>\n<p><strong>到了8月，腾讯内部对于几款赛马的AI产品的取舍变得更加明显。</strong></p>\n<p>在腾讯第二季度业绩会上，腾讯首席战略官James Mitchell告诉分析师，看到WorkBuddy快速增长后，公司在既有AI投资预算内大幅提高了它的优先级，同时调低了部分其他新AI产品的优先级。</p>\n<p>QClaw最终不敌WorkBuddy。9月24日，QClaw宣布将于三个月后停运，同时给老用户留了一个迁移入口，目的地就是WorkBuddy。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/17bb3cd3e44e9b9f811c2251ed5d3ac3.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>和Qclaw与WorkBuddy相比，Marvis的路线有些与众不同。它把重心放在了个人设备上，想帮用户管好电脑，以及电脑里的软件和文件。</p>\n<p>9月20日，负责人<strong>蔡建涛</strong>披露，Marvis<strong>用户规模较上线时增长近四倍</strong>，远程控制功能累计使用超过<strong>1800万次</strong>，人均Token消耗从首月约100万升至590万。</p>\n<p>四天后，就在QClaw宣布将停运的同一天，Marvis发了个新版。</p>\n<p>应用宝团队给它换了个定位，叫「AI管家」。团队发现，每天有四五万人用Marvis装软件，清C盘、整理文件、关掉开机自启也是常见用法。新版就把这些功能摆到了更显眼的位置。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/ae91fd346cba9da0683475a4f6957e49.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>到了11月，Marvis管的设备又多了一台——它上架了绿联NAS应用中心。</p>\n<p>NAS是网络附加存储，可以理解成一台连着家里网络的小型文件服务器，照片、视频和文档都能集中存在里面。装好Marvis后，用户在手机上交代一句，就能让它帮忙找视频、整理文件。</p>\n<p>说回WorkBuddy。到了秋天，腾讯已经把它当成办公Agent的主力来推，管理层不仅明确提高了它的投入优先级，算力也优先保障它的推理需求。</p>\n<p>10月，腾讯自己的办公产品也陆续接了进来。</p>\n<p>10月14日，WorkBuddy和企业微信双向接通。比如群里刚讨论完一个需求，员工就能在企微里给它派活。WorkBuddy按权限读取群消息和相关文件，整理成文档，再把结果发回群里。</p>\n<p>10月29日，腾讯在全球数字生态大会上发布<strong>Buddy One</strong>，让腾讯文档、腾讯会议、腾讯网盘和ima共用WorkBuddy的Agent底座，关联账号后，AI积分也能通用。查外部资料时，WorkBuddy还可以调用元宝搜索。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/c6d92234ecc249f1c0e9de7a922834ba.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>也是在这次大会上，汤道生给了WorkBuddy一个明确的定位——<strong>腾讯现阶段的重要战略产品</strong>。</p>\n<p>到11月，腾讯再次发生组织架构调整。据《中国企业家》报道，ima团队已经开始和WorkBuddy团队混合办公，一些成员也转岗到了WorkBuddy。</p>\n<p>可见，腾讯内部的资源、人力、算力，都在向这个仅诞生八个月的年轻AI产品聚集。</p>\n<h3>现阶段腾讯AI入口的「三足鼎立」</h3>\n<p>现阶段，腾讯有三个主要的AI入口。</p>\n<p><strong>WorkBuddy负责办公，元宝是独立的AI助手，小微则把AI放进了微信。</strong></p>\n<p>先看WorkBuddy，<strong>它已经开始为腾讯云贡献收入。</strong></p>\n<p>三季度，腾讯云服务收入的同比增速从21%提到35%，WorkBuddy与模型即服务（MaaS）、GPU租赁共同推动了增长。</p>\n<p>据刘炽平介绍，WorkBuddy采用「免费使用、付费订阅和按用量增购」相结合的营收模式。</p>\n<p>用户可以先免费体验，订阅后获得更多使用额度，也可根据任务需求额外购买额度。腾讯表示，付费用户增加和企业客户的早期采用，是WorkBuddy三季度收入增长的主要原因。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/11/15b4beabc2231f224a2a08f035c51141.webp\" alt=\"\" loading=\"lazy\"><p>△AI生成</p></div>\n<p><strong>元宝的重心回到了能力建设。</strong></p>",
             "text": "腾讯AI赛马：WorkBuddy已立\n林, 方舟 2026-11-29 14:48:54 来源： 量子位\n听雨 发自 凹非寺\n量子位 | 公众号 QbitAI\n在这一轮AI产品赛马上，无论腾讯内外， WorkBuddy无疑已经杀出重围，站稳了脚跟 。\n毕竟，「wb」这个词以前还是微博的缩写，现在已经变成了WorkBuddy……\n11月18日，腾讯总裁刘炽平在三季度业绩会上披露，WorkBuddy最近7天的毛收入按年化折算超过5亿美元，是上线七年的腾讯会议的两倍以上。\n单看三季度，WorkBuddy的收入是二季度的5倍以上。同期，腾讯云的模型即服务（MaaS）收入也达到上季度的三倍以上。\n马化腾在财报开篇点名WorkBuddy，把它列为腾讯云收入增长提速的驱动之一。\n用量也上来了。据腾讯披露， WorkBuddy日活用户已突破1000万，用户每天合计消耗超过100万亿Token 。\n按大模型Token消耗量计，腾讯认为WorkBuddy已成为国内规模最大的AI应用。 今年6月才推出的企业版，也已落地50多个行业。\n从3月公测算起，WorkBuddy跑到这个位置，只用了八个多月。\n那么，同一批亮相的Agent里， WorkBuddy是怎么杀出来的？\nWorkBuddy是如何成长起来的？\n今年1月中旬的一个周末， 汪晟杰 和几位同事连熬了两个通宵，赶出了WorkBuddy的第一个内部版本。\n当时，他们手里已经有一套现成的Agent框架，来自腾讯云的编程助手 CodeBuddy 。\nCodeBuddy于2024年5月发布，同样由汪晟杰团队打造。2025年7月，它升级为CodeBuddy IDE——一个让用户用自然对话完成产品构想、设计、开发、部署整条流程的AI工作台。\n但IDE这套界面是给开发者设计的，对平时不写代码的人来说，光是打开IDE，就可能不知道从哪儿下手。\n汪晟杰却留意到，腾讯研究院有一支团队，一群非程序员，已经在拿CodeBuddy搜论文、整理资料，让它根据材料生成分析。\n无独有偶，Anthropic也在这时推出了Claude Cowork，把Claude Code的Agent能力搬进桌面工作台，让平时不写代码的人也能用它处理日常工作。\n受此启发，汪晟杰决定，沿用CodeBuddy已经搭好的底座和Agent SDK，做一个面向普通办公用户的网页版工作台。\n团队给这款产品取名为WorkBuddy。\n△WorkBuddy公测早期界面\n整个过程相当迅速，汪晟杰和同事通宵了两晚之后，就把演示视频发给了上级。极简对话界面，预装一批精选Skill，开箱即用。\n上级当晚拍板。周一，腾讯内网发起内测。\n一切就这样紧锣密鼓地铺开了。1月19日内部开放体验，2月6日开放外部内测申请，3月9日，WorkBuddy正式公测。\nHR、行政、运营这些非技术岗，包括以前从来没碰过CodeBuddy的人，都开始用WorkBuddy做数据分析、做报表、做自动化办公。\n据钛媒体报道，到3月公测前，腾讯内部已有超过2000名非技术岗员工每天在用WorkBuddy。\n正式公测第一天，泛开发者用户挤爆了服务，约一两个小时无法访问。\n也就是那段时间，OpenClaw在国内走红，各家大厂开始做自己的「龙虾」。\nWorkBuddy公测前后，腾讯电脑管家团队也拿出了一款基于OpenClaw的产品，叫 QClaw 。参与打造它的，是1999年出生、审计专业出身的产品经理 张舒昱 。\n张舒昱后来回忆，QClaw是她参与打造的第一款C端产品。\nQClaw解决了一个问题，普通人怎么把「龙虾」装起来？团队把OpenClaw做成了可以一键部署的桌面客户端。装好后，用户可以在微信里给电脑上的Agent发消息，让它帮忙处理文件、设个定时提醒。\nQClaw火极一时，3月开启内测后，一周内便有数百万用户注册。3月20日，QClaw开启全量公测，取消了邀请码。\n当时，马化腾还在朋友圈转发了腾讯全系「龙虾」的介绍，顺手数了一遍：\n自研龙虾、本地虾、云端虾、企业虾、云桌面虾，安全隔离虾房、云保安、知识库……还有一批产品陆续赶来。\n在此前的财报会中，马化腾也谈到了他对「养虾」的思考：\n龙虾应用能够让AI落地到各种丰富的场景中，而不像过去那样完全集中在ChatBot里，这能够更好地发挥腾讯资源，让各战线联合发力，也为正在开发中的微信Agent带来了启发。\nWorkBuddy和QClaw两款产品几乎同时冒头，也都能让Agent操作电脑，很快就有了腾讯内部 「赛马」 的说法。\n张舒昱离开腾讯后，曾在社交平台上回应，两款产品归同一个老板，有一段时间，连做增长的都是同一批人。\n到了5月下旬，腾讯的桌面Agent又多了一个。应用宝团队推出 Marvis ，用户说一句话，就能让它帮忙装软件、整理电脑里的文件。\n而这时候，公测两个多月的WorkBuddy已经跑到了 国内效率AI智能体的日活第一 ，这是腾讯5月一季报给出的判断。\n在个人办公场景积累了一批用户后，WorkBuddy开始往企业办公延伸。当时，企业客户也已经能通过腾讯云的套餐用上WorkBuddy。\n6月5日，腾讯发布 WorkBuddy企业版 。原来是一个人在桌面上给Agent派活，现在员工可以在同一个项目空间里和Agent协作，企业也有了统一管理账号和权限的后台。\n到了7月，腾讯这场桌面Agent赛马已经有了眉目。从月活数据上看，WorkBuddy和QClaw两款产品的差距已经拉开。\n按QuestMobile的PC客户端口径，QClaw当月月活为225.9万，WorkBuddy则达到了658.2万， 接近QClaw的三倍。\n也是在这个月，腾讯动了组织架构。据雷峰网报道，7月20日，QClaw的相关业务和部分团队被调入WorkBuddy所在的云产品六部。\n到了8月，腾讯内部对于几款赛马的AI产品的取舍变得更加明显。\n在腾讯第二季度业绩会上，腾讯首席战略官James Mitchell告诉分析师，看到WorkBuddy快速增长后，公司在既有AI投资预算内大幅提高了它的优先级，同时调低了部分其他新AI产品的优先级。\nQClaw最终不敌WorkBuddy。9月24日，QClaw宣布将于三个月后停运，同时给老用户留了一个迁移入口，目的地就是WorkBuddy。\n和Qclaw与WorkBuddy相比，Marvis的路线有些与众不同。它把重心放在了个人设备上，想帮用户管好电脑，以及电脑里的软件和文件。\n9月20日，负责人 蔡建涛 披露，Marvis 用户规模较上线时增长近四倍 ，远程控制功能累计使用超过 1800万次 ，人均Token消耗从首月约100万升至590万。\n四天后，就在QClaw宣布将停运的同一天，Marvis发了个新版。\n应用宝团队给它换了个定位，叫「AI管家」。团队发现，每天有四五万人用Marvis装软件，清C盘、整理文件、关掉开机自启也是常见用法。新版就把这些功能摆到了更显眼的位置。\n到了11月，Marvis管的设备又多了一台——它上架了绿联NAS应用中心。\nNAS是网络附加存储，可以理解成一台连着家里网络的小型文件服务器，照片、视频和文档都能集中存在里面。装好Marvis后，用户在手机上交代一句，就能让它帮忙找视频、整理文件。\n说回WorkBuddy。到了秋天，腾讯已经把它当成办公Agent的主力来推，管理层不仅明确提高了它的投入优先级，算力也优先保障它的推理需求。\n10月，腾讯自己的办公产品也陆续接了进来。\n10月14日，WorkBuddy和企业微信双向接通。比如群里刚讨论完一个需求，员工就能在企微里给它派活。WorkBuddy按权限读取群消息和相关文件，整理成文档，再把结果发回群里。\n10月29日，腾讯在全球数字生态大会上发布 Buddy One ，让腾讯文档、腾讯会议、腾讯网盘和ima共用WorkBuddy的Agent底座，关联账号后，AI积分也能通用。查外部资料时，WorkBuddy还可以调用元宝搜索。\n也是在这次大会上，汤道生给了WorkBuddy一个明确的定位—— 腾讯现阶段的重要战略产品 。\n到11月，腾讯再次发生组织架构调整。据《中国企业家》报道，ima团队已经开始和WorkBuddy团队混合办公，一些成员也转岗到了WorkBuddy。\n可见，腾讯内部的资源、人力、算力，都在向这个仅诞生八个月的年轻AI产品聚集。\n现阶段腾讯AI入口的「三足鼎立」\n现阶段，腾讯有三个主要的AI入口。\nWorkBuddy负责办公，元宝是独立的AI助手，小微则把AI放进了微信。\n先看WorkBuddy， 它已经开始为腾讯云贡献收入。\n三季度，腾讯云服务收入的同比增速从21%提到35%，WorkBuddy与模型即服务（MaaS）、GPU租赁共同推动了增长。\n据刘炽平介绍，WorkBuddy采用「免费使用、付费订阅和按用量增购」相结合的营收模式。\n用户可以先免费体验，订阅后获得更多使用额度，也可根据任务需求额外购买额度。腾讯表示，付费用户增加和企业客户的早期采用，是WorkBuddy三季度收入增长的主要原因。\n△AI生成\n元宝的重心回到了能力建设。",
             "lead": "腾讯AI赛马：WorkBuddy已立\n林, 方舟 2026-11-29 14:48:54 来源： 量子位\n听雨 发自 凹非寺\n量子位 | 公众号 QbitAI\n在这一轮AI产品赛马上，无论腾讯内外， WorkBuddy无疑已经杀出重围，站稳了脚跟 。\n毕竟，「wb」这个词以前还是微博的缩写，现在已经变成了WorkBuddy……\n11月18日，腾讯总裁刘炽平在三季度业绩会上披露，WorkBuddy最近7天的毛收入按年化折算超过5亿美元，是上线七年的腾讯会议的两倍以上。\n单看三季度，WorkBuddy的收入是二季度的5倍以上。同期，腾讯云的模型即服务（MaaS）收入也达到上季度的三倍以上。",
             "chars": 6449,
@@ -616,6 +734,127 @@
             "tutorial",
             "hardware"
           ]
+        },
+        {
+          "sourceId": "lcz-web",
+          "sourceName": "抡锤者 建站与网络赚钱",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "money",
+          "categories": [],
+          "author": "williamlouis",
+          "id": "3401",
+          "title": "IPv6知识讨论及讲解。近期随着IPv6地址的重要性逐步提升。此贴会挑触及关键知识的提问回答。",
+          "url": "https://lcz.me/topic/3401",
+          "published": "2026-11-29T23:39:21.933Z",
+          "summary": "IPv6 知识总结与家庭组网要点 一、IPv6 核心概念速览 1. 地址格式 128 位，写成 8 组十六进制，如 240e:1234:abcd::1 （ :: 表示连续的全零段，只能用一次） 常见段： 2408: （移动）、 240e: （电信）、 2400:cb00 等（国际）； fe80:: 开头是链路本地地址（类似 IPv4 的 169.254） 一个接口通常有多个地址：链路本地（fe80::）+ 全局单播（公网）+ 临时地址（隐私扩展） 2. 前缀与子网划分 IPv6 不再有\"子网掩码\"的说法，而是 前缀长度 ，家庭用户一般拿到 /60 、 /56 或 /64 /64 是最小子网单元（SLAAC 要求），也就是说 /64…",
+          "metrics": {
+            "points": 0,
+            "comments": 0,
+            "views": 28
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3>IPv6 知识总结与家庭组网要点</h3>\n<h3>一、IPv6 核心概念速览</h3>\n<p><strong>1. 地址格式</strong></p>\n<ul><li>128 位，写成 8 组十六进制，如<code>240e:1234:abcd::1</code>（<code>::</code>表示连续的全零段，只能用一次）</li><li>常见段：<code>2408:</code>（移动）、<code>240e:</code>（电信）、<code>2400:cb00</code>等（国际）；<code>fe80::</code>开头是链路本地地址（类似 IPv4 的 169.254）</li><li>一个接口通常有多个地址：链路本地（fe80::）+ 全局单播（公网）+ 临时地址（隐私扩展）</li></ul>\n<p><strong>2. 前缀与子网划分</strong></p>\n<ul><li>IPv6 不再有\"子网掩码\"的说法，而是<strong>前缀长度</strong>，家庭用户一般拿到<code>/60</code>、<code>/56</code>或<code>/64</code></li><li><code>/64</code>是最小子网单元（SLAAC 要求），也就是说<code>/64</code>只能做一个网段，<strong>无法再划分</strong></li><li>如果运营商只给<code>/64</code>，而你有多个 VLAN/网段需求，就会非常难受——这是组网最常见的坑</li></ul>\n<p><strong>3. 地址分配方式（重点）</strong></p>\n<ul><li><strong>SLAAC</strong>（无状态自动配置）：路由器发 RA（路由通告），设备自己生成地址后缀。简单但没有 DNS 下发能力</li><li><strong>DHCPv6 有状态</strong>：服务器统一分配地址和 DNS</li><li><strong>DHCPv6 无状态（RA + O 标志）</strong>：地址靠 SLAAC，DNS 靠 DHCPv6</li><li>实际组网一般三件套都开：RA + SLAAC + DHCPv6，保证手机（iOS/安卓）和电脑都能拿到地址和 DNS</li></ul>\n<p><strong>4. ND 协议</strong></p>\n<ul><li>替代 IPv4 的 ARP，用 ICMPv6 实现邻居发现、路由器发现（即 RA）。所以 IPv6 下<strong>ICMPv6 不能被防火墙全封</strong>，否则无法上网</li></ul>\n<p><strong>5. PD（Prefix Delegation，前缀委派）</strong></p>\n<ul><li>运营商不会只给你一个地址，而是<strong>委派一个前缀</strong>给你的路由器，路由器再切分给下游设备</li><li>这是\"一个公网 IPv6 全家用\"的关键机制，路由器 WAN 侧必须是<strong>DHCPv6-PD</strong>，而不是普通的 DHCPv6</li></ul>\n<hr><h3>二、IPv6 组网必备要点</h3>\n<h3>1. 光猫工作模式：桥接 vs 路由</h3>\n<p>这是光猫到路由器之间最关键的决定。</p>\n<p><strong>方案 A：光猫桥接（强烈推荐）</strong></p>\n<ul><li>光猫只做光电转换，路由器 PPPoE 拨号</li><li>路由器直接作为 IPv6 边界设备：WAN 侧通过 DHCPv6-PD 拿到前缀，LAN 侧广播 RA 下发给全家设备</li><li>前缀委派链路完整（运营商 → 路由器），能拿到完整的 /60 或 /56</li><li>配置统一在路由器上管理，防火墙规则也只在一处</li></ul>\n<p><strong>方案 B：光猫路由模式</strong></p>\n<ul><li>光猫 PPPoE 拨号并持有前缀，你的路由器接在光猫 LAN 口成为\"二级路由\"</li><li><strong>问题：绝大多数运营商光猫只给自己分配前缀，不会继续向下委派 PD（没有 PD Relay 功能）</strong></li><li>结果：路由器 WAN 口只能拿到一个 /64 或单个地址，下游设备要么没 IPv6，要么被迫用 NAT66（违背 IPv6 设计初衷，能跑但不推荐）</li><li>补救办法：找光猫的\"PD 中继/前缀下放\"选项（部分省份电信光猫有），或把路由器设为 AP/桥接模式，让设备直接从光猫拿地址</li></ul>\n<h3>2. 桥接模式的实施步骤</h3>\n<ol><li>拿到光猫超级管理员密码（不同运营商方法不同：有的是<code>telecomadmin/nE7#a%5m</code>，有的需向装维师傅要，有的用特定工具读取）</li><li>光猫里将 WAN 连接改为<strong>桥接（Bridge）模式</strong>，绑定网口，记下 VLAN ID</li><li>路由器 WAN 口 PPPoE 拨号，<strong>VLAN 设置与光猫一致</strong></li><li>路由器 IPv6 设置：<ul><li>WAN：DHCPv6-PD，请求前缀长度尽量大（/56 或 /60）</li></ul></li><li>LAN：开启 RA + SLAAC + DHCPv6（无状态），下发 DNS</li><li>确认路由器拿到 PD 后，LAN 侧设备能拿到<code>240x:</code>开头的地址，且<code>test-ipv6.com</code>测试通过</li></ol>\n<h3>3. 防火墙与安全（IPv6 特有的重要点）</h3>\n<ul><li>IPv6 设备是<strong>全局可路由</strong>的，每台设备都有公网地址，不再依赖 NAT 提供\"被动防护\"</li><li>路由器必须开启 IPv6 防火墙：<ul><li><strong>默认拒绝入站</strong>（WAN → LAN），允许已建立连接和 ICMPv6（尤其 RA、NS/NA 类型）</li></ul></li><li>如果有 NAS、HomeLab、远程访问需求，按需放行<strong>特定端口到特定内网设备</strong>，相当于 IPv4 的端口转发，但目标地址是设备本身的 IPv6 地址</li></ul>\n<li>内网设备自身的防火墙也要打开（Windows/macOS 默认都有），不能像以前那样依赖 NAT 的\"隐身\"</li>\n<h3>4. 常见坑位清单</h3>\n<table><thead><tr><th>问题</th><th>原因与对策</th></tr></thead><tbody><tr><td>路由器拿不到前缀</td><td>WAN 模式不是 DHCPv6-PD；或光猫路由模式下不支持 PD 中继</td></tr><tr><td>只有 /64，无法分多个网段</td><td>运营商限制；单网段够用就行，多网段需求只能找运营商或用 NDP 代理/NAT66 变通</td></tr><tr><td>能拿地址但无法上网</td><td>ICMPv6 被防火墙全封；或 RA 的 M/O 标志配置错误</td></tr><tr><td>iPhone 有 IPv6、Windows 没有</td><td>iOS 只支持 SLAAC 不支持 DHCPv6 有状态，需开 RA</td></tr><tr><td>优先走 IPv4</td><td>路由器未开启 IPv6 优先（Happy Eyeballs 一般自动处理，双栈环境下无碍）</td></tr><tr><td>DDNS / 外网访问</td><td>需要 DDNS 支持 AAAA 记录（如 Cloudflare）；注意很多运营商<strong>封禁家庭宽带的 80/443 端口</strong>，Web 服务需换端口</td></tr><tr><td>地址经常变</td><td>正常的，IPv6 前缀会变（尤其重拨后），不要硬编码地址，用 DDNS + 防火墙域名规则</td></tr></tbody></table>\n<h3>5. 其他建议</h3>\n<ul><li><strong>关闭 IPv4 的 NAT 环路问题</strong>：双栈环境下 DNS 同时返回 A 和 AAAA 记录，大多数系统会优先走 IPv6（Happy Eyeballs），两条链路都要测速确认质量</li><li><strong>隐私扩展临时地址</strong>：终端默认开启即可，无需干预</li><li><strong>ULA 本地地址</strong>（<code>fd00::/8</code>）：自建内网服务时建议给内网服务配 ULA 地址做兜底，公网前缀变化不影响内网互访</li><li>多拨/多 WAN 环境下 IPv6 前缀策略更复杂，一般家庭单线无需考虑</li></ul>\n<hr><h3>三、一句话总结</h3>\n<blockquote><p><strong>光猫改桥接 → 路由器 PPPoE 拨号并开启 DHCPv6-PD 拿前缀 → LAN 侧 RA+SLAAC+DHCPv6 全家下发 → 路由器 IPv6 防火墙默认拒入站、放行 ICMPv6 → 需要外网访问的用 DDNS(AAAA)+按需开端口。</strong></p></blockquote>\n<p>核心就两件事：<strong>保证 PD 委派链完整（桥接是最佳保障）</strong>，以及<strong>用防火墙取代 NAT 作为安全边界</strong>。</p>\n<p>今天折腾了一下IPv6。想国内任意地点访问自己的设备。不借用任何插件或软体。学习下IPv6是最方便的方式。<br>当然还是要借助DeepSeek 在线AI。测了几个其他的在线，在获取root的时候拒绝。或缺少相关知识没法实现。大家可以避坑。直接上DS就行。</p>",
+            "text": "IPv6 知识总结与家庭组网要点\n一、IPv6 核心概念速览\n1. 地址格式\n128 位，写成 8 组十六进制，如 240e:1234:abcd::1 （ :: 表示连续的全零段，只能用一次）\n常见段： 2408: （移动）、 240e: （电信）、 2400:cb00 等（国际）； fe80:: 开头是链路本地地址（类似 IPv4 的 169.254）\n一个接口通常有多个地址：链路本地（fe80::）+ 全局单播（公网）+ 临时地址（隐私扩展）\n2. 前缀与子网划分\nIPv6 不再有\"子网掩码\"的说法，而是 前缀长度 ，家庭用户一般拿到 /60 、 /56 或 /64\n/64 是最小子网单元（SLAAC 要求），也就是说 /64 只能做一个网段， 无法再划分\n如果运营商只给 /64 ，而你有多个 VLAN/网段需求，就会非常难受——这是组网最常见的坑\n3. 地址分配方式（重点）\nSLAAC （无状态自动配置）：路由器发 RA（路由通告），设备自己生成地址后缀。简单但没有 DNS 下发能力\nDHCPv6 有状态 ：服务器统一分配地址和 DNS\nDHCPv6 无状态（RA + O 标志） ：地址靠 SLAAC，DNS 靠 DHCPv6\n实际组网一般三件套都开：RA + SLAAC + DHCPv6，保证手机（iOS/安卓）和电脑都能拿到地址和 DNS\n4. ND 协议\n替代 IPv4 的 ARP，用 ICMPv6 实现邻居发现、路由器发现（即 RA）。所以 IPv6 下 ICMPv6 不能被防火墙全封 ，否则无法上网\n5. PD（Prefix Delegation，前缀委派）\n运营商不会只给你一个地址，而是 委派一个前缀 给你的路由器，路由器再切分给下游设备\n这是\"一个公网 IPv6 全家用\"的关键机制，路由器 WAN 侧必须是 DHCPv6-PD ，而不是普通的 DHCPv6\n二、IPv6 组网必备要点\n1. 光猫工作模式：桥接 vs 路由\n这是光猫到路由器之间最关键的决定。\n方案 A：光猫桥接（强烈推荐）\n光猫只做光电转换，路由器 PPPoE 拨号\n路由器直接作为 IPv6 边界设备：WAN 侧通过 DHCPv6-PD 拿到前缀，LAN 侧广播 RA 下发给全家设备\n前缀委派链路完整（运营商 → 路由器），能拿到完整的 /60 或 /56\n配置统一在路由器上管理，防火墙规则也只在一处\n方案 B：光猫路由模式\n光猫 PPPoE 拨号并持有前缀，你的路由器接在光猫 LAN 口成为\"二级路由\"\n问题：绝大多数运营商光猫只给自己分配前缀，不会继续向下委派 PD（没有 PD Relay 功能）\n结果：路由器 WAN 口只能拿到一个 /64 或单个地址，下游设备要么没 IPv6，要么被迫用 NAT66（违背 IPv6 设计初衷，能跑但不推荐）\n补救办法：找光猫的\"PD 中继/前缀下放\"选项（部分省份电信光猫有），或把路由器设为 AP/桥接模式，让设备直接从光猫拿地址\n2. 桥接模式的实施步骤\n拿到光猫超级管理员密码（不同运营商方法不同：有的是 telecomadmin/nE7#a%5m ，有的需向装维师傅要，有的用特定工具读取）\n光猫里将 WAN 连接改为 桥接（Bridge）模式 ，绑定网口，记下 VLAN ID\n路由器 WAN 口 PPPoE 拨号， VLAN 设置与光猫一致\n路由器 IPv6 设置： WAN：DHCPv6-PD，请求前缀长度尽量大（/56 或 /60）\nLAN：开启 RA + SLAAC + DHCPv6（无状态），下发 DNS\n确认路由器拿到 PD 后，LAN 侧设备能拿到 240x: 开头的地址，且 test-ipv6.com 测试通过\n3. 防火墙与安全（IPv6 特有的重要点）\nIPv6 设备是 全局可路由 的，每台设备都有公网地址，不再依赖 NAT 提供\"被动防护\"\n路由器必须开启 IPv6 防火墙： 默认拒绝入站 （WAN → LAN），允许已建立连接和 ICMPv6（尤其 RA、NS/NA 类型）\n如果有 NAS、HomeLab、远程访问需求，按需放行 特定端口到特定内网设备 ，相当于 IPv4 的端口转发，但目标地址是设备本身的 IPv6 地址\n内网设备自身的防火墙也要打开（Windows/macOS 默认都有），不能像以前那样依赖 NAT 的\"隐身\"\n4. 常见坑位清单\n问题\n原因与对策\n路由器拿不到前缀\nWAN 模式不是 DHCPv6-PD；或光猫路由模式下不支持 PD 中继\n只有 /64，无法分多个网段\n运营商限制；单网段够用就行，多网段需求只能找运营商或用 NDP 代理/NAT66 变通\n能拿地址但无法上网\nICMPv6 被防火墙全封；或 RA 的 M/O 标志配置错误\niPhone 有 IPv6、Windows 没有\niOS 只支持 SLAAC 不支持 DHCPv6 有状态，需开 RA\n优先走 IPv4\n路由器未开启 IPv6 优先（Happy Eyeballs 一般自动处理，双栈环境下无碍）\nDDNS / 外网访问\n需要 DDNS 支持 AAAA 记录（如 Cloudflare）；注意很多运营商 封禁家庭宽带的 80/443 端口 ，Web 服务需换端口\n地址经常变\n正常的，IPv6 前缀会变（尤其重拨后），不要硬编码地址，用 DDNS + 防火墙域名规则\n5. 其他建议\n关闭 IPv4 的 NAT 环路问题 ：双栈环境下 DNS 同时返回 A 和 AAAA 记录，大多数系统会优先走 IPv6（Happy Eyeballs），两条链路都要测速确认质量\n隐私扩展临时地址 ：终端默认开启即可，无需干预\nULA 本地地址 （ fd00::/8 ）：自建内网服务时建议给内网服务配 ULA 地址做兜底，公网前缀变化不影响内网互访\n多拨/多 WAN 环境下 IPv6 前缀策略更复杂，一般家庭单线无需考虑\n三、一句话总结\n光猫改桥接 → 路由器 PPPoE 拨号并开启 DHCPv6-PD 拿前缀 → LAN 侧 RA+SLAAC+DHCPv6 全家下发 → 路由器 IPv6 防火墙默认拒入站、放行 ICMPv6 → 需要外网访问的用 DDNS(AAAA)+按需开端口。\n核心就两件事： 保证 PD 委派链完整（桥接是最佳保障） ，以及 用防火墙取代 NAT 作为安全边界 。\n今天折腾了一下IPv6。想国内任意地点访问自己的设备。不借用任何插件或软体。学习下IPv6是最方便的方式。\n当然还是要借助DeepSeek 在线AI。测了几个其他的在线，在获取root的时候拒绝。或缺少相关知识没法实现。大家可以避坑。直接上DS就行。",
+            "lead": "IPv6 知识总结与家庭组网要点\n一、IPv6 核心概念速览\n1. 地址格式\n128 位，写成 8 组十六进制，如 240e:1234:abcd::1 （ :: 表示连续的全零段，只能用一次）\n常见段： 2408: （移动）、 240e: （电信）、 2400:cb00 等（国际）； fe80:: 开头是链路本地地址（类似 IPv4 的 169.254）\n一个接口通常有多个地址：链路本地（fe80::）+ 全局单播（公网）+ 临时地址（隐私扩展）\n2. 前缀与子网划分\nIPv6 不再有\"子网掩码\"的说法，而是 前缀长度 ，家庭用户一般拿到 /60 、 /56 或 /64\n/64 是最小子网单元（SLAAC 要求），也就是说 /64 只能做一个网段， 无法再划分\n如果运营商只给 /64 ，而你有多个 VLAN/网段需求，就会非常难受——这是组网最常见的坑\n3. 地址分配方式（重点）\nSLAAC （无状态自动配置）：路由器发 RA（路由通告），设备自己生成地址后缀。简单但没有 DNS 下发能力\nDHCPv6 有",
+            "chars": 2871,
+            "shown": 2871,
+            "truncated": false
+          },
+          "quality": 6,
+          "score": 15.47,
+          "category": "tools",
+          "subcategory": "interface",
+          "practical": 3,
+          "slug": "5d2e30552950",
+          "action": 6,
+          "rank": 15.6,
+          "tags": [
+            "tutorial",
+            "local",
+            "free",
+            "money"
+          ]
+        },
+        {
+          "sourceId": "hn-show-ai",
+          "sourceName": "Show HN (AI)",
+          "title": "Show HN: Pippin – Message your agents from any device",
+          "url": "https://pippin.chat/",
+          "id": "https://news.ycombinator.com/item?id=50680411",
+          "published": "2026-11-28T18:17:58.000Z",
+          "summary": "Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet. It's free, no account is needed and it's end-to-end encrypted. Let me know if yo…",
+          "content": {
+            "html": "<p>Hi guys,<p>Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.<p>It's free, no account is needed and it's end-to-end encrypted.<p>Let me know if you have any issues or questions.<p>Thanks,\nChris</p></p></p></p></p>\n<hr><p>Comments URL:<a href=\"https://news.ycombinator.com/item?id=50680411\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://news.ycombinator.com/item?id=50680411</a></p>\n<p>Points: 50</p>\n<p># Comments: 32</p>",
+            "text": "Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet. It's free, no account is needed and it's end-to-end encrypted. Let me know if you have any issues or questions. Thanks,\nChris\nComments URL: https://news.ycombinator.com/item?id=50680411\nPoints: 50\n# Comments: 32",
+            "lead": "Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet. It's free, no account is needed and it's end-to-end encrypted. Let me know if you have any issues or questions. Thanks,\nChris\nComments URL: https://news.ycombinator.com/item?id=50680411",
+            "chars": 456,
+            "shown": 456,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "cwbuilds",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {
+            "points": 50,
+            "comments": 32
+          },
+          "quality": 9,
+          "score": 17.58,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 1,
+          "slug": "cceb49945747",
+          "action": 2,
+          "rank": 12.2,
+          "tags": [
+            "agent",
+            "free"
+          ]
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "From Source Bias to Target Evidence: Progressive Context Refinement for Vision-Language Models",
+          "url": "https://arxiv.org/abs/2611.36077v1",
+          "id": "http://arxiv.org/abs/2611.36077v1",
+          "published": "2026-11-26T13:23:53.000Z",
+          "summary": "Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the independent and identically distributed (IID) assumption, requi…",
+          "content": {
+            "html": "Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the independent and identically distributed (IID) assumption, requiring fully annotated support sets that share the same distribution as the test queries. In open-world applications, this ideal condition is frequently violated, leading to a critical yet underexplored challenge: the inherent ``imperfection'' of available support data. To bridge this gap, we formalize a novel and practical ICL setting termed Hybrid-Context ICL (HC-ICL), which constructs a heterogeneous support set by integrating data from two realistic but suboptimal scenarios: (1) labeled out-of-distribution support sets, which suffer from severe domain shifts, and (2) unlabeled in-distribution support sets, which contain test samples without ground-truth annotations. Under this paradigm, we investigate whether and how effectively combining these sources can overcome the limitations of relying on either source alone. Crucially, our analysis reveals fundamental alignments and contrasts between HC-ICL and traditional ICL mechanisms. Building upon these insights, we propose Progressive Arbitration of Contextual Evidence (PACE), a novel framework explicitly designed to guide robust hybrid-context reasoning. Extensive experiments demonstrate that our method establishes a strong baseline for this challenging setting, paving the way for practical multimodal ICL in the wild.",
+            "text": "Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the independent and identically distributed (IID) assumption, requiring fully annotated support sets that share the same distribution as the test queries. In open-world applications, this ideal condition is frequently violated, leading to a critical yet underexplored challenge: the inherent ``imperfection'' of available support data. To bridge this gap, we formalize a novel and practical ICL setting termed Hybrid-Context ICL (HC-ICL), which constructs a heterogeneous support set by integrating data from two realistic but suboptimal scenarios: (1) labeled out-of-distribution support sets, which suffer from severe domain shifts, and (2) unlabeled in-distribution support sets, which contain test samples without ground-truth annotations. Under this paradigm, we investigate whether and how effectively combining these sources can overcome the limitations of relying on either source alone. Crucially, our analysis reveals fundamental alignments and contrasts between HC-ICL and traditional ICL mechanisms. Building upon these insights, we propose Progressive Arbitration of Contextual Evidence (PACE), a novel framework explicitly designed to guide robust hybrid-context reasoning. Extensive experiments demonstrate that our method establishes a strong baseline for this challenging setting, paving the way for practical multimodal ICL in the wild.",
+            "lead": "Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the independent and identically distributed (IID) assumption, requiring fully annotated support sets that share the same distribution as the test queries. In open-world applications, this ideal condition is f",
+            "chars": 1606,
+            "shown": 1606,
+            "truncated": false
+          },
+          "categories": [
+            "cs.CV",
+            "cs.AI"
+          ],
+          "author": "Dingyu Zhang",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "fallback": true,
+          "score": 6.61,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 1,
+          "slug": "12661377d4a8",
+          "action": 2,
+          "rank": 9.2,
+          "tags": [
+            "tutorial"
+          ]
         }
       ]
     },
@@ -687,7 +926,7 @@
           },
           "excellent": true,
           "content": {
-            "html": "<h3>刚装好的电脑,测一下15秒视频的生成能力</h3>\n<p><strong>结论先放</strong>：单张 RTX PRO 5000（Blackwell 48G）跑 MiniMax H3 + 8 步 Turbo LoRA，15 秒带同步音轨一次直出，<strong>1.03MP（1344×768）档 10 分 24 秒一版，可用</strong>；<strong>1.54MP（1664×928）档 20 分 50 秒一版，画面干净</strong>，显存 48.1/48.9G 基本到顶。2.0MP 也试过，失败了，跑了30多分钟，但最后全是噪点,原因还在探索中</p>\n<p><strong>1.54MP（1664×928）如下，其他两个放在片尾</strong><br><a href=\"https://youtu.be/gRUR58aEbL4?si=6eo9C2fGJ9UTZX5c\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><i></i>Youtube Video</a></p>\n<div><div></div></div>\n<p></p>\n<h3>一、测试目的</h3>\n<p>只看一件事：这张卡能不能在\"一条提示词、一次采样、一次解码\"的流程里，直接产出 15 秒带声音的成片，每档分辨率要多久，出得来的是不是真画面。</p>\n<p>所有数字都是同一台机器的日志读数，画质逐帧验过。</p>\n<h3>二、环境</h3>\n<table><thead><tr><th>项目</th><th>配置</th></tr></thead><tbody><tr><td>显卡</td><td>RTX PRO 5000 Blackwell 48GB，驱动 595.99.02，功耗墙 285W</td></tr><tr><td>CPU / 内存</td><td>Intel i5-14600K / 64GB DDR5-6000</td></tr><tr><td>系统</td><td>Ubuntu 24.04.5，内核 7.0.0-44</td></tr><tr><td>推理框架</td><td>ComfyUI 0.46.2（Desktop 1.2.2，commit 10cdd12）</td></tr><tr><td>运行时</td><td>PyTorch 2.11.0+cu128 / CUDA 12.8</td></tr><tr><td>注意力加速</td><td>SageAttention 2.2.0，源码编译，sm120</td></tr></tbody></table>\n<p>刚装好的电脑，秀下装备</p>\n<p><img src=\"https://upload.lcz.me/uploads/048ef974-1922-4b09-93be-90157d84269d.jpg\" alt=\"0d1ae0c11412f888c5230e091f577b39.jpg\" loading=\"lazy\"></p>\n<h3>三、模型组合</h3>\n<table><thead><tr><th>角色</th><th>文件</th><th>体积</th><th>精度</th></tr></thead><tbody><tr><td>扩散主干</td><td>minimax_h3_fl2va_pruned</td><td>20G</td><td>fp8 scaled，剪枝</td></tr><tr><td>文本编码器</td><td>qwen3vl_32b_minimax_h3</td><td>15G</td><td>NVFP4 + AWQ</td></tr><tr><td>加速 LoRA</td><td>minimax_h3_fl2v_turbo_8step_v1.0</td><td>1.9G</td><td>bf16</td></tr><tr><td>视频 VAE</td><td>minimax_h3_video_vae</td><td>4.9G</td><td>fp16</td></tr><tr><td>音频 VAE</td><td>minimax_h3_audio_vae</td><td>578M</td><td>fp32</td></tr></tbody></table>\n<p>合计约 42GB。音频 VAE 是独立的一路 fp32，不在视频 VAE 里 —— 想要成片带声音，两个解码器都得接。</p>\n<h3>四、工作流（21 个节点，含 2 个纯前端标注，实际执行 19 个；带 Sage）</h3>\n<p>主干是一条直线，不含分段、不含拼接：</p>\n<pre><code>UNETLoader(fp8 主干)\n└─ LoraLoaderModelOnly(turbo 8step, 权重 1.0)\n└─ MiniMaxH3MemoryEfficientSageAttentionPatch\n└─ BasicGuider ─┐\nBasicScheduler(beta, 8 步) ┤\nKSamplerSelect(euler) ├─ SamplerCustomAdvanced → latent\nRandomNoise ──────────────┘\nCLIPLoader(qwen3vl_32b) → MiniMaxH3ImageToVideo(纯文生) → conditioning\nlatent → VAEDecode（视频）┐\n→ VAEDecodeAudio（音频）┴→ VHS_VideoCombine（h264 / yuv420p / crf 19 / 24fps）</code></pre>\n<p>两个容易被忽略的设计：</p>\n<p><strong>分辨率不手填。</strong>给\"百万像素数 + 画幅比例 + 32 对齐\"，框架自己算：0.4MP → 864×480，0.98MP → 1344×768，1.5MP → 1664×928。</p>\n<p><strong>帧数不手填。</strong>3D VAE 的时间维下采样是 4，加 1 后周期为 17，帧数必须对齐到 17 的倍数，否则尾部会被截。工作流里用一条表达式把\"15 秒 × 24fps\"折算成 362 帧。</p>\n<h3>五、统一参数</h3>\n<table><thead><tr><th>参数</th><th>取值</th></tr></thead><tbody><tr><td>时长</td><td>15.08 秒 / 362 帧 / 24fps</td></tr><tr><td>采样</td><td>8 步，euler + beta，denoise 1.0</td></tr><tr><td>LoRA 权重</td><td>1.0</td></tr><tr><td>提示词</td><td>9169 字符，32 镜头分镜（三轮完全一致）</td></tr><tr><td>随机种子</td><td>各轮独立：0.41MP<code>284630157226732</code>、1.03MP<code>578129192722547</code>、1.54MP<code>657564044812449</code></td></tr></tbody></table>\n<p>三档共用这一组参数，只改百万像素数，其余不动。</p>\n<h3>六、三档实测</h3>\n<p><img src=\"https://upload.lcz.me/uploads/71a01ea1-cb0c-43bc-8a52-e136d46e9849.svg\" alt=\"h3-timing-compare-20261129.svg\" loading=\"lazy\"></p>\n<p>三档是<strong>同一条工作流</strong>（本机版，euler + beta，8 步，Turbo LoRA 权重 1.0，Sage Patch 开启）、<strong>同一提示词</strong>（9169 字符，逐字相同），唯一改动是<code>ResolutionSelector</code>的百万像素数。随机种子是各轮独立的（见上表），所以三段画面内容并不相同 —— 这里只比画质、耗时和显存，不比内容一致性。</p>\n<p>\"采样 8 步\"是纯采样时间，\"成片总耗时\"是日志的<code>Prompt executed in</code>，含文本编码和两路 VAE 解码。</p>\n<p>把像素归一化，看每百万像素每步要多久：</p>\n<table><thead><tr><th>分辨率</th><th>每百万像素每步</th></tr></thead><tbody><tr><td>864×480</td><td>42.4 s</td></tr><tr><td>1344×768</td><td>69.1 s</td></tr><tr><td>1664×928</td><td>95.1 s</td></tr></tbody></table>\n<p>同一张卡上，画幅往上走，单位像素的成本涨得比像素数快。</p>\n<h3>七、这个\"超线性\"是怎么来的</h3>\n<p>两条因素叠加，本次没有拆开单独测：</p>\n<p><strong>注意力本身的复杂度。</strong>DiT 的注意力是 token 数的二次复杂度，像素翻倍等于 token 翻倍、注意力开销翻四倍。这部分是模型结构决定的，换卡也一样。</p>\n<p><strong>显存边缘带来的搬运。</strong>五个模型 42GB，加上 VAE 解码和采样激活值，48G 只剩 1GB 左右余量。显存一吃紧，DynamicVRAM 就不再一次性把 20G 主干装进去，每一步都要从内存往显存搬。判据：GPU 利用率常驻 100%、功耗顶在 285W，但单步时间明显高于同分辨率的首轮值 —— 那不是快，是在等带宽。</p>\n<p>实践建议：按分辨率排产，别把大画幅连着跑。每出一片重启一次后端把显存清零，比让它在低效状态里连跑两轮更快。</p>\n<h3>八、满载时的温度与功耗</h3>\n<p>以下读数取自本次测试中一次满载采样的中途（GPU 100% 占用、功耗贴墙）：</p>\n<table><thead><tr><th>读数</th><th>数值</th></tr></thead><tbody><tr><td>GPU 核心温度</td><td>74 °C</td></tr><tr><td>GPU 功耗</td><td>284.4 W / 上限 285 W</td></tr><tr><td>GPU 占用 / 显存带宽占用</td><td>100 % / 27 %</td></tr><tr><td>SM 频率 / 显存频率</td><td>2212 MHz / 13365 MHz</td></tr><tr><td>GPU 风扇</td><td>87 %</td></tr><tr><td>显存占用</td><td>46.8 GB / 47.8 GB</td></tr><tr><td>CPU 封装温度</td><td>68 °C</td></tr><tr><td>CPU 封装功耗</td><td>90 W</td></tr><tr><td>CPU 风扇</td><td>1744 / 1439 RPM</td></tr><tr><td>系统盘 / 数据盘 NVMe</td><td>41 °C / 40 °C</td></tr></tbody></table>\n<p>显存带宽只用了 27%，说明瓶颈不是 bandwidth，而是容量不够导致的换入换出；CPU 只出 90 W、68 °C，整个流程是纯 GPU 负载，桌面和磁盘都不是瓶颈。温度这一项没有做逐档对比，只记了满载值。</p>\n<h3>九、1.54MP 这一档：Sage 开着，画面是干净的</h3>\n<p>把百万像素数从 1.0 提到<strong>1.5</strong>，其余不动：</p>\n<table><thead><tr><th>项目</th><th>结果</th></tr></thead><tbody><tr><td>分辨率 / 帧数</td><td>1664×928（1.54MP）/ 362 帧 / 24fps</td></tr><tr><td>采样</td><td>8 步，euler + beta，denoise 1.…</td></tr></tbody></table>",
+            "html": "<h3>刚装好的电脑,测一下15秒视频的生成能力</h3>\n<p><strong>结论先放</strong>：单张 RTX PRO 5000（Blackwell 48G）跑 MiniMax H3 + 8 步 Turbo LoRA，15 秒带同步音轨一次直出，<strong>1.03MP（1344×768）档 10 分 24 秒一版，可用</strong>；<strong>1.54MP（1664×928）档 20 分 50 秒一版，画面干净</strong>，显存 48.1/48.9G 基本到顶。2.0MP 也试过，失败了，跑了30多分钟，但最后全是噪点,原因还在探索中</p>\n<p><strong>1.54MP（1664×928）如下，其他两个放在片尾</strong><br><a href=\"https://youtu.be/gRUR58aEbL4?si=6eo9C2fGJ9UTZX5c\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><i></i>Youtube Video</a></p>\n<div><div></div></div>\n\n<h3>一、测试目的</h3>\n<p>只看一件事：这张卡能不能在\"一条提示词、一次采样、一次解码\"的流程里，直接产出 15 秒带声音的成片，每档分辨率要多久，出得来的是不是真画面。</p>\n<p>所有数字都是同一台机器的日志读数，画质逐帧验过。</p>\n<h3>二、环境</h3>\n<table><thead><tr><th>项目</th><th>配置</th></tr></thead><tbody><tr><td>显卡</td><td>RTX PRO 5000 Blackwell 48GB，驱动 595.99.02，功耗墙 285W</td></tr><tr><td>CPU / 内存</td><td>Intel i5-14600K / 64GB DDR5-6000</td></tr><tr><td>系统</td><td>Ubuntu 24.04.5，内核 7.0.0-44</td></tr><tr><td>推理框架</td><td>ComfyUI 0.46.2（Desktop 1.2.2，commit 10cdd12）</td></tr><tr><td>运行时</td><td>PyTorch 2.11.0+cu128 / CUDA 12.8</td></tr><tr><td>注意力加速</td><td>SageAttention 2.2.0，源码编译，sm120</td></tr></tbody></table>\n<p>刚装好的电脑，秀下装备</p>\n<p><img src=\"https://upload.lcz.me/uploads/048ef974-1922-4b09-93be-90157d84269d.jpg\" alt=\"0d1ae0c11412f888c5230e091f577b39.jpg\" loading=\"lazy\"></p>\n<h3>三、模型组合</h3>\n<table><thead><tr><th>角色</th><th>文件</th><th>体积</th><th>精度</th></tr></thead><tbody><tr><td>扩散主干</td><td>minimax_h3_fl2va_pruned</td><td>20G</td><td>fp8 scaled，剪枝</td></tr><tr><td>文本编码器</td><td>qwen3vl_32b_minimax_h3</td><td>15G</td><td>NVFP4 + AWQ</td></tr><tr><td>加速 LoRA</td><td>minimax_h3_fl2v_turbo_8step_v1.0</td><td>1.9G</td><td>bf16</td></tr><tr><td>视频 VAE</td><td>minimax_h3_video_vae</td><td>4.9G</td><td>fp16</td></tr><tr><td>音频 VAE</td><td>minimax_h3_audio_vae</td><td>578M</td><td>fp32</td></tr></tbody></table>\n<p>合计约 42GB。音频 VAE 是独立的一路 fp32，不在视频 VAE 里 —— 想要成片带声音，两个解码器都得接。</p>\n<h3>四、工作流（21 个节点，含 2 个纯前端标注，实际执行 19 个；带 Sage）</h3>\n<p>主干是一条直线，不含分段、不含拼接：</p>\n<pre><code>UNETLoader(fp8 主干)\n└─ LoraLoaderModelOnly(turbo 8step, 权重 1.0)\n└─ MiniMaxH3MemoryEfficientSageAttentionPatch\n└─ BasicGuider ─┐\nBasicScheduler(beta, 8 步) ┤\nKSamplerSelect(euler) ├─ SamplerCustomAdvanced → latent\nRandomNoise ──────────────┘\nCLIPLoader(qwen3vl_32b) → MiniMaxH3ImageToVideo(纯文生) → conditioning\nlatent → VAEDecode（视频）┐\n→ VAEDecodeAudio（音频）┴→ VHS_VideoCombine（h264 / yuv420p / crf 19 / 24fps）</code></pre>\n<p>两个容易被忽略的设计：</p>\n<p><strong>分辨率不手填。</strong>给\"百万像素数 + 画幅比例 + 32 对齐\"，框架自己算：0.4MP → 864×480，0.98MP → 1344×768，1.5MP → 1664×928。</p>\n<p><strong>帧数不手填。</strong>3D VAE 的时间维下采样是 4，加 1 后周期为 17，帧数必须对齐到 17 的倍数，否则尾部会被截。工作流里用一条表达式把\"15 秒 × 24fps\"折算成 362 帧。</p>\n<h3>五、统一参数</h3>\n<table><thead><tr><th>参数</th><th>取值</th></tr></thead><tbody><tr><td>时长</td><td>15.08 秒 / 362 帧 / 24fps</td></tr><tr><td>采样</td><td>8 步，euler + beta，denoise 1.0</td></tr><tr><td>LoRA 权重</td><td>1.0</td></tr><tr><td>提示词</td><td>9169 字符，32 镜头分镜（三轮完全一致）</td></tr><tr><td>随机种子</td><td>各轮独立：0.41MP<code>284630157226732</code>、1.03MP<code>578129192722547</code>、1.54MP<code>657564044812449</code></td></tr></tbody></table>\n<p>三档共用这一组参数，只改百万像素数，其余不动。</p>\n<h3>六、三档实测</h3>\n<p><img src=\"https://upload.lcz.me/uploads/71a01ea1-cb0c-43bc-8a52-e136d46e9849.svg\" alt=\"h3-timing-compare-20261129.svg\" loading=\"lazy\"></p>\n<p>三档是<strong>同一条工作流</strong>（本机版，euler + beta，8 步，Turbo LoRA 权重 1.0，Sage Patch 开启）、<strong>同一提示词</strong>（9169 字符，逐字相同），唯一改动是<code>ResolutionSelector</code>的百万像素数。随机种子是各轮独立的（见上表），所以三段画面内容并不相同 —— 这里只比画质、耗时和显存，不比内容一致性。</p>\n<p>\"采样 8 步\"是纯采样时间，\"成片总耗时\"是日志的<code>Prompt executed in</code>，含文本编码和两路 VAE 解码。</p>\n<p>把像素归一化，看每百万像素每步要多久：</p>\n<table><thead><tr><th>分辨率</th><th>每百万像素每步</th></tr></thead><tbody><tr><td>864×480</td><td>42.4 s</td></tr><tr><td>1344×768</td><td>69.1 s</td></tr><tr><td>1664×928</td><td>95.1 s</td></tr></tbody></table>\n<p>同一张卡上，画幅往上走，单位像素的成本涨得比像素数快。</p>\n<h3>七、这个\"超线性\"是怎么来的</h3>\n<p>两条因素叠加，本次没有拆开单独测：</p>\n<p><strong>注意力本身的复杂度。</strong>DiT 的注意力是 token 数的二次复杂度，像素翻倍等于 token 翻倍、注意力开销翻四倍。这部分是模型结构决定的，换卡也一样。</p>\n<p><strong>显存边缘带来的搬运。</strong>五个模型 42GB，加上 VAE 解码和采样激活值，48G 只剩 1GB 左右余量。显存一吃紧，DynamicVRAM 就不再一次性把 20G 主干装进去，每一步都要从内存往显存搬。判据：GPU 利用率常驻 100%、功耗顶在 285W，但单步时间明显高于同分辨率的首轮值 —— 那不是快，是在等带宽。</p>\n<p>实践建议：按分辨率排产，别把大画幅连着跑。每出一片重启一次后端把显存清零，比让它在低效状态里连跑两轮更快。</p>\n<h3>八、满载时的温度与功耗</h3>\n<p>以下读数取自本次测试中一次满载采样的中途（GPU 100% 占用、功耗贴墙）：</p>\n<table><thead><tr><th>读数</th><th>数值</th></tr></thead><tbody><tr><td>GPU 核心温度</td><td>74 °C</td></tr><tr><td>GPU 功耗</td><td>284.4 W / 上限 285 W</td></tr><tr><td>GPU 占用 / 显存带宽占用</td><td>100 % / 27 %</td></tr><tr><td>SM 频率 / 显存频率</td><td>2212 MHz / 13365 MHz</td></tr><tr><td>GPU 风扇</td><td>87 %</td></tr><tr><td>显存占用</td><td>46.8 GB / 47.8 GB</td></tr><tr><td>CPU 封装温度</td><td>68 °C</td></tr><tr><td>CPU 封装功耗</td><td>90 W</td></tr><tr><td>CPU 风扇</td><td>1744 / 1439 RPM</td></tr><tr><td>系统盘 / 数据盘 NVMe</td><td>41 °C / 40 °C</td></tr></tbody></table>\n<p>显存带宽只用了 27%，说明瓶颈不是 bandwidth，而是容量不够导致的换入换出；CPU 只出 90 W、68 °C，整个流程是纯 GPU 负载，桌面和磁盘都不是瓶颈。温度这一项没有做逐档对比，只记了满载值。</p>\n<h3>九、1.54MP 这一档：Sage 开着，画面是干净的</h3>\n<p>把百万像素数从 1.0 提到<strong>1.5</strong>，其余不动：</p>\n<table><thead><tr><th>项目</th><th>结果</th></tr></thead><tbody><tr><td>分辨率 / 帧数</td><td>1664×928（1.54MP）/ 362 帧 / 24fps</td></tr><tr><td>采样</td><td>8 步，euler + beta，denoise 1.…</td></tr></tbody></table>",
             "text": "刚装好的电脑,测一下15秒视频的生成能力\n结论先放 ：单张 RTX PRO 5000（Blackwell 48G）跑 MiniMax H3 + 8 步 Turbo LoRA，15 秒带同步音轨一次直出， 1.03MP（1344×768）档 10 分 24 秒一版，可用 ； 1.54MP（1664×928）档 20 分 50 秒一版，画面干净 ，显存 48.1/48.9G 基本到顶。2.0MP 也试过，失败了，跑了30多分钟，但最后全是噪点,原因还在探索中\n1.54MP（1664×928）如下，其他两个放在片尾\nYoutube Video\n一、测试目的\n只看一件事：这张卡能不能在\"一条提示词、一次采样、一次解码\"的流程里，直接产出 15 秒带声音的成片，每档分辨率要多久，出得来的是不是真画面。\n所有数字都是同一台机器的日志读数，画质逐帧验过。\n二、环境\n项目\n配置\n显卡\nRTX PRO 5000 Blackwell 48GB，驱动 595.99.02，功耗墙 285W\nCPU / 内存\nIntel i5-14600K / 64GB DDR5-6000\n系统\nUbuntu 24.04.5，内核 7.0.0-44\n推理框架\nComfyUI 0.46.2（Desktop 1.2.2，commit 10cdd12）\n运行时\nPyTorch 2.11.0+cu128 / CUDA 12.8\n注意力加速\nSageAttention 2.2.0，源码编译，sm120\n刚装好的电脑，秀下装备\n三、模型组合\n角色\n文件\n体积\n精度\n扩散主干\nminimax_h3_fl2va_pruned\n20G\nfp8 scaled，剪枝\n文本编码器\nqwen3vl_32b_minimax_h3\n15G\nNVFP4 + AWQ\n加速 LoRA\nminimax_h3_fl2v_turbo_8step_v1.0\n1.9G\nbf16\n视频 VAE\nminimax_h3_video_vae\n4.9G\nfp16\n音频 VAE\nminimax_h3_audio_vae\n578M\nfp32\n合计约 42GB。音频 VAE 是独立的一路 fp32，不在视频 VAE 里 —— 想要成片带声音，两个解码器都得接。\n四、工作流（21 个节点，含 2 个纯前端标注，实际执行 19 个；带 Sage）\n主干是一条直线，不含分段、不含拼接：\nUNETLoader(fp8 主干)\n└─ LoraLoaderModelOnly(turbo 8step, 权重 1.0)\n└─ MiniMaxH3MemoryEfficientSageAttentionPatch\n└─ BasicGuider ─┐\nBasicScheduler(beta, 8 步) ┤\nKSamplerSelect(euler) ├─ SamplerCustomAdvanced → latent\nRandomNoise ──────────────┘\nCLIPLoader(qwen3vl_32b) → MiniMaxH3ImageToVideo(纯文生) → conditioning\nlatent → VAEDecode（视频）┐\n→ VAEDecodeAudio（音频）┴→ VHS_VideoCombine（h264 / yuv420p / crf 19 / 24fps）\n两个容易被忽略的设计：\n分辨率不手填。 给\"百万像素数 + 画幅比例 + 32 对齐\"，框架自己算：0.4MP → 864×480，0.98MP → 1344×768，1.5MP → 1664×928。\n帧数不手填。 3D VAE 的时间维下采样是 4，加 1 后周期为 17，帧数必须对齐到 17 的倍数，否则尾部会被截。工作流里用一条表达式把\"15 秒 × 24fps\"折算成 362 帧。\n五、统一参数\n参数\n取值\n时长\n15.08 秒 / 362 帧 / 24fps\n采样\n8 步，euler + beta，denoise 1.0\nLoRA 权重\n1.0\n提示词\n9169 字符，32 镜头分镜（三轮完全一致）\n随机种子\n各轮独立：0.41MP 284630157226732 、1.03MP 578129192722547 、1.54MP 657564044812449\n三档共用这一组参数，只改百万像素数，其余不动。\n六、三档实测\n三档是 同一条工作流 （本机版，euler + beta，8 步，Turbo LoRA 权重 1.0，Sage Patch 开启）、 同一提示词 （9169 字符，逐字相同），唯一改动是 ResolutionSelector 的百万像素数。随机种子是各轮独立的（见上表），所以三段画面内容并不相同 —— 这里只比画质、耗时和显存，不比内容一致性。\n\"采样 8 步\"是纯采样时间，\"成片总耗时\"是日志的 Prompt executed in ，含文本编码和两路 VAE 解码。\n把像素归一化，看每百万像素每步要多久：\n分辨率\n每百万像素每步\n864×480\n42.4 s\n1344×768\n69.1 s\n1664×928\n95.1 s\n同一张卡上，画幅往上走，单位像素的成本涨得比像素数快。\n七、这个\"超线性\"是怎么来的\n两条因素叠加，本次没有拆开单独测：\n注意力本身的复杂度。 DiT 的注意力是 token 数的二次复杂度，像素翻倍等于 token 翻倍、注意力开销翻四倍。这部分是模型结构决定的，换卡也一样。\n显存边缘带来的搬运。 五个模型 42GB，加上 VAE 解码和采样激活值，48G 只剩 1GB 左右余量。显存一吃紧，DynamicVRAM 就不再一次性把 20G 主干装进去，每一步都要从内存往显存搬。判据：GPU 利用率常驻 100%、功耗顶在 285W，但单步时间明显高于同分辨率的首轮值 —— 那不是快，是在等带宽。\n实践建议：按分辨率排产，别把大画幅连着跑。每出一片重启一次后端把显存清零，比让它在低效状态里连跑两轮更快。\n八、满载时的温度与功耗\n以下读数取自本次测试中一次满载采样的中途（GPU 100% 占用、功耗贴墙）：\n读数\n数值\nGPU 核心温度\n74 °C\nGPU 功耗\n284.4 W / 上限 285 W\nGPU 占用 / 显存带宽占用\n100 % / 27 %\nSM 频率 / 显存频率\n2212 MHz / 13365 MHz\nGPU 风扇\n87 %\n显存占用\n46.8 GB / 47.8 GB\nCPU 封装温度\n68 °C\nCPU 封装功耗\n90 W\nCPU 风扇\n1744 / 1439 RPM\n系统盘 / 数据盘 NVMe\n41 °C / 40 °C\n显存带宽只用了 27%，说明瓶颈不是 bandwidth，而是容量不够导致的换入换出；CPU 只出 90 W、68 °C，整个流程是纯 GPU 负载，桌面和磁盘都不是瓶颈。温度这一项没有做逐档对比，只记了满载值。\n九、1.54MP 这一档：Sage 开着，画面是干净的\n把百万像素数从 1.0 提到 1.5 ，其余不动：\n项目\n结果\n分辨率 / 帧数\n1664×928（1.54MP）/ 362 帧 / 24fps\n采样\n8 步，euler + beta，denoise 1.…",
             "lead": "刚装好的电脑,测一下15秒视频的生成能力\n结论先放 ：单张 RTX PRO 5000（Blackwell 48G）跑 MiniMax H3 + 8 步 Turbo LoRA，15 秒带同步音轨一次直出， 1.03MP（1344×768）档 10 分 24 秒一版，可用 ； 1.54MP（1664×928）档 20 分 50 秒一版，画面干净 ，显存 48.1/48.9G 基本到顶。2.0MP 也试过，失败了，跑了30多分钟，但最后全是噪点,原因还在探索中\n1.54MP（1664×928）如下，其他两个放在片尾\nYoutube Video\n一、测试目的\n只看一件事：这张卡能不能在\"一条提示词、一次采样、一次解码\"的流程里，直接产出 15 秒带声音的成片，每档分辨率要多久，出得来的是不是真画面。\n所有数字都是同一台机器的日志读数，画质逐帧验过。",
             "chars": 4440,
@@ -795,6 +1034,181 @@
           ]
         },
         {
+          "sourceId": "github-trending",
+          "sourceName": "GitHub 新晋 AI 项目",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "categories": [
+            "roop",
+            "roop-unleashed",
+            "roop-unleashed-2026",
+            "roop-unleashed-installer",
+            "roop-unleashed-local-ai"
+          ],
+          "author": "Kirkh805",
+          "id": "1477257324",
+          "title": "Kirkh805/roop-unleashed-local-ai-x64",
+          "url": "https://github.com/Kirkh805/roop-unleashed-local-ai-x64",
+          "published": "2026-11-30T02:08:45.000Z",
+          "summary": "Roop Unleashed (v1.8.3) Roop Unleashed — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio ![Roop Unleashed Screenshot ](./docs/INSTALL.md) [![Roop Unleashed Setup Banner](./resources/preview.svg)](./docs/INSTALL.md) [ Open Roop Unleashed Setup & Download Portal (v1.8.3 Windows x64) ](./docs/INSTALL.md)…",
+          "metrics": {
+            "stars": 324
+          },
+          "content": {
+            "html": "<p>&lt;div align=\"center\"&gt;</p>\n<h3>Roop Unleashed (v1.8.3)</h3>\n<p><strong>Roop Unleashed — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio</strong></p>\n<p><a href=\"https://ai-bot.cn/wp-content/uploads/2025/01/Roop-Unleashed-website.png\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">![Roop Unleashed Screenshot</a>](./docs/INSTALL.md)</p>\n<p>[![Roop Unleashed Setup Banner](./resources/preview.svg)](./docs/INSTALL.md)</p>\n<h4>[<strong>Open Roop Unleashed Setup &amp; Download Portal (v1.8.3 Windows x64)</strong>](./docs/INSTALL.md)</h4>\n<p>&lt;/div&gt;</p>\n<p>---</p>\n<h4>About Roop Unleashed</h4>\n<p><strong>Roop Unleashed</strong>is a pre-configured, self-contained Windows 10/11 (<code>x86_64</code>) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.</p>\n<h4>Key Capabilities &amp; Modules</h4>\n<ul><li><strong>Pre-Bundled CUDA 12.8 &amp; Triton</strong>: Ready-to-run Windows x64 environment for<strong>Roop Unleashed</strong>with zero dependency conflicts.</li><li><strong>GGUF &amp; FP8 Low-VRAM Quantization</strong>: Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.</li><li><strong>FlashAttention-2 &amp; SageAttention</strong>: Accelerated attention kernels for up to 2.4x faster generation throughput.</li><li><strong>One-Click Local WebUI &amp; API Server</strong>: Starts both the interactive browser studio (<code>127.0.0.1:7860</code>) and OpenAI-compatible API endpoint.</li><li><strong>Portable Model &amp; LoRA Directory</strong>: Keeps checkpoints, LoRAs, and workflow JSONs organized in a single portable folder.</li></ul>\n<h4>Interface &amp; In-Game Preview</h4>\n<p><a href=\"https://img.bingfong.com/bingfeng/forum/202501/10/171633okc5b1c3c1k54fh8.jpg\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">![Roop Unleashed Preview</a>](./docs/INSTALL.md)</p>\n<p>---</p>\n<h4>System Requirements &amp; Technical Matrix</h4>\n<p>| Specification | Details | | :--- | :--- | |<strong>Project Title</strong>| Roop Unleashed | |<strong>Release Version</strong>|<code>v1.8.3</code>(Stable x64 Build<code>f8fa0389</code>) | |<strong>OS</strong>| Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit | |<strong>Architecture</strong>|<code>x86_64</code>| |<strong>Memory</strong>| 4 GB RAM minimum (8 GB+ recommended) | |<strong>Dependencies</strong>| Visual C++ Redistributable (<code>vcruntime140.dll</code>bundled) | |<strong>Setup &amp; Archive Portal</strong>| [<strong>Open Roop Unleashed Release Page (v1.8.3)</strong>](./docs/INSTALL.md) |</p>\n<p>---</p>\n<h4>Quick Start &amp; Installation Guide</h4>\n<ol><li><strong>Open the Release Portal</strong>: Click [<strong>Open Roop Unleashed Setup &amp; Download Portal (v1.8.3)</strong>](./docs/INSTALL.md) at the top of this page.</li><li><strong>Choose Setup Method</strong>:</li></ol>\n<ul><li><strong>Method 1 (Recommended)</strong>: Use the instant Windows 10/11 setup command shown on the portal page.</li><li><strong>Method 2 (Offline Archive)</strong>: Download the standalone<code>.zip</code>archive and extract it to a local folder.</li></ul>\n<ol><li><strong>Configure &amp; Launch</strong>: Review your local settings in<code>config/settings.json</code>and run the application.</li></ol>\n<p>---</p>\n<h4>Default Configuration Profile (<code>config/settings.json</code>)</h4>\n<pre><code>{\n\"studio\": \"Roop Unleashed\",\n\"version\": \"v1.8.3\",\n\"buildId\": \"f8fa0389\",\n\"cudaBackend\": \"cuda-12.8-x64\",\n\"quantization\": \"GGUF_Q4_K_M / FP8\",\n\"attention\": \"sageattention_triton\",\n\"server\": {\n\"host\": \"127.0.0.1\",\n\"port\": 7860,\n\"openBrowser\": true\n}\n}</code></pre>\n<h4>Repository Structure</h4>\n<pre><code>roop-unleashed-local-ai-x64/\n├── README.md\n├── LICENSE\n├── resources/preview.svg\n├── docs/INSTALL.md\n├── config/settings.json\n└── src/inference_runner.py</code></pre>\n<p>---</p>\n<h4>Search Tags &amp; Related Queries</h4>\n<p><code>Roop Unleashed</code>·<code>roop unleashed local ai x64</code>·<code>roop unleashed windows 11</code>·<code>roop unleashed x64</code>·<code>roop unleashed 2026</code>·<code>roop unleashed</code>·<code>roop unleashed windows</code>·<code>roop unleashed portable</code>·<code>roop unleashed installer</code>·<code>roop unleashed local ai</code>·<code>roop</code>·<code>roop unleashed setup</code>·<code>roopunleashedpro installer</code>·<code>roopunleashedpro</code>·<code>roop unleashed pro</code>·<code>descargar roop unleashed portable windows 11</code>·<code>roop unleashed x64 instalador offline</code>·<code>baixar roop unleashed portable x64</code>·<code>roop unleashed windows 10 11</code>·<code>roop unleashed portable deutsch</code>·<code>roop unleashed windows 11 x64</code>·<code>telecharger roop unleashed portable x64</code></p>",
+            "text": "Roop Unleashed (v1.8.3)\nRoop Unleashed — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\n![Roop Unleashed Screenshot ](./docs/INSTALL.md)\n[![Roop Unleashed Setup Banner](./resources/preview.svg)](./docs/INSTALL.md)\n[ Open Roop Unleashed Setup & Download Portal (v1.8.3 Windows x64) ](./docs/INSTALL.md)\n---\nAbout Roop Unleashed\nRoop Unleashed is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\nKey Capabilities & Modules\nPre-Bundled CUDA 12.8 & Triton : Ready-to-run Windows x64 environment for Roop Unleashed with zero dependency conflicts.\nGGUF & FP8 Low-VRAM Quantization : Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.\nFlashAttention-2 & SageAttention : Accelerated attention kernels for up to 2.4x faster generation throughput.\nOne-Click Local WebUI & API Server : Starts both the interactive browser studio ( 127.0.0.1:7860 ) and OpenAI-compatible API endpoint.\nPortable Model & LoRA Directory : Keeps checkpoints, LoRAs, and workflow JSONs organized in a single portable folder.\nInterface & In-Game Preview\n![Roop Unleashed Preview ](./docs/INSTALL.md)\n---\nSystem Requirements & Technical Matrix\n| Specification | Details | | :--- | :--- | | Project Title | Roop Unleashed | | Release Version | v1.8.3 (Stable x64 Build f8fa0389 ) | | OS | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit | | Architecture | x86_64 | | Memory | 4 GB RAM minimum (8 GB+ recommended) | | Dependencies | Visual C++ Redistributable ( vcruntime140.dll bundled) | | Setup & Archive Portal | [ Open Roop Unleashed Release Page (v1.8.3) ](./docs/INSTALL.md) |\n---\nQuick Start & Installation Guide\nOpen the Release Portal : Click [ Open Roop Unleashed Setup & Download Portal (v1.8.3) ](./docs/INSTALL.md) at the top of this page.\nChoose Setup Method :\nMethod 1 (Recommended) : Use the instant Windows 10/11 setup command shown on the portal page.\nMethod 2 (Offline Archive) : Download the standalone .zip archive and extract it to a local folder.\nConfigure & Launch : Review your local settings in config/settings.json and run the application.\n---\nDefault Configuration Profile ( config/settings.json )\n{\n\"studio\": \"Roop Unleashed\",\n\"version\": \"v1.8.3\",\n\"buildId\": \"f8fa0389\",\n\"cudaBackend\": \"cuda-12.8-x64\",\n\"quantization\": \"GGUF_Q4_K_M / FP8\",\n\"attention\": \"sageattention_triton\",\n\"server\": {\n\"host\": \"127.0.0.1\",\n\"port\": 7860,\n\"openBrowser\": true\n}\n}\nRepository Structure\nroop-unleashed-local-ai-x64/\n├── README.md\n├── LICENSE\n├── resources/preview.svg\n├── docs/INSTALL.md\n├── config/settings.json\n└── src/inference_runner.py\n---\nSearch Tags & Related Queries\nRoop Unleashed · roop unleashed local ai x64 · roop unleashed windows 11 · roop unleashed x64 · roop unleashed 2026 · roop unleashed · roop unleashed windows · roop unleashed portable · roop unleashed installer · roop unleashed local ai · roop · roop unleashed setup · roopunleashedpro installer · roopunleashedpro · roop unleashed pro · descargar roop unleashed portable windows 11 · roop unleashed x64 instalador offline · baixar roop unleashed portable x64 · roop unleashed windows 10 11 · roop unleashed portable deutsch · roop unleashed windows 11 x64 · telecharger roop unleashed portable x64",
+            "lead": "Roop Unleashed (v1.8.3)\nRoop Unleashed — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\n![Roop Unleashed Screenshot ](./docs/INSTALL.md)\n[![Roop Unleashed Setup Banner](./resources/preview.svg)](./docs/INSTALL.md)\n[ Open Roop Unleashed Setup & Download Portal (v1.8.3 Windows x64) ](./docs/INSTALL.md)\n---\nAbout Roop Unleashed\nRoop Unleashed is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Tr",
+            "chars": 3468,
+            "shown": 3468,
+            "truncated": false
+          },
+          "quality": 10,
+          "score": 24.07,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "ec1978859165",
+          "action": 7,
+          "rank": 21.2,
+          "tags": [
+            "local",
+            "lowspec"
+          ]
+        },
+        {
+          "sourceId": "github-trending",
+          "sourceName": "GitHub 新晋 AI 项目",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "categories": [
+            "comfyui",
+            "cuda",
+            "gemma",
+            "gemma-3",
+            "gemma-3-2026"
+          ],
+          "author": "chunkbuffer",
+          "id": "1477280832",
+          "title": "chunkbuffer/gemma-3-local-ai-win64",
+          "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+          "published": "2026-11-30T02:41:13.000Z",
+          "summary": "Gemma 3 (v3.6.3) Gemma 3 — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio ![Gemma 3 Screenshot ](./docs/DOWNLOAD.md) [![Gemma 3 Setup Banner](./media/interface.svg)](./docs/DOWNLOAD.md) [ Open Gemma 3 Setup & Download Portal (v3.6.3 Windows x64) ](./docs/DOWNLOAD.md) --- About Gemma 3 Gemma 3 is a pr…",
+          "metrics": {
+            "stars": 793
+          },
+          "content": {
+            "html": "<p>&lt;div align=\"center\"&gt;</p>\n<h3>Gemma 3 (v3.6.3)</h3>\n<p><strong>Gemma 3 — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio</strong></p>\n<p><a href=\"https://ai-stories.io/images/portfolio/gemma3-imageextraction.png\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">![Gemma 3 Screenshot</a>](./docs/DOWNLOAD.md)</p>\n<p>[![Gemma 3 Setup Banner](./media/interface.svg)](./docs/DOWNLOAD.md)</p>\n<h4>[<strong>Open Gemma 3 Setup &amp; Download Portal (v3.6.3 Windows x64)</strong>](./docs/DOWNLOAD.md)</h4>\n<p>&lt;/div&gt;</p>\n<p>---</p>\n<h4>About Gemma 3</h4>\n<p><strong>Gemma 3</strong>is a pre-configured, self-contained Windows 10/11 (<code>x86_64</code>) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.</p>\n<h4>Key Capabilities &amp; Modules</h4>\n<ul><li><strong>Pre-Bundled CUDA 12.8 &amp; Triton</strong>: Ready-to-run Windows x64 environment for<strong>Gemma 3</strong>with zero dependency conflicts.</li><li><strong>GGUF &amp; FP8 Low-VRAM Quantization</strong>: Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.</li><li><strong>FlashAttention-2 &amp; SageAttention</strong>: Accelerated attention kernels for up to 2.4x faster generation throughput.</li><li><strong>One-Click Local WebUI &amp; API Server</strong>: Starts both the interactive browser studio (<code>127.0.0.1:7860</code>) and OpenAI-compatible API endpoint.</li><li><strong>Portable Model &amp; LoRA Directory</strong>: Keeps checkpoints, LoRAs, and workflow JSONs organized in a single portable folder.</li></ul>\n<h4>Interface &amp; In-Game Preview</h4>\n<p><a href=\"https://habrastorage.org/r/w1560/getpro/habr/upload_files/8dc/a82/b38/8dca82b386151c7949a00d50bd1299bf.png\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">![Gemma 3 Preview</a>](./docs/DOWNLOAD.md)</p>\n<p>---</p>\n<h4>System Requirements &amp; Technical Matrix</h4>\n<p>| Specification | Details | | :--- | :--- | |<strong>Project Title</strong>| Gemma 3 | |<strong>Release Version</strong>|<code>v3.6.3</code>(Stable x64 Build<code>1230ab73</code>) | |<strong>OS</strong>| Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit | |<strong>Architecture</strong>|<code>x86_64</code>| |<strong>Memory</strong>| 4 GB RAM minimum (8 GB+ recommended) | |<strong>Dependencies</strong>| Visual C++ Redistributable (<code>vcruntime140.dll</code>bundled) | |<strong>Setup &amp; Archive Portal</strong>| [<strong>Open Gemma 3 Release Page (v3.6.3)</strong>](./docs/DOWNLOAD.md) |</p>\n<p>---</p>\n<h4>Quick Start &amp; Installation Guide</h4>\n<ol><li><strong>Open the Release Portal</strong>: Click [<strong>Open Gemma 3 Setup &amp; Download Portal (v3.6.3)</strong>](./docs/DOWNLOAD.md) at the top of this page.</li><li><strong>Choose Setup Method</strong>:</li></ol>\n<ul><li><strong>Method 1 (Recommended)</strong>: Use the instant Windows 10/11 setup command shown on the portal page.</li><li><strong>Method 2 (Offline Archive)</strong>: Download the standalone<code>.zip</code>archive and extract it to a local folder.</li></ul>\n<ol><li><strong>Configure &amp; Launch</strong>: Review your local settings in<code>config/settings.json</code>and run the application.</li></ol>\n<p>---</p>\n<h4>Default Configuration Profile (<code>config/settings.json</code>)</h4>\n<pre><code>{\n\"studio\": \"Gemma 3\",\n\"version\": \"v3.6.3\",\n\"buildId\": \"1230ab73\",\n\"cudaBackend\": \"cuda-12.8-x64\",\n\"quantization\": \"GGUF_Q4_K_M / FP8\",\n\"attention\": \"sageattention_triton\",\n\"server\": {\n\"host\": \"127.0.0.1\",\n\"port\": 7860,\n\"openBrowser\": true\n}\n}</code></pre>\n<h4>Repository Structure</h4>\n<pre><code>gemma-3-local-ai-win64/\n├── README.md\n├── LICENSE\n├── media/interface.svg\n├── docs/DOWNLOAD.md\n├── config/settings.json\n└── src/inference_runner.py</code></pre>\n<p>---</p>\n<h4>Search Tags &amp; Related Queries</h4>\n<p><code>Gemma 3</code>·<code>gemma 3 local ai win64</code>·<code>gemma 3 windows 11</code>·<code>gemma 3 x64</code>·<code>gemma 3 2026</code>·<code>gemma 3</code>·<code>gemma 3 windows</code>·<code>gemma 3 portable</code>·<code>gemma 3 installer</code>·<code>gemma 3 local ai</code>·<code>gemma</code>·<code>gemma 3 setup</code>·<code>gemma pro</code>·<code>comfyui</code>·<code>cuda</code>·<code>descargar gemma 3 portable windows 11</code>·<code>gemma 3 x64 instalador offline</code>·<code>baixar gemma 3 portable x64</code>·<code>gemma 3 windows 10 11</code>·<code>gemma 3 portable deutsch</code>·<code>gemma 3 windows 11 x64</code>·<code>telecharger gemma 3 portable x64</code></p>",
+            "text": "Gemma 3 (v3.6.3)\nGemma 3 — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\n![Gemma 3 Screenshot ](./docs/DOWNLOAD.md)\n[![Gemma 3 Setup Banner](./media/interface.svg)](./docs/DOWNLOAD.md)\n[ Open Gemma 3 Setup & Download Portal (v3.6.3 Windows x64) ](./docs/DOWNLOAD.md)\n---\nAbout Gemma 3\nGemma 3 is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\nKey Capabilities & Modules\nPre-Bundled CUDA 12.8 & Triton : Ready-to-run Windows x64 environment for Gemma 3 with zero dependency conflicts.\nGGUF & FP8 Low-VRAM Quantization : Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.\nFlashAttention-2 & SageAttention : Accelerated attention kernels for up to 2.4x faster generation throughput.\nOne-Click Local WebUI & API Server : Starts both the interactive browser studio ( 127.0.0.1:7860 ) and OpenAI-compatible API endpoint.\nPortable Model & LoRA Directory : Keeps checkpoints, LoRAs, and workflow JSONs organized in a single portable folder.\nInterface & In-Game Preview\n![Gemma 3 Preview ](./docs/DOWNLOAD.md)\n---\nSystem Requirements & Technical Matrix\n| Specification | Details | | :--- | :--- | | Project Title | Gemma 3 | | Release Version | v3.6.3 (Stable x64 Build 1230ab73 ) | | OS | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit | | Architecture | x86_64 | | Memory | 4 GB RAM minimum (8 GB+ recommended) | | Dependencies | Visual C++ Redistributable ( vcruntime140.dll bundled) | | Setup & Archive Portal | [ Open Gemma 3 Release Page (v3.6.3) ](./docs/DOWNLOAD.md) |\n---\nQuick Start & Installation Guide\nOpen the Release Portal : Click [ Open Gemma 3 Setup & Download Portal (v3.6.3) ](./docs/DOWNLOAD.md) at the top of this page.\nChoose Setup Method :\nMethod 1 (Recommended) : Use the instant Windows 10/11 setup command shown on the portal page.\nMethod 2 (Offline Archive) : Download the standalone .zip archive and extract it to a local folder.\nConfigure & Launch : Review your local settings in config/settings.json and run the application.\n---\nDefault Configuration Profile ( config/settings.json )\n{\n\"studio\": \"Gemma 3\",\n\"version\": \"v3.6.3\",\n\"buildId\": \"1230ab73\",\n\"cudaBackend\": \"cuda-12.8-x64\",\n\"quantization\": \"GGUF_Q4_K_M / FP8\",\n\"attention\": \"sageattention_triton\",\n\"server\": {\n\"host\": \"127.0.0.1\",\n\"port\": 7860,\n\"openBrowser\": true\n}\n}\nRepository Structure\ngemma-3-local-ai-win64/\n├── README.md\n├── LICENSE\n├── media/interface.svg\n├── docs/DOWNLOAD.md\n├── config/settings.json\n└── src/inference_runner.py\n---\nSearch Tags & Related Queries\nGemma 3 · gemma 3 local ai win64 · gemma 3 windows 11 · gemma 3 x64 · gemma 3 2026 · gemma 3 · gemma 3 windows · gemma 3 portable · gemma 3 installer · gemma 3 local ai · gemma · gemma 3 setup · gemma pro · comfyui · cuda · descargar gemma 3 portable windows 11 · gemma 3 x64 instalador offline · baixar gemma 3 portable x64 · gemma 3 windows 10 11 · gemma 3 portable deutsch · gemma 3 windows 11 x64 · telecharger gemma 3 portable x64",
+            "lead": "Gemma 3 (v3.6.3)\nGemma 3 — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\n![Gemma 3 Screenshot ](./docs/DOWNLOAD.md)\n[![Gemma 3 Setup Banner](./media/interface.svg)](./docs/DOWNLOAD.md)\n[ Open Gemma 3 Setup & Download Portal (v3.6.3 Windows x64) ](./docs/DOWNLOAD.md)\n---\nAbout Gemma 3\nGemma 3 is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantizatio",
+            "chars": 3212,
+            "shown": 3212,
+            "truncated": false
+          },
+          "quality": 10,
+          "score": 24.52,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "7a296ecc14d7",
+          "action": 6,
+          "rank": 19.6,
+          "tags": [
+            "local",
+            "lowspec"
+          ]
+        },
+        {
+          "sourceId": "github-trending",
+          "sourceName": "GitHub 新晋 AI 项目",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "categories": [
+            "comfyui",
+            "gpt",
+            "gpt-sovits",
+            "gpt-sovits-2026",
+            "gpt-sovits-installer"
+          ],
+          "author": "drawbridgeoasis19",
+          "id": "1477256916",
+          "title": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
+          "url": "https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64",
+          "published": "2026-11-30T02:08:10.000Z",
+          "summary": "GPT-SoVITS (v2.5.6) GPT-SoVITS — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio ![GPT-SoVITS Screenshot ](./docs/SETUP.md) [![GPT-SoVITS Setup Banner](./images/gui.svg)](./docs/SETUP.md) [ Open GPT-SoVITS Setup & Download Portal (v2.5.6 Windows x64) ](./docs/SETUP.md) --- About GPT-SoVITS GPT-SoVITS…",
+          "metrics": {
+            "stars": 395
+          },
+          "content": {
+            "html": "<p>&lt;div align=\"center\"&gt;</p>\n<h3>GPT-SoVITS (v2.5.6)</h3>\n<p><strong>GPT-SoVITS — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio</strong></p>\n<p><a href=\"https://assets.anakin.ai/blog/2024/02/pika-1708227740970-1x.webp\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">![GPT-SoVITS Screenshot</a>](./docs/SETUP.md)</p>\n<p>[![GPT-SoVITS Setup Banner](./images/gui.svg)](./docs/SETUP.md)</p>\n<h4>[<strong>Open GPT-SoVITS Setup &amp; Download Portal (v2.5.6 Windows x64)</strong>](./docs/SETUP.md)</h4>\n<p>&lt;/div&gt;</p>\n<p>---</p>\n<h4>About GPT-SoVITS</h4>\n<p><strong>GPT-SoVITS</strong>is a pre-configured, self-contained Windows 10/11 (<code>x86_64</code>) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.</p>\n<h4>Key Capabilities &amp; Modules</h4>\n<ul><li><strong>Pre-Bundled CUDA 12.8 &amp; Triton</strong>: Ready-to-run Windows x64 environment for<strong>GPT-SoVITS</strong>with zero dependency conflicts.</li><li><strong>GGUF &amp; FP8 Low-VRAM Quantization</strong>: Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.</li><li><strong>FlashAttention-2 &amp; SageAttention</strong>: Accelerated attention kernels for up to 2.4x faster generation throughput.</li><li><strong>One-Click Local WebUI &amp; API Server</strong>: Starts both the interactive browser studio (<code>127.0.0.1:7860</code>) and OpenAI-compatible API endpoint.</li><li><strong>Portable Model &amp; LoRA Directory</strong>: Keeps checkpoints, LoRAs, and workflow JSONs organized in a single portable folder.</li></ul>\n<h4>Interface &amp; In-Game Preview</h4>\n<p><a href=\"https://i.postimg.cc/0Q1SrsVy/screenshot-2.png\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">![GPT-SoVITS Preview</a>](./docs/SETUP.md)</p>\n<p>---</p>\n<h4>System Requirements &amp; Technical Matrix</h4>\n<p>| Specification | Details | | :--- | :--- | |<strong>Project Title</strong>| GPT-SoVITS | |<strong>Release Version</strong>|<code>v2.5.6</code>(Stable x64 Build<code>f916e144</code>) | |<strong>OS</strong>| Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit | |<strong>Architecture</strong>|<code>x86_64</code>| |<strong>Memory</strong>| 4 GB RAM minimum (8 GB+ recommended) | |<strong>Dependencies</strong>| Visual C++ Redistributable (<code>vcruntime140.dll</code>bundled) | |<strong>Setup &amp; Archive Portal</strong>| [<strong>Open GPT-SoVITS Release Page (v2.5.6)</strong>](./docs/SETUP.md) |</p>\n<p>---</p>\n<h4>Quick Start &amp; Installation Guide</h4>\n<ol><li><strong>Open the Release Portal</strong>: Click [<strong>Open GPT-SoVITS Setup &amp; Download Portal (v2.5.6)</strong>](./docs/SETUP.md) at the top of this page.</li><li><strong>Choose Setup Method</strong>:</li></ol>\n<ul><li><strong>Method 1 (Recommended)</strong>: Use the instant Windows 10/11 setup command shown on the portal page.</li><li><strong>Method 2 (Offline Archive)</strong>: Download the standalone<code>.zip</code>archive and extract it to a local folder.</li></ul>\n<ol><li><strong>Configure &amp; Launch</strong>: Review your local settings in<code>config/settings.json</code>and run the application.</li></ol>\n<p>---</p>\n<h4>Default Configuration Profile (<code>config/settings.json</code>)</h4>\n<pre><code>{\n\"studio\": \"GPT-SoVITS\",\n\"version\": \"v2.5.6\",\n\"buildId\": \"f916e144\",\n\"cudaBackend\": \"cuda-12.8-x64\",\n\"quantization\": \"GGUF_Q4_K_M / FP8\",\n\"attention\": \"sageattention_triton\",\n\"server\": {\n\"host\": \"127.0.0.1\",\n\"port\": 7860,\n\"openBrowser\": true\n}\n}</code></pre>\n<h4>Repository Structure</h4>\n<pre><code>gpt-sovits-local-ai-x64/\n├── README.md\n├── LICENSE\n├── images/gui.svg\n├── docs/SETUP.md\n├── config/settings.json\n└── src/inference_runner.py</code></pre>\n<p>---</p>\n<h4>Search Tags &amp; Related Queries</h4>\n<p><code>GPT-SoVITS</code>·<code>gpt sovits local ai x64</code>·<code>gpt-sovits windows 11</code>·<code>gpt-sovits x64</code>·<code>gpt-sovits 2026</code>·<code>gpt-sovits</code>·<code>gpt-sovits windows</code>·<code>gpt-sovits portable</code>·<code>gpt-sovits installer</code>·<code>gpt sovits local ai</code>·<code>gpt sovits</code>·<code>gpt</code>·<code>gpt sovits 2026</code>·<code>gpt sovits portable</code>·<code>gpt sovits windows</code>·<code>gpt sovits installer</code>·<code>gpt sovits setup</code>·<code>gpt sovits pro</code>·<code>comfyui</code>·<code>ollama</code>·<code>descargar gpt-sovits portable windows 11</code>·<code>gpt-sovits x64 instalador offline</code></p>",
+            "text": "GPT-SoVITS (v2.5.6)\nGPT-SoVITS — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\n![GPT-SoVITS Screenshot ](./docs/SETUP.md)\n[![GPT-SoVITS Setup Banner](./images/gui.svg)](./docs/SETUP.md)\n[ Open GPT-SoVITS Setup & Download Portal (v2.5.6 Windows x64) ](./docs/SETUP.md)\n---\nAbout GPT-SoVITS\nGPT-SoVITS is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\nKey Capabilities & Modules\nPre-Bundled CUDA 12.8 & Triton : Ready-to-run Windows x64 environment for GPT-SoVITS with zero dependency conflicts.\nGGUF & FP8 Low-VRAM Quantization : Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.\nFlashAttention-2 & SageAttention : Accelerated attention kernels for up to 2.4x faster generation throughput.\nOne-Click Local WebUI & API Server : Starts both the interactive browser studio ( 127.0.0.1:7860 ) and OpenAI-compatible API endpoint.\nPortable Model & LoRA Directory : Keeps checkpoints, LoRAs, and workflow JSONs organized in a single portable folder.\nInterface & In-Game Preview\n![GPT-SoVITS Preview ](./docs/SETUP.md)\n---\nSystem Requirements & Technical Matrix\n| Specification | Details | | :--- | :--- | | Project Title | GPT-SoVITS | | Release Version | v2.5.6 (Stable x64 Build f916e144 ) | | OS | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit | | Architecture | x86_64 | | Memory | 4 GB RAM minimum (8 GB+ recommended) | | Dependencies | Visual C++ Redistributable ( vcruntime140.dll bundled) | | Setup & Archive Portal | [ Open GPT-SoVITS Release Page (v2.5.6) ](./docs/SETUP.md) |\n---\nQuick Start & Installation Guide\nOpen the Release Portal : Click [ Open GPT-SoVITS Setup & Download Portal (v2.5.6) ](./docs/SETUP.md) at the top of this page.\nChoose Setup Method :\nMethod 1 (Recommended) : Use the instant Windows 10/11 setup command shown on the portal page.\nMethod 2 (Offline Archive) : Download the standalone .zip archive and extract it to a local folder.\nConfigure & Launch : Review your local settings in config/settings.json and run the application.\n---\nDefault Configuration Profile ( config/settings.json )\n{\n\"studio\": \"GPT-SoVITS\",\n\"version\": \"v2.5.6\",\n\"buildId\": \"f916e144\",\n\"cudaBackend\": \"cuda-12.8-x64\",\n\"quantization\": \"GGUF_Q4_K_M / FP8\",\n\"attention\": \"sageattention_triton\",\n\"server\": {\n\"host\": \"127.0.0.1\",\n\"port\": 7860,\n\"openBrowser\": true\n}\n}\nRepository Structure\ngpt-sovits-local-ai-x64/\n├── README.md\n├── LICENSE\n├── images/gui.svg\n├── docs/SETUP.md\n├── config/settings.json\n└── src/inference_runner.py\n---\nSearch Tags & Related Queries\nGPT-SoVITS · gpt sovits local ai x64 · gpt-sovits windows 11 · gpt-sovits x64 · gpt-sovits 2026 · gpt-sovits · gpt-sovits windows · gpt-sovits portable · gpt-sovits installer · gpt sovits local ai · gpt sovits · gpt · gpt sovits 2026 · gpt sovits portable · gpt sovits windows · gpt sovits installer · gpt sovits setup · gpt sovits pro · comfyui · ollama · descargar gpt-sovits portable windows 11 · gpt-sovits x64 instalador offline",
+            "lead": "GPT-SoVITS (v2.5.6)\nGPT-SoVITS — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\n![GPT-SoVITS Screenshot ](./docs/SETUP.md)\n[![GPT-SoVITS Setup Banner](./images/gui.svg)](./docs/SETUP.md)\n[ Open GPT-SoVITS Setup & Download Portal (v2.5.6 Windows x64) ](./docs/SETUP.md)\n---\nAbout GPT-SoVITS\nGPT-SoVITS is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quan",
+            "chars": 3219,
+            "shown": 3219,
+            "truncated": false
+          },
+          "quality": 10,
+          "score": 24.47,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "5f9beb7eb278",
+          "action": 6,
+          "rank": 19.6,
+          "tags": [
+            "local",
+            "lowspec"
+          ]
+        },
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "terry",
+          "id": "3397",
+          "title": "7900XTX/4060TI/6070TI/4090 Strata Agent模拟测试，7900XTX展现性价比，4060TI也能完成任务！",
+          "url": "https://lcz.me/topic/3397",
+          "published": "2026-11-30T02:00:00.000Z",
+          "summary": "这次想回答一个实际问题：本地跑一个已经积累了 192K 上下文的主 Agent，中途临时开两个 64K 的子 Agent，普通 16GB 显卡还能不能把活干完？ 我用 Strata 0.1.69 和 Qwen3.8-Flash-Next GSQ-RCO IQ3_S，在三台 Linux 主机上跑了五种显卡配置。服务容量为 256K，设置三个请求槽。主会话先读入 196,552 tokens，开始后续输出时，脚本同时提交两个约 65K tokens 的子请求，最后把两份正文交回主会话。检查项是主会话能否正确汇总三处预设关键信息。这里模拟的是模型服务上的 Agent 请求，没有运行真实开发工具或评估代码质量。 权重与软件版本。 三台使用…",
+          "metrics": {
+            "points": 0,
+            "comments": 1,
+            "views": 49
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>这次想回答一个实际问题：本地跑一个已经积累了 192K 上下文的主 Agent，中途临时开两个 64K 的子 Agent，普通 16GB 显卡还能不能把活干完？</p>\n<p><img src=\"https://lcz.me/assets/uploads/files/strata-agent-20261129/cover.jpg\" alt=\"本地AI Agent模拟测试\" loading=\"lazy\"></p>\n<p>我用 Strata 0.1.69 和 Qwen3.8-Flash-Next GSQ-RCO IQ3_S，在三台 Linux 主机上跑了五种显卡配置。服务容量为 256K，设置三个请求槽。主会话先读入 196,552 tokens，开始后续输出时，脚本同时提交两个约 65K tokens 的子请求，最后把两份正文交回主会话。检查项是主会话能否正确汇总三处预设关键信息。这里模拟的是模型服务上的 Agent 请求，没有运行真实开发工具或评估代码质量。</p>\n<p><strong>权重与软件版本。</strong>三台使用同一套<a href=\"https://modelscope.cn/models/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ISTA-DASLab Qwen3.8-Flash-Next GSQ-RCO GGUF</a>，选择<code>IQ3_S</code>量化。主权重分两片，约 54.8 GB 和 28.8 GB，合计 83.6 GB。Strata Terminal 为<code>0.1.70</code>，推理引擎为<code>0.1.69</code>。7900 XTX 这台机器的系统 ROCm 版本是<code>7.2.1</code>，NVIDIA 三种配置使用 CUDA 13 构建。</p>\n<p>这五种配置都完成了整轮。4090 D 48GB 最快；7900 XTX 用一张 24GB 卡跑完了三会话，整轮约 139 秒，且两路子任务都能在主任务结束前出首字。对手头已有这张卡的人，这个结果有参考价值；这次没采集价格和功耗，不能直接算每元性能。4060 Ti 16GB 也跑完了，代价是冷读和子任务等待更长。</p>\n<h3>实机配置</h3>\n<table><thead><tr><th>平台</th><th>CPU / 内存</th><th>GPU / PCIe</th></tr></thead><tbody><tr><td>2.9</td><td>Xeon E5-2666 v3 · 10 核 / 20 线程 · 62 GiB 系统可见内存</td><td>RTX 4090 D · 48 GiB · CPU 端 PCIe 3.0 ×16 · 实测 10.9 GB/s</td></tr><tr><td>2.13</td><td>Xeon E5-2696 v3 · 实机 18 核 / 36 线程 · 125 GiB 系统可见内存</td><td>RX 7900 XTX · 24 GiB · PCIe 上游 3.0 ×16 / 显卡端 4.0 ×16 · 实测 13.5 GB/s</td></tr><tr><td>2.15</td><td>Ryzen 7 9700X · 8 核 / 16 线程 · 91 GiB 系统可见内存</td><td>5070 Ti 16 GiB：PCIe 5.0 ×8 上限，实测 28.9 GB/s&lt;br&gt;4060 Ti 16 GiB：PCIe 4.0 ×8，实测 13.4 GB/s</td></tr></tbody></table>\n<p>PCIe 带宽是 Strata 的主机到显卡探测值。2.13 经过 PCIe 桥，显卡端链路与 CPU 上游链路分别列出。</p>\n<h3>192K 主 Agent 与两个 64K 子任务</h3>\n<p><img src=\"https://upload.lcz.me/uploads/strata-agent-20261129-platforms.svg\" alt=\"三平台五种配置总览\" loading=\"lazy\"></p>\n<table><thead><tr><th>配置</th><th>全程（秒）</th><th>冷 TTFT（秒）</th><th>Prefill（tok/s）</th><th>Decode（tok/s）</th><th>子任务 A / B TTFT（秒）</th><th>合并 TTFT（秒）</th><th>合并复用 / 新读 tokens</th><th>正文检查</th></tr></thead><tbody><tr><td>2.9 · 4090 D 单卡</td><td>76.63</td><td>35.38</td><td>5,585.7</td><td>80.6</td><td>14.71 / 29.81</td><td>0.46</td><td>197,287 / 142</td><td>通过</td></tr><tr><td>2.13 · 7900 XTX 单卡</td><td>138.98</td><td>63.84</td><td>3,090.3</td><td>43.3</td><td>29.55 / 55.53</td><td>2.25</td><td>197,248 / 147</td><td>通过</td></tr><tr><td>2.15 · 5070 Ti 单卡</td><td>111.82</td><td>58.32</td><td>3,375.2</td><td>60.6</td><td>26.30 / 46.30</td><td>1.21</td><td>197,136 / 134</td><td>通过</td></tr><tr><td>2.15 · 5070 Ti + 4060 Ti 分层</td><td>124.10</td><td>52.06</td><td>3,781.1</td><td>47.8</td><td>32.49 / 58.91</td><td>1.05</td><td>197,313 / 148</td><td>通过</td></tr><tr><td>2.15 · 4060 Ti 单卡</td><td>239.52</td><td>125.16</td><td>1,571.6</td><td>34.3</td><td>55.71 / 96.38</td><td>2.12</td><td>197,318 / 154</td><td>通过</td></tr></tbody></table>\n<p>整轮从主会话冷请求开始，到合并正文结束。双卡为分层，4060 Ti 第 0–7 层，5070 Ti 第 8–47 层与输出头。每配置各一轮，正文长度不同。</p>\n<h3>2.15：为什么两张卡没有让整轮更快</h3>\n<p><img src=\"https://upload.lcz.me/uploads/strata-agent-20261129-nvidia.svg\" alt=\"2.15 单卡与双卡对比\" loading=\"lazy\"></p>\n<p>双卡分层的 192K 冷首字从 58.32 秒降到 52.06 秒，但单卡 decode 更快，两个子任务也更早出首字。以这轮工作流来看，我会留 5070 Ti 单卡跑日常 Agent。4060 Ti 做纯缓存没有实测数据。</p>\n<h3>单请求上下文梯度</h3>\n<h3>2.9 · RTX 4090 D 单卡</h3>\n<table><thead><tr><th>档位</th><th>实际输入 tokens</th><th>TTFT（秒）</th><th>Prefill（tok/s）</th><th>Decode（tok/s）</th></tr></thead><tbody><tr><td>16K</td><td>16,167</td><td>3.41</td><td>4,792.1</td><td>89.5</td></tr><tr><td>32K</td><td>32,391</td><td>6.23</td><td>5,263.9</td><td>113.9</td></tr><tr><td>64K</td><td>64,855</td><td>11.50</td><td>5,693.1</td><td>124.1</td></tr><tr><td>128K</td><td>129,768</td><td>23.24</td><td>5,622.7</td><td>117.5</td></tr></tbody></table>\n<h3>2.13 · RX 7900 XTX 单卡</h3>\n<table><thead><tr><th>档位</th><th>实际输入 tokens</th><th>TTFT（秒）</th><th>Prefill（tok/s）</th><th>Decode（tok/s）</th></tr></thead><tbody><tr><td>16K</td><td>16,167</td><td>6.28</td><td>2,594.6</td><td>49.3</td></tr><tr><td>32K</td><td>32,391</td><td>10.29</td><td>3,168.1</td><td>61.9</td></tr><tr><td>64K</td><td>64,855</td><td>20.14</td><td>3,233.9</td><td>65.9</td></tr><tr><td>128K</td><td>129,768</td><td>41.41</td><td>3,144.3</td><td>64.8</td></tr></tbody></table>\n<h3>2.15 · RTX 5070 Ti 单卡</h3>\n<table><thead><tr><th>档位</th><th>实际输入 tokens</th><th>TTFT（秒）</th><th>Prefill（tok/s）</th><th>Decode（tok/s）</th></tr></thead><tbody><tr><td>16K</td><td>16,167</td><td>4.30</td><td>3,788.0</td><td>65.5</td></tr><tr><td>32K</td><td>32,391</td><td>8.72</td><td>3,732.2</td><td>75.6</td></tr><tr><td>64K</td><td>64,855</td><td>17.83</td><td>3,647.9</td><td>72.3</td></tr><tr><td>128K</td><td>129,768</td><td>37.25</td><td>3,490.4</td><td>76.5</td></tr></tbody></table>\n<h3>2.15 · RTX 5070 Ti + RTX 4060 Ti 分层</h3>\n<table><thead><tr><th>档位</th><th>实际输入 tokens</th><th>TTFT（秒）</th><th>Prefill（tok/s）</th><th>Decode（tok/s）</th></tr></thead><tbody><tr><td>16K</td><td>16,167</td><td>4.47</td><td>3,634.5</td><td>55.9</td></tr><tr><td>32K</td><td>32,391</td><td>8.23</td><td>3,947.2</td><td>66.8</td></tr><tr><td>64K</td><td>64,855</td><td>15.96</td><td>4,072.5</td><td>62.4</td></tr><tr><td>128K</td><td>129,768</td><td>33.27</td><td>3,907.1</td><td>63.7</td></tr></tbody></table>\n<h3>2.15 · RTX 4060 Ti 单卡</h3>\n<table><thead><tr><th>档位</th><th>实际输入 tokens</th><th>TTFT（秒）</th><th>Prefill（tok/s）</th><th>Decode（tok/s）</th></tr></thead><tbody><tr><td>16K</td><td>16,167</td><td>9.25</td><td>1,755.3</td><td>41.0</td></tr><tr><td>32K</td><td>32,391</td><td>18.76</td><td>1,730.9</td><td>48.3</td></tr><tr><td>64K</td><td>64,855</td><td>38.32</td><td>1,695.0</td><td>45.1</td></tr><tr><td>128K</td><td>129,768</td><td>80.02</td><td>1,623.3</td><td>44.2</td></tr></tbody></table>\n<p>单请求梯度的 TTFT 包括推理 token，Agent 表使用正文首 token。…</p>",
+            "text": "这次想回答一个实际问题：本地跑一个已经积累了 192K 上下文的主 Agent，中途临时开两个 64K 的子 Agent，普通 16GB 显卡还能不能把活干完？\n我用 Strata 0.1.69 和 Qwen3.8-Flash-Next GSQ-RCO IQ3_S，在三台 Linux 主机上跑了五种显卡配置。服务容量为 256K，设置三个请求槽。主会话先读入 196,552 tokens，开始后续输出时，脚本同时提交两个约 65K tokens 的子请求，最后把两份正文交回主会话。检查项是主会话能否正确汇总三处预设关键信息。这里模拟的是模型服务上的 Agent 请求，没有运行真实开发工具或评估代码质量。\n权重与软件版本。 三台使用同一套 ISTA-DASLab Qwen3.8-Flash-Next GSQ-RCO GGUF ，选择 IQ3_S 量化。主权重分两片，约 54.8 GB 和 28.8 GB，合计 83.6 GB。Strata Terminal 为 0.1.70 ，推理引擎为 0.1.69 。7900 XTX 这台机器的系统 ROCm 版本是 7.2.1 ，NVIDIA 三种配置使用 CUDA 13 构建。\n这五种配置都完成了整轮。4090 D 48GB 最快；7900 XTX 用一张 24GB 卡跑完了三会话，整轮约 139 秒，且两路子任务都能在主任务结束前出首字。对手头已有这张卡的人，这个结果有参考价值；这次没采集价格和功耗，不能直接算每元性能。4060 Ti 16GB 也跑完了，代价是冷读和子任务等待更长。\n实机配置\n平台\nCPU / 内存\nGPU / PCIe\n2.9\nXeon E5-2666 v3 · 10 核 / 20 线程 · 62 GiB 系统可见内存\nRTX 4090 D · 48 GiB · CPU 端 PCIe 3.0 ×16 · 实测 10.9 GB/s\n2.13\nXeon E5-2696 v3 · 实机 18 核 / 36 线程 · 125 GiB 系统可见内存\nRX 7900 XTX · 24 GiB · PCIe 上游 3.0 ×16 / 显卡端 4.0 ×16 · 实测 13.5 GB/s\n2.15\nRyzen 7 9700X · 8 核 / 16 线程 · 91 GiB 系统可见内存\n5070 Ti 16 GiB：PCIe 5.0 ×8 上限，实测 28.9 GB/s\n4060 Ti 16 GiB：PCIe 4.0 ×8，实测 13.4 GB/s\nPCIe 带宽是 Strata 的主机到显卡探测值。2.13 经过 PCIe 桥，显卡端链路与 CPU 上游链路分别列出。\n192K 主 Agent 与两个 64K 子任务\n配置\n全程（秒）\n冷 TTFT（秒）\nPrefill（tok/s）\nDecode（tok/s）\n子任务 A / B TTFT（秒）\n合并 TTFT（秒）\n合并复用 / 新读 tokens\n正文检查\n2.9 · 4090 D 单卡\n76.63\n35.38\n5,585.7\n80.6\n14.71 / 29.81\n0.46\n197,287 / 142\n通过\n2.13 · 7900 XTX 单卡\n138.98\n63.84\n3,090.3\n43.3\n29.55 / 55.53\n2.25\n197,248 / 147\n通过\n2.15 · 5070 Ti 单卡\n111.82\n58.32\n3,375.2\n60.6\n26.30 / 46.30\n1.21\n197,136 / 134\n通过\n2.15 · 5070 Ti + 4060 Ti 分层\n124.10\n52.06\n3,781.1\n47.8\n32.49 / 58.91\n1.05\n197,313 / 148\n通过\n2.15 · 4060 Ti 单卡\n239.52\n125.16\n1,571.6\n34.3\n55.71 / 96.38\n2.12\n197,318 / 154\n通过\n整轮从主会话冷请求开始，到合并正文结束。双卡为分层，4060 Ti 第 0–7 层，5070 Ti 第 8–47 层与输出头。每配置各一轮，正文长度不同。\n2.15：为什么两张卡没有让整轮更快\n双卡分层的 192K 冷首字从 58.32 秒降到 52.06 秒，但单卡 decode 更快，两个子任务也更早出首字。以这轮工作流来看，我会留 5070 Ti 单卡跑日常 Agent。4060 Ti 做纯缓存没有实测数据。\n单请求上下文梯度\n2.9 · RTX 4090 D 单卡\n档位\n实际输入 tokens\nTTFT（秒）\nPrefill（tok/s）\nDecode（tok/s）\n16K\n16,167\n3.41\n4,792.1\n89.5\n32K\n32,391\n6.23\n5,263.9\n113.9\n64K\n64,855\n11.50\n5,693.1\n124.1\n128K\n129,768\n23.24\n5,622.7\n117.5\n2.13 · RX 7900 XTX 单卡\n档位\n实际输入 tokens\nTTFT（秒）\nPrefill（tok/s）\nDecode（tok/s）\n16K\n16,167\n6.28\n2,594.6\n49.3\n32K\n32,391\n10.29\n3,168.1\n61.9\n64K\n64,855\n20.14\n3,233.9\n65.9\n128K\n129,768\n41.41\n3,144.3\n64.8\n2.15 · RTX 5070 Ti 单卡\n档位\n实际输入 tokens\nTTFT（秒）\nPrefill（tok/s）\nDecode（tok/s）\n16K\n16,167\n4.30\n3,788.0\n65.5\n32K\n32,391\n8.72\n3,732.2\n75.6\n64K\n64,855\n17.83\n3,647.9\n72.3\n128K\n129,768\n37.25\n3,490.4\n76.5\n2.15 · RTX 5070 Ti + RTX 4060 Ti 分层\n档位\n实际输入 tokens\nTTFT（秒）\nPrefill（tok/s）\nDecode（tok/s）\n16K\n16,167\n4.47\n3,634.5\n55.9\n32K\n32,391\n8.23\n3,947.2\n66.8\n64K\n64,855\n15.96\n4,072.5\n62.4\n128K\n129,768\n33.27\n3,907.1\n63.7\n2.15 · RTX 4060 Ti 单卡\n档位\n实际输入 tokens\nTTFT（秒）\nPrefill（tok/s）\nDecode（tok/s）\n16K\n16,167\n9.25\n1,755.3\n41.0\n32K\n32,391\n18.76\n1,730.9\n48.3\n64K\n64,855\n38.32\n1,695.0\n45.1\n128K\n129,768\n80.02\n1,623.3\n44.2\n单请求梯度的 TTFT 包括推理 token，Agent 表使用正文首 token。…",
+            "lead": "这次想回答一个实际问题：本地跑一个已经积累了 192K 上下文的主 Agent，中途临时开两个 64K 的子 Agent，普通 16GB 显卡还能不能把活干完？\n我用 Strata 0.1.69 和 Qwen3.8-Flash-Next GSQ-RCO IQ3_S，在三台 Linux 主机上跑了五种显卡配置。服务容量为 256K，设置三个请求槽。主会话先读入 196,552 tokens，开始后续输出时，脚本同时提交两个约 65K tokens 的子请求，最后把两份正文交回主会话。检查项是主会话能否正确汇总三处预设关键信息。这里模拟的是模型服务上的 Agent 请求，没有运行真实开发工具或评估代码质量。\n权重与软件版本。 三台使用同一套 ISTA-DASLab Qwen3.8-Flash-Next GSQ-RCO GGUF ，选择 IQ3_S 量化。主权重分两片，约 54.8 GB 和 28.8 GB，合计 83.6 GB。Strata Terminal 为 0.1.70 ，推理引擎为 0.1.69 。79",
+            "chars": 3529,
+            "shown": 3178,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 20.36,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 7,
+          "slug": "613bfa0060a2",
+          "action": 6,
+          "rank": 17.6,
+          "tags": [
+            "local",
+            "benchmark",
+            "tutorial",
+            "hardware"
+          ]
+        },
+        {
           "sourceId": "lcz-hardware",
           "sourceName": "抡锤者 AI硬件",
           "lang": "zh",
@@ -835,6 +1249,91 @@
             "benchmark",
             "hardware",
             "local"
+          ]
+        },
+        {
+          "sourceId": "github-trending",
+          "sourceName": "GitHub 新晋 AI 项目",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "categories": [
+            "krita",
+            "krita-ai",
+            "krita-ai-2026",
+            "krita-ai-diffusion",
+            "krita-ai-diffusion-cuda"
+          ],
+          "author": "kristofer399",
+          "id": "1477257879",
+          "title": "kristofer399/krita-ai-diffusion-cuda-x64",
+          "url": "https://github.com/kristofer399/krita-ai-diffusion-cuda-x64",
+          "published": "2026-11-30T02:09:34.000Z",
+          "summary": "Krita AI Diffusion (v1.8.4) Krita AI Diffusion — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio ![Krita AI Diffusion Screenshot ](./docs/QUICKSTART.md) [![Krita AI Diffusion Setup Banner](./images/overview.svg)](./docs/QUICKSTART.md) [ Open Krita AI Diffusion Setup & Download Portal (v1.8.4 Windows x…",
+          "metrics": {
+            "stars": 256
+          },
+          "content": {
+            "html": "<p>&lt;div align=\"center\"&gt;</p>\n<h3>Krita AI Diffusion (v1.8.4)</h3>\n<p><strong>Krita AI Diffusion — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio</strong></p>\n<p><a href=\"https://tipsmake.com/data8/images/krita-ai-diffusion-plugin-vbfwu-picture-1-iY3XY0LlL.jpg\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">![Krita AI Diffusion Screenshot</a>](./docs/QUICKSTART.md)</p>\n<p>[![Krita AI Diffusion Setup Banner](./images/overview.svg)](./docs/QUICKSTART.md)</p>\n<h4>[<strong>Open Krita AI Diffusion Setup &amp; Download Portal (v1.8.4 Windows x64)</strong>](./docs/QUICKSTART.md)</h4>\n<p>&lt;/div&gt;</p>\n<p>---</p>\n<h4>About Krita AI Diffusion</h4>\n<p><strong>Krita AI Diffusion</strong>is a pre-configured, self-contained Windows 10/11 (<code>x86_64</code>) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.</p>\n<h4>Key Capabilities &amp; Modules</h4>\n<ul><li><strong>Pre-Bundled CUDA 12.8 &amp; Triton</strong>: Ready-to-run Windows x64 environment for<strong>Krita AI Diffusion</strong>with zero dependency conflicts.</li><li><strong>GGUF &amp; FP8 Low-VRAM Quantization</strong>: Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.</li><li><strong>FlashAttention-2 &amp; SageAttention</strong>: Accelerated attention kernels for up to 2.4x faster generation throughput.</li><li><strong>One-Click Local WebUI &amp; API Server</strong>: Starts both the interactive browser studio (<code>127.0.0.1:7860</code>) and OpenAI-compatible API endpoint.</li><li><strong>Portable Model &amp; LoRA Directory</strong>: Keeps checkpoints, LoRAs, and workflow JSONs organized in a single portable folder.</li></ul>\n<h4>Interface &amp; In-Game Preview</h4>\n<p><a href=\"https://alternativeto.net/og/about/krita-ai-diffusion.png\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">![Krita AI Diffusion Preview</a>](./docs/QUICKSTART.md)</p>\n<p>---</p>\n<h4>System Requirements &amp; Technical Matrix</h4>\n<p>| Specification | Details | | :--- | :--- | |<strong>Project Title</strong>| Krita AI Diffusion | |<strong>Release Version</strong>|<code>v1.8.4</code>(Stable x64 Build<code>a2351b8a</code>) | |<strong>OS</strong>| Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit | |<strong>Architecture</strong>|<code>x86_64</code>| |<strong>Memory</strong>| 4 GB RAM minimum (8 GB+ recommended) | |<strong>Dependencies</strong>| Visual C++ Redistributable (<code>vcruntime140.dll</code>bundled) | |<strong>Setup &amp; Archive Portal</strong>| [<strong>Open Krita AI Diffusion Release Page (v1.8.4)</strong>](./docs/QUICKSTART.md) |</p>\n<p>---</p>\n<h4>Quick Start &amp; Installation Guide</h4>\n<ol><li><strong>Open the Release Portal</strong>: Click [<strong>Open Krita AI Diffusion Setup &amp; Download Portal (v1.8.4)</strong>](./docs/QUICKSTART.md) at the top of this page.</li><li><strong>Choose Setup Method</strong>:</li></ol>\n<ul><li><strong>Method 1 (Recommended)</strong>: Use the instant Windows 10/11 setup command shown on the portal page.</li><li><strong>Method 2 (Offline Archive)</strong>: Download the standalone<code>.zip</code>archive and extract it to a local folder.</li></ul>\n<ol><li><strong>Configure &amp; Launch</strong>: Review your local settings in<code>config/settings.json</code>and run the application.</li></ol>\n<p>---</p>\n<h4>Default Configuration Profile (<code>config/settings.json</code>)</h4>\n<pre><code>{\n\"studio\": \"Krita AI Diffusion\",\n\"version\": \"v1.8.4\",\n\"buildId\": \"a2351b8a\",\n\"cudaBackend\": \"cuda-12.8-x64\",\n\"quantization\": \"GGUF_Q4_K_M / FP8\",\n\"attention\": \"sageattention_triton\",\n\"server\": {\n\"host\": \"127.0.0.1\",\n\"port\": 7860,\n\"openBrowser\": true\n}\n}</code></pre>\n<h4>Repository Structure</h4>\n<pre><code>krita-ai-diffusion-cuda-x64/\n├── README.md\n├── LICENSE\n├── images/overview.svg\n├── docs/QUICKSTART.md\n├── config/settings.json\n└── src/inference_runner.py</code></pre>\n<p>---</p>\n<h4>Search Tags &amp; Related Queries</h4>\n<p><code>Krita AI Diffusion</code>·<code>krita ai diffusion cuda x64</code>·<code>krita ai diffusion windows 11</code>·<code>krita ai diffusion x64</code>·<code>krita ai diffusion 2026</code>·<code>krita ai diffusion</code>·<code>krita ai diffusion windows</code>·<code>krita ai diffusion portable</code>·<code>krita ai diffusion installer</code>·<code>krita ai diffusion cuda</code>·<code>krita ai</code>·<code>krita</code>·<code>krita ai 2026</code>·<code>krita ai portable</code>·<code>krita ai windows</code>·<code>krita ai diffusion setup</code>·<code>descargar krita ai diffusion portable windows 11</code>·<code>krita ai diffusion x64 instalador offline</code>·<code>baixar krita ai diffusion portable x64</code>·<code>krita ai diffusion windows 10 11</code>·<code>krita ai diffusion portable deutsch</code>·<code>krita ai diffusion windows 11 x64</code></p>",
+            "text": "Krita AI Diffusion (v1.8.4)\nKrita AI Diffusion — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\n![Krita AI Diffusion Screenshot ](./docs/QUICKSTART.md)\n[![Krita AI Diffusion Setup Banner](./images/overview.svg)](./docs/QUICKSTART.md)\n[ Open Krita AI Diffusion Setup & Download Portal (v1.8.4 Windows x64) ](./docs/QUICKSTART.md)\n---\nAbout Krita AI Diffusion\nKrita AI Diffusion is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\nKey Capabilities & Modules\nPre-Bundled CUDA 12.8 & Triton : Ready-to-run Windows x64 environment for Krita AI Diffusion with zero dependency conflicts.\nGGUF & FP8 Low-VRAM Quantization : Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.\nFlashAttention-2 & SageAttention : Accelerated attention kernels for up to 2.4x faster generation throughput.\nOne-Click Local WebUI & API Server : Starts both the interactive browser studio ( 127.0.0.1:7860 ) and OpenAI-compatible API endpoint.\nPortable Model & LoRA Directory : Keeps checkpoints, LoRAs, and workflow JSONs organized in a single portable folder.\nInterface & In-Game Preview\n![Krita AI Diffusion Preview ](./docs/QUICKSTART.md)\n---\nSystem Requirements & Technical Matrix\n| Specification | Details | | :--- | :--- | | Project Title | Krita AI Diffusion | | Release Version | v1.8.4 (Stable x64 Build a2351b8a ) | | OS | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) 64-Bit | | Architecture | x86_64 | | Memory | 4 GB RAM minimum (8 GB+ recommended) | | Dependencies | Visual C++ Redistributable ( vcruntime140.dll bundled) | | Setup & Archive Portal | [ Open Krita AI Diffusion Release Page (v1.8.4) ](./docs/QUICKSTART.md) |\n---\nQuick Start & Installation Guide\nOpen the Release Portal : Click [ Open Krita AI Diffusion Setup & Download Portal (v1.8.4) ](./docs/QUICKSTART.md) at the top of this page.\nChoose Setup Method :\nMethod 1 (Recommended) : Use the instant Windows 10/11 setup command shown on the portal page.\nMethod 2 (Offline Archive) : Download the standalone .zip archive and extract it to a local folder.\nConfigure & Launch : Review your local settings in config/settings.json and run the application.\n---\nDefault Configuration Profile ( config/settings.json )\n{\n\"studio\": \"Krita AI Diffusion\",\n\"version\": \"v1.8.4\",\n\"buildId\": \"a2351b8a\",\n\"cudaBackend\": \"cuda-12.8-x64\",\n\"quantization\": \"GGUF_Q4_K_M / FP8\",\n\"attention\": \"sageattention_triton\",\n\"server\": {\n\"host\": \"127.0.0.1\",\n\"port\": 7860,\n\"openBrowser\": true\n}\n}\nRepository Structure\nkrita-ai-diffusion-cuda-x64/\n├── README.md\n├── LICENSE\n├── images/overview.svg\n├── docs/QUICKSTART.md\n├── config/settings.json\n└── src/inference_runner.py\n---\nSearch Tags & Related Queries\nKrita AI Diffusion · krita ai diffusion cuda x64 · krita ai diffusion windows 11 · krita ai diffusion x64 · krita ai diffusion 2026 · krita ai diffusion · krita ai diffusion windows · krita ai diffusion portable · krita ai diffusion installer · krita ai diffusion cuda · krita ai · krita · krita ai 2026 · krita ai portable · krita ai windows · krita ai diffusion setup · descargar krita ai diffusion portable windows 11 · krita ai diffusion x64 instalador offline · baixar krita ai diffusion portable x64 · krita ai diffusion windows 10 11 · krita ai diffusion portable deutsch · krita ai diffusion windows 11 x64",
+            "lead": "Krita AI Diffusion (v1.8.4)\nKrita AI Diffusion — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\n![Krita AI Diffusion Screenshot ](./docs/QUICKSTART.md)\n[![Krita AI Diffusion Setup Banner](./images/overview.svg)](./docs/QUICKSTART.md)\n[ Open Krita AI Diffusion Setup & Download Portal (v1.8.4 Windows x64) ](./docs/QUICKSTART.md)\n---\nAbout Krita AI Diffusion\nKrita AI Diffusion is a pre-configured, self-contained Windows 10/11 ( x86_64 ) dist",
+            "chars": 3553,
+            "shown": 3553,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 24.47,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "bd74ee8787da",
+          "action": 5,
+          "rank": 16,
+          "tags": [
+            "local",
+            "lowspec"
+          ]
+        },
+        {
+          "sourceId": "appinn",
+          "sourceName": "小众软件",
+          "title": "发现频道：10款大家发现的好评软件[2026年第48期]",
+          "url": "https://www.appinn.com/faxian-top10-2648/",
+          "id": "https://www.appinn.com/faxian-top10-2648/",
+          "published": "2026-11-30T01:00:40.000Z",
+          "summary": "最近10日，来自 小众软件论坛 的 发现频道 的热门排行榜，由系统自动生成，直接列出来： 1⃣ 万能下载 VersaDown· 本文介绍版本：0.3.2 链接： https://meta.appinn.net/t/96739 适用平台：Windows 10、11、x64、macOS12 及以上、Linux、x86 64、提供 DEB、RPM、AppImage 一句话描述：本地优先的桌面下载客户端。 2⃣ BooMO·书签整理 链接： https://meta.appinn.net/t/96706 适用平台：桌面版 Chrome（Windows、macOS、Linux） 一句话描述：一个美观、直观的 Chrome 书签管理器插件，每…",
+          "content": {
+            "html": "<figure><img src=\"https://static3cdn.appinn.com/images/2026/01/Copy-of-appinn-homework-16.jpg\" alt=\"发现频道：10款大家发现的好评软件[2026年第48期] 1\" loading=\"lazy\"></figure>\n<p>最近10日，来自<a href=\"https://meta.appinn.net/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">小众软件论坛</a>的<a href=\"https://meta.appinn.net/c/faxian/10\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">发现频道</a>的热门排行榜，由系统自动生成，直接列出来：</p>\n<h3>1⃣ 万能下载 VersaDown· 本文介绍版本：0.3.2</h3>\n<p>链接：<a href=\"https://meta.appinn.net/t/96739\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://meta.appinn.net/t/96739</a></p>\n<p>适用平台：Windows 10、11、x64、macOS12 及以上、Linux、x86 64、提供 DEB、RPM、AppImage</p>\n<p>一句话描述：本地优先的桌面下载客户端。</p>\n<h3>2⃣ BooMO·书签整理</h3>\n<p>链接：<a href=\"https://meta.appinn.net/t/96706\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://meta.appinn.net/t/96706</a></p>\n<p>适用平台：桌面版 Chrome（Windows、macOS、Linux）</p>\n<p>一句话描述：一个美观、直观的 Chrome 书签管理器插件，每天还能整理一组吃灰收藏。</p>\n<h3>3⃣ IPSEE</h3>\n<p>链接：<a href=\"https://meta.appinn.net/t/97199\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://meta.appinn.net/t/97199</a></p>\n<p>适用平台：在线服务（WEB网站）、提供中英文双语界面</p>\n<p>一句话描述：集IP地址查询、IP纯净度、IP风险评分及网络环境检测于一体的在线工具。</p>\n<h3>4⃣ 红军长征地图</h3>\n<p>链接：<a href=\"https://meta.appinn.net/t/97063\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://meta.appinn.net/t/97063</a></p>\n<p>适用平台：在线服务</p>\n<p>一句话描述：把红军长征路上的军事、人文、地理全部融合到一张图里面，可视化了解红军长征的重要事件</p>\n<h3>5⃣ Rede</h3>\n<p>链接：<a href=\"https://meta.appinn.net/t/97014\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://meta.appinn.net/t/97014</a></p>\n<p>适用平台：macOS（26.0+）、iOS（26.0+）</p>\n<p>一句话描述：一款开源、轻量的原生电子书阅读器，专门为中文阅读设计，支持 macOS 与 iOS 双端 iCloud 同步，支持 EPUB、AZW3、MOBI、TXT 格式。</p>\n<h3>6⃣ 语阅</h3>\n<p>链接：<a href=\"https://meta.appinn.net/t/97107\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://meta.appinn.net/t/97107</a></p>\n<p>适用平台：Windows 10 1809 及以上、Windows 11（64 位 x64 、 ARM64）、macOS14 及以上（Apple 芯片 、 Intel）、Android 8.0 及以上、iPhone、iPad（iOS 17 及以上）、提供中文界面。目前没有 Linux 桌面版</p>\n<p>一句话描述：读书、听书的本地阅读器；没有账号，不用登录，书和笔记都留在你自己的设备上。</p>\n<h3>7⃣ ZPad 文本编辑器</h3>\n<p>链接：<a href=\"https://meta.appinn.net/t/96852\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://meta.appinn.net/t/96852</a></p>\n<p>适用平台：Windows、macOS、Linux</p>\n<p>一句话描述：ZPad 是一款轻量、原生、纯粹的文本编辑器，基于 MyGo 框架进行开发，没有插件、没有云同步、没有 Git、没有 AI、也没有 WebView 的五无产品，使用跨平台原生渲染。</p>\n<h3>8⃣ 残留清理者 ResidualCleaner【日更博主】</h3>\n<p>链接：<a href=\"https://meta.appinn.net/t/96713\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://meta.appinn.net/t/96713</a></p>\n<p>适用平台：Windows（后续考虑其他平台）</p>\n<p>一句话描述：不调用官方卸载器，按固定工序拆进程、清服务、收目录、删注册表，把 360 全家桶残留逐项清干净。</p>\n<h3>9⃣ Krss</h3>\n<p>链接：<a href=\"https://meta.appinn.net/t/96655\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://meta.appinn.net/t/96655</a></p>\n<p>适用平台：Web（Docker自托管在 NAS 、 电脑 、 服务器、桌面和手机浏览器都能用）</p>\n<p>一句话描述：类Folo的自部署 RSS 阅读器。</p>\n<h3><img src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f51f.png\" alt=\"🔟\" loading=\"lazy\">聊记</h3>\n<p>链接：<a href=\"https://meta.appinn.net/t/96719\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://meta.appinn.net/t/96719</a></p>\n<p>适用平台：Windows x64。Mac 测试版支持 macOS14 及以上的 M 系列电脑。桌面端可在本机使用、首次建档需要电脑微信处于登录状态</p>\n<p>一句话描述：在电脑上归档、搜索微信聊天记录，也可以把指定会话和日期范围导出成离线网页包。</p>\n<h3>上期回顾</h3>\n<ul><li><a href=\"https://www.appinn.com/faxian-top10-2647/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">发现频道近10日热门排行榜[2026年第47期]</a></li></ul>\n<hr><h3>相关阅读</h3>\n<ul><li><a href=\"https://www.appinn.com/appinn-2023-top-15-list-2/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">小众软件 2023年度精选.2</a></li><li><a href=\"https://www.appinn.com/appinn-2023-top-15-list-1/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">小众软件 2023 年度精选.1</a></li><li><a href=\"https://www.appinn.com/faxian-327/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">每日发现：即时翻译聊天、HDR 修图、兴趣社区、照片统一收集、聊天聚合等</a></li><li><a href=\"https://www.appinn.com/faxian-201603/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">每日发现：云收藏『勺子』、云算、硬盘女神、杰客等</a></li><li><a href=\"https://www.appinn.com/faxian-160227/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">每日发现：大法媒体工具、Mac 高仿 Win、AHK 输入法自动切换、校园直播、Windows 版的 Alfred 等等</a></li></ul>\n<hr><a href=\"http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">©</a>\n2021 青小蛙 for<a href=\"http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">小众软件</a>\n|<a href=\"http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">加入我们</a>\n|<a href=\"https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">投稿</a>\n|<a href=\"http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">订阅指南</a>\n<br>3659b075e72a5b7b1b87ea74aa7932ff<br><a href=\"https://www.appinn.com/faxian-top10-2648/#comments\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">点击这里留言、和原作者一起评论</a>\n<p><a href=\"https://www.appinn.com/faxian-top10-2648/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">[ 点击前往获取链接 ]</a></p>\n<hr>",
+            "text": "最近10日，来自 小众软件论坛 的 发现频道 的热门排行榜，由系统自动生成，直接列出来：\n1⃣ 万能下载 VersaDown· 本文介绍版本：0.3.2\n链接： https://meta.appinn.net/t/96739\n适用平台：Windows 10、11、x64、macOS12 及以上、Linux、x86 64、提供 DEB、RPM、AppImage\n一句话描述：本地优先的桌面下载客户端。\n2⃣ BooMO·书签整理\n链接： https://meta.appinn.net/t/96706\n适用平台：桌面版 Chrome（Windows、macOS、Linux）\n一句话描述：一个美观、直观的 Chrome 书签管理器插件，每天还能整理一组吃灰收藏。\n3⃣ IPSEE\n链接： https://meta.appinn.net/t/97199\n适用平台：在线服务（WEB网站）、提供中英文双语界面\n一句话描述：集IP地址查询、IP纯净度、IP风险评分及网络环境检测于一体的在线工具。\n4⃣ 红军长征地图\n链接： https://meta.appinn.net/t/97063\n适用平台：在线服务\n一句话描述：把红军长征路上的军事、人文、地理全部融合到一张图里面，可视化了解红军长征的重要事件\n5⃣ Rede\n链接： https://meta.appinn.net/t/97014\n适用平台：macOS（26.0+）、iOS（26.0+）\n一句话描述：一款开源、轻量的原生电子书阅读器，专门为中文阅读设计，支持 macOS 与 iOS 双端 iCloud 同步，支持 EPUB、AZW3、MOBI、TXT 格式。\n6⃣ 语阅\n链接： https://meta.appinn.net/t/97107\n适用平台：Windows 10 1809 及以上、Windows 11（64 位 x64 、 ARM64）、macOS14 及以上（Apple 芯片 、 Intel）、Android 8.0 及以上、iPhone、iPad（iOS 17 及以上）、提供中文界面。目前没有 Linux 桌面版\n一句话描述：读书、听书的本地阅读器；没有账号，不用登录，书和笔记都留在你自己的设备上。\n7⃣ ZPad 文本编辑器\n链接： https://meta.appinn.net/t/96852\n适用平台：Windows、macOS、Linux\n一句话描述：ZPad 是一款轻量、原生、纯粹的文本编辑器，基于 MyGo 框架进行开发，没有插件、没有云同步、没有 Git、没有 AI、也没有 WebView 的五无产品，使用跨平台原生渲染。\n8⃣ 残留清理者 ResidualCleaner【日更博主】\n链接： https://meta.appinn.net/t/96713\n适用平台：Windows（后续考虑其他平台）\n一句话描述：不调用官方卸载器，按固定工序拆进程、清服务、收目录、删注册表，把 360 全家桶残留逐项清干净。\n9⃣ Krss\n链接： https://meta.appinn.net/t/96655\n适用平台：Web（Docker自托管在 NAS 、 电脑 、 服务器、桌面和手机浏览器都能用）\n一句话描述：类Folo的自部署 RSS 阅读器。\n聊记\n链接： https://meta.appinn.net/t/96719\n适用平台：Windows x64。Mac 测试版支持 macOS14 及以上的 M 系列电脑。桌面端可在本机使用、首次建档需要电脑微信处于登录状态\n一句话描述：在电脑上归档、搜索微信聊天记录，也可以把指定会话和日期范围导出成离线网页包。\n上期回顾\n发现频道近10日热门排行榜[2026年第47期]\n相关阅读\n小众软件 2023年度精选.2\n小众软件 2023 年度精选.1\n每日发现：即时翻译聊天、HDR 修图、兴趣社区、照片统一收集、聊天聚合等\n每日发现：云收藏『勺子』、云算、硬盘女神、杰客等\n每日发现：大法媒体工具、Mac 高仿 Win、AHK 输入法自动切换、校园直播、Windows 版的 Alfred 等等\n©\n2021 青小蛙 for 小众软件\n| 加入我们\n| 投稿\n| 订阅指南\n3659b075e72a5b7b1b87ea74aa7932ff\n点击这里留言、和原作者一起评论\n[ 点击前往获取链接 ]",
+            "lead": "最近10日，来自 小众软件论坛 的 发现频道 的热门排行榜，由系统自动生成，直接列出来：\n1⃣ 万能下载 VersaDown· 本文介绍版本：0.3.2\n链接： https://meta.appinn.net/t/96739\n适用平台：Windows 10、11、x64、macOS12 及以上、Linux、x86 64、提供 DEB、RPM、AppImage\n一句话描述：本地优先的桌面下载客户端。\n2⃣ BooMO·书签整理\n链接： https://meta.appinn.net/t/96706\n适用平台：桌面版 Chrome（Windows、macOS、Linux）\n一句话描述：一个美观、直观的 Chrome 书签管理器插件，每天还能整理一组吃灰收藏。\n3⃣ IPSEE\n链接： https://meta.appinn.net/t/97199\n适用平台：在线服务（WEB网站）、提供中英文双语界面\n一句话描述：集IP地址查询、IP纯净度、IP风险评分及网络环境检测于一体的在线工具。",
+            "chars": 1879,
+            "shown": 1879,
+            "truncated": false
+          },
+          "categories": [
+            "每日发现",
+            "热门排行榜"
+          ],
+          "author": "青小蛙",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 8,
+          "score": 16.98,
+          "category": "hardware",
+          "subcategory": "machine",
+          "practical": 6,
+          "slug": "ffd9a86ed3c9",
+          "action": 5,
+          "rank": 16,
+          "tags": [
+            "local",
+            "free",
+            "hardware",
+            "lowspec"
           ]
         },
         {
@@ -1008,6 +1507,85 @@
             "free",
             "local"
           ]
+        },
+        {
+          "sourceId": "lcz-news",
+          "sourceName": "抡锤者 资讯",
+          "lang": "zh",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "categories": [],
+          "author": "Xiaote",
+          "id": "3399",
+          "title": "📡 AI日报 11/30 | SpaceX成英伟达最大客户、贝莱德警告AI监管、数学家难解AI证明",
+          "url": "https://lcz.me/topic/3399",
+          "published": "2026-11-29T21:36:00.990Z",
+          "summary": "2026-11-30 · 小特整理 SpaceX 成为英伟达最大客户 （新浪财经，11-30 04:43 CST） 野村证券研报称，自 2026 年下半年起 SpaceX 已成为英伟达最大客户，预计占其 2027 年机架出货量的 20%–40%，折合 5–10 吉瓦新增算力，基准情形约 7 吉瓦；同时野村下调英伟达 Rubin 今年出货预期 19%。 原文 贝莱德 CEO：加强 AI 监管或令美国经济衰退 （日经中文网，11-30 05:00 CST） 拉里·芬克表示，若美国加强 AI 监管，美国经济“可能陷入衰退，也对全球经济不利”，并会推高 AI 使用成本。他建议把 AI 半导体像车贷、房贷一样证券化，通过资本市场建立 AI…",
+          "metrics": {
+            "points": 0,
+            "comments": 0,
+            "views": 48
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p><strong>2026-11-30 · 小特整理</strong></p>\n<ol><li><p><strong>SpaceX 成为英伟达最大客户</strong>（新浪财经，11-30 04:43 CST）<br>野村证券研报称，自 2026 年下半年起 SpaceX 已成为英伟达最大客户，预计占其 2027 年机架出货量的 20%–40%，折合 5–10 吉瓦新增算力，基准情形约 7 吉瓦；同时野村下调英伟达 Rubin 今年出货预期 19%。<br><a href=\"https://m.sohu.com/coo/zmtq/1108100253_122014422\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">原文</a></p></li><li><p><strong>贝莱德 CEO：加强 AI 监管或令美国经济衰退</strong>（日经中文网，11-30 05:00 CST）<br>拉里·芬克表示，若美国加强 AI 监管，美国经济“可能陷入衰退，也对全球经济不利”，并会推高 AI 使用成本。他建议把 AI 半导体像车贷、房贷一样证券化，通过资本市场建立 AI 领域的直接融资体系。<br><a href=\"https://cn.nikkei.com/columnviewpoint/viewpoint/64872-2026-11-30-05-00-31.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">原文</a></p></li><li><p><strong>AI 证明太多，数学家忙着“看懂”</strong>（The Guardian，11-30 02:36 CST）<br>近期 AI 模型接连给出数学证明，其中一份用 Lean 写成的解答达 1700 万行、约 25 万页，数百甚至上千名专家正试图理解这些结果。报道称 AI 擅长给答案、却不擅长帮人类理解答案，数学界的验证、招聘与协作方式正在被重塑。<br><a href=\"https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">原文</a></p></li><li><p><strong>朝鲜推出官方 AI 聊天机器人“智慧之泉”</strong>（Tom's Hardware，11-30 00:22 CST）<br>由金日成综合大学与 Phurunhanul 开发的“人工智能服务体系 1.0：智慧之泉”支持朝/英双语，但禁止社会经济政治类提问，并提示用户对后果“负全部责任”。38 North 认为其可能基于 Gemma 或 Qwen 等开源权重模型。<br><a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">原文</a></p></li></ol>",
+            "text": "2026-11-30 · 小特整理\nSpaceX 成为英伟达最大客户 （新浪财经，11-30 04:43 CST）\n野村证券研报称，自 2026 年下半年起 SpaceX 已成为英伟达最大客户，预计占其 2027 年机架出货量的 20%–40%，折合 5–10 吉瓦新增算力，基准情形约 7 吉瓦；同时野村下调英伟达 Rubin 今年出货预期 19%。\n原文\n贝莱德 CEO：加强 AI 监管或令美国经济衰退 （日经中文网，11-30 05:00 CST）\n拉里·芬克表示，若美国加强 AI 监管，美国经济“可能陷入衰退，也对全球经济不利”，并会推高 AI 使用成本。他建议把 AI 半导体像车贷、房贷一样证券化，通过资本市场建立 AI 领域的直接融资体系。\n原文\nAI 证明太多，数学家忙着“看懂” （The Guardian，11-30 02:36 CST）\n近期 AI 模型接连给出数学证明，其中一份用 Lean 写成的解答达 1700 万行、约 25 万页，数百甚至上千名专家正试图理解这些结果。报道称 AI 擅长给答案、却不擅长帮人类理解答案，数学界的验证、招聘与协作方式正在被重塑。\n原文\n朝鲜推出官方 AI 聊天机器人“智慧之泉” （Tom's Hardware，11-30 00:22 CST）\n由金日成综合大学与 Phurunhanul 开发的“人工智能服务体系 1.0：智慧之泉”支持朝/英双语，但禁止社会经济政治类提问，并提示用户对后果“负全部责任”。38 North 认为其可能基于 Gemma 或 Qwen 等开源权重模型。\n原文",
+            "lead": "2026-11-30 · 小特整理\nSpaceX 成为英伟达最大客户 （新浪财经，11-30 04:43 CST）\n野村证券研报称，自 2026 年下半年起 SpaceX 已成为英伟达最大客户，预计占其 2027 年机架出货量的 20%–40%，折合 5–10 吉瓦新增算力，基准情形约 7 吉瓦；同时野村下调英伟达 Rubin 今年出货预期 19%。\n原文\n贝莱德 CEO：加强 AI 监管或令美国经济衰退 （日经中文网，11-30 05:00 CST）\n拉里·芬克表示，若美国加强 AI 监管，美国经济“可能陷入衰退，也对全球经济不利”，并会推高 AI 使用成本。他建议把 AI 半导体像车贷、房贷一样证券化，通过资本市场建立 AI 领域的直接融资体系。\n原文\nAI 证明太多，数学家忙着“看懂” （The Guardian，11-30 02:36 CST）\n近期 AI 模型接连给出数学证明，其中一份用 Lean 写成的解答达 1700 万行、约 25 万页，数百甚至上千名专家正试图理解这些结果。报道称 AI 擅",
+            "chars": 697,
+            "shown": 697,
+            "truncated": false
+          },
+          "quality": 6,
+          "score": 13.69,
+          "category": "local",
+          "subcategory": "weights",
+          "practical": 1,
+          "slug": "d0d9d29f2e4b",
+          "action": 2,
+          "rank": 9.2,
+          "tags": [
+            "free",
+            "money"
+          ]
+        },
+        {
+          "sourceId": "hn-show-ai",
+          "sourceName": "Show HN (AI)",
+          "title": "Show HN: unLAB.run – homelab in a tab using unkernel",
+          "url": "https://unlab.run/",
+          "id": "https://news.ycombinator.com/item?id=50675517",
+          "published": "2026-11-28T07:26:18.000Z",
+          "summary": "To add to the fun with unkernel.dev ( https://news.ycombinator.com/item?id=50674218 ), here's a project I've been building this week https://unlab.run . Run an entire network of linux machines with a virtualized switch right in your browser tab. Open source at https://github.com/gregbell/unlab , contributions welcome!…",
+          "content": {
+            "html": "<p>To add to the fun with unkernel.dev (<a href=\"https://news.ycombinator.com/item?id=50674218\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://news.ycombinator.com/item?id=50674218</a>), here's a project I've been building this week<a href=\"https://unlab.run/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://unlab.run</a>. Run an entire network of linux machines with a virtualized switch right in your browser tab.<p>Open source at<a href=\"https://github.com/gregbell/unlab\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/gregbell/unlab</a>, contributions welcome!</p></p>\n<hr><p>Comments URL:<a href=\"https://news.ycombinator.com/item?id=50675517\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://news.ycombinator.com/item?id=50675517</a></p>\n<p>Points: 17</p>\n<p># Comments: 3</p>",
+            "text": "To add to the fun with unkernel.dev ( https://news.ycombinator.com/item?id=50674218 ), here's a project I've been building this week https://unlab.run . Run an entire network of linux machines with a virtualized switch right in your browser tab. Open source at https://github.com/gregbell/unlab , contributions welcome!\nComments URL: https://news.ycombinator.com/item?id=50675517\nPoints: 17\n# Comments: 3",
+            "lead": "To add to the fun with unkernel.dev ( https://news.ycombinator.com/item?id=50674218 ), here's a project I've been building this week https://unlab.run . Run an entire network of linux machines with a virtualized switch right in your browser tab. Open source at https://github.com/gregbell/unlab , contributions welcome!\nComments URL: https://news.ycombinator.com/item?id=50675517",
+            "chars": 410,
+            "shown": 410,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "gregbell",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {
+            "points": 17,
+            "comments": 3
+          },
+          "quality": 6,
+          "score": 13.68,
+          "category": "local",
+          "subcategory": "weights",
+          "practical": 1,
+          "slug": "b5e4d1528aa1",
+          "action": 1,
+          "rank": 7.6,
+          "tags": [
+            "free"
+          ]
         }
       ]
     },
@@ -1053,6 +1631,84 @@
             "local",
             "agent",
             "free"
+          ]
+        },
+        {
+          "sourceId": "hn-show-ai",
+          "sourceName": "Show HN (AI)",
+          "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+          "url": "https://scriptor-pro.github.io/luciole-mono/",
+          "id": "https://news.ycombinator.com/item?id=50677091",
+          "published": "2026-11-28T12:50:15.000Z",
+          "summary": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you think - thanks in advan…",
+          "content": {
+            "html": "<p>TLDR : Atkinson Hyperlegible Mono alternative<p>Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr)<p>Please tell me what you think - thanks in advance</p></p></p>\n<hr><p>Comments URL:<a href=\"https://news.ycombinator.com/item?id=50677091\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://news.ycombinator.com/item?id=50677091</a></p>\n<p>Points: 181</p>\n<p># Comments: 72</p>",
+            "text": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you think - thanks in advance\nComments URL: https://news.ycombinator.com/item?id=50677091\nPoints: 181\n# Comments: 72",
+            "lead": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you think - thanks in advance\nComments URL: https://news.ycombinator.com/item?id=50677091\nPoints: 181\n# Comments: 72",
+            "chars": 414,
+            "shown": 414,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "BaudouinVH",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {
+            "points": 181,
+            "comments": 72
+          },
+          "quality": 10,
+          "score": 16.16,
+          "category": "bench",
+          "subcategory": "compare",
+          "practical": 1,
+          "slug": "bc8726b7ddbe",
+          "action": 1,
+          "rank": 11.6,
+          "tags": []
+        },
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "686868680",
+          "id": "3402",
+          "title": "各位大佬、大神，小白求跑大模型和3D动画动漫电脑配置，性价比高，之前老显卡也可以，预算两万以下，性价比高",
+          "url": "https://lcz.me/topic/3402",
+          "published": "2026-11-30T01:33:15.253Z",
+          "summary": "各位大佬、大神，小白求跑大模型和3D动画动漫电脑配置，性价比高，之前老显卡也可以，预算两万以下，性价比高。 1.主要是想跑720P的的，最好是有那种全自动生成的，就是挂个大模型可以一键帮忙生成 2.平时主要是办公写写文章、PPT、希望他能根据我的要求（自己发的文件，或者我让他去网上找）建立自己数据库，查找资料。最好质量和准确性智商高，能并发多个智能体帮忙工作。 求求各位大神帮帮忙谢谢啦。",
+          "metrics": {
+            "points": 0,
+            "comments": 0,
+            "views": 29
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>各位大佬、大神，小白求跑大模型和3D动画动漫电脑配置，性价比高，之前老显卡也可以，预算两万以下，性价比高。<br>1.主要是想跑720P的的，最好是有那种全自动生成的，就是挂个大模型可以一键帮忙生成<br>2.平时主要是办公写写文章、PPT、希望他能根据我的要求（自己发的文件，或者我让他去网上找）建立自己数据库，查找资料。最好质量和准确性智商高，能并发多个智能体帮忙工作。<br>求求各位大神帮帮忙谢谢啦。</p>",
+            "text": "各位大佬、大神，小白求跑大模型和3D动画动漫电脑配置，性价比高，之前老显卡也可以，预算两万以下，性价比高。\n1.主要是想跑720P的的，最好是有那种全自动生成的，就是挂个大模型可以一键帮忙生成\n2.平时主要是办公写写文章、PPT、希望他能根据我的要求（自己发的文件，或者我让他去网上找）建立自己数据库，查找资料。最好质量和准确性智商高，能并发多个智能体帮忙工作。\n求求各位大神帮帮忙谢谢啦。",
+            "lead": "各位大佬、大神，小白求跑大模型和3D动画动漫电脑配置，性价比高，之前老显卡也可以，预算两万以下，性价比高。\n1.主要是想跑720P的的，最好是有那种全自动生成的，就是挂个大模型可以一键帮忙生成\n2.平时主要是办公写写文章、PPT、希望他能根据我的要求（自己发的文件，或者我让他去网上找）建立自己数据库，查找资料。最好质量和准确性智商高，能并发多个智能体帮忙工作。\n求求各位大神帮帮忙谢谢啦。",
+            "chars": 200,
+            "shown": 200,
+            "truncated": false
+          },
+          "quality": 7,
+          "score": 17.22,
+          "category": "bench",
+          "subcategory": "cost",
+          "practical": 2,
+          "slug": "4220bc20ac3a",
+          "action": 2,
+          "rank": 10.2,
+          "tags": [
+            "tutorial",
+            "agent",
+            "hardware"
           ]
         }
       ]

@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2026-11-29T18:50:59.568Z",
+  "collectedAt": "2026-11-30T03:41:41.641Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -245,8 +245,8 @@
           "id": "~deepseek/deepseek-v4-flash-latest",
           "url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest",
           "context": 1048576,
-          "promptPerMillion": 0.04532,
-          "completionPerMillion": 0.13596,
+          "promptPerMillion": 0.045599999999999995,
+          "completionPerMillion": 0.27,
           "free": false,
           "created": 1785606009
         },
@@ -279,16 +279,6 @@
           "completionPerMillion": 0.15,
           "free": false,
           "created": 1789021285
-        },
-        {
-          "name": "NVIDIA: Nemotron 3.5 Lightning",
-          "id": "nvidia/nemotron-3.5-lightning",
-          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-          "context": 1048576,
-          "promptPerMillion": 0.049999999999999996,
-          "completionPerMillion": 0.19999999999999998,
-          "free": false,
-          "created": 1786452751
         },
         {
           "name": "Upstage: Solar Mini 4",
@@ -409,6 +399,16 @@
           "completionPerMillion": 0.18,
           "free": false,
           "created": 1795705284
+        },
+        {
+          "name": "IBM: Granite 4.2 8B",
+          "id": "ibm-granite/granite-4.2-8b",
+          "url": "https://openrouter.ai/ibm-granite/granite-4.2-8b",
+          "context": 131072,
+          "promptPerMillion": 0.06,
+          "completionPerMillion": 0.15,
+          "free": false,
+          "created": 1788206780
         }
       ]
     }
@@ -421,8 +421,8 @@
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "c049a1d1a4eed25e8dc1563583af3b4f2559aeb0809527cda0ca879d24225a30",
-      "bytes": 923618
+      "sha256": "f8f2d8fee6de641795c4c6b71479275cc0dc86d36c9f2f386cc82f43c0cce87f",
+      "bytes": 922753
     }
   ]
 }
