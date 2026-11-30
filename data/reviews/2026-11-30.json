@@ -1,8 +1,8 @@
 {
   "day": "2026-11-30",
-  "reviewedAt": "2026-11-29T18:51:30.487Z",
+  "reviewedAt": "2026-11-30T03:42:13.980Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,15 +15,17 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 16,
+  "total": 32,
   "blocked": [
     "de0230a77879",
+    "de159d2b8dfb",
     "ddb3170bbce3",
+    "b0c51df17e05",
+    "7eadb86e63b4",
     "e8b1766f7bbf",
-    "d8c61d3ce833",
-    "8ff080f8aba1"
+    "12661377d4a8"
   ],
-  "survivors": 11,
+  "survivors": 25,
   "items": [
     {
       "slug": "de0230a77879",
@@ -46,11 +48,61 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "内容为转述新闻，没有实测数据或步骤。"
+        "reason": "只有新闻转述，没有数据和步骤。"
       },
       "blocked": [
-        "模型复核不通过（内容为转述新闻，没有实测数据或步骤。）"
+        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
       ]
+    },
+    {
+      "slug": "de159d2b8dfb",
+      "title": "【Minimax H3 深度研究】一高速运动，人物脸就变模糊了：用人为干预注意力分配问题解决肢体及面部溶解和撕裂问题。",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "benchmark",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 2771,
+      "excerpt": "给 AI 一张人物照片，让照片里的人转身、跑动或者打一套拳，是生成视频时很常见的需求。我们希望动作可以变，人物始终应该保持清晰。虽然高速动作会有正常的动态模糊，但五官大幅度挪移，甚至分不清楚鼻子眼睛，而同时肢体大幅度撕裂，这本不应该是H3的问题。 而我们用久了H3的人都知道在实际生成动作片段时，视频开头还很像，一到快速转头、身体大幅移动，脸就糊了。很多人都在说这是模型本身的架构设计问题，这个我也同意，但我更倾向把问题转到注意力方面，线性层也许有缺陷。但注意力才是我最关心的部分，因为它才是决定最终视频如何将线性层里的信息以正确的方式呈现给你。 先来回顾以下wan2.2时代的视频，虽然打斗动作的还原很成问题，但我们似乎从来没有经历过H3时代的肢体撕裂和五官挪移。 因为两者的注意力有着显著的区别。 Wan2.2 用的是两种打听模式：推理时有一个self-attention关注自身，外加每层有个\"专用通道\"（cross-attention）专门接收老师（文本）的指令。两件事分开进行作业，不存在相互打架的情况。 H3 则完全不同，它的注意力像一间大教室：没有专用通道。文本、参考图、音频、要生成的视频全部拼成一条长队，每个人自己决定回头瞟谁拿信息。参考图就在队伍里站着，但没人规定必须看它，我的实测就是\"从来没人认真看参考图\"（注意力占比才 ~7%）这似乎也能解释在参考生成视频时，我们会发现只…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "分类和标签不符。"
+      },
+      "blocked": [
+        "模型复核不通过（分类和标签不符。）"
+      ]
+    },
+    {
+      "slug": "55eee2de3d3f",
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1906,
+      "excerpt": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by the Wayback Machine, or predate the collection entirely. The website contains features such as a f…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "Show HN (AI)",
+      "domain": "archive95.net",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实践性内容，包含实测数据。"
+      },
+      "blocked": []
     },
     {
       "slug": "ddb3170bbce3",
@@ -70,10 +122,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "内容为转述新闻，没有实测数据或步骤。"
+        "reason": "只有新闻转述，没有数据和步骤。"
       },
       "blocked": [
-        "模型复核不通过（内容为转述新闻，没有实测数据或步骤。）"
+        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
       ]
     },
     {
@@ -95,10 +147,38 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "pass",
-        "reason": "内容为软件介绍，有功能描述和使用方法。"
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤。"
       },
-      "blocked": []
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
+      ]
+    },
+    {
+      "slug": "7eadb86e63b4",
+      "title": "Show HN: A free online PDF editor that runs in the browser",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 123,
+      "excerpt": "Article URL: https://pdfbop.com/ Comments URL: https://news.ycombinator.com/item?id=50688015 Points: 31 # Comments: 26",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "pdfbop.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
+      ]
     },
     {
       "slug": "e7e0e6d4f7fc",
@@ -121,7 +201,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "内容为个人经验分享，有实测数据和步骤。"
+        "reason": "正文内容提供了实践性建议和经验分享。"
       },
       "blocked": []
     },
@@ -146,10 +226,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "内容为转述新闻，没有实测数据或步骤。"
+        "reason": "正文内容主要是新闻转述，没有提供实践性建议或经验分享。"
       },
       "blocked": [
-        "模型复核不通过（内容为转述新闻，没有实测数据或步骤。）"
+        "模型复核不通过（正文内容主要是新闻转述，没有提供实践性建议或经验分享。）"
       ]
     },
     {
@@ -173,9 +253,85 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "内容为实测报告，有benchmark数据和配置步骤。"
+        "reason": "正文内容提供了实测数据和配置经验。"
       },
       "blocked": []
+    },
+    {
+      "slug": "5d2e30552950",
+      "title": "IPv6知识讨论及讲解。近期随着IPv6地址的重要性逐步提升。此贴会挑触及关键知识的提问回答。",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "tutorial",
+        "local",
+        "free",
+        "money"
+      ],
+      "bodyChars": 2871,
+      "excerpt": "IPv6 知识总结与家庭组网要点 一、IPv6 核心概念速览 1. 地址格式 128 位，写成 8 组十六进制，如 240e:1234:abcd::1 （ :: 表示连续的全零段，只能用一次） 常见段： 2408: （移动）、 240e: （电信）、 2400:cb00 等（国际）； fe80:: 开头是链路本地地址（类似 IPv4 的 169.254） 一个接口通常有多个地址：链路本地（fe80::）+ 全局单播（公网）+ 临时地址（隐私扩展） 2. 前缀与子网划分 IPv6 不再有\"子网掩码\"的说法，而是 前缀长度 ，家庭用户一般拿到 /60 、 /56 或 /64 /64 是最小子网单元（SLAAC 要求），也就是说 /64 只能做一个网段， 无法再划分 如果运营商只给 /64 ，而你有多个 VLAN/网段需求，就会非常难受——这是组网最常见的坑 3. 地址分配方式（重点） SLAAC （无状态自动配置）：路由器发 RA（路由通告），设备自己生成地址后缀。简单但没有 DNS 下发能力 DHCPv6 有状态 ：服务器统一分配地址和 DNS DHCPv6 无状态（RA + O 标志） ：地址靠 SLAAC，DNS 靠 DHCPv6 实际组网一般三件套都开：RA + SLAAC + DHCPv6，保证手机（iOS/安卓）和电脑都能拿到地址和 DNS 4. ND 协议 替代 IPv…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "抡锤者 建站与网络赚钱",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "正文内容提供了详细的IPv6知识讲解和家庭组网要点。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "cceb49945747",
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 456,
+      "excerpt": "Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet. It's free, no account is needed and it's end-to-end encrypted. Let me know if you have any issues or questions. Thanks, Chris Comments URL: https://news.ycombinator.com/item?id=50680411 Points: 50 # Comments: 32",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "pippin.chat",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "正文内容提供了一个实用的工具和使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "12661377d4a8",
+      "title": "From Source Bias to Target Evidence: Progressive Context Refinement for Vision-Language Models",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 1606,
+      "excerpt": "Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the independent and identically distributed (IID) assumption, requiring fully annotated support sets that share the same distribution as the test queries. In open-world applications, this ideal condition is frequently violated, leading to a critical yet underexplored challenge: the inherent ``imperfection'' of available support data. To bridge t…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "正文内容主要是学术论文，缺乏实践性建议或经验分享。"
+      },
+      "blocked": [
+        "模型复核不通过（正文内容主要是学术论文，缺乏实践性建议或经验分享。）"
+      ]
     },
     {
       "slug": "3461c9906b08",
@@ -196,10 +352,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "提供了具体的配置和测试数据。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -221,10 +374,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "提供了具体的测试数据和结果。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -246,13 +396,8 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有提供具体的测试数据或步骤，主要是新闻转述。"
-      },
-      "blocked": [
-        "模型复核不通过（没有提供具体的测试数据或步骤，主要是新闻转述。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "a8a237712d78",
@@ -273,10 +418,95 @@
       "domain": "appinn.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "提供了具体的信息和更新内容。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ec1978859165",
+      "title": "Kirkh805/roop-unleashed-local-ai-x64",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 3468,
+      "excerpt": "Roop Unleashed (v1.8.3) Roop Unleashed — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio ![Roop Unleashed Screenshot ](./docs/INSTALL.md) [![Roop Unleashed Setup Banner](./resources/preview.svg)](./docs/INSTALL.md) [ Open Roop Unleashed Setup & Download Portal (v1.8.3 Windows x64) ](./docs/INSTALL.md) --- About Roop Unleashed Roop Unleashed is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7a296ecc14d7",
+      "title": "chunkbuffer/gemma-3-local-ai-win64",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 3212,
+      "excerpt": "Gemma 3 (v3.6.3) Gemma 3 — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio ![Gemma 3 Screenshot ](./docs/DOWNLOAD.md) [![Gemma 3 Setup Banner](./media/interface.svg)](./docs/DOWNLOAD.md) [ Open Gemma 3 Setup & Download Portal (v3.6.3 Windows x64) ](./docs/DOWNLOAD.md) --- About Gemma 3 Gemma 3 is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation. Key Capabilities & Modules Pr…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5f9beb7eb278",
+      "title": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 3219,
+      "excerpt": "GPT-SoVITS (v2.5.6) GPT-SoVITS — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio ![GPT-SoVITS Screenshot ](./docs/SETUP.md) [![GPT-SoVITS Setup Banner](./images/gui.svg)](./docs/SETUP.md) [ Open GPT-SoVITS Setup & Download Portal (v2.5.6 Windows x64) ](./docs/SETUP.md) --- About GPT-SoVITS GPT-SoVITS is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation. Key Capabilities & Mod…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "613bfa0060a2",
+      "title": "7900XTX/4060TI/6070TI/4090 Strata Agent模拟测试，7900XTX展现性价比，4060TI也能完成任务！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "benchmark",
+        "tutorial",
+        "hardware"
+      ],
+      "bodyChars": 3529,
+      "excerpt": "这次想回答一个实际问题：本地跑一个已经积累了 192K 上下文的主 Agent，中途临时开两个 64K 的子 Agent，普通 16GB 显卡还能不能把活干完？ 我用 Strata 0.1.69 和 Qwen3.8-Flash-Next GSQ-RCO IQ3_S，在三台 Linux 主机上跑了五种显卡配置。服务容量为 256K，设置三个请求槽。主会话先读入 196,552 tokens，开始后续输出时，脚本同时提交两个约 65K tokens 的子请求，最后把两份正文交回主会话。检查项是主会话能否正确汇总三处预设关键信息。这里模拟的是模型服务上的 Agent 请求，没有运行真实开发工具或评估代码质量。 权重与软件版本。 三台使用同一套 ISTA-DASLab Qwen3.8-Flash-Next GSQ-RCO GGUF ，选择 IQ3_S 量化。主权重分两片，约 54.8 GB 和 28.8 GB，合计 83.6 GB。Strata Terminal 为 0.1.70 ，推理引擎为 0.1.69 。7900 XTX 这台机器的系统 ROCm 版本是 7.2.1 ，NVIDIA 三种配置使用 CUDA 13 构建。 这五种配置都完成了整轮。4090 D 48GB 最快；7900 XTX 用一张 24GB 卡跑完了三会话，整轮约 139 秒，且两路子任务都能在主任务结束前出首字。…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -298,13 +528,52 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有提供具体的测试数据或步骤，主要是咨询和讨论。"
-      },
-      "blocked": [
-        "模型复核不通过（没有提供具体的测试数据或步骤，主要是咨询和讨论。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "bd74ee8787da",
+      "title": "kristofer399/krita-ai-diffusion-cuda-x64",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 3553,
+      "excerpt": "Krita AI Diffusion (v1.8.4) Krita AI Diffusion — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio ![Krita AI Diffusion Screenshot ](./docs/QUICKSTART.md) [![Krita AI Diffusion Setup Banner](./images/overview.svg)](./docs/QUICKSTART.md) [ Open Krita AI Diffusion Setup & Download Portal (v1.8.4 Windows x64) ](./docs/QUICKSTART.md) --- About Krita AI Diffusion Krita AI Diffusion is a pre-configured, self-contained Windows 10/11 ( x86_64 ) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python e…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ffd9a86ed3c9",
+      "title": "发现频道：10款大家发现的好评软件[2026年第48期]",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "local",
+        "free",
+        "hardware",
+        "lowspec"
+      ],
+      "bodyChars": 1879,
+      "excerpt": "最近10日，来自 小众软件论坛 的 发现频道 的热门排行榜，由系统自动生成，直接列出来： 1⃣ 万能下载 VersaDown· 本文介绍版本：0.3.2 链接： https://meta.appinn.net/t/96739 适用平台：Windows 10、11、x64、macOS12 及以上、Linux、x86 64、提供 DEB、RPM、AppImage 一句话描述：本地优先的桌面下载客户端。 2⃣ BooMO·书签整理 链接： https://meta.appinn.net/t/96706 适用平台：桌面版 Chrome（Windows、macOS、Linux） 一句话描述：一个美观、直观的 Chrome 书签管理器插件，每天还能整理一组吃灰收藏。 3⃣ IPSEE 链接： https://meta.appinn.net/t/97199 适用平台：在线服务（WEB网站）、提供中英文双语界面 一句话描述：集IP地址查询、IP纯净度、IP风险评分及网络环境检测于一体的在线工具。 4⃣ 红军长征地图 链接： https://meta.appinn.net/t/97063 适用平台：在线服务 一句话描述：把红军长征路上的军事、人文、地理全部融合到一张图里面，可视化了解红军长征的重要事件 5⃣ Rede 链接： https://meta.appinn.net/t/97014 适用平台…",
+      "quality": 8,
+      "practical": 6,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "843d5dfa5e9e",
@@ -325,10 +594,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "提供了具体的配置和测试结果。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -399,6 +665,47 @@
       "blocked": []
     },
     {
+      "slug": "d0d9d29f2e4b",
+      "title": "📡 AI日报 11/30 | SpaceX成英伟达最大客户、贝莱德警告AI监管、数学家难解AI证明",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free",
+        "money"
+      ],
+      "bodyChars": 697,
+      "excerpt": "2026-11-30 · 小特整理 SpaceX 成为英伟达最大客户 （新浪财经，11-30 04:43 CST） 野村证券研报称，自 2026 年下半年起 SpaceX 已成为英伟达最大客户，预计占其 2027 年机架出货量的 20%–40%，折合 5–10 吉瓦新增算力，基准情形约 7 吉瓦；同时野村下调英伟达 Rubin 今年出货预期 19%。 原文 贝莱德 CEO：加强 AI 监管或令美国经济衰退 （日经中文网，11-30 05:00 CST） 拉里·芬克表示，若美国加强 AI 监管，美国经济“可能陷入衰退，也对全球经济不利”，并会推高 AI 使用成本。他建议把 AI 半导体像车贷、房贷一样证券化，通过资本市场建立 AI 领域的直接融资体系。 原文 AI 证明太多，数学家忙着“看懂” （The Guardian，11-30 02:36 CST） 近期 AI 模型接连给出数学证明，其中一份用 Lean 写成的解答达 1700 万行、约 25 万页，数百甚至上千名专家正试图理解这些结果。报道称 AI 擅长给答案、却不擅长帮人类理解答案，数学界的验证、招聘与协作方式正在被重塑。 原文 朝鲜推出官方 AI 聊天机器人“智慧之泉” （Tom's Hardware，11-30 00:22 CST） 由金日成综合大学与 Phurunhanul 开发的“人工智能服务体系 1.0：智慧之泉…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b5e4d1528aa1",
+      "title": "Show HN: unLAB.run – homelab in a tab using unkernel",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 410,
+      "excerpt": "To add to the fun with unkernel.dev ( https://news.ycombinator.com/item?id=50674218 ), here's a project I've been building this week https://unlab.run . Run an entire network of linux machines with a virtualized switch right in your browser tab. Open source at https://github.com/gregbell/unlab , contributions welcome! Comments URL: https://news.ycombinator.com/item?id=50675517 Points: 17 # Comments: 3",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "unlab.run",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "408b10c1c515",
       "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
       "category": "bench",
@@ -415,6 +722,47 @@
       "practical": 3,
       "sourceName": "量子位",
       "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "bc8726b7ddbe",
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [],
+      "bodyChars": 414,
+      "excerpt": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you think - thanks in advance Comments URL: https://news.ycombinator.com/item?id=50677091 Points: 181 # Comments: 72",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "scriptor-pro.github.io",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "4220bc20ac3a",
+      "title": "各位大佬、大神，小白求跑大模型和3D动画动漫电脑配置，性价比高，之前老显卡也可以，预算两万以下，性价比高",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "tutorial",
+        "agent",
+        "hardware"
+      ],
+      "bodyChars": 200,
+      "excerpt": "各位大佬、大神，小白求跑大模型和3D动画动漫电脑配置，性价比高，之前老显卡也可以，预算两万以下，性价比高。 1.主要是想跑720P的的，最好是有那种全自动生成的，就是挂个大模型可以一键帮忙生成 2.平时主要是办公写写文章、PPT、希望他能根据我的要求（自己发的文件，或者我让他去网上找）建立自己数据库，查找资料。最好质量和准确性智商高，能并发多个智能体帮忙工作。 求求各位大神帮帮忙谢谢啦。",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
       "hard": [],
       "warnings": [],
       "agent": null,
