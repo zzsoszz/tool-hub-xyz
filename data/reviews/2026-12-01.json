@@ -1,8 +1,8 @@
 {
   "day": "2026-12-01",
-  "reviewedAt": "2026-11-30T23:33:42.894Z",
+  "reviewedAt": "2026-12-01T11:10:59.420Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 7 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,20 +15,38 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 26,
+  "total": 43,
   "blocked": [
     "f8708f4f12d1",
+    "99a2bf838c0f",
     "5fce443f822e",
     "1a3a5d297790",
-    "bfb6be800e9e",
-    "d76823c1d68f",
-    "e2be8b40b42b",
-    "71668678822e",
-    "329a128322ce",
     "c311e354d453"
   ],
-  "survivors": 17,
+  "survivors": 38,
   "items": [
+    {
+      "slug": "9e3bc76a3583",
+      "title": "2027本地AI部署显存需求，12G入门，16G舒适，20G/24G避免波动，32G以上显存自由！3080/4060Ti/7900XT等入门选手各有特点！",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "lowspec",
+        "local",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 4491,
+      "excerpt": "最近一直在讲，由于技术进步，现在本地 AI 对显卡显存的需求有所降低。那么到底降低到了什么程度？本期视频我们就综合谈一下。首先，论坛已经能跑起来的，包括大模型也好、ComfyUI也好，12G显存是一个明确能跑的界限。无论搭配 X99 洋垃圾、128G DDR3内存，再搭配3080 Ti 12G或者4070 12G，跑大模型肯定是能跑的，而且据说也能跑出不错的数据。当然了，这些数据在论坛都有测试帖子，大家可以去看一看。如果跑 ComfyUI，对内存的要求可能还更低一点，64G甚至32G搞不好都能跑。论坛已经有人明确测试，4070、3080 Ti都能跑 ComfyUI，而且效果不错。不过我个人建议，如果用12G这种显存比较小的卡，平台最好好一点，DDR4以上、PCIe 4.0接口，可能比较能发挥出效率；如果是老一点的卡，PCIe 3.0就够了。如果上到4070，甚至5070，最好用PCIe 4.0以上的接口，才能发挥全部效率。 当然了，我们也必须说，虽然显存要求降低了，目前16G还是比较科学、比较保险的配置。现在的 Kimi、MiniMax H3、LTX 这样的 ComfyUI 大模型，或者 Strata 驱动的 LLM，还有 NInfer、Gufo、Avalon 等推理框架，目前对16G显存的支持，体验上还是一个比较甜点的界限。12G的卡当然也能跑，但是效果可能没有16G那么舒服。…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
     {
       "slug": "f8708f4f12d1",
       "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
@@ -50,10 +68,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "新闻转述，没有实测数据或步骤。"
+        "reason": "这篇文章主要是新闻转述，没有提供任何实测数据或复现步骤。"
       },
       "blocked": [
-        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+        "模型复核不通过（这篇文章主要是新闻转述，没有提供任何实测数据或复现步骤。）"
       ]
     },
     {
@@ -75,11 +93,121 @@
       "domain": "appinn.com",
       "hard": [],
       "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d43987af9b99",
+      "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "lowspec"
+      ],
+      "bodyChars": 1336,
+      "excerpt": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four families (Qwen, Gemma, Llama 3.1, OLMo 3; 30 directed pairs), probes mapped via a 600-sentence SQuAD Orthogonal Procrustes rotation retain 95%-99% of matched native above-chance AUROC on input-property tasks (hh-rlhf, XSTest, MATH-500) and fold into a single dot product with zero extra VRAM. Transfer d…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c52ad17d1b42",
+      "title": "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1014,
+      "excerpt": "Looped transformers gain effective depth through repeated use of shared layers, but sequential recurrence makes autoregressive generation expensive. Existing self-speculative pipelines overlap shallow prediction with full-depth verification, while their lookahead remains token-wise. We propose \\textbf{LoopAhead}, a training-free decoding framework that uses early bonus logits to sustain longer drafts and advance them through the pipeline as blocks. An online draft automaton incorporates first-stage top-$k$ predictions before final verification completes, supplying fresh contextual candidates…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d5d4fb4f2f83",
+      "title": "Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1401,
+      "excerpt": "Hybrid language models that interleave linear-attention layers with softmax attention keep two inference memories: a KV cache that grows with the context and a fixed-size recurrent state. Post-training quantization has studied each in isolation, but a serving engine must split one budget between them. We present the first joint study of post-training, calibration-free quantization of both memories in Gated DeltaNet hybrids (Qwen3.5, 0.8B to 9B), with a Mamba-2 hybrid (Falcon-H1) as control. The asymmetry is large: 4-bit KV costs at most 0.03 nats, whereas a 4-bit state costs about one nat; in…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "61f29d9f877d",
+      "title": "期待这样一篇论文很久了：高能力模型API当作调度者和决策者，Qwen3.8-27B当作执行者的实测数据",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 170,
+      "excerpt": "直接上论文： Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance 简单粗暴的总结（图表powered by chatGPT聊天模式）： 1、他用的架构： 2、他的结论： 3、能力是否退化： 以上。各位供参考。",
+      "quality": 13,
+      "practical": 1,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "有实践性内容，有具体的工具和操作步骤。"
+        "reason": "提供高能力模型API实测数据"
       },
       "blocked": []
+    },
+    {
+      "slug": "99a2bf838c0f",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark",
+        "tutorial",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 2998,
+      "excerpt": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者 量子位的朋友们 2026-12-01 13:02:59 来源： 量子位 12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划 12 月 1 日，哔哩哔哩（以下简称“B站”）宣布推出AI开源先锋计划，面向AI开发者与AI研究员提供亿级流量与生态资源专项扶持。程序员阿江 – Relakkes、Jack-Cui、数字生命卡兹克等十余位GitHub万星开发者已率先加入。 加入计划的开发者在 B站发布视频或图文，均有机会进入优先推荐池，瓜分亿级流量。B站将为开发者开启快捷认证通道，帮其快速获得“AI工程师”或“AI研究员”官方认证，建立个人品牌影响力。围绕技术解读、项目展示、产品体验等场景，开发者有机会通过B站对接顶尖高校、头部AI企业等项目合作资源。 近年来，越来越多AI开发者涌入B站，分享开源项目、AI工具实测、行业观察与编程教学等内容。数据显示，过去一年，B站AI开发者数量同比增长 87%，投稿量同比增长近 100%，相关内容日均播放量突破 1700万。大批GitHub万星开发者活跃在 B站，其中多位开发者的项目曾登上GitHub全球趋势榜榜首。 开发者围绕产品逻辑与技术细节积极互动，带动B站AI开发者相关内容评论量同比涨超 100%。B站的中长视频形态能够完整承载项目演示，配合社区评论与弹幕的高质量互动，让不少开发者把这…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或步骤"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或步骤）"
+      ]
     },
     {
       "slug": "51ebdb176d51",
@@ -101,7 +229,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "有实践性内容，有具体的项目和技术介绍。"
+        "reason": "提供Greater Zurich地区的物理AI研究信息"
       },
       "blocked": []
     },
@@ -125,7 +253,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "有实践性内容，有具体的工具和操作步骤。"
+        "reason": "开发了一个工具来可视化Anthropic订阅限制"
       },
       "blocked": []
     },
@@ -149,10 +277,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "没有实测数据或步骤，主要是个人观点和评论。"
+        "reason": "没有提供实测数据或步骤，只是对Claude Code的批评"
       },
       "blocked": [
-        "模型复核不通过（没有实测数据或步骤，主要是个人观点和评论。）"
+        "模型复核不通过（没有提供实测数据或步骤，只是对Claude Code的批评）"
       ]
     },
     {
@@ -174,11 +302,33 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "新闻转述，没有实测数据或步骤。"
+        "reason": "新闻转述，没有实测数据或步骤"
       },
       "blocked": [
-        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+        "模型复核不通过（新闻转述，没有实测数据或步骤）"
       ]
+    },
+    {
+      "slug": "206a93bfd6f8",
+      "title": "7900XTX实测 Comfy-Aimdo 开关:单卡耗时减少 8.2%，双卡 TP2 减少 5.1%",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 2693,
+      "excerpt": "这两天看了锤哥的视频讲到到Aimdo插件，专门对比了一下 Comfy-Aimdo 开启和关闭的差别。测试分为单卡和双卡 TP2，两组都使用 Turbo LoRA，以 8 步运行。 本次结果是，开启 Aimdo 后生成更快，但峰值显存也更高。 单卡耗时减少约 8.2%，双卡 TP2 减少约 5.1%，每张参与推理的显卡多用了约 4 GiB 显存。抽帧观察没有看到明显的清晰度提升或下降。 这些数字来自每种配置各一次运行，适合当作个人工作流参考。 测试环境和方法 项目 配置 显卡 AMD Radeon RX 7900 XTX，单卡及双卡 TP2 操作系统 Ubuntu / Linux ComfyUI 0.40.0 PyTorch 2.11.0+rocm7.2 comfy-aimdo 0.5.6 comfy-kitchen 0.2.37 基础模型 MiniMax H3 FL2VA，pruned W4A8 ConvRot 版本 Turbo LoRA minimax_h3_turbo_v4_step600_ema_pruned_comfyui.safetensors LoRA 强度 1.0 采样器 / 调度器 res_multistep / simple 采样步数 8 种子 777 输出分辨率 1344×768 单卡测试 10 秒视频，使用物理 GPU 1 双卡测试 15 秒视频，TP2 使…",
+      "quality": 13,
+      "practical": 7,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "bfb6be800e9e",
@@ -199,13 +349,30 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤，只有新闻转述。"
-      },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤，只有新闻转述。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "3ad3648b6414",
+      "title": "有没有大神测试一下h3-ncnn-vulkan方案，跑minimax h3",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "generate",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1359,
+      "excerpt": "h3-ncnn-vulkan 是由开发者 nihui 基于 ncnn 框架推出的 MiniMax-H3 模型 Vulkan 本地推理实现。它允许用户在普通消费级硬件上直接生成视频和立体声音频，无需依赖 CUDA、PyTorch、Python 或 FFmpeg 核心特点与硬件要求 • 完整精度：支持完整的 BF16 精度，无需量化或蒸馏。 • 低硬件门槛：官方估算最低仅需 4GB 系统内存 (RAM) + 6GB 显存 (VRAM) 即可运行。 • 跨平台与多 GPU 支持：支持 Windows、Linux、macOS，并可运行在任意兼容 Vulkan 的 AMD、Intel 或 Nvidia 显卡上。 • 无繁琐环境：单文件/独立程序部署，摆脱 Python/CUDA/PyTorch 环境配置痛苦。 • 丰富功能： • 支持从文本、关键帧（首尾帧）或多模态参考输入生成视频与立体声音频。 • 支持 LoRA 适配器及自定义分辨率/帧数。 • 存储与显存提示：虽然运行显存需求较低，但完整的模型文件夹体积较大（约 206GB 左右），下载与存储空间需提前准备 h3-ncnn-vulkan 支持全流程视频与立体声音频同步生成，涵盖文生视频（T2VA）、首尾帧生视频（FL2VA）以及多模态参考生视频（Ref2VA）三大模式 视频生成核心功能 • 音画同步输出：无需额外调用 FFmpeg，直…",
+      "quality": 7,
+      "practical": 6,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "d76823c1d68f",
@@ -226,13 +393,30 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤，只是软件介绍。"
-      },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤，只是软件介绍。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "37dd6069f4c1",
+      "title": "7900xtx 与 R9700 运行 Qwen3.8-Flash-Next Q5_K_XL 对比",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "hardware",
+        "tutorial"
+      ],
+      "bodyChars": 8665,
+      "excerpt": "7900xtx 与 R9700 运行 Qwen3.8-Flash-Next Q5_K_XL 对比 7900xtx 与 R9700 专家命中率测试 测试日期：2026-12-01 模型： qwen3.8-flash-next-unsloth-ud-q5_k_xl （约 147.42 GiB） 测试类型： 128G内存 机器，131K 长上下文、固定输出、满显存专家缓存， 数据原则：不使用缩小专家缓存或缩小显存的性能数据 结论摘要 R9700 与 7900xtx 速度 在 30%–100% 相同有效专家命中率下，R9700 32 GiB 比 7900 XTX 快 约 11%–17% 。 100% 命中时，R9700 32 GiB 为 179.6 tok/s ，R9700 24 GiB 为 179.8 tok/s ；7900 XTX 为 158.5 tok/s 。 R9700 在受控测试中的 131K prefill 通常约为 7900 XTX 的 3.6–3.7 倍 。 按专家容量比例放大并校正后，R9700 相对 7900 XTX 的估算速度比约为 1.18–1.49 倍 ，均值约 1.35 倍 。 当前实际机器瓶颈 当前 R9700 生产实例约： 报告专家命中率：73.2% 有效 VRAM 命中率：71.4% Decode 中位数：49.2 tok/s 最近一组 batch 分阶…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "7b19b3942064",
@@ -253,10 +437,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "有实测数据和步骤，属于实践性内容。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -278,13 +459,30 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤，只是软件介绍。"
-      },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤，只是软件介绍。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "dc6e4a95c12a",
+      "title": "单张R9700和单张7900XTX的15秒视频生成测试，包含原生1080p（minimax_h3）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 5548,
+      "excerpt": "单张 R9700 32G 原生 1080p 15 秒 = 32 分 36 秒；单张 7900 XTX 24G 的 1080p 也能做，只是做不了 15 秒 发帖版 · 2026-12-01 · 两台独立主机各插一张卡，数据均为本机实测 承接上篇 Ref2VA 产线设置贴，这次换成 T2VA（纯文本起手 + 音画同生） 。这篇只回答三个问题： 原生 1080p 的 15 秒，单卡到底能不能出？ 24G 的卡在 1080p 上能到几秒？砍分辨率能不能救长帧数？ 8 步和 4 步、长帧数和短帧数，哪个才是真正的成本？ 一、结论 单张 32G 能在原生 1920×1088 上出 15 秒 ：362 帧、8 步、无 LoRA， 32 分 36 秒 （218.16 s/it）。一次采样直接出片，没有二采放大。 单张 24G 做 1344×768 的 15 秒只要 18 分 24 秒 （362 帧、8 步、118.76 s/it），显存峰值 12.4G。 24G 的 1080p 卡在帧数，不在分辨率 ：8 秒档（192f）20 分 21 秒、11.5 秒档（277f）35 分 14 秒都能跑，15 秒档（362f）崩。 已验证的交付区间是 8.08–11.54 秒 。 帧数不是线性成本 ：同一台 7900XTX，1344×768 下 240f 是 65.05 s/it、362f 是 116.6…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "71668678822e",
@@ -305,13 +503,8 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤，只是软件介绍。"
-      },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤，只是软件介绍。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "329a128322ce",
@@ -332,13 +525,8 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤，只是个人求助和咨询。"
-      },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤，只是个人求助和咨询。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "07b6e84910d4",
@@ -385,6 +573,28 @@
       "blocked": []
     },
     {
+      "slug": "adb252ccd1e5",
+      "title": "llama.cpp b12892 发布",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 2543,
+      "excerpt": "qwen4exp : simplify the PLE conv graph (#33380) qwen4exp : remove redundant cont in ple conv output conv_out is contiguous after ggml_silu, so the extra ggml_cont before the reshape is unnecessary. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) qwen4exp : avoid the permute copy in the PLE conv Fold the sequence axis into the channel axis so im2col writes the layout needed by the batched matmul directly, removing the cont(permute(x)) copy. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) qwen4exp :…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "64677f546b5d",
       "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
       "category": "hardware",
@@ -399,6 +609,50 @@
       "practical": 1,
       "sourceName": "The Verge",
       "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c8c63e9caf02",
+      "title": "Ask HN: Why are you (still) not running models locally? (Part N)",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "privacy"
+      ],
+      "bodyChars": 1941,
+      "excerpt": "my background, what i see and questions -- regarding local (or self-hosted) AI experience i spent quite a lot of my time these days writing kernels and spec decoding optimizations for open models on consumer GPUs -- e.g. we reached ~500 tok/s on the official inkling-2-mini on a 5090; i think that speed is often not the problem (or at least not the dominant one -- but if yes and you go mostly for speed, im interested why beyond simple arguments ;) so i'm trying to figure out the reasons for friction you devs, homelab owners, etc. have (not the \"local is the future\" narrative related ones this…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hacker News Search",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ecb20e1f950e",
+      "title": "Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding",
+      "category": "hardware",
+      "subcategory": "edge",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1576,
+      "excerpt": "Large language models (LLMs) deployed on edge devices face a severe memory-bandwidth bottleneck during autoregressive decoding, which is further worsened by the ever-growing KV cache of emerging agentic workloads. Tree-based speculative decoding (SD) only shifts this bottleneck to verification, where the full prefix KV cache must be reloaded at every step. We observe that most prefix tokens contribute negligibly to verification yet cost the same to load, while the draft model's attention scores offer a free importance proxy for selective KV loading. Building on this insight, we present Glimps…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
       "hard": [],
       "warnings": [
         "标题未翻译"
@@ -423,6 +677,28 @@
       "practical": 4,
       "sourceName": "抡锤者 AI 音视频画图",
       "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "93ce3d0534b3",
+      "title": "15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum",
+      "category": "local",
+      "subcategory": "selfhost",
+      "tags": [
+        "local",
+        "free",
+        "hardware",
+        "agent"
+      ],
+      "bodyChars": 3077,
+      "excerpt": "拥有 3.58 万 GitHub Star 的经典开源文件管理器 File Browser，已于 2026 年 9 月 1 日正式归档，停止了所有功能更新、Bug 修复和安全更新。 有意思的是，这是原作者 15 岁时开发的一个个人项目。十多年后，他决定彻底放手。 不过，它的一个增强版分支 File Browser Quantum 仍在积极开发，并且已经发布了 2.0 稳定版。 目录 File Browser File Browser 是一款非常轻量级的开源网页文件管理器，支持 Windows、macOS、Linux，也可以通过 Docker 部署。 青小蛙在来年前介绍过： File Browser – 不裹脚的文件分享工具：网页版文件浏览器 。 只需要在服务器、NAS，甚至自己的电脑上运行 File Browser，指定一个文件夹，就能通过浏览器上传、下载、预览、编辑和分享文件，相当于搭建了一个简单的私人网盘。 File Browser 最早是 Caddy Web 服务器的一个第三方插件，后来发展为独立应用，并逐渐成为广受欢迎的开源网页文件管理器。 15 岁写下的代码，十多年后还在修补 2026 年 7 月 28 日，原作者 Henrique Dias 发表了一篇告别文章： Goodbye File Browser, for Real This Time （再见了 File Br…",
+      "quality": 8,
+      "practical": 9,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
       "hard": [],
       "warnings": [],
       "agent": null,
@@ -558,6 +834,49 @@
       "blocked": []
     },
     {
+      "slug": "91cffcefa817",
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 4803,
+      "excerpt": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片 Jay 2026-12-01 17:39:13 来源： 量子位 用更少的Token，兑现更强的智能。 Jay发自 凹非寺 量子位|公众号QbitAI 刚刚，悄悄杀入 OpenCode日榜前三 的神秘模型 HungerG ，终于揭开真身了—— Step 5， 阶跃星辰全新旗舰基座模型，正式发布！ 这也是继Step 5 Preview之后，阶跃面向Agentic任务交出的全新答卷。模型延续了600B总参数、27B激活参数的架构，支持1M上下文，主打Coding&Working两大核心场景。 咱们来看看 Artificial Analysis （AA） 刚刚出炉的成绩单： Step 5的AA综合智能指数 （Intelligence Index） 直接冲到了40分 ，较Preview版提升11分， 在已知参数规模低于万亿的参评模型中位居全球第一 。 但比「变聪明」更重要的，是它的能效跃迁。 这一代Step 5，完成评测任务所需的加权平均输出Token降至约53K，相比Preview版 立减53% ；单任务加权平均API成本则 降低36% 。 在Artificial Analysis的智能水平与评测输出Token总消耗综合比较中，Step 5 进入高智能、低Token消耗的最优象限 ，进一步拓展智能与效率的边界。…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0fb81b8a1a6d",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "generate",
+        "local",
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 7870,
+      "excerpt": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了 一水 2026-12-01 17:25:58 来源： 量子位 梗图、论文、CAD工程图全能重绘，还能拆开改 好家伙，连这种让人CPU干烧的梗图，AI都能一笔一画地临摹了？ 就下面这张曾在网上火出圈的 视觉错位图 。 丢给AI，短短几秒，人家愣是用代码重新画了一遍。 本以为又是什么照片秒变插画的新玩法，结果仔细一看，诶—— AI画出来的这张图，居然还能拆开编辑？ 我狠狠检查了一下SVG代码，可不得了，人和那个极具迷惑性的头盔居然都没认错啊？？ 相当于给AI一张普通图片，人家反手就交付了一份可编辑的矢量设计稿。 而且能这么玩的，还远不止梗图。 从科研人最头疼的论文插图，到密密麻麻的建筑图纸、CAD工程图，它都能尝试照着原图重新画出来。 我就想问了： 要把这种精细活儿干好，怎么着也得是GPT-6.2 Astra、Claude Fable 5.2这种级别的模型吧？ 结果一看答案，纳尼，居然都不是。 这是百度文心多模态团队刚刚开源的新作—— 文心Unlimited SVG 。 仅需约0.5B激活参数 ，就能秀出此前在前沿大模型身上看到的绘图绝活。 划重点，本地就能跑！！ 这下，科研人和设计师怕是要坐不住了。 一张普通图片，怎么就变成可编辑的设计稿了？ 先来看一组非常直观的对比。 同样是一张雪山风景图，左边是原始图片，右边是文心…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "ef961ba05383",
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "category": "bench",
@@ -614,6 +933,28 @@
       "practical": 1,
       "sourceName": "Hugging Face Blog",
       "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0d7ed24db6e0",
+      "title": "Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 1470,
+      "excerpt": "Prefix caching rarely hits when prompts share text chunks in varying orders. Position-independent caching (PIC) instead prefills each chunk separately offline, reuses these compiled KV caches at any position, and recomputes a small share of tokens online to restore cross-chunk attention. PIC cuts first-token latency on short answers, but with long reasoning chains, that latency no longer reflects the time saved. We therefore revisit eight PIC methods in a unified reimplementation on four reasoning models and three QA benchmarks. At 20% recompute or less, the published methods lose accuracy ag…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
       "hard": [],
       "warnings": [
         "标题未翻译"
