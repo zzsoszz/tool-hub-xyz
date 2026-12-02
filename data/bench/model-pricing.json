@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2026-12-01T11:10:32.935Z",
+  "collectedAt": "2026-12-02T08:11:13.696Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -10,16 +10,6 @@
   "tables": {
     "pricing": {
       "rows": [
-        {
-          "name": "Particle AI: Particle-1 (free)",
-          "id": "particle-ai/particle-1:free",
-          "url": "https://openrouter.ai/particle-ai/particle-1:free",
-          "context": 1048576,
-          "promptPerMillion": 0,
-          "completionPerMillion": 0,
-          "free": true,
-          "created": 1793207893
-        },
         {
           "name": "Google: Lyria 3 Pro Preview",
           "id": "google/lyria-3-pro-preview",
@@ -49,6 +39,16 @@
           "completionPerMillion": 0,
           "free": true,
           "created": 1794333533
+        },
+        {
+          "name": "ScaleDown: Toolcall (free)",
+          "id": "scaledown/toolcall:free",
+          "url": "https://openrouter.ai/scaledown/toolcall:free",
+          "context": 1000000,
+          "promptPerMillion": 0,
+          "completionPerMillion": 0,
+          "free": true,
+          "created": 1796133865
         },
         {
           "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
@@ -101,7 +101,7 @@
           "created": 1781631930
         },
         {
-          "name": "Upstage: Solar Mini 4.5 (Preview)",
+          "name": "Upstage: Solar Mini 4.5",
           "id": "upstage/solar-mini-4-5",
           "url": "https://openrouter.ai/upstage/solar-mini-4-5",
           "context": 524288,
@@ -167,6 +167,16 @@
           "context": 131072,
           "promptPerMillion": 0.0296,
           "completionPerMillion": 0.136,
+          "free": false,
+          "created": 1754414231
+        },
+        {
+          "name": "OpenAI: gpt-oss-120b",
+          "id": "openai/gpt-oss-120b",
+          "url": "https://openrouter.ai/openai/gpt-oss-120b",
+          "context": 131072,
+          "promptPerMillion": 0.03,
+          "completionPerMillion": 0.187,
           "free": false,
           "created": 1754414231
         },
@@ -251,6 +261,16 @@
           "created": 1789021285
         },
         {
+          "name": "NVIDIA: Nemotron 3.5 Lightning",
+          "id": "nvidia/nemotron-3.5-lightning",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+          "context": 1048576,
+          "promptPerMillion": 0.049999999999999996,
+          "completionPerMillion": 0.16,
+          "free": false,
+          "created": 1786452751
+        },
+        {
           "name": "Upstage: Solar Mini 4",
           "id": "upstage/solar-mini4",
           "url": "https://openrouter.ai/upstage/solar-mini4",
@@ -259,16 +279,6 @@
           "completionPerMillion": 0.19999999999999998,
           "free": false,
           "created": 1790160358
-        },
-        {
-          "name": "OpenAI: gpt-oss-120b",
-          "id": "openai/gpt-oss-120b",
-          "url": "https://openrouter.ai/openai/gpt-oss-120b",
-          "context": 131072,
-          "promptPerMillion": 0.049999999999999996,
-          "completionPerMillion": 0.25,
-          "free": false,
-          "created": 1754414231
         },
         {
           "name": "Google: Gemma 3 4B",
@@ -399,16 +409,6 @@
           "completionPerMillion": 0.39999999999999997,
           "free": false,
           "created": 1768833913
-        },
-        {
-          "name": "Z.ai: GLM Latest",
-          "id": "~z-ai/glm-latest",
-          "url": "https://openrouter.ai/~z-ai/glm-latest",
-          "context": 1048576,
-          "promptPerMillion": 0.0698,
-          "completionPerMillion": 1.32,
-          "free": false,
-          "created": 1787151053
         }
       ]
     }
@@ -421,8 +421,8 @@
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "31b7ed6bc0d4d4fe19add8f71979a205a7d232c1159aff784962a502f48ba623",
-      "bytes": 917176
+      "sha256": "a5f46167e5c69f7775ddef373b55c8cd45321d12613b18f16a9c924d1f12784d",
+      "bytes": 904621
     }
   ]
 }
