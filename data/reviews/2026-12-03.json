@@ -1,0 +1,519 @@
+{
+  "day": "2026-12-03",
+  "reviewedAt": "2026-12-02T17:49:21.641Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 21,
+  "blocked": [
+    "ec4a8930481c",
+    "622a06fa28d8"
+  ],
+  "survivors": 19,
+  "items": [
+    {
+      "slug": "e81de1a5939d",
+      "title": "用SAM 3D Body 生成白模视频方法 初步探索",
+      "category": "apps",
+      "subcategory": "video",
+      "tags": [
+        "agent",
+        "generate",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 5621,
+      "excerpt": "最近老是打喷嚏 @ terry , 想了想, 还是交个作业吧. 很浅显的, 抛砖引玉. 最近在X和 TikTok上看到大量白模视频在起号, 用Minimax试了一下, 用Ref2V 工作流, 效果还不错, 动作符合度还可以. 如果需要更精确, 可以用 PlanV2 工作流, 不过这个比较吃显存. 所以, 也就好奇对方是如何大量生成白模的, 用AI调研了一下. 大致有如下技术路线(AI总结): 原视频 → 逐帧重建 → 白模视频 。 这是我这篇实测用的方法：在 ComfyUI 里用 SAM 3D Body 从视频帧估计人体网格，再渲染成黑底灰白人模，按原片时间轴合回视频。好处是能直接借用现成镜头里的姿态、位移和节奏，不用自己做动画；缺点是遮挡住的手脚只能靠估计，双人交错容易错配，裙摆和宽袖的运动也不会保留。适合有现成素材，只想快速拿到原视角的动作参考。 ( comfy.org ) 现成动捕或视频动捕 → Blender 骨骼重定向 → 白模渲染 。 先拿到一段骨骼动画，例如 BVH，再把动作映射到绑定好骨骼的白模角色。在 Blender 里可以修脚滑、调节奏、改手脚位置，还可以换机位、加运镜，用同一段动作出多个视角。不过，识别出 3D 网格不等于拿到一套干净、可编辑的骨骼动画；如果原片有明显运镜、还想从新角度重拍，得额外处理原相机运动和人物在场景里的位移，不能只把逐帧网格导进去就指…",
+      "quality": 10,
+      "practical": 7,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了使用SAM 3D Body生成白模视频的实测方法和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "ab2d3738c126",
+      "title": "BasinKV, Drop-In RAM/NVMe KV Offloading for Llama.cpp, SGLang, vLLM",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 11346,
+      "excerpt": "Contents 6 Published by Zellige (2026-11-30). BasinKV is our open-source implementation and extension of the OasisKV lookahead-prefetch architecture [Xiao et al., arXiv:2608.08097]. For all 19 benchmark tables, McNemar significance tests, and roofline derivations, read the full technical paper . Long-context serving hits the same memory wall on both local workstations and datacenter GPUs: KV cache grows linearly with sequence length, forcing stock engines to OOM or serialize batches while reading gigabytes of cold history on every decoded token. BasinKV keeps a fixed-size working set of KV bl…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "Hacker News Search",
+      "domain": "zellige.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "介绍了BasinKV的实现和应用，包括benchmark测试和技术细节。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "97d78751f276",
+      "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1638,
+      "excerpt": "Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safety risk poorly captured by benchmarks focused on direct model-to-user manipulation. We introduce 48LawsBench, which operationalizes Robert Greene's The 48 Laws of Power, a distillation of three millennia of power seeking, to systematically evaluate whether LLMs act as harmful Machiavellian advisers. We test these laws at different levels of explicitness, from direct requests for unethical tactics to ordinary goals where such tactics are only implicit, distinguishing complian…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提出了一种评估LLM安全风险的benchmark方法，包括测试LLM是否提供有害建议。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "619d4ab9408d",
+      "title": "CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [],
+      "bodyChars": 1566,
+      "excerpt": "Retrieval-augmented generation (RAG) improves LLM generation quality by incorporating retrieved context into prompts. However, full-prompt prefill, which processes the complete RAG prompt, becomes increasingly expensive as the retrieved context grows, increasing time-to-first-token (TTFT). Existing systems reduce this cost by prefilling retrieved chunks independently and stitching their cached KV states at request time, but this omits cross-chunk interactions. Recent systems partially repair these interactions through token-level selective recomputation, recomputing a subset of token position…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "介绍了CARVE系统，用于改进LLM生成质量和效率，包括技术细节和实验结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "702363e63918",
+      "title": "Prompt-Based Speculative Decoding for Grammatical Error Correction",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [],
+      "bodyChars": 1207,
+      "excerpt": "Speculative decoding accelerates LLM inference by drafting tokens that the target model verifies in parallel, making the output exactly the same as with standard decoding. Grammatical error correction (GEC) is a natural fit -- the output largely reuses spans of the input, so drafts can be taken from the prompt itself. Prior work on prompt-based speculation for GEC, most notably aggressive decoding (AD), targets seq2seq models evaluated only at batch size 1. We present the first systematic study of prompt-based speculative decoding for GEC with decoder-only LLMs under batched serving, covering…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提出了一种基于prompt的推测解码方法，用于语法错误纠正，包括实验结果和分析。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "ec4a8930481c",
+      "title": "小雅 2.0 AI 版？巡影让这一切又回来了：想看什么告诉 AI，自动搜片、转存网盘、追剧",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "local",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 1765,
+      "excerpt": "还记得小雅吗？ 这一切还要回到2022年，诞生了一款叫做 AList 的工具，它可以聚合阿里云盘、百度网盘、PikPak、WebDav 等 18 款网盘，可以实现文件预览、上传/下载，以及直接播放视频功能。 （由于一些原因，AList 被收购后，开源社区分叉处 Openlist 项目，得以继续维护这个项目） 之后，出现了一款名叫 小雅 的自托管工具，它最早就是一个简单的 Alist 实例，但自带资源库，并且利用转存网盘功能，实现了实现了一条龙： 自动获取视频、自动刮削、不用下载、即开即看。 后来还整合了 Emby，拥有比当年流媒体网站还全的海量资源库，红极一时。 但它需要在自己的电脑上安装，当时还没有 AI，就显得非常折腾。 另外网盘政策也一直在变，现如今没有那么火爆了。 青小蛙曾经也折腾过，后来吃灰了 巡影：开源 AI 影视自动追更与多网盘整理工具 来自 发现频道 ，开发者自荐： https://meta.appinn.net/t/topic/94768 这是一款支持夸克、UC、115、123、光鸭、天翼六款网盘的影视聚合工具，拥有 Windows、macOS、Docker 客户端，能通过 AI 语义搜片、转存网盘、自动追剧，最终通过虚拟 Emby 服务器， 实现不用下载，就能拥有海量影视库 。 青小蛙愿意称其为： 小雅2.0 AI 版 。 安装 巡影客户端 之后，需要在设置中…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "这篇文章主要是新闻转述，没有提供有意义的实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（这篇文章主要是新闻转述，没有提供有意义的实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "5f17af19d695",
+      "title": "LLM成品遊戲比較 末日霰彈",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "local",
+        "benchmark",
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 1999,
+      "excerpt": "遊戲開發最近很牛，把手上有的模型隨意比較看看 地端模型成品： Qwen 3.8 Flash Next ROCmFP4 全程關思考 耗時一小時 但鍵盤與聲音bug需修正 多花了10分鐘 雲服務成品： Muse Spark 1.3 思考度開XHigh 一次生成 約7分鐘 速度令我驚豔 雲服務成品： Gemini 4 Neon 思考度開高 一次生成 耗時10分鐘 雲服務成品： Claude Fable 5.2 思考度開最高 耗時三個半小時 一次生成 精緻度非常之高 以上超連結直接點下去就能體驗了 Deepseek v4.1 小弟額度快用完了 留給各位玩來測測看 提示詞取自零度解說 如以下，特大之後可以比照這模式辦比賽 應該挺熱鬧的 你是一名顶级3D游戏开发工程师，请使用 HTML5 + Three.js + JavaScript + Web Audio API，开发一款具有3A级视觉效果的第一人称3D射击游戏。 一、核心要求 游戏名称：SHOTGUN APOCALYPSE 游戏题材：末日丧尸生存射击。 游戏视角：第一人称 FPS。 核心武器：霰弹枪，包括泵动式、半自动和双管霰弹枪。 最重要：最终游戏必须是一个完整的、可直接运行的 index.html 单文件。 所有 HTML、CSS、JavaScript、游戏逻辑、UI 和音效代码全部整合在一个 HTML 文件中，不允许拆分成其他文件…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文中提供了实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "622a06fa28d8",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 10222,
+      "excerpt": "Back to Articles Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning Enterprise Article Published December 2, 2026 Upvote 8 Kyle Wiggers Ai2Comms allenai 📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo Today, we’re introducing MolmoWeb 2 , a family of visual web agents that can handle long-horizon browsing tasks out of the box and give developers a starting point for building agents of their own. We’re releasing model weights and training data for three sizes, from a compact 4B model to our most capable 27B model. Developers can start with the released…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容与标签不符，应该是研究论文或技术报告。"
+      },
+      "blocked": [
+        "模型复核不通过（内容与标签不符，应该是研究论文或技术报告。）"
+      ]
+    },
+    {
+      "slug": "5aa7cffd28a1",
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1488,
+      "excerpt": "Coding agents are asked to make continuous integration (CI) pass, and many pipelines accept a repair once the static-analysis warning is gone and the build is green. We ask whether a green build means the bug is fixed. We study one trap: a flagged exception handler in a function whose docstring says the exception must propagate. Hidden tests check the documented behavior. In two synthetic-code studies, one registered on OSF and one hash-frozen before testing, agents rarely suppressed warnings on real bugs (at most 1.2%). On these traps, however, they cleared the warning and kept the bug in 22…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文中提供了研究数据和结论。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "a318d0c0ee0b",
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1353,
+      "excerpt": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception calls, and misread visual outputs. We propose SpatialPaw, a training-free agentic framework that delegates 3D spatial computation from the VLM to external modules, replacing multi-turn code generation with direct answering from compact text. Given a question, the VLM selects the…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文中提供了研究数据和结论。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "77a3e64a6944",
+      "title": "RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1289,
+      "excerpt": "Self-speculative decoding accelerates large language model inference with a low-cost drafter derived from the target model, avoiding separate training, storage, and deployment. Existing methods mainly target dense models and skip whole layers or modules, underusing the expert-level sparsity of mixture-of-experts models. Moreover, their speedup potential often diminishes as batch size grows. The key challenge is therefore to construct training-free sparse draft paths for MoE LLMs that adapt to both input context and speculative-round dynamics. We present RIVET, a training-free and lossless sel…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文中提供了研究数据和结论。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "ff0cb2641895",
+      "title": "单卡 R9700 32G 跑 Qwen3.8-Flash-Next 125B：把 n-gram(PLE) 表从 IQ4_NL 换成 Q8_0，实测 agent 能力与速度",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "lowspec",
+        "local"
+      ],
+      "bodyChars": 5661,
+      "excerpt": "先说结论，免得看到最后： 换 Q8 表在 agent/编程类任务上没有任何正向收益 （12 题硬题：原表 9/12，Q8 7/12），其中一题可复现地由\"能过\"变成\"必挂\"（原表 4/4 过 vs Q8 0/4 挂，Fisher 单尾 p≈0.014）。 速度零成本 ：decode 中位 100.9 vs 100.2 tok/s（1128 条采样），因为表本来就从 NVMe 直读、每行字节 ×1.9 对 4K 随机读压力可以忽略。 反倒是\"无审核版\"的代价很实 ：同一套硬题上 9/12 → 7/12，且输出 token 多 37%、更容易撞超时。 附带一个方法论教训： 先用 10 题小集测 125B 级模型会直接撞天花板 （9–10/10），它掩盖了所有差异——包括 abliteration 造成的能力损失。 数据只代表这台机器 + 这套驱动/引擎/量化，不建议外推到别的卡或版本。 1. 测试环境 项 值 CPU AMD Ryzen 7 9700X（8C/16T） 主板 ASUS TUF GAMING B850-PLUS WIFI 内存 64 GB DDR5-6000 MT/s（2×32 GB，KD5BGUA80-60A300G） 显卡 AMD Radeon AI PRO R9700 32 GB（gfx1201 / RDNA4），功耗墙 300 W，桌面跑在核显上 系统盘 / 模…",
+      "quality": 12,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文中提供了实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "8e2037bed1e5",
+      "title": "双 2080 Ti 22G 张量核解锁，LLM prefill 和出图到底快多少（实测）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "generate",
+        "hardware",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 4120,
+      "excerpt": "Turing Unlock：双 2080 Ti 张量核解锁实测 2026-12-02 · Ubuntu 26.04 · 驱动 580.178.04（未更换）· 全程不刷 VBIOS，一条内核参数即可回退 先说结论 NVIDIA 对 GeForce 卡的张量核（FP16/BF16/TF32 + FP32 累加路径）做了半速限制，这是它与 Quadro/RTX Pro 拉开差距的方式。 turing-unlock 是一个小型 Linux 内核模块，在开机早期修改 GPU 固件里的两个特性寄存器，相当于解除这项限制。 我在自己的双 RTX 2080 Ti 22G（NVLink）上做了同机 A/B：一张解锁、一张未解锁，使用同一个驱动： FP16 GEMM 4096³：40.0 → 78.9 TFLOPS，提升 97%，接近翻倍。 LLM 长提示 prefill 明显加快，本机实测 473 tok/s 。 ComfyUI 出图是收益最大的场景之一；同型号上游参照为 65 → 40 s/it 。 Decode 基本不变，因为它主要受显存带宽限制，而不是算力限制。 整个过程可逆，不改 VBIOS、不改驱动。 测试机 项目 配置 GPU 2× RTX 2080 Ti 22G 改存（TU102，设备 ID 10de:1e04 ） 互联 NVLink NV2（实测解锁后不受影响） CPU Xeon…",
+      "quality": 12,
+      "practical": 5,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "935c8a0f8f9b",
+      "title": "4070Ti Super 16G 跑 Qwen3.8-Flash-Next IQ3_S：Dell Precision 7820 Tower，256K 上下文实测 121 t/s",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 5540,
+      "excerpt": "4070Ti Super 16G 跑 Qwen3.8-Flash-Next IQ3_S：Dell Precision 7820 Tower，256K 上下文实测 121 t/s 接着 #3447 里 @伊明 那张表补一刀：他的 4070Ti Super 那一列当时标的是「无同口径实测」。我这台正好也是 4070Ti Super 16G ，同一款 Qwen3.8-Flash-Next（Strata）， --max-context 262144 全程跑满，下面是配置和口径一致的数据。 平台不是 X99：我这台是 Dell Precision 7820 Tower 塔式工作站（Skylake-SP，主板 0G7W4R），正好也是 #3447 那种「老平台还值不值得折腾」的场景，取舍见第七节。 结论先给 16G 的 4070Ti Super 能开 256K 且不掉速 ：25.6 万 token 上下文下解码稳定 89–152 t/s，全场景加权 127.2 t/s 。 关键不是显存，是 Strata 的专家缓存 + KV streaming ：24,576 个专家只常驻 4,397 个（17.9%），命中率 93.6%–96.6%；KV 95.5%–97.0% 的 block 读命中显存。 引擎版本从 0.1.62 升到 0.1.69，解码从 53.7 → 121.5 t/s（翻倍还多）…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f82a64101d1b",
+      "title": "llama.cpp b12926 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1674,
+      "excerpt": "server : avoid re-verifying tokens on checkpoint replay at temp 0 (#33373) server : re-accept replayed draft tokens at temp 0 (#23268) Assisted-by: Claude Opus 5.5 Update tools/server/server-context.cpp cont : remove comment --------- Co-authored-by: Ruixiang Wang Co-authored-by: Georgi Gerganov Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7ba637536a13",
+      "title": "【硬核拆解】2 张 CMP 170HX 跑出 345~1524 tok/s！Qwen3.8-Flash-Next + TensorFold 全栈技术解析",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local",
+        "hardware",
+        "benchmark",
+        "lowspec"
+      ],
+      "bodyChars": 3956,
+      "excerpt": "【硬核拆解】2 张 CMP 170HX 跑出 345~1524 tok/s！Qwen3.8-Flash-Next + TensorFold 全栈技术解析 最近 GitHub 上出现了一个专门为 NVIDIA CMP 170HX（ sm_80 ） 量身定制的推理部署项目： 仓库地址 ： https://github.com/Morrowmake/Qwen3.8-Flash-Next-2x170HX-TensorFold 一句话总结它的狠活： 仅用 2 张 64GB 版 CMP 170HX（180W 功耗墙），在 --tp 2 --vision 多模态 + 256K 超长上下文 + 16 并发下，跑起 Qwen3.8-Flash-Next (FITQ 3.90 bpw) ，单并发代码生成飙到 345.5 tok/s ，16 并发结构化输出高达 1,524.5 tok/s ，200K 上下文大海捞针 100% 召回！ 这篇文章带你彻底拆解它底层到底做了什么优化，以及对咱们 170HX 玩家有什么实战参考价值。 一、显存与内存的“精算”：为什么 2 张 64GB 卡就能扛住？ Qwen3.8-Flash-Next-FITQ-3.90bpw-Morrowmake 模型文件总大小 114.090 GB ，但作者并没有把所有东西全塞进显存，而是做了非常干净的 异构分层 ： 组件 磁盘大小 GP…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "019afbbedb20",
+      "title": "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [],
+      "bodyChars": 1404,
+      "excerpt": "Geometric statistics often change when networks grok, but a global measurement does not show whether the classes moved apart or the geometry within classes changed. We separate these effects by writing each activation as a class centroid (the class mean) plus a within-class residual, then intervening on and recombining the two components: we move only the centroids while keeping every residual fixed (the centroid intervention), and we combine centroids from one training checkpoint with residuals from another (checkpoint recombination). In nine $\\mathbb{Z}_{23}$-addition MLPs, changing only th…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a51a0312093b",
+      "title": "DeepSeek调用量断层式霸榜，中美两国AI路线，开源&低价 VS 闭源高价谁更能持久？Anthropic、OpenAI，字节、腾讯都有什么优势？",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "local",
+        "agent",
+        "money",
+        "benchmark"
+      ],
+      "bodyChars": 6601,
+      "excerpt": "我最近在视频中多次提到，DeepSeek 最近模型降质了，可能是算力不足导致的。但是有网友提醒我说，并不只是算力不足，因为 DeepSeek 在 OpenRouter 上的调用量又创了历史新高。我去看了一下，数字非常夸张：单周消耗了 111 万亿 tokens，就是这么夸张。它相当于榜单上第二名到第九名的总和还要多。也就是说，其他主要 AI 大模型——这里面还有很多中国的 AI 大模型——如果仅仅跟美国 AI 大模型比，那么单在这一个平台上，DeepSeek 对它们就形成了碾压级别的打击，优势非常明显。 另外我们也需要知道，在 OpenCode 上，它虽然有一些算力是自建的，但还是有很多请求路由到官方 API 上。再加上 DeepSeek 官网自己的销量，DeepSeek 官方的整体消耗就非常夸张了，这还不算第三方的。像华为、腾讯、字节跳动，或者国外的一些第三方算力中心，它们部署的 DeepSeek 如果整个加起来，DeepSeek 在整个 AI 生态圈子里绝对是扛把子，毫无疑问。领先不止一个量级，可能是领先几个量级。 有人说，DeepSeek 的智力、能力跟 Anthropic 或者 OpenAI 的旗舰模型，比如 GPT-6 Astra、Claude Fable，甚至 Claude Opus 比起来，还是有差距的。这个也确实。但是我也讲实话，我们论坛其实做了很多测试，我自己也…",
+      "quality": 7,
+      "practical": 7,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "117a54df993e",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 1882,
+      "excerpt": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simulation is desirable for its low cost and latency, but existing environments for long-term decisions s…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b4610d9f35e2",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1048,
+      "excerpt": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying evidence acquisition within a site. We measure task success across representative large language models (LLMs) and agent harnesses and inspect selected trajectories for acquisition failures. Our anal…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1f60ba4cc8ce",
+      "title": "Small RRAM, Large Network: A Small RRAM Crossbar Can Execute Large Neural Networks",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1095,
+      "excerpt": "Mapping a convolutional neural network that exceeds the RRAM crossbar capacity normally requires replacing weights between layers, so repeated program-and-verify operations can dominate inference. We present a reprogramming-free framework that stores one shared basis bank in a single small RRAM crossbar and digitally combines its outputs with layer-specific coefficients to realize all convolutional layers. Because conductance variations in the shared basis vectors affect computations throughout the network, we add a variation-aware regularizer that limits layer sensitivity, as well as calibra…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
