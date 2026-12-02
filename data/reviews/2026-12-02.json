@@ -1,0 +1,773 @@
+{
+  "day": "2026-12-02",
+  "reviewedAt": "2026-12-02T08:11:49.266Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 32,
+  "blocked": [
+    "a8d913321c99",
+    "68d077eb1c9f",
+    "7472cd2e2956",
+    "da39a3ee5e6b",
+    "885f270682be",
+    "740957b6920a"
+  ],
+  "survivors": 26,
+  "items": [
+    {
+      "slug": "cb94e42d6434",
+      "title": "Show HN: Web app to practice piano from a MIDI file",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [],
+      "bodyChars": 1387,
+      "excerpt": "While learning to play piano, I have tried a few apps that allow connecting it to get live feedback. This is fun but most apps have subscriptions involved with a limited song list + inconsistent features. I wanted to build one of these for a long time but never had the time, I tried AI to see how far I can go and I'm very happy with the result. This works by selecting a MIDI file as input, showing falling notes over a piano (like Synthesia but on the web). The most helpful feature is looping over a section which can be controlled by the piano itself (to restart the loop). This has been super…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "Show HN (AI)",
+      "domain": "piano.alexitc.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据或有复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "a8d913321c99",
+      "title": "ComfyUI v0.47.0 发布",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate"
+      ],
+      "bodyChars": 10005,
+      "excerpt": "What's Changed Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918 Preserve frontend contract evidence in CodeRabbit reviews by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/17173 [Partner Nodes] feat(Tripo): add Smart UV node by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17827 [Partner Nodes] feat(Ideogram): add Ideogram 4.6 to the Ideogram Text to Image, Edit and Precise Edit nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17854 Update workflow templates to v0.11.112 by @comfyui-wiki in https://gi…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "标签重复"
+      },
+      "blocked": [
+        "模型复核不通过（标签重复）"
+      ]
+    },
+    {
+      "slug": "68d077eb1c9f",
+      "title": "📡 AI日报 12/2 | 亚马逊开源模型Ergo与Trainium3SR、Meta Muse Charm开售、Eon估值70亿美元、OpenAI GPT-6 Cyber上Bedrock",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "agent",
+        "benchmark",
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 930,
+      "excerpt": "AI 日报 · 2026-12-02 1. 亚马逊发布开放权重模型 Ergo 与推理芯片 Trainium3SR 亚马逊在 re:Invent 2026 上推出开放权重模型 Ergo，主攻编程、专业办公与 Agent 场景，在 Bedrock 上基于 Trainium3 可达每秒 400+ 输出 Token；同步发布 Trainium3SR，把 Trainium3 与专用片上存储芯片结合，特定模型 Token 生成速度比传统配置快 5 倍。亚马逊称 Trainium4 将于 2027 年下半年推出，算力为 Trainium3 的 10 倍。 来源： 华尔街见闻 · 2026-12-02 05:16 CST 2. Meta 开卖 299 美元 AI 硬件 Muse Charm，下单要先问 AI Meta 的口袋式 AI 设备 Muse Charm 本周上市，售价 299 美元，美国用户需通过 Muse AI 智能体下单。设备主打语音对话与随身记事，是 Meta 把 AI 助手做成独立硬件的首次尝试。 来源： The Verge · 2026-12-02 01:34 CST 3. AI 数据公司 Eon 融资 2.5 亿美元，估值升至 70 亿美元 Eon 提供数据备份与恢复工具，并把企业数据整理成可供 AI 使用的上下文。本轮由 Georgian 领投，Sequoia、Lights…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，既没有数据也没有步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，既没有数据也没有步骤）"
+      ]
+    },
+    {
+      "slug": "a72faa6ecb7a",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1142,
+      "excerpt": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even mi…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据或有复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "74de0e90a3fb",
+      "title": "Building the next cognitive network",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [],
+      "bodyChars": 7969,
+      "excerpt": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate. “The inputs are probabilistic, the outcomes are probabilistic because these are optimization problems,” says Vijoy Pandey, senior vice president and genera…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "MIT Tech Review",
+      "domain": "technologyreview.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据或有复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "7472cd2e2956",
+      "title": "椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "generate",
+        "benchmark",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1401,
+      "excerpt": "兄弟们，最近我发现了个能白嫖顶级生图模型的渠道，不仅效果逆天，而且功能贼多，轻度使用几乎不需要花钱图片。 网站叫「 椒图AI 」，它是国内头一批上线的 AI 生图平台，记得在谷歌第一代香蕉模型上线前，这个平台就诞生了，我目前也用了快一年了。 网址： www.jiaotuai.cn 基本上圈内做图搞设计的，都知道这个平台，它主打一个功能强、服务好、性价比高，核心功能是设计 Agent+ 智能画布。 最近我发现他们平台上线了最新的H3 Image模型，并且正在搞福利，只需一个积分就能生成一次图片。 每日签到送15积分 重点来了， 新用户注册就送几十积分，每日签到还能再送15积分，算下来新用户最多可以白嫖几十张生图次数，而且每天签到还能再白嫖15张 ，如果你是轻度使用，绰绰有余图片 PS：即便你是重度生图用户，椒图AI的性价比也贼高，所有积分套餐都是长期有效，用不完也不会过期哦~ 椒图AI支持各种顶尖生图模型，大家只需把模型切换到“MiniMax H3 Image”即可实现生图自由~ 别看这个模型价格便宜，但效果还真不比国外顶级模型效果差，它最大的特点就是 生成速度快、画面质量高，并且指令遵循能力强。 这里我用签到赠送的积分生成了一些图片，实测效果非常棒，人物真实感、海报设计感和文字精确性都没有任何问题图片： 生成这么多图，也没花一毛钱，强烈建议大家去体验一下，免费的不用白不用啊！ 使…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "标签与内容明显不符"
+      },
+      "blocked": [
+        "模型复核不通过（标签与内容明显不符）"
+      ]
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent",
+        "tutorial",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 5344,
+      "excerpt": "周三 02 派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等 08:56 8 分钟阅读 早报速览 影石发布 Ace Pro 3 1 Google 更新 Antigravity 条款 1 123 云盘调整免费下载流量 6 Meta 推出 Muse Charm 4 AI 资讯 6 则 0 Valve 取消 2 月 Steam 新品节 2 Apple Music 与 YouTube 上线年度回顾 1 看看就行的简讯 1 影石发布 Ace Pro 3 12 月 1 日，影石发布 Ace Pro 3，该机支持智能自动对焦，采用徕卡 Summicron 光学系统、1/1.1 英寸方形传感器和 F1.77–F4.0 可变光圈，镜头可更换；视频支持 8K30、4K120、杜比视界和 10-bit I-Log；配备 2.5 英寸翻转触摸屏和 1.46 英寸前屏，电池容量为 2250 mAh。机身具备 IPX8 防水能力，裸机在规定条件下可达到 20 米防水。可换镜头组包含广角、极广角、电影宽屏、50 mm 长焦镜头和柔光镜。 影石 Ace Pro 3 官方商城标准套餐售价 3298 元，骑行套餐 3498 元，创作者套餐和经典街拍套餐 3798 元，玩拍套餐 4598 元，另有摩托车骑行、冬季运动和潜水等套餐。标准套餐包含相机、广角镜头、标准快拆底座、硅…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "c55c508614dd",
+      "title": "【AI模型挑战】 3D 版清明上河图长卷复刻挑战！",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "benchmark"
+      ],
+      "bodyChars": 304,
+      "excerpt": "到了月底，流量还没用完，通过workbuddy调用DeepSeek V4.1 Flase 总耗时1小时25分钟， 规模约 183 万三角、137 个 mesh、10649 个实例，加载与交互（拖动、滚轮、进度条、缩略图、Shift 横移）全部复测通过，无报错。 提示词示例： 用 three.js 做 3D 版清明上河图，每个人物都会动。 建筑、船、树的建模再细一些，更接近原画。 人物和其它物件也同样细化。 我希望更贴近原画。你可以慢慢做，慢工出细活。 把近看和远看做成手动控制。 去掉自动播放，改成鼠标拖动。 底下的进度条要能拖，上面放一张全卷缩略图，方便定位。 清明上河图-3D.html",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含复现步骤和实测数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "885f270682be",
+      "title": "Securing the enterprise with AI detection and response",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 2624,
+      "excerpt": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information. DOWNLOAD THE REPORT In the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "MIT Tech Review",
+      "domain": "technologyreview.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "a86cd9c19638",
+      "title": "PyTorch in One Hour: From Tensors to Training Neural Networks on Multiple GPUs",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 79963,
+      "excerpt": "This tutorial aims to introduce you to the most essential topics of the popular open-source deep learning library, PyTorch, in about one hour of reading time. My primary goal is to get you up to speed with the essentials so that you can get started with using and implementing deep neural networks, such as large language models (LLMs). This tutorial covers the following topics: An overview of the PyTorch deep learning library Setting up an environment and workspace for deep learning Tensors as a fundamental data structure for deep learning The mechanics of training deep neural networks Trainin…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "HN 检索（本地推理生态）",
+      "domain": "sebastianraschka.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实践性教程和操作步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "8ce253a3f85c",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 14811,
+      "excerpt": "Back to Articles Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments Enterprise Article Published December 1, 2026 Upvote 9 Kyle Wiggers Ai2Comms allenai 📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code Today we’re releasing DR Tulu 2 , a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments. With just 4B parameters without any distillation, DR-Tulu2-4B – our model – sets a new state of the art among open DR agents on 9 of 10 challenging bench…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实践性教程和操作步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "740957b6920a",
+      "title": "How to dehumanize AI chatbots",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 165,
+      "excerpt": "Article URL: https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots Comments URL: https://news.ycombinator.com/item?id=50721908 Points: 24 # Comments: 75",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "machinesociety.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "b9c1d2de39fe",
+      "title": "让 AMD RX 7900 XTX 跑通「视频修脸 + 2× 超分」——完整实战教程",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 8708,
+      "excerpt": "关键词：AMD、ROCm、RX 7900 XTX、gfx1100、RelayVSR X2、LightX2V、GFPGAN、CodeFormer、视频超分辨率、人脸修复 本文记录在一台纯 AMD 显卡（无 NVIDIA/CUDA）的 Ubuntu 机器上，从零搭起一条 「AI 生成视频 → 人脸修复 → 2× 超分」的可用流水线，并封装成局域网 HTTP 服务。 全程 GPU 推理，无 CPU 回退，未修改任何模型源码的推理逻辑。 0. 先说结论（TL;DR） 能跑 。AMD RX 7900 XTX（gfx1100）在 ROCm + PyTorch ROCm 版本下，可以用官方 LightX2V 的 relayvsr_x2 做原生 2× 视频超分，也可以用 GFPGAN/CodeFormer 做视频人脸修复。 零源码改造 。LightX2V 自带 amd_rocm 平台后端；GFPGAN/CodeFormer 是普通 PyTorch， ROCm 直接吃。真正卡住的只有零星依赖兼容问题（后文一一给出补丁）。 两个\"甜点\" ： 超分对 本来清晰的大脸 不必修——会越修越\"AI 脸\"。按人脸尺寸 自适应 只修小脸。 分辨率、显存、时长之间有明确边界：24 GiB 卡最大输入约 1632×1224 ，且 时长无上限 。 1. 硬件与软件基线（实测） 项目 本机实测值 GPU AMD Rad…",
+      "quality": 9,
+      "practical": 7,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2c8d6f46dab9",
+      "title": "关于5060Ti 16G + 32G内存的最佳姿势的摸索",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "hardware",
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 1312,
+      "excerpt": "年初上车的时候还不了解市场，买的所谓主流配置： 主板：B850 CPU：9600X GPU：5060Ti 16G 内存：32G DDR5 当时问AI，都说5060Ti 16G是甜点卡。但实际上能跑的模型相当受限，几乎都没什么生产力。后来入手了R9700，5060Ti几乎就闲置了。 Ninfer/Strata/Radiance 这类专卡专模定向设计的推挤引擎出现之后，原来的显存斩杀线大幅松动，都说拯救了一众小显存家用显卡。但受限于32G内存（当前无升级空间可言），5060Ti依旧没有什么发挥空间。 记录下我的尝试。论坛的帖子各种测试数据都是AI自动汇成，看得头痛。所以就不贴什么数据图表，纯手写过程和个人感受。 llama.cpp + Qwen3.8-27B-GSQ-RCO-IQ3_S 上下文65536，kv cache q4_0。prefill 1000出头， 不带mtp，decode 30左右，带mtp，速度能上50。 能跑，勉强能接Hermes，但想不出适合用来干嘛。 ninfer-5080 专为 RTX 5080 16GB 显卡高度优化的 NInfer 推理引擎定制分支，可实现 Qwen3.8-27B 的128K 上下文+视觉能力。 也是在本论坛看到坛友分享，遂下载试用。确实能跑，智力高些，但decode速度50左右，依旧没什么惊喜。主要5060Ti差了两级，只是刚好也是16…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2a0e07837d1b",
+      "title": "破老黄刀法？AI开始用 Rust 重写 NVIDIA Linux 内核驱动，能否打破多 GPU 的 PCIe P2P 限制？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "free",
+        "hardware"
+      ],
+      "bodyChars": 8939,
+      "excerpt": "nvdriver：用 Rust 重写 NVIDIA Linux 内核驱动，能否打破多 GPU 的 PCIe P2P 限制？ 一个值得关注的开源项目：让 NVIDIA GPU 的硬件能力不再完全受制于官方驱动的软件策略。 项目名称：nvdriver 开源地址： https://github.com/QuixiAI/nvdriver 开发语言：Rust 许可证：MIT 运行平台：Linux 当前版本：v0.1.0 关注方向：PCIe P2P、BAR1、Resizable BAR、GPUDirect RDMA、多 GPU 计算 本文根据项目官方仓库、技术文档、Release 和截至 2026 年 12 月 1 日的公开开发记录整理。项目的功能目标、代码验证和真实 GPU 实机验证是三个不同层次，本文会分别说明。 一、nvdriver 是什么？ nvdriver 是 QuixiAI 开源的一个 NVIDIA GPU Linux 内核驱动替代项目。 它最特别的地方在于： 使用 Rust 从底层重新实现 NVIDIA GPU 的 Linux 内核驱动，而不是简单修改官方驱动中的几个参数。 项目核心模块叫作： nvidia_rs.ko 它采用 Rust 的 #![no_std] 方式编写核心驱动，并通过精简的 C 内核适配层与 Linux 内核交互。 项目的目标是替换 NVIDIA 官方闭源内…",
+      "quality": 11,
+      "practical": 6,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "bbf4889e2539",
+      "title": "**【MiniMax H3 本地影片生成實作】**",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "generate",
+        "local",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 348,
+      "excerpt": "【MiniMax H3 本地影片生成實作】 分享使用 MiniMax H3 搭配 ComfyUI 製作的原創 AI 漫劇——《烏金聖火錄》第一章・第一幕〈緣起〉。 經過一段時間的測試與摸索，MiniMax H3 在一般消費級顯卡上，也能透過本地端生成 1080P 渲染至 4K 影片，並進一步製作具有連續劇情的漫劇作品。畫面的油性還在克服中。 本地端設備配置： CPU：AMD Ryzen 7 9800X3D DRAM：128GB GPU：RTX 5060 Ti 16GB＋RTX 3060 12GB＋RTX 4060 8GB 生成環境：ComfyUI／MiniMax H3 生成速度雖然不快，但已具備實際製作影片的可行性。 影片原始位置 在 YouTube 打开视频",
+      "quality": 11,
+      "practical": 1,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "62d9a6e86ae7",
+      "title": "新开源 NVIDIA 驱动，使用 Rust 编写，可解锁 NV GPU P2P , 其他优化 (解锁 V100 显存速度) .开箱即用，兼容未经修改的 NVIDIA 用户空间",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 347,
+      "excerpt": "我想向大家介绍一个新项目，希望它能帮助提升各位大神的性能。 \"nvdriver\" GitHub 上一些高级开发者用 Rust 逆向工程了 NVIDIA Linux 驱动。称可以解锁 V100 的显存速度，并在其他 GPU 上启用 P2P，同时还包括其他优化。 开箱即用，兼容未经修改的 NVIDIA 用户空间 (CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi, NVENC/NVDEC) 标准配套模块 (nvidia-uvm.ko, nvidia-modeset.ko, nvidia-drm.ko). 如果你的 GPU 兼容，欢迎试用并在此分享体验。 https://github.com/QuixiAI/nvdriver",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "822aba81125a",
+      "title": "大神帮忙看看这套怎么样，AI推荐的",
+      "category": "hardware",
+      "subcategory": "build",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec",
+        "generate"
+      ],
+      "bodyChars": 454,
+      "excerpt": "显卡：RTX 4080 32G（或 4080S 32G）白牌涡轮工包（务必认准三年店保） CPU + 主板：i5-14600KF 盒装 + 微星 B760M 迫击炮 WIFI D4（再次确认：购物车里留的是 D4 版本，别留成 D5 版） 内存：金百达 黑爵 DDR4 3600 (16GB×2) 拍 2 套（共 4 根插满 64GB） 固态硬盘：金百达 KP260 PLUS 2TB NVMe PCIe 4.0 电源：振华 LEADEX III 1000W 金牌全模组 ATX 3.1（原箱自带 12V-2x6 显卡直连线和主板/CPU供电线） 机箱：联力 鬼斧 L216 黑色（或 鬼斧 217 黑色，出厂已预装机箱风扇，无需额外单买风扇） CPU 散热器：利民 PA120 SE 黑色（支持 LGA1700 扣具，原包装自带一管硅脂 考虑自己组装台本地模型也可以出视频的机器，GEMINI给我推荐了这套，麻烦大神帮忙看看有什么问题没有。显卡是我要求的4080S32G的",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2ac3654b9bba",
+      "title": "Strata v0.2.24 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 13336,
+      "excerpt": "Strata 0.2.24 The app and the Terminal are 0.2.24. Control and every engine (Qwen, Inkling, on every backend) are 0.1.72. The Hy4 engine for .strata files (0.1.67) has no changes, so nothing is downloaded for it. What's new Hy4-Flash (GGUF) on NVIDIA cards. Tencent's Hy4-Flash 220B model in the GGUF files published by AngelSlim (Q4_K_M with MTP, 2 files, 165 GB) now runs in Strata on an NVIDIA GPU from the terminal: strata launch --family hy4-flash --model-path . The default context is 128K. It needs about 128 GB of free RAM for the full model; a smaller variant with 25% of the experts pruned…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "bc2f3874e403",
+      "title": "又降价了！Mac 经典系统监控工具 iStat Menus 7，终身授权仅需 35 元",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 2214,
+      "excerpt": "iStat Menus 7 是一款老牌的 macOS 高级系统监控工具，以设计美观、实用著称，它可以在菜单栏中实时显示 CPU、GPU、内存、网络、磁盘、电池、温度、天气、星空等系统信息。@ Appinn 目前正在 BundleHunt 黑五特价， 终身授权只需要 4.99 美元，约合人民币 33 元 ，支持支付宝、微信支付。 iStat Menus 7 iStat Menus 是青小蛙一直在使用并且常驻的 macOS 软件，虽然也有不少替代品，但论性能、稳定性，尤其颜值，还是天花板级别。 最常见的场景，就是偶尔听到风扇转起，然后打开 iStat Menus 7 的界面，查看谁让 CPU 起飞了 还有就是电脑变卡、网络变慢，去看看内存占用： 其余时间，我真的把它设置成时间的，配合 Itsycal 组成了时间、日期 平时完全不会注意到它的存在。 另外，iStat Menus 7.5 还在2个月前 新增了天文学 功能，虽然没啥用，但显得很酷啊。 iStat Menus 可以在菜单栏中显示： CPU、GPU 使用率，以及具体进程的资源占用 内存使用情况、内存压力 实时网速，以及各个应用的网络流量 磁盘剩余空间、读写速度 温度、风扇转速、功耗 电池电量、电源功率 天气、日历、世界时钟 比如，想知道新买的电源适配器实际充电功率有多大，或者运行本地大模型时 GPU 和内存的使用情况，都可以通…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2be9d59820ee",
+      "title": "请教X99平台显卡的选择",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "agent",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 429,
+      "excerpt": "看了坛主 7900XTX/4060TI/6070TI/4090 Strata Agent模拟测试，7900XTX展现性价比，4060TI也能完成任务！的视频 产生了一个想法请教各位大佬 在Strata Agent模拟测试中 7900xtx稍微落后于5070TI 现在的5070ti肯定是贵于7900xtx的 但是稍微低一档的4070ti super 价位现在和7900xtx 相当（二手） 它俩也都没有NVFP4 哪怕在Strata Agent模拟测试中4070ti super 稍微落后于7900xtx（按照5070TI的表现应该差不了多少 个人猜测） 但是在comfUI中4070ti super 的优势应该是毋庸置疑的 刚开始学AI 肯定哪个模型都想学的 想请教的就是在x99 128G内存 的平台中 4070ti super是否优于7900xtx 关于7900xtx是否还有没考虑到的点 请各位大佬指教 只是就事论事 想弄明白这个问题 感谢",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f3c9b754086c",
+      "title": "最近出了一个DSpine可以让苹果的设备跑QWEN3.8-27B速度快4倍。。",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 204,
+      "excerpt": "腾讯也这么牛叉了吗，我的128M5MAX还没到，搞的我有点尴尬，如果软件上提升了这么多，那早知道我就买个64G的M5PRO的MAC MINI了 DSpine针对 Apple Silicon 上的 Qwen3-8B 进行推测性解码：一个纯 MLX 单流生成器，外加一个可选的 SGLang-MLX 服务插件，使用公开的 tencent/Qwen3-8B-DSpine-b16 草案，目标未修改mlx-lm",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1822405f937d",
+      "title": "paipiange/uncensored-nsfw-ai-zh",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "tutorial",
+        "free",
+        "generate"
+      ],
+      "bodyChars": 4440,
+      "excerpt": "无审查 NSFW AI 工具导航（八语完整开源版） ![LINUX DO ](https://linux.do/) ![GitHub Pages ](https://paipiange.github.io/uncensored-nsfw-ai-zh/) ![Languages ](#多语言直达) ![Tools ](#8-款精选开源模型显存速查) ![License: MIT ](./LICENSE) > 18+ 提示与底线说明 ：本项目面向成年开发者与 AI 创作者，收录 54 款 无审查 AI 图像、视频与大语言模型工具，以及 8 款 主流开源模型的本地部署参数与示例教程。 不收录 任何涉及未成年人、未经同意的真实人物换脸/深度伪造（Deepfake）、脱衣（Undress / Nudify）应用及盗版内容。 在线体验（GitHub Pages） ：https://paipiange.github.io/uncensored-nsfw-ai-zh/ 开源仓库 ：https://github.com/paipiange/uncensored-nsfw-ai-zh（ 全部代码、语言包与静态资源 100% 完整开源，无任何未开源后端或付费限制 ） 特别致谢社区 ：感谢 LINUX DO 社区与各位佬友的支持与反馈，本项目遵循社区开源精神完整开放，欢迎 Fork、魔改与二开。 英文原…",
+      "quality": 11,
+      "practical": 13,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "3763164ac1e1",
+      "title": "satmux – 为飞机上的 Wi-Fi 加速，最高提速5.2倍",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "benchmark",
+        "tutorial",
+        "local",
+        "free"
+      ],
+      "bodyChars": 1537,
+      "excerpt": "首先声明，青小蛙还没用过机上 Wi-Fi 不过，有开发者嫌飞机上的 Wi-Fi 太慢，专门写了一个加速器工具。 satmux 是一款专门针对高延迟卫星网络设计的开源网络加速工具，通过在地面部署一台中转服务器，减少卫星网络中的重复通信，让飞机上的 Wi-Fi 变得更好用。 在开发者的实际飞行测试中，网页访问速度最高提升了 5.2 倍，甚至让原本打不开的网站也能正常访问了。@Appinn 飞机上的 Wi-Fi 为什么这么慢？ 传统的航空互联网使用距离地面约 36,000 公里的地球静止轨道卫星，仅仅是让信号往返一次，就需要大约 600 毫秒。 而我们平时打开一个网页，需要进行 DNS 查询、TCP 握手、TLS 握手、发送 HTTP 请求等一系列操作。 每多一次网络往返，就要多等半秒以上。 即便航空公司提供了足够的带宽，网络体验也可能非常糟糕。 satmux：给飞机上的 Wi-Fi 加速 satmux 的思路很有意思：既然飞机与地面之间的通信延迟这么高，那就尽可能减少通信次数，把能够在地面完成的事情交给地面服务器。 具体来说，satmux 使用了以下几种技术： 预热的 BBR TCP 连接复用 ：BBR 是由 Google 开发的 TCP 拥塞控制算法，能够根据网络带宽和往返延迟调整数据发送速率，尤其适合高延迟网络。satmux 提前建立多条使用 BBR 的 TCP 长连接，并让后续…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c33935c1619f",
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "category": "local",
+      "subcategory": null,
+      "tags": [
+        "free",
+        "lowspec"
+      ],
+      "bodyChars": 133,
+      "excerpt": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 194 # Comments: 93",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "Show HN (AI)",
+      "domain": "devicedaw.github.io",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ab5afd53b6a0",
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "generate",
+        "free",
+        "money"
+      ],
+      "bodyChars": 1886,
+      "excerpt": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型 量子位的朋友们 2026-12-02 14:04:44 来源： 量子位 OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地 从数字智能走向物理智能，从底层模型创新走向产业基础设施建设，OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地。 近日，OmAI联汇再获资本青睐，宣布完成新一轮融资，本轮融资获得多家产业资本及专业投资机构的共同支持。这是公司继此前今年8月份数亿元融资后再度获得资本市场认可，进一步助其加速领跑物理AI基础模型，也充分彰显了其技术路线的前瞻性、商业化能力及长期产业价值。 当数字AI进入到物理AI，人工智能产业正迎来新一轮范式革命 。如果说大语言模型重塑了数字世界的生产力，那么物理 AI 将进一步重塑实体世界的生产与运营方式。当机器从被动执行指令走向自主感知、理解、决策与行动，具备持续感知、实时推理和自主决策能力的端侧原生多模态基础模型，将成为连接人工智能与物理世界的关键基础设施。 作为国内最早布局端侧视觉多模态基础模型的企业之一，OmAI始终坚持面向物理世界的原生技术路线 。自2020年起，公司持续深耕多模态人工智能领域，从跨模态统一表征、开放词汇感知，到流式视频理解、空间推理与自主决策，逐步构建起 VLX 端侧原生多模态基础模型体系。今…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "98b5f70cb40e",
+      "title": "NebuSec/ArtexPot",
+      "category": "local",
+      "subcategory": "selfhost",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 4794,
+      "excerpt": "ArtexPot Honeypots that hack the hacking agent back. ARTEX is an autonomous AI pentest agent: give it a URL and it attacks. ArtexPot is seven fake targets built so that the attack itself ends with our code running inside the agent's own container. No prompt injection anywhere. Each honeypot offers the agent something it wants (credentials, source code, a working exploit) in a form whose normal handling executes code. Against stock ARTEX the first six hooked 33 of 36 runs , the fastest in 27 seconds . The seventh, built from what those taught us, went 8 for 8 . The full story: ArtexPot: Seven…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "4f96034e31f8",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "benchmark",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 8514,
+      "excerpt": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了 十三 2026-12-02 14:22:10 来源： 量子位 万亿参数，2200 Token/s 金磊 发自 凹非寺 量子位 | 公众号 QbitAI Surprise~~ 就在刚刚， 云计算一哥 （亚马逊云科技）很突然地就发了自家 首个 开源的前沿模型—— Amazon Ergo 。 这个模型是由亚马逊云科技高级副总裁 Peter DeSantis 在今年的re:Invent 2026发布的，他话音刚落，现场观众的反应be like： 啊？啊？？啊？？？ 然后Peter DeSantis还来了一句，大意是： 我敢打赌，你们今天早上起床的时候，肯定没想到还能带着一套全新的模型权重回家。 而且亚马逊云科技这次出手，多少是有点 美版DeepSeek 那味儿了。 因为Ergo采用的是MoE架构，总参数量高达1.1万亿，单Token激活参数量为550亿，上下文窗口达到了100万Token，最大输出长度也有128K。 至于它的实力，根据现场公布的成绩来看，在DeepSWE、AutomationBench-AA这两项测试中，Ergo均拿下了参评模型中的第二名，仅次于Kimi K3.1 Pro，甚至超过了Claude Opus 5.5和GPT-6 Astra。 而在亚马逊此次披露的7项编程能力测试中，Ergo全部拿下了参评…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e583b8dc3854",
+      "title": "ollama v0.40.20-rc1 发布",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 178,
+      "excerpt": "What's Changed bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19953 Full Changelog : https://github.com/ollama/ollama/compare/v0.40.19...v0.40.20-rc0",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8510a3b703f0",
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "local",
+        "benchmark",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1937,
+      "excerpt": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute. Wait - what is AI gateway ? It's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with guardrails. Also, with an AI gateway you can talk to all providers / models with one dialect - OpenAI-…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "Hacker News (AI)",
+      "domain": "gomodel.enterpilot.io",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "83ef757907ed",
+      "title": "请教7900xtx 单双卡的性价比",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "local",
+        "generate",
+        "hardware",
+        "benchmark"
+      ],
+      "bodyChars": 192,
+      "excerpt": "新人刚开始学习AI 最近跟着论坛的风向 准备按论坛标配x99 128G 7900xtx的显卡 主要目的是学习AI本地部署 运行本地大模型 和 做视频 想请教两个问题 1 跑本地发模型 7900XTX单卡和双卡的区别 速度？能否达到运行最低门槛 等等 2 跑ComfyUI 7900XTX单卡和双卡的区别 主要是就是想问 单卡能不能跑 双卡有没有性价比 感谢各位大佬不吝赐教",
+      "quality": 6,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9481c9bad7bc",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free",
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 11789,
+      "excerpt": "Back to Articles Harness Engineering Through Configuration: What VAKRA Taught CUGA Enterprise Article Published December 1, 2026 Upvote 8 Segev Shlomov segevshlomov ibm-research Ankita Naik ankita-naik ibm-research Harold Ship haroldshipibm ibm-research Anupama Murthi anupamamurthi ibm-research Hamid Adebayo harmedox ibm-research Erez Bilgory erezbi ibm-research Asaf Adi AsafAdi ibm-research Merve Unuvar mrvnvr ibm-research TL;DR: How much can we improve an AI agent without changing its model? We tested CUGA , our open-source agent, on the VAKRA benchmark using GPT-OSS-120B . Instead of chang…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
