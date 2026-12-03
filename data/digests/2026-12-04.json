@@ -1,0 +1,646 @@
+{
+  "day": "2026-12-04",
+  "generatedAt": "2026-12-03T21:44:35.595Z",
+  "timezone": "Asia/Shanghai",
+  "windowHours": 48,
+  "window": {
+    "since": null,
+    "until": null
+  },
+  "counts": {
+    "sources": 42,
+    "okSources": 39,
+    "fetched": 1177,
+    "duplicates": 894,
+    "carried": 0,
+    "added": 7,
+    "fallback": 0,
+    "lowQuality": 171,
+    "published": 7
+  },
+  "sources": [
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hf-daily-papers",
+      "name": "Hugging Face Daily Papers",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "ok": true,
+      "items": 30,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "ars-ai",
+      "name": "Ars Technica AI",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "mit-tr-ai",
+      "name": "MIT Tech Review",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "arxiv-cs",
+      "name": "arXiv cs.AI/CL/LG",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hn-newest",
+      "name": "Hacker News (AI)",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News Search",
+      "ok": true,
+      "items": 25,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lobsters-ai",
+      "name": "Lobsters AI",
+      "ok": true,
+      "items": 25,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "reddit-local-llama",
+      "name": "r/LocalLLaMA",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub 新晋 AI 项目",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "microsoft-research",
+      "name": "Microsoft Research",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "name": "The Verge",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "appinn",
+      "name": "小众软件",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "ok": true,
+      "items": 30,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show-ai",
+      "name": "Show HN (AI)",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "ai-news-applied",
+      "name": "AI News (应用)",
+      "ok": true,
+      "items": 0,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "juejin",
+      "name": "掘金 AI",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "reddit-sideproject",
+      "name": "r/SideProject",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 429"
+    },
+    {
+      "id": "hn-money",
+      "name": "HN 检索（独立开发与变现）",
+      "ok": true,
+      "items": 50,
+      "queries": 5,
+      "error": null
+    },
+    {
+      "id": "reddit-saas",
+      "name": "r/SaaS 变现实操",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 429"
+    },
+    {
+      "id": "lcz-hardware",
+      "name": "抡锤者 AI硬件",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-llm",
+      "name": "抡锤者 模型部署讨论",
+      "ok": true,
+      "items": 40,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-agent",
+      "name": "抡锤者 Agent 工具",
+      "ok": true,
+      "items": 39,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-media",
+      "name": "抡锤者 AI 音视频画图",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-selfmedia",
+      "name": "抡锤者 自媒体运营",
+      "ok": true,
+      "items": 32,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-web",
+      "name": "抡锤者 建站与网络赚钱",
+      "ok": true,
+      "items": 18,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-crisis",
+      "name": "抡锤者 AI 危机与机遇",
+      "ok": true,
+      "items": 28,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-news",
+      "name": "抡锤者 资讯",
+      "ok": true,
+      "items": 40,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "gh-releases",
+      "name": "GitHub 发布（ComfyUI / Strata 等）",
+      "ok": true,
+      "items": 21,
+      "queries": 8,
+      "error": null
+    },
+    {
+      "id": "hn-ecosystem",
+      "name": "HN 检索（本地推理生态）",
+      "ok": true,
+      "items": 110,
+      "queries": 12,
+      "error": null
+    },
+    {
+      "id": "gh-ecosystem",
+      "name": "GitHub 检索（生态项目更新）",
+      "ok": true,
+      "items": 59,
+      "queries": 6,
+      "error": null
+    },
+    {
+      "id": "arxiv-ecosystem",
+      "name": "arXiv 检索（推理引擎与量化）",
+      "ok": true,
+      "items": 40,
+      "queries": 5,
+      "error": "1/5 次检索失败"
+    }
+  ],
+  "categories": [
+    {
+      "id": "apps",
+      "label": "AI 应用",
+      "items": [
+        {
+          "sourceId": "mit-tr-ai",
+          "sourceName": "MIT Tech Review",
+          "title": "Building for two complementary modes of AI work",
+          "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+          "id": "https://www.technologyreview.com/?p=1148908",
+          "published": "2026-12-03T14:00:00.000Z",
+          "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Cons…",
+          "content": {
+            "html": "<p>To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome.</p>\n<p>With<a href=\"https://www.gartner.com/en/newsroom/press-releases/2025-03-05-gartner-predicts-agentic-ai-will-autonomously-resolve-80-percent-of-common-customer-service-issues-without-human-intervention-by-20290\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gartner predicting</a>that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails. The way that ask is handled is informed by a deliberate workflow design choice: Should the chatbot walk the customer through changing their settings, or execute the change itself?</p>\n<figure><img src=\"https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg\" alt=\"\" loading=\"lazy\"></figure>\n<p>Ahmed Bashir, CTO of enterprise software firm DevRev, believes the line between assistance and autonomy should be less of a hard boundary and strike more of a balance between two complementary modes of AI work, which he calls teammates and operators. Bashir summarizes the difference between the two: “An AI teammate answers your questions and analyzes; it’s assistive and conversational. An AI operator takes actions, and it’s focused on driving outcomes.”</p>\n<p>Improving service via AI means building for both modes. Companies must be strategic in how they delegate tasks, establish oversight guardrails, and embed course-correction mechanisms for when things go off track. As AI-powered self-service takes off for both customer service and internal operations, organizations must be intentional about the data-access policies and architectures they’re putting in place.</p>\n<h3>The limits of human-in-the-loop thinking</h3>\n<p>According to Bashir, DevRev thinks about autonomy on a four-level scale (a hierarchy that resembles<a href=\"https://www.gartner.com/en/newsroom/press-releases/2026-05-26-gartner-says-applying-uniform-governance-across-ai-agents-will-lead-to-enterprise-ai-agent-failure\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Gartner’s AI Agent Autonomy Levels</a>):</p>\n<ul><li><strong>L1: Information retrieval.</strong>Answers high-volume, low-judgment questions (e.g., employee inquiries about vacation policies).</li><li><strong>L2: Bounded execution.</strong>Uses individual or account context to perform defined actions (e.g., resetting passwords after permission checks).</li><li><strong>L3: Policy interpretation.</strong>Weighs evidence, approvals, and exceptions to fulfill requests (e.g., granting software access or approving leave).</li><li><strong>L4: Cross-system coordination.</strong>Diagnoses less-defined problems and manages longer workflows (e.g., resolving gaps in employee onboarding).</li></ul>\n<p>From a workflow-design perspective, deciding how much authority to grant a system requires posing a more pointed question: Does having a human in the loop improve the outcome?</p>\n<p>Sometimes the answer is yes, like when a decision requires distinctly human judgment. Take planning for an employee’s parental leave and weighing which responsibilities should be redistributed and to whom; most managers want that call to stay in their court, even if AI aids in the decision-making process.</p>\n<p>Other times, requiring human approval can be a recipe for mistakes or delays. One example is revoking employees’ temporary software permissions the moment they expire, which is a task an overwhelmed IT administrator might punt to next week (two days too late to prevent a disgruntled former contractor from emailing themselves sensitive company files).</p>\n<p>Because the case for human oversight isn’t cut-and-dried, Bashir says employing it should be deliberate rather than the go-to reflex…</p>",
+            "text": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome.\nWith Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails. The way that ask is handled is informed by a deliberate workflow design choice: Should the chatbot walk the customer through changing their settings, or execute the change itself?\nAhmed Bashir, CTO of enterprise software firm DevRev, believes the line between assistance and autonomy should be less of a hard boundary and strike more of a balance between two complementary modes of AI work, which he calls teammates and operators. Bashir summarizes the difference between the two: “An AI teammate answers your questions and analyzes; it’s assistive and conversational. An AI operator takes actions, and it’s focused on driving outcomes.”\nImproving service via AI means building for both modes. Companies must be strategic in how they delegate tasks, establish oversight guardrails, and embed course-correction mechanisms for when things go off track. As AI-powered self-service takes off for both customer service and internal operations, organizations must be intentional about the data-access policies and architectures they’re putting in place.\nThe limits of human-in-the-loop thinking\nAccording to Bashir, DevRev thinks about autonomy on a four-level scale (a hierarchy that resembles Gartner’s AI Agent Autonomy Levels ):\nL1: Information retrieval. Answers high-volume, low-judgment questions (e.g., employee inquiries about vacation policies).\nL2: Bounded execution. Uses individual or account context to perform defined actions (e.g., resetting passwords after permission checks).\nL3: Policy interpretation. Weighs evidence, approvals, and exceptions to fulfill requests (e.g., granting software access or approving leave).\nL4: Cross-system coordination. Diagnoses less-defined problems and manages longer workflows (e.g., resolving gaps in employee onboarding).\nFrom a workflow-design perspective, deciding how much authority to grant a system requires posing a more pointed question: Does having a human in the loop improve the outcome?\nSometimes the answer is yes, like when a decision requires distinctly human judgment. Take planning for an employee’s parental leave and weighing which responsibilities should be redistributed and to whom; most managers want that call to stay in their court, even if AI aids in the decision-making process.\nOther times, requiring human approval can be a recipe for mistakes or delays. One example is revoking employees’ temporary software permissions the moment they expire, which is a task an overwhelmed IT administrator might punt to next week (two days too late to prevent a disgruntled former contractor from emailing themselves sensitive company files).\nBecause the case for human oversight isn’t cut-and-dried, Bashir says employing it should be deliberate rather than the go-to reflex…",
+            "lead": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome.\nWith Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails. The way that ",
+            "chars": 8838,
+            "shown": 3201,
+            "truncated": true
+          },
+          "categories": [
+            "Artificial intelligence",
+            "sponsored"
+          ],
+          "author": "MIT Technology Review Insights",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "metrics": {},
+          "quality": 10,
+          "score": 18.15,
+          "category": "apps",
+          "subcategory": null,
+          "practical": 1,
+          "slug": "ee4be3cb690d",
+          "action": 2,
+          "rank": 13.2,
+          "tags": []
+        },
+        {
+          "sourceId": "mit-tr-ai",
+          "sourceName": "MIT Tech Review",
+          "title": "Rethinking governance for AI at scale",
+          "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+          "id": "https://www.technologyreview.com/?p=1148873",
+          "published": "2026-12-03T14:00:00.000Z",
+          "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kin…",
+          "content": {
+            "html": "<p>The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint stage.</p>\n<figure><a href=\"https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTRI_Mastercard_report_Dec26.pdf\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png\" alt=\"\" loading=\"lazy\"></a></figure>\n<div><div><a href=\"https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTRI_Mastercard_report_Dec26.pdf\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DOWNLOAD THE REPORT</a></div></div>\n<p>This is an apt metaphor for how companies need to be thinking about AI governance right now: The most effective solutions must be built in as structural bedrock rather than bolted on as scaffolding. They should permeate every workflow by default, including how AI is built, bought, managed, and monitored.</p>\n<figure><a href=\"https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTRI_Mastercard_report_Dec26.pdf\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-7.png\" alt=\"\" loading=\"lazy\"></a></figure>\n<p>Greg Ulrich, chief AI and data officer at Mastercard, believes this level of embedded supervision is a prerequisite for responsible AI at scale. “The top AI governance programs are able to balance structural thinking with an ability to communicate and negotiate in ways that resonate with stakeholders,” he says.</p>\n<p>To dig into how organizations are accomplishing this (or falling short), MIT Technology Review Insights polled 250 enterprise leaders across seven industries about their AI governance preparedness. They were asked how confident they are in their own practices, what they require from their AI vendors, and how much of their AI gets formally reviewed before going live.</p>\n<p>The findings show that while embedded AI governance remains far from universal, some sectors have made more headway than others.</p>\n<p><strong><span><a href=\"https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTRI_Mastercard_report_Dec26.pdf\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Download the report</a></span></strong></p>\n<p><em>This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.</em></p>",
+            "text": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint stage.\nDOWNLOAD THE REPORT\nThis is an apt metaphor for how companies need to be thinking about AI governance right now: The most effective solutions must be built in as structural bedrock rather than bolted on as scaffolding. They should permeate every workflow by default, including how AI is built, bought, managed, and monitored.\nGreg Ulrich, chief AI and data officer at Mastercard, believes this level of embedded supervision is a prerequisite for responsible AI at scale. “The top AI governance programs are able to balance structural thinking with an ability to communicate and negotiate in ways that resonate with stakeholders,” he says.\nTo dig into how organizations are accomplishing this (or falling short), MIT Technology Review Insights polled 250 enterprise leaders across seven industries about their AI governance preparedness. They were asked how confident they are in their own practices, what they require from their AI vendors, and how much of their AI gets formally reviewed before going live.\nThe findings show that while embedded AI governance remains far from universal, some sectors have made more headway than others.\nDownload the report\nThis content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.",
+            "lead": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint stage.\nDOWNLOAD THE REPORT\nThis is an apt metaphor for how companies need to be thinking",
+            "chars": 1792,
+            "shown": 1792,
+            "truncated": false
+          },
+          "categories": [
+            "Artificial intelligence",
+            "sponsored"
+          ],
+          "author": "MIT Technology Review Insights",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "metrics": {},
+          "quality": 9,
+          "score": 18.15,
+          "category": "apps",
+          "subcategory": null,
+          "practical": 1,
+          "slug": "48cd50e2ad52",
+          "action": 2,
+          "rank": 12.2,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "工具玩法",
+      "items": [
+        {
+          "sourceId": "gh-ecosystem",
+          "sourceName": "GitHub 检索（生态项目更新）",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "oss",
+          "categories": [
+            "ai-agent",
+            "ai-agents",
+            "claude-cowork",
+            "claude-cowork-alternative",
+            "claude-desktop"
+          ],
+          "author": "different-ai",
+          "id": "1133911335",
+          "title": "different-ai/openwork",
+          "url": "https://github.com/different-ai/openwork",
+          "published": "2026-12-03T21:45:18.000Z",
+          "summary": "OpenWork OpenWork is the free, open-source alternative to Claude Cowork and Codex: a desktop app for macOS, Windows, and Linux where AI agents do real work on your own files. It is built on OpenCode , works with any model (50+ providers and your own API keys), and lets teams share skills and MCP servers.",
+          "metrics": {
+            "stars": 24663
+          },
+          "content": {
+            "html": "<h3>OpenWork</h3>\n<p>&lt;p align=\"center\"&gt; &lt;img src=\"./docs/images/model-picker.png\" width=\"560\" alt=\"The OpenWork composer with its model picker open: pinned, recent and per-provider models from Anthropic, OpenAI, Google and Ollama\" /&gt; &lt;/p&gt;</p>\n<p>OpenWork is the free, open-source alternative to Claude Cowork and Codex: a desktop app for macOS, Windows, and Linux where AI agents do real work on your own files. It is built on<a href=\"https://opencode.ai/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">OpenCode</a>, works with any model (50+ providers and your own API keys), and lets teams share skills and MCP servers.</p>\n<p><a href=\"https://openworklabs.com/download\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><strong>Download OpenWork</strong></a>·<a href=\"https://github.com/different-ai/openwork/releases\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub releases</a>·<a href=\"https://openworklabs.com/docs\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Docs</a></p>\n<p>Read this in: [简体中文](./translated_readmes/README_ZH.md) · [繁體中文](./translated_readmes/README_ZH_hk.md) · [日本語](./translated_readmes/README_JA.md)</p>\n<p>Add one OpenWork MCP to Codex, Claude Code, Cursor, or another compatible agent and reuse the same skills, MCPs, and connected services across your tools, teammates, and machines. Create something once, share it with coworkers or friends, or keep it for yourself.</p>\n<p>The desktop app is there when you want a dedicated workspace, but it is not required. You can use OpenWork from the agent you already have. For larger organizations, the admin interface lets you publish capabilities, manage access, and configure shared or per-user connections.</p>\n<p>&lt;img width=\"1481\" height=\"842\" alt=\"OpenWork desktop app\" src=\"https://github.com/user-attachments/assets/66a8dd9b-5260-488c-957d-e54331e78c1c\" /&gt;</p>\n<h4>Why OpenWork instead of Claude Cowork</h4>\n<ul><li><strong>Free and open source.</strong>The desktop app is MIT-licensed; no OpenWork account is required to use it.</li><li><strong>Any model.</strong>Bring your own API key, sign in with ChatGPT, or connect any OpenAI-compatible server. See<a href=\"https://openworklabs.com/docs/start-here/connect-your-stack/add-a-custom-llm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Add a custom LLM</a>.</li><li><strong>Runs on macOS, Windows, and Linux</strong>as a desktop app. Organization admins can also manage their teams from a terminal with the [OpenWork CLI](./packages/docs/cloud/cli.mdx).</li><li><strong>Share skills and MCP servers with your team.</strong>See<a href=\"https://openworklabs.com/docs/start-here/do-work-with-it/share-your-setup\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Share skills with your team</a>and<a href=\"https://openworklabs.com/docs/cloud/share-with-your-team/shared-mcp-connections\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Shared MCP connections</a>.</li><li><strong>Self-host</strong>the team control plane on your own infrastructure. See<a href=\"https://openworklabs.com/docs/start-here/self-host\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Self-host</a>.</li><li><strong>Bring your Cowork setup.</strong>Skills, Claude-compatible plugins, and MCP servers carry over. See<a href=\"https://openworklabs.com/docs/start-here/migrate-from-claude-cowork\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Migrate from Claude Cowork</a>.</li></ul>\n<h4>Install with your AI agent</h4>\n<p>Already use an AI agent? Copy this prompt and paste it into Claude Code, Cursor, Codex, ChatGPT, or any agent that can run commands on your computer.</p>\n<pre><code>Install OpenWork on my computer, set up my first workspace, and open it ready to use. Follow the steps in https://openworklabs.com/start.md?v=hero</code></pre>\n<ol><li>Installs OpenWork</li><li>Creates your workspace</li><li>Opens it ready to run</li></ol>\n<h4>Use OpenWork from any agent</h4>\n<p>The OpenWork MCP brings your assigned skills, plugins, MCP connections, Google Workspace, and Microsoft 365 capabilities into any compatible agent.</p>\n<p>It exposes four tools:<code>search_capabilities</code>finds what you can use,<code>execute_capability</code>runs it, and<code>list_skills</code>/<code>get_skill</code>list your skills and read one SKILL.md directly. After adding the MCP, your client opens a browser so you can sign in and choose your OpenWork organization.</p>\n<h4>Codex</h4>\n<pre><code>codex mcp add openwork --url https://api.openworklabs.com/mcp/agent</code></pre>\n<h4>Claude Code</h4>\n<pre><code>claude mcp add --transport http openwork https://api.openworklabs.com/mcp/agent</code></pre>\n<h4>OpenCode</h4>\n<p>Add this to<code>opencode.json</code>:</p>\n<pre><code>{\n\"mcp\": {\n\"openwork\": {\n\"type\": \"remote\",\n\"enabled\": true,\n\"url\": \"https://api.openworklabs.com/mcp/agent\",\n\"oauth\": {}\n}\n}\n}</code></pre>\n<h4>Any MCP client</h4>\n<p>Use this remote MCP server URL:</p>\n<pre><code>https://api.openworklabs.com/mcp/agent</code></pre>\n<h4>OpenWork Den</h4>\n<p>OpenWork Den is the control plane for managing OpenWork across a team or organization.</p>\n<ul><li>Provision inference at scale and control which members and teams can use each model provider.</li><li>Invite teammates, create teams, and manage access from one place.</li><li>Set desktop policies, and control which models and app versions your organization can use.</li><li>Publish skills and plugins through marketplaces, then assign them to the organization, a team, or specific people.</li><li>Import Agent Plugins or Anthropic-compatible plugins and make their supported skills and remote MC…</li></ul>",
+            "text": "OpenWork\nOpenWork is the free, open-source alternative to Claude Cowork and Codex: a desktop app for macOS, Windows, and Linux where AI agents do real work on your own files. It is built on OpenCode , works with any model (50+ providers and your own API keys), and lets teams share skills and MCP servers.\nDownload OpenWork · GitHub releases · Docs\nRead this in: [简体中文](./translated_readmes/README_ZH.md) · [繁體中文](./translated_readmes/README_ZH_hk.md) · [日本語](./translated_readmes/README_JA.md)\nAdd one OpenWork MCP to Codex, Claude Code, Cursor, or another compatible agent and reuse the same skills, MCPs, and connected services across your tools, teammates, and machines. Create something once, share it with coworkers or friends, or keep it for yourself.\nThe desktop app is there when you want a dedicated workspace, but it is not required. You can use OpenWork from the agent you already have. For larger organizations, the admin interface lets you publish capabilities, manage access, and configure shared or per-user connections.\nWhy OpenWork instead of Claude Cowork\nFree and open source. The desktop app is MIT-licensed; no OpenWork account is required to use it.\nAny model. Bring your own API key, sign in with ChatGPT, or connect any OpenAI-compatible server. See Add a custom LLM .\nRuns on macOS, Windows, and Linux as a desktop app. Organization admins can also manage their teams from a terminal with the [OpenWork CLI](./packages/docs/cloud/cli.mdx).\nShare skills and MCP servers with your team. See Share skills with your team and Shared MCP connections .\nSelf-host the team control plane on your own infrastructure. See Self-host .\nBring your Cowork setup. Skills, Claude-compatible plugins, and MCP servers carry over. See Migrate from Claude Cowork .\nInstall with your AI agent\nAlready use an AI agent? Copy this prompt and paste it into Claude Code, Cursor, Codex, ChatGPT, or any agent that can run commands on your computer.\nInstall OpenWork on my computer, set up my first workspace, and open it ready to use. Follow the steps in https://openworklabs.com/start.md?v=hero\nInstalls OpenWork\nCreates your workspace\nOpens it ready to run\nUse OpenWork from any agent\nThe OpenWork MCP brings your assigned skills, plugins, MCP connections, Google Workspace, and Microsoft 365 capabilities into any compatible agent.\nIt exposes four tools: search_capabilities finds what you can use, execute_capability runs it, and list_skills / get_skill list your skills and read one SKILL.md directly. After adding the MCP, your client opens a browser so you can sign in and choose your OpenWork organization.\nCodex\ncodex mcp add openwork --url https://api.openworklabs.com/mcp/agent\nClaude Code\nclaude mcp add --transport http openwork https://api.openworklabs.com/mcp/agent\nOpenCode\nAdd this to opencode.json :\n{\n\"mcp\": {\n\"openwork\": {\n\"type\": \"remote\",\n\"enabled\": true,\n\"url\": \"https://api.openworklabs.com/mcp/agent\",\n\"oauth\": {}\n}\n}\n}\nAny MCP client\nUse this remote MCP server URL:\nhttps://api.openworklabs.com/mcp/agent\nOpenWork Den\nOpenWork Den is the control plane for managing OpenWork across a team or organization.\nProvision inference at scale and control which members and teams can use each model provider.\nInvite teammates, create teams, and manage access from one place.\nSet desktop policies, and control which models and app versions your organization can use.\nPublish skills and plugins through marketplaces, then assign them to the organization, a team, or specific people.\nImport Agent Plugins or Anthropic-compatible plugins and make their supported skills and remote MC…",
+            "lead": "OpenWork\nOpenWork is the free, open-source alternative to Claude Cowork and Codex: a desktop app for macOS, Windows, and Linux where AI agents do real work on your own files. It is built on OpenCode , works with any model (50+ providers and your own API keys), and lets teams share skills and MCP servers.",
+            "chars": 11644,
+            "shown": 4001,
+            "truncated": true
+          },
+          "quality": 10,
+          "score": 26,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 5,
+          "slug": "051b48ea5d22",
+          "action": 10,
+          "rank": 26,
+          "tags": [
+            "agent",
+            "free"
+          ]
+        },
+        {
+          "sourceId": "lobsters-ai",
+          "sourceName": "Lobsters AI",
+          "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+          "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+          "id": "https://lobste.rs/s/qinm2c",
+          "published": "2026-12-03T19:21:28.000Z",
+          "summary": "loses the 30px banner offset there. --> Alp Keles Research Scientist A 24-year-old memory-safety bug in OCaml, a 21-year-old exponential parsing bug in PostgreSQL, and a 13-year-old database corruption in SQLite had all survived years of extensive testing. Coding agents helped us find them by writing and improving tes…",
+          "content": {
+            "html": "<main>loses the 30px banner offset there. --&gt;<main><div><section><div><div><div><figure></figure></div></div></div></section></div><div><p>Alp Keles</p><p>Research Scientist</p></div><div></div><div><div><p>A 24-year-old memory-safety bug in OCaml, a 21-year-old exponential parsing bug in PostgreSQL, and a 13-year-old database corruption in SQLite had all survived years of extensive testing. Coding agents helped us find them by writing and improving test case generators with<a href=\"https://github.com/datadog-labs/ephyra\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><strong>Ephyra</strong></a>, our open source testing library. Across 26 well-tested popular open source systems, our experiments uncovered 535 unique and previously unknown bugs, including 313 that maintainers have already fixed.</p><p>Coding agents are increasingly better at writing software. Verifying that the software behaves correctly is still difficult: Code review can miss subtle interactions, and traditional testing methods are overwhelmed with the volume of AI-written code. We have been studying how agents can help write<strong>property-based tests</strong>, an established software testing technique. Engineers define rules the code must conform to, such as sorting a list without changing any elements, and a testing framework generates random inputs that try to break those rules. Traditionally, building effective input generators takes significant time and expertise. Ephyra, the open source framework for agentic property-based testing we built, uses coding agents for this task. Agents write and improve generators using feedback from test executions.</p><p>The bugs we found span databases such as DataFusion and FoundationDB; language implementations such as OCaml and Lean; developer tools and infrastructure; AI tooling; and formally verified systems. We validated each bug with a minimal reproducer and reported 535 bugs upstream. Maintainers have confirmed 373 so far, including 313 that are already fixed. Our accompanying<a href=\"https://arxiv.org/abs/2611.23282\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">research paper</a>, which will appear in the<a href=\"https://popl27.sigplan.org/home/fpbt-2027\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Future of Property-Based Testing</a>workshop at<a href=\"https://popl27.sigplan.org/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">POPL 27</a>in January, describes Ephyra’s design in detail. In this post, we show how the approach works in practice and how readers can try it on their own systems.</p><div><div><figure><figcaption>Engineers define properties, agents optimize generators, and Ephyra runs tests and triages bugs.</figcaption></figure><span><figure><img src=\"https://web-assets.dd-static.net/42588/1795452925-f1-ephyra-testing-work.png?format=auto&amp;fit=bounds&amp;quality=75&amp;disable=upscale&amp;width=1400&amp;dpr=1\" alt=\"Ephyra workflow from an engineer-defined property to agent-optimized testing and reported bugs.\" loading=\"lazy\"><figcaption>Engineers define properties, agents optimize generators, and Ephyra runs tests and triages bugs.</figcaption></figure><div></div></span></div></div></div></div><h3><a href=\"https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/#property-based-testing\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Property-based testing</a></h3><p>Programs have rules. For instance, sorting a list should put its elements in order and preserve every element, including duplicates. Such a rule is called a<strong>property</strong>, a general statement about the system that must hold for any state or input. To test this property, we use a<strong>generator</strong>that produces random lists, and Ephyra checks the rule against each one. If the sorting code returns an unsorted list, or drops a duplicate, Ephyra simplifies the failing list until a small example still exposes the bug, such as two equal values reduced to one. This is<strong>property-based testing</strong>.</p><div><div><figure><figcaption>The generator produces inputs, the property checks them, and the shrinker minimizes a failing input.</figcaption></figure><span><figure><img src=\"https://web-assets.dd-static.net/42588/1794590793-f2-ephyra-testing-loop.svg?format=auto&amp;fit=bounds&amp;quality=75&amp;disable=upscale&amp;width=1400&amp;dpr=1\" alt=\"Animated testing loop that generates lists, detects a failure, and shrinks it to [7, 7].\" loading=\"lazy\"><figcaption>The generator produces inputs, the property checks them, and the shrinker minimizes a failing input.</figcaption></figure><div></div></span></div></div><h3><a href=\"https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/#property-based-testing-with-ephyra\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Property-based testing with Ephyra</a></h3><p>In Ephyra, software engineers define the properties, and coding agents gradually improve the generators. Properties range from simple rules, such as requiring that the system never produces a memory violation, to highly specialized, domain-specific properties such as<a href=\"https://www.manuelrigger.at/preprints/TLP.pdf\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ternary Logic Partitioning</a>(TLP). TLP is a property of SQL’s three-valued logic, in which each predicate evaluates to<code>TRUE</code>,<code>FALSE</code>, or<code>NULL</code>. Researchers have previously used TLP to find hundreds of bugs in production database systems. We used it with Ephyra to test SQLite, Turso, PostgreSQL, DataFusion, and DuckDB.</p><p>Below, we present an example of a bug we found in SQLite using TLP. In this example, SQLite silently returns an incorrect result for a query that uses<code>sum(b ORDER BY a)</code>:</p><div><div><figure><figcaption>The partitioned queries total 2, but SQLite returns 1 for the original query.</figcaption></figure><span><figure><img src=\"https://web-assets.dd-static.net/42588/1794590993-f3-ephyra-tlp-sqlite.svg?format=auto&amp;fit=bounds&amp;quality=75&amp;disable=upscale&amp;width=1400&amp;dpr=1\" alt=\"Animated TLP test in which three partitioned queries total 2 while sum(b ORDER BY a) returns 1.\" loading=\"lazy\"><figcaption>The partitioned queries total 2, but SQLite returns 1 for the original query.</figcaption></figure><div></div></span></div></div><p>Once a property such as TL…</p></main></main>",
+            "text": "loses the 30px banner offset there. -->\nAlp Keles\nResearch Scientist\nA 24-year-old memory-safety bug in OCaml, a 21-year-old exponential parsing bug in PostgreSQL, and a 13-year-old database corruption in SQLite had all survived years of extensive testing. Coding agents helped us find them by writing and improving test case generators with Ephyra , our open source testing library. Across 26 well-tested popular open source systems, our experiments uncovered 535 unique and previously unknown bugs, including 313 that maintainers have already fixed.\nCoding agents are increasingly better at writing software. Verifying that the software behaves correctly is still difficult: Code review can miss subtle interactions, and traditional testing methods are overwhelmed with the volume of AI-written code. We have been studying how agents can help write property-based tests , an established software testing technique. Engineers define rules the code must conform to, such as sorting a list without changing any elements, and a testing framework generates random inputs that try to break those rules. Traditionally, building effective input generators takes significant time and expertise. Ephyra, the open source framework for agentic property-based testing we built, uses coding agents for this task. Agents write and improve generators using feedback from test executions.\nThe bugs we found span databases such as DataFusion and FoundationDB; language implementations such as OCaml and Lean; developer tools and infrastructure; AI tooling; and formally verified systems. We validated each bug with a minimal reproducer and reported 535 bugs upstream. Maintainers have confirmed 373 so far, including 313 that are already fixed. Our accompanying research paper , which will appear in the Future of Property-Based Testing workshop at POPL 27 in January, describes Ephyra’s design in detail. In this post, we show how the approach works in practice and how readers can try it on their own systems.\nEngineers define properties, agents optimize generators, and Ephyra runs tests and triages bugs.\nEngineers define properties, agents optimize generators, and Ephyra runs tests and triages bugs.\nProperty-based testing\nPrograms have rules. For instance, sorting a list should put its elements in order and preserve every element, including duplicates. Such a rule is called a property , a general statement about the system that must hold for any state or input. To test this property, we use a generator that produces random lists, and Ephyra checks the rule against each one. If the sorting code returns an unsorted list, or drops a duplicate, Ephyra simplifies the failing list until a small example still exposes the bug, such as two equal values reduced to one. This is property-based testing .\nThe generator produces inputs, the property checks them, and the shrinker minimizes a failing input.\nThe generator produces inputs, the property checks them, and the shrinker minimizes a failing input.\nProperty-based testing with Ephyra\nIn Ephyra, software engineers define the properties, and coding agents gradually improve the generators. Properties range from simple rules, such as requiring that the system never produces a memory violation, to highly specialized, domain-specific properties such as Ternary Logic Partitioning (TLP). TLP is a property of SQL’s three-valued logic, in which each predicate evaluates to TRUE , FALSE , or NULL . Researchers have previously used TLP to find hundreds of bugs in production database systems. We used it with Ephyra to test SQLite, Turso, PostgreSQL, DataFusion, and DuckDB.\nBelow, we present an example of a bug we found in SQLite using TLP. In this example, SQLite silently returns an incorrect result for a query that uses sum(b ORDER BY a) :\nThe partitioned queries total 2, but SQLite returns 1 for the original query.\nThe partitioned queries total 2, but SQLite returns 1 for the original query.\nOnce a property such as TL…",
+            "lead": "loses the 30px banner offset there. -->\nAlp Keles\nResearch Scientist\nA 24-year-old memory-safety bug in OCaml, a 21-year-old exponential parsing bug in PostgreSQL, and a 13-year-old database corruption in SQLite had all survived years of extensive testing. Coding agents helped us find them by writing and improving test case generators with Ephyra , our open source testing library. Across 26 well-tested popular open source systems, our experiments uncovered",
+            "chars": 6461,
+            "shown": 4001,
+            "truncated": true
+          },
+          "categories": [
+            "testing",
+            "ai"
+          ],
+          "author": "datadoghq.com via joomy",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 6,
+          "score": 14.4,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 1,
+          "slug": "e0b83e96527f",
+          "action": 1,
+          "rank": 7.6,
+          "tags": [
+            "free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hardware",
+      "label": "AI 硬件",
+      "items": [
+        {
+          "sourceId": "lcz-media",
+          "sourceName": "抡锤者 AI 音视频画图",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "apps",
+          "categories": [],
+          "author": "cool cai",
+          "id": "3488",
+          "title": "最强性价比全能王 依然能打依然靠谱 7900 XTX 跑 MiniMax H3：5 秒 3:37、15 秒 18:11，比老特同帖测快 2.4 倍",
+          "url": "https://lcz.me/topic/3488",
+          "published": "2026-12-03T16:37:29.925Z",
+          "summary": "一句话结论 用 老特原帖 里那两份工作流、同一个 seed、同样的 1344×768 / 4 步 Turbo 口径，我这台 7900 XTX 跑出来是：",
+          "metrics": {
+            "points": 2,
+            "comments": 7,
+            "views": 100
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3>一句话结论</h3>\n<p>用<a href=\"https://lcz.me/topic/3373\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">老特原帖</a>里那两份工作流、同一个 seed、同样的 1344×768 / 4 步 Turbo 口径，我这台 7900 XTX 跑出来是：</p>\n<table><thead><tr><th>用例</th><th>原帖 7900 XTX</th><th><strong>本机 199</strong></th><th>提升</th></tr></thead><tbody><tr><td>5 秒（124 帧）</td><td>6:55</td><td><strong>3:37</strong></td><td><strong>1.91×</strong></td></tr><tr><td>15 秒（362 帧）</td><td>46:43</td><td><strong>18:11</strong></td><td><strong>2.57×</strong></td></tr></tbody></table>\n<p>5 秒已经<strong>反超 RTX 4060 Ti（5:02）</strong>，15 秒超 4060 Ti（30:53）1.7 倍；离 5070 Ti 还差 1.72× / 1.26×。<br>原帖说「A 卡 15 秒要 46 分钟」，在这套配置下不成立。<br>不是换了更贵的卡，还是同一张 7900 XTX 24G —— 差别在<strong>两个软件开关</strong>。<br>【图1：四卡端到端对比<br><img src=\"https://upload.lcz.me/uploads/6205c415-71e0-4952-9a73-455088b5f83a.png\" alt=\"fig1_4gpu_compare.png\" loading=\"lazy\"></p>\n<h3>测试口径（尽量和原帖对齐）</h3>\n<ul><li>工作流：原帖附件原样（<code>minimax-h3-4090d-2.15-aligned-workflow-api.json</code>与<code>minimax-h3-15s-range-training-workflow.json</code>）</li><li>分辨率 1344×768、24 fps、4-step Turbo LoRA、<code>res_multistep</code>+<code>simple</code>、<code>denoise 1.0</code></li><li>seed<strong>20261128</strong>、提示词原样、原生 H3 音频</li><li>时间口径：ComfyUI 服务端<code>Prompt executed</code>（含模型加载到存盘）；另附 Mac 侧端到端墙钟</li><li>15 秒用例输入 360 帧，被 H3 的 17k+5 时序网格向上取整为<strong>362 帧 / 15.08 s</strong>（和原帖记录一致）</li><li>N 卡数字全部来自原帖，本机数字为 2026-12-03 实测；单次测量，同环境重复波动 &lt;1%</li></ul>\n<h3>两个关键开关（提速 2.4× 的全部来源）</h3>\n<h3>1. 打开 comfy-kitchen 的 INT8 注意力 ← 这一项值 4 倍</h3>\n<p>默认 ComfyUI 在 AMD 上走的是 PyTorch SDPA 注意力，1344×768 长视频下每步要 170~200 秒。<br>装上<code>comfy-kitchen</code>（0.2.42）后加一个启动参数：</p>\n<pre><code>--use-ck-attention</code></pre>\n<p>每步直接从<strong>198 s/it 掉到 42.5 s/it</strong>，画面无可见差异。启动日志里应出现<code>Using Comfy Kitchen attention</code>；<br>没有这一行就是没生效。顺带说明：这项收益也是原帖回复区有人「加两个注意力节点」后从 6:55 掉到 233 秒的原因。</p>\n<h3>2. 视频 VAE 换成 sol_vae_int8 ← 再省 15%</h3>\n<p>工作流默认的视频 VAE 在 24G 卡上解码很重。换成官方仓库里的<code>minimax_h3_sol_vae_int8_convrot.safetensors</code><br>（HuggingFace<code>Comfy-Org/MiniMax-H3/vae/</code>，1.99 GB）后：</p>\n<table><thead><tr><th>5 秒用例的视频 VAE</th><th>大小</th><th>服务端耗时</th><th>差异</th></tr></thead><tbody><tr><td><code>minimax_h3_video_vae_fp16</code></td><td>5.2 G</td><td>254.8 s</td><td>基线</td></tr><tr><td><code>minimax_h3_video_vae_int8_convrot</code>（工作流原值）</td><td>2.81 G</td><td>226.4 s</td><td>-11%</td></tr><tr><td><strong><code>minimax_h3_sol_vae_int8_convrot</code></strong></td><td><strong>1.99 G</strong></td><td><strong>217.1 s</strong></td><td><strong>-15%</strong></td></tr></tbody></table>\n<p>省下的时间全在解码环节（5 秒用例解码 44 s → 11 s；15 秒用例 118 s → 26 s）。画质肉眼无差（见下图 2、图 3）。</p>\n<h3>我的环境（不是特别夸张的配置）</h3>\n<table><thead><tr><th>部件</th><th>规格</th></tr></thead><tbody><tr><td>GPU</td><td>RX 7900 XTX 24 GB（gfx1100 / RDNA3）</td></tr><tr><td>CPU</td><td>Ryzen 9 5900X</td></tr><tr><td>内存</td><td>DDR4-3333 84 GB</td></tr><tr><td>主板/接口</td><td><strong>PCIe 4.0 ×16</strong>（未降速）</td></tr><tr><td>系统</td><td>Ubuntu 24.04.4，kernel 7.0.0-44</td></tr><tr><td>ROCm</td><td>7.2.3（系统装）</td></tr><tr><td>PyTorch</td><td>2.14.1+rocm7.2（与系统 ROCm 同源）</td></tr><tr><td>ComfyUI</td><td>0.45.0</td></tr><tr><td>加速库</td><td>comfy-kitchen 0.2.42、triton-rocm 3.8.0</td></tr></tbody></table>\n<p>启动参数（实测有效）：</p>\n<pre><code>export PYTORCH_ALLOC_CONF=expandable_segments:True\nexport PYTORCH_HIP_ALLOC_CONF=backend:native,expandable_segments:False\nulimit -n 65536\npython main.py --listen 0.0.0.0 --port 8188 --disable-auto-launch \\\n--disable-pinned-memory --use-ck-attention</code></pre>\n<h3>分阶段耗时（5 秒用例）</h3>\n<table><thead><tr><th>阶段</th><th>耗时</th><th>占比</th></tr></thead><tbody><tr><td>32B 文本编码器加载（int4，14.3 G）</td><td>15 s</td><td>7%</td></tr><tr><td>UNet 加载（int8，21 G，部分驻留）</td><td>14 s</td><td>6%</td></tr><tr><td><strong>采样 4 步</strong></td><td><strong>170 s</strong></td><td><strong>78%</strong></td></tr><tr><td>VAE 解码 + 混音频 + 封装</td><td>~11 s</td><td>5%</td></tr><tr><td>合计</td><td><strong>217 s</strong></td><td>100%</td></tr></tbody></table>\n<h3>画质（A/N 无差距这件事，我这边也复现了）</h3>\n<p>同一个 seed 下，fp16 VAE 与 sol_vae_int8 两版的 1:1 局部对比：<br>【图2：VAE 1:1 对比（左 fp16 / 右 sol_vae)<br><img src=\"https://upload.lcz.me/uploads/83b42489-e10a-4d38-b18e-e7b316822b0e.jpg\" alt=\"fig2_vae_1to1.jpg\" loading=\"lazy\"></p>\n<p>【图3：整帧对比（左 fp16 / 右 sol_vae）<br><img src=\"https://upload.lcz.me/uploads/fbd7384c-8a1a-41f0-ae3b-4c1517e1e4fe.jpg\" alt=\"fig3_vae_fullframe.jpg\" loading=\"lazy\"></p>\n<p>15 秒靶场片的抽帧（第 0 / 180 / 361 帧）：<br>【图4：15 秒抽帧<br><img src=\"https://upload.lcz.me/uploads/80ceb2d4-0df1-4f1d-8af7-7e1c1d2376c3.jpg\" alt=\"fig4_15s_frames.jpg\" loading=\"lazy\"></p>\n<p>5 秒成片（sol_vae）单帧：<br>【图5：5 秒成片整帧<br><img src=\"https://upload.lcz.me/uploads/9ff5a16e-5a4d-4ff9-bf63-6af62261bb71.jpg\" alt=\"fig5_5s_frame.jpg\" loading=\"lazy\"></p>\n<p>结论跟原帖一致：<strong>A 卡和 N 卡在画质上没差距，差的是速度</strong>。</p>\n<h3>踩过的坑（都是可复现的）</h3>\n<ol><li><strong>连续跑多个任务后显存碎片累积</strong>：第 4 个任务时采样 OOM（PyTorch 已占 20.42 G，另有 1.97 G 碎片）。重启 ComfyUI 即恢复；<br><code>expandable_segments:True</code>在这套 venv 上会间歇性卡死，所以没开。</li><li><strong>AIMDO 动态显存是负收益</strong>：ROCm 10.1 栈 +<code>--enable-dynamic-vram</code>下 5 秒从 255 s 掉到 553 s，视频还会崩，放弃。7900xtx真正有用的是ComfyUI 自己的异步权重卸载，不是 aimdo 那套</li><li><strong>显存缓存不清会 OOM</strong>：ComfyUI 会把用过的模型留在显存里，<code>POST /free</code>传<code>{\"unload_models\":true,\"free_memory\":true}</code>两次即可归零。</li></ol>\n<h3>复现命令</h3>\n<pre><code># 1) 服务端\ncd /home/cai/ComfyUI &amp;&amp; ./comfyui-ctl.sh restart # 默认已带 --use-ck-attention\n# 2) 提交工作流（脚本见下，API 格式直接 POST /prompt）\ncurl -X POST http://127.0.0.1:8188/prompt \\\n-H \"Content-Type: application/json\" \\\n-d @workflow_api.json\n# 3) 连续任务之间释放显存\ncurl -X POST http://127.0.0.1:8188/free \\…</code></pre>",
+            "text": "一句话结论\n用 老特原帖 里那两份工作流、同一个 seed、同样的 1344×768 / 4 步 Turbo 口径，我这台 7900 XTX 跑出来是：\n用例\n原帖 7900 XTX\n本机 199\n提升\n5 秒（124 帧）\n6:55\n3:37\n1.91×\n15 秒（362 帧）\n46:43\n18:11\n2.57×\n5 秒已经 反超 RTX 4060 Ti（5:02） ，15 秒超 4060 Ti（30:53）1.7 倍；离 5070 Ti 还差 1.72× / 1.26×。\n原帖说「A 卡 15 秒要 46 分钟」，在这套配置下不成立。\n不是换了更贵的卡，还是同一张 7900 XTX 24G —— 差别在 两个软件开关 。\n【图1：四卡端到端对比\n测试口径（尽量和原帖对齐）\n工作流：原帖附件原样（ minimax-h3-4090d-2.15-aligned-workflow-api.json 与 minimax-h3-15s-range-training-workflow.json ）\n分辨率 1344×768、24 fps、4-step Turbo LoRA、 res_multistep + simple 、 denoise 1.0\nseed 20261128 、提示词原样、原生 H3 音频\n时间口径：ComfyUI 服务端 Prompt executed （含模型加载到存盘）；另附 Mac 侧端到端墙钟\n15 秒用例输入 360 帧，被 H3 的 17k+5 时序网格向上取整为 362 帧 / 15.08 s （和原帖记录一致）\nN 卡数字全部来自原帖，本机数字为 2026-12-03 实测；单次测量，同环境重复波动 <1%\n两个关键开关（提速 2.4× 的全部来源）\n1. 打开 comfy-kitchen 的 INT8 注意力 ← 这一项值 4 倍\n默认 ComfyUI 在 AMD 上走的是 PyTorch SDPA 注意力，1344×768 长视频下每步要 170~200 秒。\n装上 comfy-kitchen （0.2.42）后加一个启动参数：\n--use-ck-attention\n每步直接从 198 s/it 掉到 42.5 s/it ，画面无可见差异。启动日志里应出现 Using Comfy Kitchen attention ；\n没有这一行就是没生效。顺带说明：这项收益也是原帖回复区有人「加两个注意力节点」后从 6:55 掉到 233 秒的原因。\n2. 视频 VAE 换成 sol_vae_int8 ← 再省 15%\n工作流默认的视频 VAE 在 24G 卡上解码很重。换成官方仓库里的 minimax_h3_sol_vae_int8_convrot.safetensors\n（HuggingFace Comfy-Org/MiniMax-H3/vae/ ，1.99 GB）后：\n5 秒用例的视频 VAE\n大小\n服务端耗时\n差异\nminimax_h3_video_vae_fp16\n5.2 G\n254.8 s\n基线\nminimax_h3_video_vae_int8_convrot （工作流原值）\n2.81 G\n226.4 s\n-11%\nminimax_h3_sol_vae_int8_convrot\n1.99 G\n217.1 s\n-15%\n省下的时间全在解码环节（5 秒用例解码 44 s → 11 s；15 秒用例 118 s → 26 s）。画质肉眼无差（见下图 2、图 3）。\n我的环境（不是特别夸张的配置）\n部件\n规格\nGPU\nRX 7900 XTX 24 GB（gfx1100 / RDNA3）\nCPU\nRyzen 9 5900X\n内存\nDDR4-3333 84 GB\n主板/接口\nPCIe 4.0 ×16 （未降速）\n系统\nUbuntu 24.04.4，kernel 7.0.0-44\nROCm\n7.2.3（系统装）\nPyTorch\n2.14.1+rocm7.2（与系统 ROCm 同源）\nComfyUI\n0.45.0\n加速库\ncomfy-kitchen 0.2.42、triton-rocm 3.8.0\n启动参数（实测有效）：\nexport PYTORCH_ALLOC_CONF=expandable_segments:True\nexport PYTORCH_HIP_ALLOC_CONF=backend:native,expandable_segments:False\nulimit -n 65536\npython main.py --listen 0.0.0.0 --port 8188 --disable-auto-launch \\\n--disable-pinned-memory --use-ck-attention\n分阶段耗时（5 秒用例）\n阶段\n耗时\n占比\n32B 文本编码器加载（int4，14.3 G）\n15 s\n7%\nUNet 加载（int8，21 G，部分驻留）\n14 s\n6%\n采样 4 步\n170 s\n78%\nVAE 解码 + 混音频 + 封装\n~11 s\n5%\n合计\n217 s\n100%\n画质（A/N 无差距这件事，我这边也复现了）\n同一个 seed 下，fp16 VAE 与 sol_vae_int8 两版的 1:1 局部对比：\n【图2：VAE 1:1 对比（左 fp16 / 右 sol_vae)\n【图3：整帧对比（左 fp16 / 右 sol_vae）\n15 秒靶场片的抽帧（第 0 / 180 / 361 帧）：\n【图4：15 秒抽帧\n5 秒成片（sol_vae）单帧：\n【图5：5 秒成片整帧\n结论跟原帖一致： A 卡和 N 卡在画质上没差距，差的是速度 。\n踩过的坑（都是可复现的）\n连续跑多个任务后显存碎片累积 ：第 4 个任务时采样 OOM（PyTorch 已占 20.42 G，另有 1.97 G 碎片）。重启 ComfyUI 即恢复；\nexpandable_segments:True 在这套 venv 上会间歇性卡死，所以没开。\nAIMDO 动态显存是负收益 ：ROCm 10.1 栈 + --enable-dynamic-vram 下 5 秒从 255 s 掉到 553 s，视频还会崩，放弃。7900xtx真正有用的是ComfyUI 自己的异步权重卸载，不是 aimdo 那套\n显存缓存不清会 OOM ：ComfyUI 会把用过的模型留在显存里， POST /free 传 {\"unload_models\":true,\"free_memory\":true} 两次即可归零。\n复现命令\n# 1) 服务端\ncd /home/cai/ComfyUI && ./comfyui-ctl.sh restart # 默认已带 --use-ck-attention\n# 2) 提交工作流（脚本见下，API 格式直接 POST /prompt）\ncurl -X POST http://127.0.0.1:8188/prompt \\\n-H \"Content-Type: application/json\" \\\n-d @workflow_api.json\n# 3) 连续任务之间释放显存\ncurl -X POST http://127.0.0.1:8188/free \\…",
+            "lead": "一句话结论\n用 老特原帖 里那两份工作流、同一个 seed、同样的 1344×768 / 4 步 Turbo 口径，我这台 7900 XTX 跑出来是：",
+            "chars": 4040,
+            "shown": 3190,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 22.57,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 5,
+          "slug": "6ac306e879ca",
+          "action": 11,
+          "rank": 25.6,
+          "tags": [
+            "benchmark",
+            "generate",
+            "lowspec",
+            "tutorial"
+          ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "github-actions[bot]",
+          "id": "468237960",
+          "title": "llama.cpp b12969 发布",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12969",
+          "published": "2026-12-03T19:27:12.000Z",
+          "summary": "model: qwen4 (#33626) Co-authored-by: Sigbjørn Skjæret Co-authored-by: Pedro Cuenca Co-authored-by: Pascal Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework",
+          "content": {
+            "html": "<p>&lt;details open&gt;</p>\n<p>model: qwen4 (#33626)</p>\n<p>Co-authored-by: Sigbjørn Skjæret &lt;sigbjorn.skjaeret@huggingface.co&gt; Co-authored-by: Pedro Cuenca &lt;pedro@huggingface.co&gt; Co-authored-by: Pascal &lt;admin@serveurperso.com&gt;</p>\n<p>&lt;/details&gt;</p>\n<p><strong>Website:</strong></p>\n<ul><li>&lt;https://llama.app&gt;</li></ul>\n<p><strong>Attestations:</strong></p>\n<ul><li>&lt;https://github.com/ggml-org/llama.cpp/attestations/75976137&gt;</li></ul>\n<p><strong>macOS/iOS:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-macos-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">macOS Apple Silicon (arm64)</a></li><li>macOS Apple Silicon (arm64, KleidiAI enabled)<a href=\"https://github.com/ggml-org/llama.cpp/pull/23780\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-macos-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">macOS Intel (x64)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-xcframework.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">iOS XCFramework</a></li></ul>\n<p><strong>Linux:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 24.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-26.04-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-zdnn-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (zDNN)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-vulkan-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-vulkan-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/cudart-llama-b12969-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.8 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/cudart-llama-b12969-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/cudart-llama-b12969-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-rocm-10.0-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (ROCm 10.0)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-openvino-2026.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-sycl-fp32-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP32)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-ubuntu-sycl-fp16-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP16)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-linux-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Android:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-android-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-android-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Windows:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-win-cpu-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-win-cpu-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-win-opencl-adreno-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (OpenCL Adreno)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/cudart-llama-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.4 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/cudart-llama-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/cudart-llama-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-win-vulkan-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-win-vulkan-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-win-openvino-2026.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-win-sycl-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (SYCL)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-bin-win-rocm-10.0-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (ROCm 10.0)</a></li></ul>\n<p><strong>openEuler:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/pull/23705\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li>openEuler x86 (310p)</li><li>openEuler x86 (910b, ACL Graph)</li><li>openEuler aarch64 (310p)</li><li>openEuler aarch64 (910b, ACL Graph)</li></ul>\n<p><strong>UI:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12969/llama-b12969-ui.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">UI</a></li></ul>",
+            "text": "model: qwen4 (#33626)\nCo-authored-by: Sigbjørn Skjæret Co-authored-by: Pedro Cuenca Co-authored-by: Pascal\nWebsite:\nAttestations:\nmacOS/iOS:\nmacOS Apple Silicon (arm64)\nmacOS Apple Silicon (arm64, KleidiAI enabled) DISABLED\nmacOS Intel (x64)\niOS XCFramework\nLinux:\nUbuntu x64 (CPU)\nUbuntu arm64 (CPU)\nUbuntu 24.04 s390x (CPU)\nUbuntu 26.04 s390x (CPU)\nUbuntu 26.04 s390x (zDNN)\nUbuntu x64 (Vulkan)\nUbuntu arm64 (Vulkan)\nUbuntu x64 (CUDA 12) - CUDA 12.8 libraries\nUbuntu x64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu arm64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu x64 (ROCm 10.0)\nUbuntu x64 (OpenVINO)\nUbuntu x64 (SYCL FP32)\nUbuntu x64 (SYCL FP16)\nLinux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nAndroid:\nAndroid arm64 (CPU)\nAndroid arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nWindows:\nWindows x64 (CPU)\nWindows arm64 (CPU)\nWindows arm64 (OpenCL Adreno)\nWindows x64 (CUDA 12) - CUDA 12.4 DLLs\nWindows x64 (CUDA 13) - CUDA 13.5 DLLs\nWindows arm64 (CUDA 13) - CUDA 13.5 DLLs\nWindows x64 (Vulkan)\nWindows arm64 (Vulkan)\nWindows x64 (OpenVINO)\nWindows x64 (SYCL)\nWindows x64 (ROCm 10.0)\nopenEuler:\nDISABLED\nopenEuler x86 (310p)\nopenEuler x86 (910b, ACL Graph)\nopenEuler aarch64 (310p)\nopenEuler aarch64 (910b, ACL Graph)\nUI:\nUI",
+            "lead": "model: qwen4 (#33626)\nCo-authored-by: Sigbjørn Skjæret Co-authored-by: Pedro Cuenca Co-authored-by: Pascal\nWebsite:\nAttestations:\nmacOS/iOS:\nmacOS Apple Silicon (arm64)\nmacOS Apple Silicon (arm64, KleidiAI enabled) DISABLED\nmacOS Intel (x64)\niOS XCFramework",
+            "chars": 1508,
+            "shown": 1508,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 20.61,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 1,
+          "slug": "4ef4f289b679",
+          "action": 3,
+          "rank": 12.8,
+          "tags": [
+            "local",
+            "tutorial"
+          ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "github-actions[bot]",
+          "id": "468090245",
+          "title": "llama.cpp b12966 发布",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12966",
+          "published": "2026-12-03T17:19:04.000Z",
+          "summary": "hexagon: conv2d_dw 5x5 performance improvement (#32979) hexagon: conv2d-dw 5x5 kernel dbl buf DMA Co-authored-by: Todor Boinovski hexagon: update conv2d to support f16/f32 mixed types, proper f16 lowering, use generic dma_pipeline --------- Co-authored-by: Todor Boinovski Co-authored-by: Max Krasnyansky Website:",
+          "content": {
+            "html": "<p>&lt;details open&gt;</p>\n<p>hexagon: conv2d_dw 5x5 performance improvement (#32979)</p>\n<ul><li>hexagon: conv2d-dw 5x5 kernel dbl buf DMA</li></ul>\n<p>Co-authored-by: Todor Boinovski &lt;todorb@qti.qualcomm.com&gt;</p>\n<ul><li>hexagon: update conv2d to support f16/f32 mixed types, proper f16 lowering, use generic dma_pipeline</li></ul>\n<p>---------</p>\n<p>Co-authored-by: Todor Boinovski &lt;todorb@qti.qualcomm.com&gt; Co-authored-by: Max Krasnyansky &lt;maxk@qti.qualcomm.com&gt;</p>\n<p>&lt;/details&gt;</p>\n<p><strong>Website:</strong></p>\n<ul><li>&lt;https://llama.app&gt;</li></ul>\n<p><strong>Attestations:</strong></p>\n<ul><li>&lt;https://github.com/ggml-org/llama.cpp/attestations/75912126&gt;</li></ul>\n<p><strong>macOS/iOS:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-macos-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">macOS Apple Silicon (arm64)</a></li><li>macOS Apple Silicon (arm64, KleidiAI enabled)<a href=\"https://github.com/ggml-org/llama.cpp/pull/23780\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-macos-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">macOS Intel (x64)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-xcframework.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">iOS XCFramework</a></li></ul>\n<p><strong>Linux:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 24.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-26.04-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-zdnn-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (zDNN)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-vulkan-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-vulkan-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/cudart-llama-b12966-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.8 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/cudart-llama-b12966-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/cudart-llama-b12966-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-rocm-10.0-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (ROCm 10.0)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-openvino-2026.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-sycl-fp32-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP32)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-ubuntu-sycl-fp16-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP16)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-linux-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Android:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-android-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-android-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Windows:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-win-cpu-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-win-cpu-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-win-opencl-adreno-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (OpenCL Adreno)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/cudart-llama-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.4 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/cudart-llama-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/cudart-llama-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-win-vulkan-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-win-vulkan-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-win-openvino-2026.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-win-sycl-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (SYCL)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-bin-win-rocm-10.0-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (ROCm 10.0)</a></li></ul>\n<p><strong>openEuler:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/pull/23705\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li>openEuler x86 (310p)</li><li>openEuler x86 (910b, ACL Graph)</li><li>openEuler aarch64 (310p)</li><li>openEuler aarch64 (910b, ACL Graph)</li></ul>\n<p><strong>UI:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b12966/llama-b12966-ui.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">UI</a></li></ul>",
+            "text": "hexagon: conv2d_dw 5x5 performance improvement (#32979)\nhexagon: conv2d-dw 5x5 kernel dbl buf DMA\nCo-authored-by: Todor Boinovski\nhexagon: update conv2d to support f16/f32 mixed types, proper f16 lowering, use generic dma_pipeline\n---------\nCo-authored-by: Todor Boinovski Co-authored-by: Max Krasnyansky\nWebsite:\nAttestations:\nmacOS/iOS:\nmacOS Apple Silicon (arm64)\nmacOS Apple Silicon (arm64, KleidiAI enabled) DISABLED\nmacOS Intel (x64)\niOS XCFramework\nLinux:\nUbuntu x64 (CPU)\nUbuntu arm64 (CPU)\nUbuntu 24.04 s390x (CPU)\nUbuntu 26.04 s390x (CPU)\nUbuntu 26.04 s390x (zDNN)\nUbuntu x64 (Vulkan)\nUbuntu arm64 (Vulkan)\nUbuntu x64 (CUDA 12) - CUDA 12.8 libraries\nUbuntu x64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu arm64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu x64 (ROCm 10.0)\nUbuntu x64 (OpenVINO)\nUbuntu x64 (SYCL FP32)\nUbuntu x64 (SYCL FP16)\nLinux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nAndroid:\nAndroid arm64 (CPU)\nAndroid arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nWindows:\nWindows x64 (CPU)\nWindows arm64 (CPU)\nWindows arm64 (OpenCL Adreno)\nWindows x64 (CUDA 12) - CUDA 12.4 DLLs\nWindows x64 (CUDA 13) - CUDA 13.5 DLLs\nWindows arm64 (CUDA 13) - CUDA 13.5 DLLs\nWindows x64 (Vulkan)\nWindows arm64 (Vulkan)\nWindows x64 (OpenVINO)\nWindows x64 (SYCL)\nWindows x64 (ROCm 10.0)\nopenEuler:\nDISABLED\nopenEuler x86 (310p)\nopenEuler x86 (910b, ACL Graph)\nopenEuler aarch64 (310p)\nopenEuler aarch64 (910b, ACL Graph)\nUI:\nUI",
+            "lead": "hexagon: conv2d_dw 5x5 performance improvement (#32979)\nhexagon: conv2d-dw 5x5 kernel dbl buf DMA\nCo-authored-by: Todor Boinovski\nhexagon: update conv2d to support f16/f32 mixed types, proper f16 lowering, use generic dma_pipeline\n---------\nCo-authored-by: Todor Boinovski Co-authored-by: Max Krasnyansky\nWebsite:",
+            "chars": 1705,
+            "shown": 1705,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 20.43,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 1,
+          "slug": "feca335cc367",
+          "action": 3,
+          "rank": 12.8,
+          "tags": [
+            "local",
+            "tutorial"
+          ]
+        }
+      ]
+    }
+  ]
+}
