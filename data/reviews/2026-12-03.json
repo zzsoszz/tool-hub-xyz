@@ -1,6 +1,6 @@
 {
   "day": "2026-12-03",
-  "reviewedAt": "2026-12-02T17:49:21.641Z",
+  "reviewedAt": "2026-12-03T12:49:55.121Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
   "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
@@ -15,12 +15,13 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 21,
+  "total": 45,
   "blocked": [
-    "ec4a8930481c",
-    "622a06fa28d8"
+    "e81de1a5939d",
+    "add78f159805",
+    "27699a74caeb"
   ],
-  "survivors": 19,
+  "survivors": 42,
   "items": [
     {
       "slug": "e81de1a5939d",
@@ -42,10 +43,62 @@
       "hard": [],
       "warnings": [],
       "agent": {
+        "verdict": "fail",
+        "reason": "内容没有提供实践性指导或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容没有提供实践性指导或步骤。）"
+      ]
+    },
+    {
+      "slug": "104bbcc1d3a4",
+      "title": "【大又圆系列】之装逼的心骚动不止，无法克制的表现欲让我再晚都要把这贴发出来再睡觉",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "agent"
+      ],
+      "bodyChars": 5206,
+      "excerpt": "在 YouTube 打开视频 这是这个曲子的出处，很小时候看过一点的动画片《天空战记》老登们应该有印象 在 YouTube 打开视频 这是以前刚学的时候做的一版 在 YouTube 打开视频 这是装逼用的精修版 在 YouTube 打开视频 经过12个多小时的超分重绘后的精修装逼版，但是实际上也没好多少。 《吾名台风》MV 制作全记录 & H3 乐队舞台经验分享 用 MiniMax H3 + ComfyUI 从零做一支 4 分 18 秒的乐队演唱 MV 的完整复盘。 重点讲清楚一件事： 提示词怎么「直入」喂给模型，而不是走扩写被改坏。 一、成片信息 项目 数据 标题 吾名台风 成片时长 4 分 18 秒（257.8s） 分辨率 1376 × 768（1.0 档，H3 原生） 帧率 24 fps 分段 26 段（6~14 秒/段） 音频 最原始上传的 source.wav，合成时逐段只抽视频流，最后整体贴回原声 成片大小 211 MB（h264 + 320k AAC） 分镜节奏 ：主唱唱段为主，副手（贝斯手、鼓手）在背景律动，头尾是氛围段（不开口、纯乐器）。三人同框时主唱近景从左右环绕分别带进后面两人，避免「三人堆一起全都糊」。 二、核心方法：提示词「直入」，不走扩写 这是整个项目最重要的经验，也是反复踩坑后定下来的铁律。 为什么不能走扩写 H3 长视频插件的默认链路里有个 H3L…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
         "verdict": "pass",
-        "reason": "提供了使用SAM 3D Body生成白模视频的实测方法和步骤。"
+        "reason": "提供了具体的实践步骤和方法。"
       },
       "blocked": []
+    },
+    {
+      "slug": "add78f159805",
+      "title": "📡 AI日报 12/3 | DeepSeek 布局机器人、Discovery Loop 12亿美元种子轮、OpenAI Dots 扩至 Plus、Gemini 4 Live 发布",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "agent",
+        "generate",
+        "benchmark",
+        "hardware"
+      ],
+      "bodyChars": 944,
+      "excerpt": "AI日报 12/3 2026-12-03（Asia/Shanghai）· 4 条 1. DeepSeek 的 AGI 野心不止于大模型 36氪 · 2026-12-03 05:34 CST 据 36氪报道，梁文锋正把更多目光投向机器人，DeepSeek 的 AGI 布局已不局限于大模型。 原文 2. Jeff Dean 创办的 Discovery Loop 获 12 亿美元种子轮 The AI Insider · 2026-12-03 02:20 CST Jeff Dean、Sanjay Ghemawat、Quoc Le、Oriol Vinyals 于 2026 年 8 月创办的 Discovery Loop 完成 12 亿美元种子轮，Radical Ventures 与 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Doerr Capital、Alphabet 等参投，Hinton、LeCun、李飞飞等 200 多位个人投资者参与。公司目标是开发能帮助科研人员解决机器学习、科学与工程复杂问题的 AI 系统。 原文 3. OpenAI 把 Dots AI Agent 扩展到 ChatGPT Plus PYMNTS · 2026-12-03 04:53 CST OpenAI 宣布向每月 20 美元的 ChatGPT Plus 用户开放…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容主要是新闻转述，没有提供实践性指导或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容主要是新闻转述，没有提供实践性指导或步骤。）"
+      ]
     },
     {
       "slug": "ab2d3738c126",
@@ -70,7 +123,80 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "介绍了BasinKV的实现和应用，包括benchmark测试和技术细节。"
+        "reason": "提供了技术实现细节和benchmark结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "27699a74caeb",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [],
+      "bodyChars": 914,
+      "excerpt": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software for drug discovery. If you can watch, see the episode on YouTube: https://youtu.be/lOqm7UGEbwo • The oracle test for a virtual cell: what would a perfect prediction let you do? • Why the scientific method might be easier for LLMs to learn than biology • SwabSeq: how Octant and UCLA turned sequencing into a COVID testing…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容主要是对话和概念讨论，没有提供实践性指导或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容主要是对话和概念讨论，没有提供实践性指导或步骤。）"
+      ]
+    },
+    {
+      "slug": "0f0397f30093",
+      "title": "datasette 1.0a47",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 1163,
+      "excerpt": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end. On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal. This new column ordering is reflected in the URL, but is also be saved to lo…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了具体的功能更新和使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "1a31bff3edab",
+      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 1440,
+      "excerpt": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we predict how points in the scene will move. We present AfterMath, which repurposes a pretrained video diffusion backbone to forecast these trajectories in a single forward pass, without iterative denoising. On a single RTX PRO 6000 Blackwell, AfterMath forecasts 21 future frames in one second, with peak GPU memory usage o…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容是关于预测3D世界运动的研究，包括模型和实验方法。"
       },
       "blocked": []
     },
@@ -94,7 +220,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "提出了一种评估LLM安全风险的benchmark方法，包括测试LLM是否提供有害建议。"
+        "reason": "内容是关于评估和缓解大型语言模型的有害建议的Benchmark。"
       },
       "blocked": []
     },
@@ -117,7 +243,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "介绍了CARVE系统，用于改进LLM生成质量和效率，包括技术细节和实验结果。"
+        "reason": "内容是关于改进检索增强生成模型的效率的研究，包括模型和实验方法。"
       },
       "blocked": []
     },
@@ -140,7 +266,54 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "提出了一种基于prompt的推测解码方法，用于语法错误纠正，包括实验结果和分析。"
+        "reason": "内容是关于基于提示的推测解码用于语法错误纠正的研究，包括模型和实验方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "c74886c975c1",
+      "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1449,
+      "excerpt": "Speculative decoding speeds up large language models: a small drafter proposes several tokens, and the target model verifies them in one step. However, the acceptance of widely used drafters drops sharply on long inputs that the target handles well. We find that this drop comes mainly from distance: a drafter keeps its acceptance while the text it needs lies well within its effective range, the farthest distance it met in training and can attend to, and loses much of it once this text lies farther back. A longer input also lowers acceptance, but less. We observe this proximity law in EAGLE-3,…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容是关于探讨长上下文推测解码的限制的研究，包括实验和分析结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "10bbcd29862f",
+      "title": "LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [],
+      "bodyChars": 1404,
+      "excerpt": "Speculative decoding speeds up vision-language models (VLMs) without changing their outputs, but block drafters such as DFlash scale poorly with context: each keeps its own key-value (KV) cache of the prompt, which costs GPU memory and prefill, and its acceptance falls as documents grow. Hybrid VLMs already hold a memory of the context: the fixed-size states of their Gated DeltaNet (GDN) layers and the KV caches of a few full-attention layers. We propose LinearSpec, a drafter that reads this memory in place instead of building its own. Its four layers start from the target VLM's top four (thr…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容是关于改进混合视觉语言模型的长上下文推测解码的研究，包括模型和实验方法。"
       },
       "blocked": []
     },
@@ -163,13 +336,51 @@
       "domain": "appinn.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "这篇文章主要是新闻转述，没有提供有意义的实测数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（这篇文章主要是新闻转述，没有提供有意义的实测数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "18a0ddbcc81f",
+      "title": "wrong-nebula/forma",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 10475,
+      "excerpt": "Forma A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server. Forma replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle bpy scripting for a compact declarative pipe language ( Forma-Pipe ), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer. | Metric | Stock Headless Blender 5.3 ( bpy ) | Forma | Improvement | |---|--…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5725bdac12bd",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 8212,
+      "excerpt": "Your agent has finished making a change. The tests pass, and the code looks plausible, but you don't have the time to closely review every line. How do you know what you're shipping is secure? AI agents are accelerating software development, but they can also unintentionally introduce vulnerable code, expose secrets, or suggest nonexistent dependencies. As AI-generated code scales across repositories and languages, security becomes increasingly critical. From January to October 2026, GitHub detected over 200 million vulnerabilities, based on internal data. This represents a 100% increase year…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "GitHub Blog",
+      "domain": "blog.github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "5f17af19d695",
@@ -190,10 +401,48 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文中提供了实测数据和步骤。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "78b72f3283ca",
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "category": "tools",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 128,
+      "excerpt": "Article URL: https://guitarist.tools Comments URL: https://news.ycombinator.com/item?id=50735795 Points: 154 # Comments: 45",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "guitarist.tools",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "18d3ce5db1b2",
+      "title": "AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "privacy",
+        "hardware"
+      ],
+      "bodyChars": 3715,
+      "excerpt": "12 月 3 日更新：Cloudflare CEO 点名 RSA 和 ECC Cloudflare CEO Matthew Prince 在 X 上表示 ： 不要忽视这件事。不要低估它。是的，我们确实收到了有关某件事的简报。是的，这事非同小可。不，我们目前还不能向你透露全部细节。但将加密系统迁移到后量子（也许更恰当地应称为后AI）标准，是当务之急。 当有网友询问哪些系统可能受到影响时，他 进一步回复 ： Assume anything that uses RSA or Elliptic Curve cryptography. 先假定所有使用 RSA 或椭圆曲线密码学（ECC）的系统都可能受到影响。 此外，据媒体报道，Matthew Prince 还明确表示，这项未公开的研究与 Anthropic 此前公布的四篇后量子密码学论文，是完全不同的两件事。 也就是说，真正促使八家科技公司紧急发表联合声明的研究成果，还没有公开。 目前可以确定的是，AI 已经取得了影响现有密码系统安全性的研究成果，并且相关科技公司已经向美国政府披露了这些发现。 但 AI 到底破解了什么？目前依然没有公开答案。 加密算法未被 AI 破解，莫慌。 2026 年 12 月 2 日，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -216,13 +465,29 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "内容与标签不符，应该是研究论文或技术报告。"
-      },
-      "blocked": [
-        "模型复核不通过（内容与标签不符，应该是研究论文或技术报告。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7863ce4c3923",
+      "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 3901,
+      "excerpt": "Hello HN! We’re Leo and Mandeep, founders of Pump Up ( https://pumpup.com ). Pump Up makes it easy to build fully agentic workflows, specifically for operators in early stage companies. We have been running start-ups for fourteen years, as the founders of companies like Kivo (YC S13) and Datapane. This time around, we wanted to automate as much of our company as possible. So we took the playbooks we used to manually run across product, analytics, sales, and marketing, and tried to implement them as agents. We initially tried to do this through chat agents like Claude, OpenClaw, and Grokbot, b…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "pumpup.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "5aa7cffd28a1",
@@ -242,10 +507,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文中提供了研究数据和结论。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -266,10 +528,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文中提供了研究数据和结论。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -290,10 +549,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文中提供了研究数据和结论。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -315,10 +571,29 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文中提供了实测数据和步骤。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ffafeb082491",
+      "title": "【晒机+实测】E5-2696 v3 / 128G DDR3 / 单卡 3060 12G：一台十年前的\"洋垃圾\"跑本地 Swift 1.5 MoE 与 MiniMax H3 全流程",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 7751,
+      "excerpt": "2026-12-02 · Ubuntu 24.04.5 LTS · 驱动 595.99.02 · 单卡 RTX 3060 12G · 全离线局域网 先说结论（TL;DR） 128G DDR3 内存是这台机的核心卖点 ：82.1GB 的 Swift 1.5 IQ3_XXS（MoE）能整包塞进内存，12G 卡上跑，实测 72–75 tok/s ，比论坛里 3060 跑 32B 的常见水平高一截。 3060（sm_86）上量化位宽越低越慢 ： int8_convrot 135.9 秒/步， w6a8 183 秒/步。体积大的那份反而更快，因为 w6a8 每步要现场反量化。 PyTorch 必须装 cu130 。新版 ComfyUI 源码 comfy/quant_ops.py 里有一句 if cuda_version < (13,): ck.registry.disable(\"cuda\") ——cu128 会让 CUDA 加速后端整个被禁用，只剩 eager 回退，int8 加速完全不生效。 MiniMax H3（33B 全模态，音视频一起出）在 3060 上跑得通 ：1344×768 / 73 帧 / 8 步 = 174 秒 出片，显存峰值 11.6/12GB。 出 15 秒竖屏成片要 30 分钟 ：768×1344 / 362 帧 / 8 步，实测 1835 秒。attention…",
+      "quality": 12,
+      "practical": 5,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -336,6 +611,28 @@
       "excerpt": "Turing Unlock：双 2080 Ti 张量核解锁实测 2026-12-02 · Ubuntu 26.04 · 驱动 580.178.04（未更换）· 全程不刷 VBIOS，一条内核参数即可回退 先说结论 NVIDIA 对 GeForce 卡的张量核（FP16/BF16/TF32 + FP32 累加路径）做了半速限制，这是它与 Quadro/RTX Pro 拉开差距的方式。 turing-unlock 是一个小型 Linux 内核模块，在开机早期修改 GPU 固件里的两个特性寄存器，相当于解除这项限制。 我在自己的双 RTX 2080 Ti 22G（NVLink）上做了同机 A/B：一张解锁、一张未解锁，使用同一个驱动： FP16 GEMM 4096³：40.0 → 78.9 TFLOPS，提升 97%，接近翻倍。 LLM 长提示 prefill 明显加快，本机实测 473 tok/s 。 ComfyUI 出图是收益最大的场景之一；同型号上游参照为 65 → 40 s/it 。 Decode 基本不变，因为它主要受显存带宽限制，而不是算力限制。 整个过程可逆，不改 VBIOS、不改驱动。 测试机 项目 配置 GPU 2× RTX 2080 Ti 22G 改存（TU102，设备 ID 10de:1e04 ） 互联 NVLink NV2（实测解锁后不受影响） CPU Xeon…",
       "quality": 12,
       "practical": 5,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e4103cbd4fac",
+      "title": "3090 48G魔改卡面世，原生NVLink，大显存，要价1.8万是否值得？对比4090 48G如何？为什么我更推荐买16G新显卡？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "benchmark",
+        "generate"
+      ],
+      "bodyChars": 4802,
+      "excerpt": "前一阵子有人在论坛发帖说有这个3090 48G，而且他是租到了这个机器。当时呢，我们觉得都是比较扯淡的啊，但是最近好像确实这玩意是真的啊。因为我们论坛有个哥们啊，叫顾新兵，他是玩这个170HX、什么3090魔改卡这些的大佬啊，应该是在华强北有个档口吧。他发了一个帖子，就是已经贴上了3090 48G，那应该就是真的了。说他的朋友抢购了100块。 但是呢，这个事情就是怎么看呢？就说要看它的这个性价比如何啊。它的价格是1.8万每张。我个人认为呢，就3090这种卡，它当年24G版本在我推荐大家买的时候，那个时候才6000块钱是吧？现在说你给它涨个一万块钱，这个本来就比较离谱了，然后给它打上24G显存补丁，就要给它搞到48G，这个我个人认为没有什么性价比。原因呢就是很简单啊，就是当下的这个AI大模型也好，还是ComfyUI也好，它对显存的要求其实并不是那么高。3090 48G只在一种情况下是有用的，就是比如说你跑Qwen 27B，用SGLang驱动它，然后你还是这个要多开会话。 而且即便是在这种情况下，你花1.8万买一个3090，还不如真的咬咬牙啊，去上两个24G的3090，买个NVLink，那这样子效果可能更好一点。因为48G显存可以非常轻松地驱动Qwen 27B，而且在不动用这个HiCache、不动用内存作为缓存的情况下，它能够非常轻松地跑起多会话。那么即便是3090 24G单卡，它跑…",
+      "quality": 9,
+      "practical": 3,
       "sourceName": "抡锤者 AI硬件",
       "domain": "lcz.me",
       "hard": [],
@@ -366,6 +663,28 @@
       "blocked": []
     },
     {
+      "slug": "9c3d556c23b7",
+      "title": "llama.cpp b12946 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1856,
+      "excerpt": "vulkan: add support for kv rows to Flash Attention (#33172) vulkan: Support flash attention rows reduce prefill regression fix rdna4 prefill store row indices in shmem use separate shader instance for cm2 kv rows to avoid Nvidia slowdown add support for Xe FA shaders fixes after review zero softmax weights for inactive columns, reject op for unsupported strides fix shmem calculation, check_results call add bias to check_results call ggml: require contiguous rows and 16-byte alignment for flash_attn_ext q tensor Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "f82a64101d1b",
       "title": "llama.cpp b12926 发布",
       "category": "hardware",
@@ -384,6 +703,71 @@
       "warnings": [
         "标题未翻译"
       ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b17656c96367",
+      "title": "DDR3 128G + V100 32G 跑 Strata Qwen3.8-Flash-Next IQ3_S",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "hardware"
+      ],
+      "bodyChars": 1395,
+      "excerpt": "V100 32G 跑 Strata 實測：81 tok/s，單卡滿載，免 offload 2026-12 實測 ｜ Tesla V100-SXM2-32GB ｜ Strata 0.1.72 ｜ Qwen3.8-Flash-Next IQ3_S（SC117 abliterated） 環境 主機 ：Huanan X99 雙路 E5-2696 v4 ×2（44 線程）/ 121 GB DDR4 / Ubuntu 26.04 顯卡 ：Tesla V100-SXM2-32GB（sm_70，300W，HBM2） 驅動 ：NVIDIA 580.196.07（Volta 最後支援分支）+ CUDA 12.8 引擎 ：Strata 0.1.72，自動走 CUDA 12 engine （官方 sm_70 路徑，21 個 bit-exact 開關全開） 模型 ：SC117 Qwen3.8-Flash-Next GSQ-RCO abliterated IQ3_S （83.8 GB，未審核，apache-2.0） 數字重點 項目 實測值 Prefill 118 tok/s Decode（單並發） 81.5 tok/s Decode（雙並發，每請求） ~37 tok/s V100 VRAM 31.8 / 32.7 GB（ 97% 滿載，單卡全裝下 ） 模型加載 46.8 GiB @ 2.29 GiB/s，5…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0798e6d74097",
+      "title": "百度新开源ERNIE-5.5模型，把测试干成了量化模型+修BUG，没有就自己造！",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "benchmark",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 10531,
+      "excerpt": "把 ERNIE-5.5 装上 Mac：没有就自己造！ 280B 模型的三天活记录 百度发布 ERNIE-5.5-Flash-Preview（280B MoE，每 token 激活约 14B）之后，尴尬的事情来了：llama.cpp 主干不支持，MLX 没有移植，社区量化版全把草稿层丢了。 我花了三天，在 256 GB 的 M5 Ultra 上把它跑了起来：自己量化（141.56 GB），自己导出官方三层草稿，给 llama.cpp 修了三个 bug。代码任务解码提速 47%–88%，散文 +39%。 下面是全过程：踩的坑、修的路、实测的数，最后还有它跟本机主力模型同题过招的能力对比。数字全部来自落盘日志。 一、想用，但路都是断的 这个模型的架构叫 Ernie5_5_MoeForCausalLM ：43 层主干，每层 512 个路由专家。llama.cpp 的支持只活在一个没合入的 PR 里（#31925，最后提交停在 11 月 9 日，状态 open / draft / dirty）。编译这个分支不难，Metal 打开 80 秒完事。难的是编译完之后。 官方转换器是坏的 拿 PR 分支的转换脚本对着官方权重跑，第一步就 assert 崩掉： AssertionError: model.mtp.0.block_sparse_moe.e_score_correction.bias 对…",
+      "quality": 13,
+      "practical": 6,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7731ea33a2c0",
+      "title": "M5pro 64G LLM 性能更新, DFlash 和 DSpine 速度测试.",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "generate"
+      ],
+      "bodyChars": 4013,
+      "excerpt": "几个月前做过一次M5pro 64G的LLM性能测试, 结论是 35A3 比较顺畅, 27B基本不可用. 原帖: M5pro 64G LLM性能参考. | 抡锤者 最近看到一些投机解码方面的更新, 包括 DFlash 和 DSpine 等技术路线, 据说可以大幅提高解码速度. 于是想我的MBP是否可以拯救一下, 能跑个27B的稠密. 如果真能跑, 那么我的MBP和我的AI算力机就能同时工作, 一个LLM加一个ComfyUI, 那就很爽了. 今天抽空测试了一下 mlx-spark, 分别用DFlash 和 DSpine 跑了 8K, 16K, 32K和64K上下文, 编码和散文的性能. 结论先行: 有一定提升, 感觉到达了可用的程度, 但实际工作环境还没有测试. 代码效果不错, 散文效果还是比较痛苦. 两个方案伯仲之间, 总体表现 DSpine 稍好一点儿. 没有本质的提升. M5pro 在LLM上有一定希望. 技术路线一直在优化, 从一开始没有优化, 到后来的MTP, 到现在的草稿方案, 以及PP的缓存等, 将来跑27B可能有生产力. 另外就是Inkling 2 mini 的路线, 也许可以形成生产力, 这条路线还没有测试. MBP是我的主力机, 测试环境很难搞干净. 另外就是测试方法有局限性, 只能作为参考. 以下内容由AI生成: M5 Pro 64GB 跑 Qwen3.8-27…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
       "agent": null,
       "blocked": []
     },
@@ -410,6 +794,27 @@
       "blocked": []
     },
     {
+      "slug": "7c4265ac4089",
+      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "agent",
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 5638,
+      "excerpt": "上海创智学院：一群学生，从零训出千亿级开源基模 思邈 2026-12-03 12:59:37 来源： 量子位 跻身300B量级第一梯队 允中 发自 凹非寺 量子位 | 公众号QbitAI 大模型研发体系日趋成熟，但智能远未走到终点，就在行业默认头部模型梯队逐渐固化之时，一群学生打破了这个局面。 12月2日，上海创智学院正式发布从零预训练的基础模型 Nex N3-266B-Base ——总参数2660亿、激活参数130亿，训练数据15.8万亿Token，支持100万Token上下文。 这款模型出自一支以学生为绝对主力的师生团队，历时 不到半年 ，他们跑通了从零预训练的全链路，在同尺寸最新开源基座中直接 跻身第一梯队 。 近期将陆续 开源 模型权重、数据、评估体系等，值得期待！ 开源链接：https://github.com/sii-nex/Nex-N3-266B-Base 导语 当大模型重塑每一个不同领域，最稀缺的人才，是懂得驾驭和加工智能的人。而学会加工智能，最好的方式就是亲手训练模型。 所以此刻，训练模型，就是在教育、培养、锻造人才的过程。 大模型正在“吞噬”世界 过去一年，软件工程、数学证明、芯片设计、具身大脑……一个又一个领域，正在被通用大模型技术渗透。 一个领域会不会被攻克，不看它有多难，只看两件事：数据能不能拿到，结果能不能验证。 而数据最终沉淀的地方，是基座 。 所以…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "019afbbedb20",
       "title": "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry",
       "category": "local",
@@ -426,6 +831,47 @@
         "没有命中任何标签",
         "标题未翻译"
       ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ed0ddee48709",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 142,
+      "excerpt": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9b664afc1ff3",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "generate"
+      ],
+      "bodyChars": 6705,
+      "excerpt": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长” 思邈 2026-12-03 14:41:33 来源： 量子位 AI数据行业的游戏规则变了 允中 发自 凹非寺 量子位 | 公众号QbitAI 随着模型训练全面进入“ 大Benchmark时代 ”，大模型数据供应链的底层逻辑正在被改写。 在大洋彼岸，靠连接各学科博士、程序员与执业专家，为头部模型厂商生产高阶训练与评测数据的Mercor，今年11月以 200亿美元 估值完成新一轮融资，一年多时间翻了一倍；而在前沿科学推理（如Terminal-Bench-Science等方向）市场，海外单条高质量任务价值已达 数千美元 。 反观国内，走研究路线的高阶数据与评测公司，同样如雨后春笋般涌现。但剥开概念看交付，整个国内市场， 真正能靠自有体系把这类高阶数据稳定量产出来的公司，依然屈指可数 。 一条Benchmark级的数据凭什么值数千美元？翻开一份公开的 锂电池等效电路 参数辨识题包，就能看清楚门槛有多硬： 输入端给的是6组从 10°C到46°C 的温度循环测试序列，2065个采样点里刻意隐去约80%，只留415个电压点可见； 验收端要求模型完成参数推演，并把鲁棒加权RMS误差压在 0.0036V 以内。所有物理约束与合格红线，全部硬编码在题包的 task.toml 与 grade.py 脚本里； 就算请一位对口方向…",
+      "quality": 12,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
       "agent": null,
       "blocked": []
     },
@@ -452,6 +898,27 @@
       "blocked": []
     },
     {
+      "slug": "2e0d53ab05bd",
+      "title": "DeepSeek公布华为昇腾AI计算卡账单，单卡性能和营收只有英伟达竞品1/3，但国产推理生态已经跑稳，只等V5预训练完成闭环！",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "money",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 6752,
+      "excerpt": "DeepSeek官方在互联网上公开了使用华为昇腾AI计算卡的算力账单，展示了它的效能、性价比，包括营收能力。那么根据DeepSeek公布的数据，我们可以做一个简单的总结：华为的昇腾AI计算卡，这里应该就是950PR，因为950DT是三季度才开始交货，现在的量可能没有那么大，应当不是主力。现在能够形成集群的应该就是950PR，它的能力大概相当于英伟达对标显卡的三分之一，就是计算能力三分之一要略强一点。它的营收能力大概也是对标芯片的三分之一左右。这里的对标芯片我估计应该就是H100或者是H200，因为梁子之前在采访中，他对标的对象当时用的是英伟达的B200、B300，但是毕竟这个卡DeepSeek没有买到，或者说起码没有通过合法渠道大批量买到，这里应该就是指H100、H200了。 根据市场售价，可以去查一下，大致我们知道的官方公开售价，就是华为的计算卡成本大概也是相当于H100、H200的一半，或者说是三分之一左右。但是你要知道，英伟达的卡是买不到的，有价无市，基本上你拿到手的价格要翻个两三倍。那么这么算的话，现在华为的昇腾计算卡已经基本上能够接近，甚至说在某些场景下，要比英伟达的卡更有性价比，就在国内市场。目前华为昇腾在国内的市场占有率已经超过了英伟达。英伟达由于美国官方不让卖，中国官方某种程度上又不让买，那基本上会逐步淡出中国市场，这应当是确信无疑的事情了。当然了，不仅仅是英伟达…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "117a54df993e",
       "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
       "category": "bench",
@@ -466,6 +933,51 @@
       "hard": [],
       "warnings": [
         "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d477ee79a8a9",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 1999,
+      "excerpt": "Back to Articles Voice Code Bench joins the Open ASR Leaderboard Published December 2, 2026 Update on GitHub Upvote 6 Yi Zhong yizz-z besimple-ai Eric Bezzam bezzam What happens when a voice agent gets your email or member ID wrong? Word Error Rate (WER) measures transcript similarity, treating every word as equal. However, not every word is equal. For critical entities like email addresses, commands, account identifiers, URLs, dates, file paths, dollar amounts, product codes, and measurements, downstream systems need the exact value to act on. Besimple built Voice Code Bench to measure these…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "64a99d5ab919",
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 1311,
+      "excerpt": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and what it discovers when it does. In SpatialDarwin, a VLM coding agent evolves the spatial reasoning harness around a frozen policy under three conditions: prompt-alone, prompt-and-tools, and prompt +…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
         "标题未翻译"
       ],
       "agent": null,
