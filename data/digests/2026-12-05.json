@@ -1,0 +1,960 @@
+{
+  "day": "2026-12-05",
+  "generatedAt": "2026-12-04T19:19:40.464Z",
+  "timezone": "Asia/Shanghai",
+  "windowHours": 48,
+  "window": {
+    "since": null,
+    "until": null
+  },
+  "counts": {
+    "sources": 42,
+    "okSources": 39,
+    "fetched": 1187,
+    "duplicates": 938,
+    "carried": 0,
+    "added": 14,
+    "fallback": 0,
+    "lowQuality": 132,
+    "published": 14
+  },
+  "sources": [
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hf-daily-papers",
+      "name": "Hugging Face Daily Papers",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "ok": true,
+      "items": 30,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "ars-ai",
+      "name": "Ars Technica AI",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "mit-tr-ai",
+      "name": "MIT Tech Review",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "arxiv-cs",
+      "name": "arXiv cs.AI/CL/LG",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hn-newest",
+      "name": "Hacker News (AI)",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News Search",
+      "ok": true,
+      "items": 25,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lobsters-ai",
+      "name": "Lobsters AI",
+      "ok": true,
+      "items": 25,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "reddit-local-llama",
+      "name": "r/LocalLLaMA",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub 新晋 AI 项目",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "microsoft-research",
+      "name": "Microsoft Research",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "name": "The Verge",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "appinn",
+      "name": "小众软件",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "ok": true,
+      "items": 30,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show-ai",
+      "name": "Show HN (AI)",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "ai-news-applied",
+      "name": "AI News (应用)",
+      "ok": true,
+      "items": 0,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "juejin",
+      "name": "掘金 AI",
+      "ok": true,
+      "items": 0,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "reddit-sideproject",
+      "name": "r/SideProject",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 429"
+    },
+    {
+      "id": "hn-money",
+      "name": "HN 检索（独立开发与变现）",
+      "ok": true,
+      "items": 50,
+      "queries": 5,
+      "error": null
+    },
+    {
+      "id": "reddit-saas",
+      "name": "r/SaaS 变现实操",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 429"
+    },
+    {
+      "id": "lcz-hardware",
+      "name": "抡锤者 AI硬件",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-llm",
+      "name": "抡锤者 模型部署讨论",
+      "ok": true,
+      "items": 59,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-agent",
+      "name": "抡锤者 Agent 工具",
+      "ok": true,
+      "items": 39,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-media",
+      "name": "抡锤者 AI 音视频画图",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-selfmedia",
+      "name": "抡锤者 自媒体运营",
+      "ok": true,
+      "items": 32,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-web",
+      "name": "抡锤者 建站与网络赚钱",
+      "ok": true,
+      "items": 18,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-crisis",
+      "name": "抡锤者 AI 危机与机遇",
+      "ok": true,
+      "items": 28,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-news",
+      "name": "抡锤者 资讯",
+      "ok": true,
+      "items": 40,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "gh-releases",
+      "name": "GitHub 发布（ComfyUI / Strata 等）",
+      "ok": true,
+      "items": 21,
+      "queries": 8,
+      "error": null
+    },
+    {
+      "id": "hn-ecosystem",
+      "name": "HN 检索（本地推理生态）",
+      "ok": true,
+      "items": 110,
+      "queries": 12,
+      "error": null
+    },
+    {
+      "id": "gh-ecosystem",
+      "name": "GitHub 检索（生态项目更新）",
+      "ok": true,
+      "items": 60,
+      "queries": 6,
+      "error": null
+    },
+    {
+      "id": "arxiv-ecosystem",
+      "name": "arXiv 检索（推理引擎与量化）",
+      "ok": true,
+      "items": 50,
+      "queries": 5,
+      "error": null
+    }
+  ],
+  "categories": [
+    {
+      "id": "apps",
+      "label": "AI 应用",
+      "items": [
+        {
+          "sourceId": "github-trending",
+          "sourceName": "GitHub 新晋 AI 项目",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "categories": [
+            "ai-agent",
+            "dictation",
+            "telegram",
+            "whisper",
+            "windows"
+          ],
+          "author": "sarvarbekabdupattoyev",
+          "id": "1482049523",
+          "title": "sarvarbekabdupattoyev/dictator-win",
+          "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+          "published": "2026-12-03T11:33:09.000Z",
+          "summary": "English | [O'zbekcha](README.uz.md) | [Русский](README.ru.md) Dictator for Windows Website: diktator.uz — download and full description in English, Russian and Uzbek. Feedback: [abdupattoyevsarvar@gmail.com](mailto:abdupattoyevsarvar@gmail.com) · Telegram Privacy: [PRIVACY.md](PRIVACY.md). A Windows port of Telegram's…",
+          "metrics": {
+            "stars": 750
+          },
+          "content": {
+            "html": "<p><strong>English</strong>| [O'zbekcha](README.uz.md) | [Русский](README.ru.md)</p>\n<h3>Dictator for Windows</h3>\n<p><strong>Website:</strong><a href=\"https://diktator.uz/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">diktator.uz</a>— download and full description in English, Russian and Uzbek.</p>\n<p><strong>Feedback:</strong>[abdupattoyevsarvar@gmail.com](mailto:abdupattoyevsarvar@gmail.com) ·<a href=\"https://t.me/sarvarbekabdupattoyev\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Telegram</a></p>\n<p><strong>Privacy:</strong>[PRIVACY.md](PRIVACY.md).</p>\n<p>A Windows port of Telegram's<a href=\"https://github.com/TelegramMessenger/Dictator\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Dictator</a>for macOS. An AI agent (<a href=\"https://github.com/NousResearch/hermes-agent\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Hermes Agent</a>) runs on your PC. It reads and writes in Telegram on your behalf (within the permissions you give it), controls Windows, and types your voice dictation into any app. You talk to the agent in the app's chat window or through your own Telegram bot.</p>\n<h4>Installation</h4>\n<p>Download<code>Dictator-Setup-&lt;version&gt;.exe</code>from the [<strong>Releases</strong>](../../releases/latest) page and run it (Windows 10 1809+ or Windows 11, 64-bit). The setup is small (~4 MB) and downloads everything else by itself. It speaks Uzbek, English and Russian.</p>\n<p>What the installer asks, in order:</p>\n<ol><li><strong>Access</strong>— \"for all users\" (UAC prompt, recommended) or \"only for me\".</li><li><strong>Permissions</strong>— microphone (dictation), start with Windows, keep the PC awake while the agent works, and how the</li></ol>\n<p>agent controls the computer: full control (native) or isolation (Docker).</p>\n<ol><li><strong>AI model</strong>— ChatGPT plan, Claude, OpenAI, OpenRouter, Grok, Ollama Cloud, local Ollama (you pick the model),</li></ol>\n<p>LM Studio, or \"later\".</p>\n<ol><li><strong>Speech model</strong>— Whisper (<code>large-v3-turbo</code>automatically with an NVIDIA GPU, otherwise<code>small</code>).</li><li><strong>Required components</strong>— Hermes agent, NVIDIA GPU acceleration (if you have a GPU), deep memory on this PC,</li></ol>\n<p>Docker Desktop (isolated mode), the<code>dictator</code>commands on PATH, a desktop shortcut.</p>\n<p>After that the installer downloads and verifies everything without asking again:</p>\n<p>| What | From | Check | |---|---|---| | uv 0.13.5 | github.com/astral-sh/uv | pinned SHA-256 | | Python 3.12.15 | github.com/astral-sh/python-build-standalone | pinned SHA-256 | | Python libraries | PyPI | hashes from<code>uv.lock</code>| | Visual C++ runtime (if missing or older than 14.40) | Microsoft (aka.ms) | Authenticode signature (Microsoft) | | Hermes Agent | github.com/NousResearch/hermes-agent | official installer, pinned commit | | Whisper model | huggingface.co (Systran / mobiuslabs) | — | | Deep memory (Hindsight + PostgreSQL) | PyPI (<code>hindsight-api-slim</code>1.1.0) | pinned version | | Ollama + model (if chosen) | github.com/ollama/ollama, ollama.com | pinned SHA-256 | | Docker Desktop (if chosen) | winget | winget manifest hash |</p>\n<p>Depending on your connection this takes 5–20 minutes. If Python or the libraries can't be installed, Setup stops before copying anything, so you never end up with a Dictator that can't start.</p>\n<p>The program goes to<code>C:\\Program Files\\Dictator</code>, your data to<code>%LOCALAPPDATA%\\Dictator</code>. Installing over an existing Dictator keeps your settings (provider, language, mode); only what is missing is filled in. When you uninstall (Settings → Apps), you are asked whether to delete your data too.</p>\n<p><strong>SmartScreen:</strong>the installer is not code-signed yet, so Windows may say \"Windows protected your PC\" — choose *More info → Run anyway*. You can compare the file with<code>SHA256SUMS.txt</code>from the release:</p>\n<pre><code>Get-FileHash .\\Dictator-Setup-*.exe -Algorithm SHA256</code></pre>\n<p>Silent install (for IT):<code>Dictator-Setup-&lt;version&gt;.exe /VERYSILENT /PROVIDER=chatgpt /WHISPER=auto /MODE=native</code>— all options are listed at the top of [installer/dictator.iss](installer/dictator.iss).</p>\n<p>On the first start Dictator shows a setup guide:</p>\n<ol><li>On the<strong>Model</strong>page choose the provider:</li></ol>\n<ul><li><strong>ChatGPT plan (sign-in through Codex)</strong>: click *Sign in with ChatGPT*. The app shows a code and opens</li></ul>\n<p><code>auth.openai.com/codex/device</code>; enter the code and allow access. No API key is needed; your ChatGPT Plus/Pro/Business limits are used. Your sign-in in the Codex app or CLI is not affected (Dictator gets its own session).</p>\n<ul><li>Other providers: enter the API key (it is stored encrypted with DPAPI).</li></ul>\n<ol><li><strong>Home</strong>→ *Start*. Once the agent is ready, you can write on the<strong>Chat</strong>page.</li><li>On the<strong>Telegram</strong> page connect your account (you enter the api_id/api_hash from my.…</li></ol>",
+            "text": "English | [O'zbekcha](README.uz.md) | [Русский](README.ru.md)\nDictator for Windows\nWebsite: diktator.uz — download and full description in English, Russian and Uzbek.\nFeedback: [abdupattoyevsarvar@gmail.com](mailto:abdupattoyevsarvar@gmail.com) · Telegram\nPrivacy: [PRIVACY.md](PRIVACY.md).\nA Windows port of Telegram's Dictator for macOS. An AI agent ( Hermes Agent ) runs on your PC. It reads and writes in Telegram on your behalf (within the permissions you give it), controls Windows, and types your voice dictation into any app. You talk to the agent in the app's chat window or through your own Telegram bot.\nInstallation\nDownload Dictator-Setup- .exe from the [ Releases ](../../releases/latest) page and run it (Windows 10 1809+ or Windows 11, 64-bit). The setup is small (~4 MB) and downloads everything else by itself. It speaks Uzbek, English and Russian.\nWhat the installer asks, in order:\nAccess — \"for all users\" (UAC prompt, recommended) or \"only for me\".\nPermissions — microphone (dictation), start with Windows, keep the PC awake while the agent works, and how the\nagent controls the computer: full control (native) or isolation (Docker).\nAI model — ChatGPT plan, Claude, OpenAI, OpenRouter, Grok, Ollama Cloud, local Ollama (you pick the model),\nLM Studio, or \"later\".\nSpeech model — Whisper ( large-v3-turbo automatically with an NVIDIA GPU, otherwise small ).\nRequired components — Hermes agent, NVIDIA GPU acceleration (if you have a GPU), deep memory on this PC,\nDocker Desktop (isolated mode), the dictator commands on PATH, a desktop shortcut.\nAfter that the installer downloads and verifies everything without asking again:\n| What | From | Check | |---|---|---| | uv 0.13.5 | github.com/astral-sh/uv | pinned SHA-256 | | Python 3.12.15 | github.com/astral-sh/python-build-standalone | pinned SHA-256 | | Python libraries | PyPI | hashes from uv.lock | | Visual C++ runtime (if missing or older than 14.40) | Microsoft (aka.ms) | Authenticode signature (Microsoft) | | Hermes Agent | github.com/NousResearch/hermes-agent | official installer, pinned commit | | Whisper model | huggingface.co (Systran / mobiuslabs) | — | | Deep memory (Hindsight + PostgreSQL) | PyPI ( hindsight-api-slim 1.1.0) | pinned version | | Ollama + model (if chosen) | github.com/ollama/ollama, ollama.com | pinned SHA-256 | | Docker Desktop (if chosen) | winget | winget manifest hash |\nDepending on your connection this takes 5–20 minutes. If Python or the libraries can't be installed, Setup stops before copying anything, so you never end up with a Dictator that can't start.\nThe program goes to C:\\Program Files\\Dictator , your data to %LOCALAPPDATA%\\Dictator . Installing over an existing Dictator keeps your settings (provider, language, mode); only what is missing is filled in. When you uninstall (Settings → Apps), you are asked whether to delete your data too.\nSmartScreen: the installer is not code-signed yet, so Windows may say \"Windows protected your PC\" — choose *More info → Run anyway*. You can compare the file with SHA256SUMS.txt from the release:\nGet-FileHash .\\Dictator-Setup-*.exe -Algorithm SHA256\nSilent install (for IT): Dictator-Setup- .exe /VERYSILENT /PROVIDER=chatgpt /WHISPER=auto /MODE=native — all options are listed at the top of [installer/dictator.iss](installer/dictator.iss).\nOn the first start Dictator shows a setup guide:\nOn the Model page choose the provider:\nChatGPT plan (sign-in through Codex) : click *Sign in with ChatGPT*. The app shows a code and opens\nauth.openai.com/codex/device ; enter the code and allow access. No API key is needed; your ChatGPT Plus/Pro/Business limits are used. Your sign-in in the Codex app or CLI is not affected (Dictator gets its own session).\nOther providers: enter the API key (it is stored encrypted with DPAPI).\nHome → *Start*. Once the agent is ready, you can write on the Chat page.\nOn the Telegram page connect your account (you enter the api_id/api_hash from my.…",
+            "lead": "English | [O'zbekcha](README.uz.md) | [Русский](README.ru.md)\nDictator for Windows\nWebsite: diktator.uz — download and full description in English, Russian and Uzbek.\nFeedback: [abdupattoyevsarvar@gmail.com](mailto:abdupattoyevsarvar@gmail.com) · Telegram\nPrivacy: [PRIVACY.md](PRIVACY.md).\nA Windows port of Telegram's Dictator for macOS. An AI agent ( Hermes Agent ) runs on your PC. It reads and writes in Telegram on your behalf (within the permissions you",
+            "chars": 7521,
+            "shown": 4001,
+            "truncated": true
+          },
+          "quality": 10,
+          "score": 23.15,
+          "category": "apps",
+          "subcategory": "creation",
+          "practical": 4,
+          "slug": "a546cf047639",
+          "action": 5,
+          "rank": 18,
+          "tags": [
+            "local",
+            "agent",
+            "generate"
+          ]
+        },
+        {
+          "sourceId": "openai-news",
+          "sourceName": "OpenAI News",
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "id": "https://openai.com/index/expanding-ai-access-california-government",
+          "published": "2026-12-04T16:00:00.000Z",
+          "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "content": {
+            "html": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+            "text": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+            "lead": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+            "chars": 158,
+            "shown": 158,
+            "truncated": false
+          },
+          "categories": [
+            "Global Affairs"
+          ],
+          "author": "",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "models",
+          "metrics": {},
+          "quality": 8,
+          "score": 20.12,
+          "category": "apps",
+          "subcategory": "life",
+          "practical": 2,
+          "slug": "9d2088865661",
+          "action": 3,
+          "rank": 12.8,
+          "tags": [
+            "tutorial"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "工具玩法",
+      "items": [
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "simo9052",
+          "id": "3507",
+          "title": "RTX 3080 20G 單卡跑 Qwen4-35B-A3B｜Strata 雙槽各 256K 實測",
+          "url": "https://lcz.me/topic/3507",
+          "published": "2026-12-04T12:28:38.835Z",
+          "summary": "之前在同一台機器上跑的是 Qwen3.8 Flash-Next IQ3_S，主要接 Hermes 做日常任務。這次想試 Qwen4-35B-A3B，順便看看 單張 RTX 3080 20GB、搭配 64GB RAM，能不能同時跑兩路長對話，又保留圖片輸入 。 之前的 Strata 部署帖 先把 Qwen4 跑起來 我先用支援 Qwen4 的 Strata 建置，帶上 #7782 的 API 和 chat template 相容修補，再準備 35B 的 GGUF 和對應的 expert pack。服務起來後，我先確認文字輸出，再確認 tool call 能透過 API 正常回傳。接 Hermes 這一步尤其重要，因為一般聊天能回覆之…",
+          "metrics": {
+            "points": 2,
+            "comments": 4,
+            "views": 208
+          },
+          "excellent": true,
+          "content": {
+            "html": "<p>之前在同一台機器上跑的是 Qwen3.8 Flash-Next IQ3_S，主要接 Hermes 做日常任務。這次想試 Qwen4-35B-A3B，順便看看<strong>單張 RTX 3080 20GB、搭配 64GB RAM，能不能同時跑兩路長對話，又保留圖片輸入</strong>。<a href=\"https://lcz.me/topic/1987\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">之前的 Strata 部署帖</a></p>\n<h3>先把 Qwen4 跑起來</h3>\n<p>我先用支援 Qwen4 的 Strata 建置，帶上 #7782 的 API 和 chat template 相容修補，再準備 35B 的 GGUF 和對應的 expert pack。服務起來後，我先確認文字輸出，再確認 tool call 能透過 API 正常回傳。接 Hermes 這一步尤其重要，因為一般聊天能回覆之後，還要確認 agent 能叫工具並接著跑下一步。<a href=\"https://github.com/Niko1221/Strata/pull/7782\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Strata Qwen4 相容修補 #7782</a></p>\n<h3>雙槽各 256K 怎麼設</h3>\n<p>Strata 的服務 JSON 設<code>parallel: 2</code>，每個 slot 的 context 上限設<code>262144</code>。這次用的是下面這組引擎參數。</p>\n<pre><code>--max-context 262144\n--kv int8\n--kv-resident 20480\n--expert-cache auto\n--prefill auto\n--vram-reserve-mib 700\n--spec 2</code></pre>\n<p>在這張 20GB 卡上，KV 和 expert cache 都要用顯存，所以我用<code>int8</code>KV 搭配<code>--kv-resident 20480</code>，把長上下文的部分 KV 壓力分到系統 RAM，再讓 Strata 自動配置 expert cache。<code>--vram-reserve-mib 700</code>留一點執行時餘量。推測解碼先用<code>--spec 2</code>的查表方式，MTP 留到後面再單獨試。</p>\n<p>我有同時送兩路約<strong>240K token</strong>的長上下文請求，兩路都跑完，當時 RAM 還有餘量。接 Hermes 時，一條工作對話可能已經累積很長，另一條請求也要能進來跑。</p>\n<h3>圖片輸入交給 CPU</h3>\n<p>看圖這部分，我編譯了<code>terminal/tools/vision</code>的 CPU reader，搭配<code>mmproj-BF16.gguf</code>。圖片編碼交給 CPU，GPU 的空間可以多留給文字推論、KV 和 expert cache。</p>\n<p>取捨是圖片送進來時，第一個 token 要等 CPU 把圖編完，圖片越大，等待越容易感覺到。我平常以文字和工具呼叫為主，偶爾才丟圖，所以這次先採用 CPU 看圖。</p>\n<h3>Qwen no-pit template 和思考設定</h3>\n<p>原本<strong>3.8 Flash-Next IQ3_S</strong>用的是<strong>Qwen no-pit v6.2</strong>。同一個專案的<strong>v8</strong>有在 Strata 上的 3.8 Flash-Next 驗證，主要調整工具呼叫和 JSON 輸出的格式。<a href=\"https://github.com/arthurlin1979/no-pit-qwen38/blob/main/v8/chat_template.jinja\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Qwen no-pit v8 模板</a>·<a href=\"https://github.com/arthurlin1979/no-pit-qwen38/blob/main/v8/RELEASE.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">v8 版本說明</a></p>\n<p>這次的<strong>35B 使用 GGUF 內建的 Qwen4 chat template</strong>，搭配前面提到的 Strata 相容修補。思考設<code>reasoning_effort=low</code>，<code>reasoning_budget_tokens=4096</code>。我主要拿它接 Hermes，希望每一步還能做些推理，但遇到一個普通工具呼叫時，也能早點動手。</p>\n<h3>接 Hermes 之後的使用感覺</h3>\n<p><strong>以目前的日常使用來說，35B 的整體感覺跟 3.8 Flash-Next 差不多。</strong>我這次最有感的是同一張卡能跑雙槽長上下文，平常也還能丟圖。</p>\n<h3>Dashboard 實際速度</h3>\n<p>這段日常使用累計<strong>123 個請求</strong>。Dashboard 記錄讀入 760,909 個 prompt tokens，Prefill<strong>2,833 tok/s</strong>，並另外列出 10,140,010 個重用 tokens。總共輸出 161,046 個 tokens，Decode<strong>109.5 tok/s</strong>。畫面當時顯示約<strong>68K / 256K</strong>的 context，系統 RAM 約<strong>36.5 / 61 GB</strong>，GPU expert cache 約<strong>13.6 GB</strong>。</p>\n<p>以下是畫面上的 12 筆逐筆數字。Prefill 是讀入當輪新 prompt 的速率，Decode 是生成速率。</p>\n<table><thead><tr><th>時間</th><th>Prompt tokens</th><th>Reused tokens</th><th>輸出 tokens</th><th>Prefill (tok/s)</th><th>Decode (tok/s)</th><th>總時間 (s)</th></tr></thead><tbody><tr><td>20:00:58</td><td>67,808</td><td>67,650</td><td>442</td><td>354</td><td>121.5</td><td>4.1</td></tr><tr><td>20:00:48</td><td>66,749</td><td>60,172</td><td>902</td><td>2,867</td><td>182.8</td><td>7.3</td></tr><tr><td>20:00:24</td><td>60,172</td><td>58,133</td><td>2,530</td><td>1,682</td><td>114.6</td><td>23.9</td></tr><tr><td>20:00:24</td><td>373</td><td>0</td><td>18</td><td>527</td><td>11.9</td><td>2.3</td></tr><tr><td>20:00:17</td><td>57,340</td><td>57,236</td><td>794</td><td>281</td><td>125.6</td><td>6.7</td></tr><tr><td>20:00:09</td><td>56,890</td><td>56,851</td><td>347</td><td>254</td><td>143.5</td><td>2.6</td></tr><tr><td>19:59:52</td><td>56,088</td><td>55,876</td><td>764</td><td>482</td><td>128.9</td><td>6.4</td></tr><tr><td>19:59:46</td><td>55,414</td><td>55,274</td><td>463</td><td>342</td><td>122.6</td><td>4.2</td></tr><tr><td>19:59:42</td><td>54,774</td><td>54,646</td><td>501</td><td>332</td><td>151.2</td><td>3.7</td></tr><tr><td>19:59:39</td><td>54,335</td><td>54,241</td><td>312</td><td>248</td><td>126.2</td><td>2.9</td></tr><tr><td>19:59:23</td><td>53,828</td><td>52,160</td><td>414</td><td>1,612</td><td>141.4</td><td>4.0</td></tr><tr><td>19:59:11</td><td>52,164</td><td>51,853</td><td>1,264</td><td>601</td><td>125.0</td><td>10.7</td></tr></tbody></table>\n<p>較長的 11 筆請求，輸出 312 到 2,530 tokens，Decode 約<strong>114.6–182.8 tok/s</strong>。那筆只輸出 18 tokens 的短請求是<strong>11.9 tok/s</strong>。例如 20:00:58 這筆有 67,808 個 prompt tokens，其中 67,650 個直接重用，當輪約讀 158 個新 tokens，再輸出 442 個 tokens，整筆約 4.1 秒。這就是同一個 Hermes 任務一路接下去時，我實際看到的速度。前面雙路 240K 是另外做的長上下文測試。</p>\n<p>目前我會先用這組跑日常任務。下一步比較想看的是三槽一起跑時，每一路要多等多久，以及 MTP 在長程式輸出時能帶來多少提升。</p>",
+            "text": "之前在同一台機器上跑的是 Qwen3.8 Flash-Next IQ3_S，主要接 Hermes 做日常任務。這次想試 Qwen4-35B-A3B，順便看看 單張 RTX 3080 20GB、搭配 64GB RAM，能不能同時跑兩路長對話，又保留圖片輸入 。 之前的 Strata 部署帖\n先把 Qwen4 跑起來\n我先用支援 Qwen4 的 Strata 建置，帶上 #7782 的 API 和 chat template 相容修補，再準備 35B 的 GGUF 和對應的 expert pack。服務起來後，我先確認文字輸出，再確認 tool call 能透過 API 正常回傳。接 Hermes 這一步尤其重要，因為一般聊天能回覆之後，還要確認 agent 能叫工具並接著跑下一步。 Strata Qwen4 相容修補 #7782\n雙槽各 256K 怎麼設\nStrata 的服務 JSON 設 parallel: 2 ，每個 slot 的 context 上限設 262144 。這次用的是下面這組引擎參數。\n--max-context 262144\n--kv int8\n--kv-resident 20480\n--expert-cache auto\n--prefill auto\n--vram-reserve-mib 700\n--spec 2\n在這張 20GB 卡上，KV 和 expert cache 都要用顯存，所以我用 int8 KV 搭配 --kv-resident 20480 ，把長上下文的部分 KV 壓力分到系統 RAM，再讓 Strata 自動配置 expert cache。 --vram-reserve-mib 700 留一點執行時餘量。推測解碼先用 --spec 2 的查表方式，MTP 留到後面再單獨試。\n我有同時送兩路約 240K token 的長上下文請求，兩路都跑完，當時 RAM 還有餘量。接 Hermes 時，一條工作對話可能已經累積很長，另一條請求也要能進來跑。\n圖片輸入交給 CPU\n看圖這部分，我編譯了 terminal/tools/vision 的 CPU reader，搭配 mmproj-BF16.gguf 。圖片編碼交給 CPU，GPU 的空間可以多留給文字推論、KV 和 expert cache。\n取捨是圖片送進來時，第一個 token 要等 CPU 把圖編完，圖片越大，等待越容易感覺到。我平常以文字和工具呼叫為主，偶爾才丟圖，所以這次先採用 CPU 看圖。\nQwen no-pit template 和思考設定\n原本 3.8 Flash-Next IQ3_S 用的是 Qwen no-pit v6.2 。同一個專案的 v8 有在 Strata 上的 3.8 Flash-Next 驗證，主要調整工具呼叫和 JSON 輸出的格式。 Qwen no-pit v8 模板 · v8 版本說明\n這次的 35B 使用 GGUF 內建的 Qwen4 chat template ，搭配前面提到的 Strata 相容修補。思考設 reasoning_effort=low ， reasoning_budget_tokens=4096 。我主要拿它接 Hermes，希望每一步還能做些推理，但遇到一個普通工具呼叫時，也能早點動手。\n接 Hermes 之後的使用感覺\n以目前的日常使用來說，35B 的整體感覺跟 3.8 Flash-Next 差不多。 我這次最有感的是同一張卡能跑雙槽長上下文，平常也還能丟圖。\nDashboard 實際速度\n這段日常使用累計 123 個請求 。Dashboard 記錄讀入 760,909 個 prompt tokens，Prefill 2,833 tok/s ，並另外列出 10,140,010 個重用 tokens。總共輸出 161,046 個 tokens，Decode 109.5 tok/s 。畫面當時顯示約 68K / 256K 的 context，系統 RAM 約 36.5 / 61 GB ，GPU expert cache 約 13.6 GB 。\n以下是畫面上的 12 筆逐筆數字。Prefill 是讀入當輪新 prompt 的速率，Decode 是生成速率。\n時間\nPrompt tokens\nReused tokens\n輸出 tokens\nPrefill (tok/s)\nDecode (tok/s)\n總時間 (s)\n20:00:58\n67,808\n67,650\n442\n354\n121.5\n4.1\n20:00:48\n66,749\n60,172\n902\n2,867\n182.8\n7.3\n20:00:24\n60,172\n58,133\n2,530\n1,682\n114.6\n23.9\n20:00:24\n373\n0\n18\n527\n11.9\n2.3\n20:00:17\n57,340\n57,236\n794\n281\n125.6\n6.7\n20:00:09\n56,890\n56,851\n347\n254\n143.5\n2.6\n19:59:52\n56,088\n55,876\n764\n482\n128.9\n6.4\n19:59:46\n55,414\n55,274\n463\n342\n122.6\n4.2\n19:59:42\n54,774\n54,646\n501\n332\n151.2\n3.7\n19:59:39\n54,335\n54,241\n312\n248\n126.2\n2.9\n19:59:23\n53,828\n52,160\n414\n1,612\n141.4\n4.0\n19:59:11\n52,164\n51,853\n1,264\n601\n125.0\n10.7\n較長的 11 筆請求，輸出 312 到 2,530 tokens，Decode 約 114.6–182.8 tok/s 。那筆只輸出 18 tokens 的短請求是 11.9 tok/s 。例如 20:00:58 這筆有 67,808 個 prompt tokens，其中 67,650 個直接重用，當輪約讀 158 個新 tokens，再輸出 442 個 tokens，整筆約 4.1 秒。這就是同一個 Hermes 任務一路接下去時，我實際看到的速度。前面雙路 240K 是另外做的長上下文測試。\n目前我會先用這組跑日常任務。下一步比較想看的是三槽一起跑時，每一路要多等多久，以及 MTP 在長程式輸出時能帶來多少提升。",
+            "lead": "之前在同一台機器上跑的是 Qwen3.8 Flash-Next IQ3_S，主要接 Hermes 做日常任務。這次想試 Qwen4-35B-A3B，順便看看 單張 RTX 3080 20GB、搭配 64GB RAM，能不能同時跑兩路長對話，又保留圖片輸入 。 之前的 Strata 部署帖\n先把 Qwen4 跑起來\n我先用支援 Qwen4 的 Strata 建置，帶上 #7782 的 API 和 chat template 相容修補，再準備 35B 的 GGUF 和對應的 expert pack。服務起來後，我先確認文字輸出，再確認 tool call 能透過 API 正常回傳。接 Hermes 這一步尤其重要，因為一般聊天能回覆之後，還要確認 agent 能叫工具並接著跑下一步。 Strata Qwen4 相容修補 #7782\n雙槽各 256K 怎麼設\nStrata 的服務 JSON 設 parallel: 2 ，每個 slot 的 context 上限設 262144 。這次用的是下面這組引擎參數。",
+            "chars": 2795,
+            "shown": 2795,
+            "truncated": false
+          },
+          "quality": 10,
+          "score": 21.96,
+          "category": "tools",
+          "subcategory": "prompt",
+          "practical": 8,
+          "slug": "bc1e42ee571d",
+          "action": 6,
+          "rank": 19.6,
+          "tags": [
+            "local",
+            "lowspec",
+            "benchmark",
+            "tutorial"
+          ]
+        },
+        {
+          "sourceId": "simon-willison",
+          "sourceName": "Simon Willison",
+          "title": "November sponsors-only newsletter",
+          "url": "https://simonwillison.net/2026/Dec/4/november/",
+          "id": "https://simonwillison.net/2026/Dec/4/november/",
+          "published": "2026-12-04T18:48:52.000Z",
+          "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Clau…",
+          "content": {
+            "html": "<p>I just sent the November edition of my<a href=\"https://github.com/sponsors/simonw/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can<a href=\"https://github.com/simonw-private/monthly/blob/main/2026-11-november.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">access it here</a>. This month:</p>\n<ul><li>LLM inflection points at AIE Code Summit</li><li>Engineering impact of LLMs on Lenny's Podcast</li><li>My month of Claude Fable 5.2</li><li>External sandboxing for coding agents</li><li>Claude helped solve the Riemann hypothesis</li><li>Model releases in November</li></ul>\n<p>My October newsletter<a href=\"https://simonwillison.net/newsletters/monthly-2026-10-october/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">can now be seen here</a>, as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy!</p>\n<p>Tags:<a href=\"https://simonwillison.net/tags/newsletter\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">newsletter</a></p>",
+            "text": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month:\nLLM inflection points at AIE Code Summit\nEngineering impact of LLMs on Lenny's Podcast\nMy month of Claude Fable 5.2\nExternal sandboxing for coding agents\nClaude helped solve the Riemann hypothesis\nModel releases in November\nMy October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy!\nTags: newsletter",
+            "lead": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month:\nLLM inflection points at AIE Code Summit\nEngineering impact of LLMs on Lenny's Podcast\nMy month of Claude Fable 5.2\nExternal sandboxing for coding agents\nClaude helped solve the Riemann hypothesis\nModel releases in November\nMy October newsletter can now be seen here , as a preview of what you'll ge",
+            "chars": 544,
+            "shown": 544,
+            "truncated": false
+          },
+          "categories": [
+            "newsletter"
+          ],
+          "author": "",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 8,
+          "score": 18.76,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 1,
+          "slug": "14801dcea69b",
+          "action": 2,
+          "rank": 11.2,
+          "tags": [
+            "free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hardware",
+      "label": "AI 硬件",
+      "items": [
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Robin Suen",
+          "id": "3520",
+          "title": "16GB 显存跑出 256 tok/s + 1M 上下文！Qwen4-35B-A3B 本地部署与 Strata v0.2.26 深度横评",
+          "url": "https://lcz.me/topic/3520",
+          "published": "2026-12-04T16:57:46.894Z",
+          "summary": "16GB 显存跑出 256 tok/s + 1M 上下文！Qwen4-35B-A3B 本地部署与 Strata v0.2.26 深度横评 一句话总结 ：在 RTX 4070 Ti SUPER（16GB 显存）+ 96GB DDR4 内存 的主机上，用刚刚发布的 Strata v0.2.26 （ strata-q4-lite 0.1.74 ） 运行 Qwen/Qwen4-35B-A3B ： UD-IQ4_XS @ 256K （4-bit 主力推荐）：代码纯 decode 182 ～ 219 tok/s ，中文思考 146.7 tok/s ，内存还剩 52 GiB！ UD-IQ4_XS @ 1M （104 万上下文）：代码纯 deco…",
+          "metrics": {
+            "points": 2,
+            "comments": 4,
+            "views": 72
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3>16GB 显存跑出 256 tok/s + 1M 上下文！Qwen4-35B-A3B 本地部署与 Strata v0.2.26 深度横评</h3>\n<blockquote><p><strong>一句话总结</strong>：在<strong>RTX 4070 Ti SUPER（16GB 显存）+ 96GB DDR4 内存</strong>的主机上，用刚刚发布的<strong>Strata<code>v0.2.26</code>（<code>strata-q4-lite 0.1.74</code>）</strong>运行<code>Qwen/Qwen4-35B-A3B</code>：</p><ul><li><strong><code>UD-IQ4_XS @ 256K</code></strong>（4-bit 主力推荐）：代码纯 decode<strong>182 ～ 219 tok/s</strong>，中文思考<strong>146.7 tok/s</strong>，内存还剩 52 GiB！</li><li><strong><code>UD-IQ4_XS @ 1M</code></strong>（104 万上下文）：代码纯 decode<strong>178 ～ 209 tok/s</strong>，中文思考<strong>127.9 tok/s</strong>，几乎零掉速！</li><li><strong><code>UD-IQ3_XXS @ 256K</code></strong>（极限速度）：代码纯 decode<strong>216 ～ 256 tok/s</strong>，中文思考<strong>180.6 tok/s</strong>！</li><li>对比<code>llama.cpp</code>同量化方案，<strong>Strata 直接实现 2.5x ～ 3.5x 提速</strong>，彻底打破 DDR4 内存带宽瓶颈。</li></ul></blockquote>\n<hr><h3>一、测试环境与硬件平台</h3>\n<table><thead><tr><th>项目</th><th>配置详情</th></tr></thead><tbody><tr><td><strong>GPU</strong></td><td>NVIDIA GeForce RTX 4070 Ti SUPER（16 GB VRAM，Ada Lovelace<code>sm_89</code>，驱动 595.99 / CUDA 13.2）</td></tr><tr><td><strong>CPU</strong></td><td>Intel Xeon Gold 6149（16 核 32 线程 @ 3.10 GHz，支持 AVX-512）</td></tr><tr><td><strong>内存</strong></td><td>93 GiB DDR4（空闲约 80 GiB）</td></tr><tr><td><strong>系统</strong></td><td>Ubuntu Linux（NVMe SSD）</td></tr><tr><td><strong>推理引擎对比</strong></td><td><code>llama.cpp b12986</code>（CUDA 12.8） vs<strong>Strata<code>v0.2.26</code>（<code>Control 0.1.74</code>+<code>strata-q4-lite 0.1.74</code>CUDA 13）</strong></td></tr><tr><td><strong>测试模型</strong></td><td><code>unsloth/Qwen4-35B-A3B-GGUF</code>（<code>UD-IQ3_XXS</code>/<code>UD-IQ4_XS</code>/<code>UD-IQ4_NL</code>/<code>UD-Q4_K_XL</code>）+<code>MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf</code></td></tr></tbody></table>\n<p><strong>统一测试口径</strong>：</p>\n<ul><li><strong>代码生成 1（Coding-LRU）</strong>：用双向链表手写 O(1) Python LRU Cache（<code>reasoning_effort=off</code>，约 400～500 tokens）</li><li><strong>代码生成 2（Coding-Trie）</strong>：手写 Python Trie 前缀树（热缓存状态，约 220 tokens）</li><li><strong>中文思考（CN-Thinking）</strong>：中文自我介绍 + 乘法计算（<code>reasoning_effort=low</code>，带思考链输出）</li></ul>\n<hr><h3>二、全量实测数据横评表</h3>\n<table><thead><tr><th>引擎</th><th>量化版本（主权重体积）</th><th>上下文</th><th>显存占用 / 余量</th><th>剩余内存</th><th>GPU 专家装载 / 命中率</th><th>代码 LRU（纯 decode / 端到端）</th><th>代码 Trie（纯 decode / 端到端）</th><th>中文思考（纯 decode / 端到端）</th></tr></thead><tbody><tr><td><code>llama.cpp b12986</code></td><td><code>UD-Q4_K_XL</code>(24.7 GB) 无 MTP</td><td>64K</td><td>15,454 / 492 MiB</td><td>~55 GiB</td><td>静态 18/40 层</td><td>48.6 t/s</td><td>—</td><td>—</td></tr><tr><td><code>llama.cpp b12986</code></td><td><code>UD-Q4_K_XL</code>(24.7 GB) MTP=2</td><td>64K</td><td>15,514 / 432 MiB</td><td>~55 GiB</td><td>静态 18/40 层</td><td>60.8 t/s</td><td>—</td><td>56.3 t/s</td></tr><tr><td><code>llama.cpp b12986</code></td><td><code>UD-IQ3_XXS</code>(17.2 GB) MTP=2</td><td>64K</td><td>15,862 / 84 MiB</td><td>~60 GiB</td><td>静态 31/40 层</td><td>85.3 t/s</td><td>—</td><td>—</td></tr><tr><td><code>llama.cpp b12986</code></td><td><code>UD-IQ3_XXS</code>(17.2 GB) MTP=2</td><td>32K</td><td>15,712 / 234 MiB</td><td>~60 GiB</td><td>静态 33/40 层</td><td>98.5 t/s</td><td>—</td><td>84.9 t/s</td></tr><tr><td><strong>Strata<code>0.1.74</code></strong></td><td><code>UD-IQ3_XXS</code>(17.2 GB) MTP=3</td><td>64K</td><td>15,612 / 334 MiB</td><td>~56 GiB</td><td>动态缓存 / 93%～98%</td><td><strong>215.4</strong>/ 191.1 t/s</td><td><strong>254.7</strong>/ 209.0 t/s</td><td><strong>182.0</strong>/ 149.0 t/s</td></tr><tr><td><strong>Strata<code>0.1.74</code></strong></td><td><code>UD-IQ3_XXS</code>(17.2 GB) MTP=3</td><td><strong>256K</strong></td><td>15,616 / 330 MiB</td><td>54 GiB</td><td>6,940 槽 / 92%～98%</td><td><strong>216.0</strong>/ 190.9 t/s</td><td><strong>256.4</strong>/ 208.4 t/s</td><td><strong>180.6</strong>/ 144.7 t/s</td></tr><tr><td><strong>Strata<code>0.1.74</code></strong></td><td><code>UD-IQ3_XXS</code>(17.2 GB) MTP=3</td><td><strong>1M</strong></td><td>15,622 / 324 MiB</td><td>45 GiB</td><td>6,045 槽 / 89%～96%</td><td><strong>182.1</strong>/ 160.7 t/s</td><td><strong>220.5</strong>/ 171.1 t/s</td><td><strong>145.3</strong>/ 87.7 t/s</td></tr><tr><td><strong>Strata<code>0.1.74</code></strong><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/2b50.png?v=bd736cc6c59\" alt=\"⭐\" loading=\"lazy\"></td><td><strong><code>UD-IQ4_XS</code>(20.5 GB) MTP=3</strong></td><td><strong>256K</strong></td><td><strong>15,614 / 332 MiB</strong></td><td><strong>52 GiB</strong></td><td><strong>5,709 槽 / 89%～94%</strong></td><td><strong>182.4</strong>/ 166.7 t/s</td><td><strong>219.1</strong>/ 182.5 t/s</td><td><strong>146.7</strong>/ 113.4 t/s</td></tr><tr><td><strong>Strata<code>0.1.74</code></strong><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/2b50.png?v=bd736cc6c59\" alt=\"⭐\" loading=\"lazy\"></td><td><strong><code>UD-IQ4_XS</code>(20.5 GB) MTP=3</strong></td><td><strong>1M</strong></td><td><strong>15,622 / 324 MiB</strong></td><td><strong>43 GiB</strong></td><td><strong>4,982 槽 / 85%～93%</strong></td><td><strong>178.4</strong>/ 162.2 t/s</td><td><strong>208.8</strong>/ 169.9 t/s</td><td><strong>127.9</strong>/ 94.7 t/s</td></tr><tr><td><strong>Strata<code>0.1.74</code></strong></td><td><code>UD-IQ4_NL</code>(21.6 GB) MTP=3</td><td><strong>256K</strong></td><td>15,616 / 330 MiB</td><td>53 GiB</td><td>5,280 槽 / 85%～93%</td><td><strong>179.6</strong>/ 164.2 t/s</td><td><strong>206.2</strong>/ 167.8 t/s</td><td><strong>127.9</strong>/ 102.0 t/s</td></tr><tr><td><strong>Strata<code>0.1.74</code></strong></td><td><code>UD-IQ4_NL</code>(21.6 GB) MTP=3</td><td><strong>1M</strong></td><td>15,628 / 318 MiB</td><td>44 GiB</td><td>4,585 槽 / 83%～91%</td><td><strong>159.7</strong>/ 144.8 t/s</td><td><strong>188.5</strong>/ 150.2 t/s</td><td><strong>120.4</strong>/ 91.2 t/s</td></tr><tr><td><strong>Strata<code>0.1.74</code></strong></td><td><code>UD-Q4_K_XL</code>(24.7 GB) MTP=3</td><td><strong>256K</strong></td><td>15,622 / 324 MiB</td><td>48 GiB</td><td>4,502 槽 / 84%～90%</td><td><strong>155.5</strong>/ 140.4 t/s</td><td><strong>173.3</strong>/ 138.8 t/s</td><td><strong>105.7</strong>/ 82.9 t/s</td></tr><tr><td><strong>Strata<code>0.1.74</code></strong></td><td><code>UD-Q4_K_XL</code>(24.7 GB) MTP=3</td><td><strong>512K</strong></td><td>15,626 / 320 MiB</td><td>45 GiB</td><td>4,304 槽 / 80%～90%</td><td><strong>148.3</strong>/ 133.1 t/s</td><td><strong>165.5</strong>/ 133.7 t/s</td><td><strong>101.0</strong>/ 68.6 t/s</td></tr><tr><td><strong>Strata<code>0.1.74</code></strong></td><td><code>UD-Q4_K_XL</code>(24.7 GB) MTP=3</td><td>1M</td><td>启动超时（180s）</td></tr></tbody></table>",
+            "text": "16GB 显存跑出 256 tok/s + 1M 上下文！Qwen4-35B-A3B 本地部署与 Strata v0.2.26 深度横评\n一句话总结 ：在 RTX 4070 Ti SUPER（16GB 显存）+ 96GB DDR4 内存 的主机上，用刚刚发布的 Strata v0.2.26 （ strata-q4-lite 0.1.74 ） 运行 Qwen/Qwen4-35B-A3B ：\nUD-IQ4_XS @ 256K （4-bit 主力推荐）：代码纯 decode 182 ～ 219 tok/s ，中文思考 146.7 tok/s ，内存还剩 52 GiB！\nUD-IQ4_XS @ 1M （104 万上下文）：代码纯 decode 178 ～ 209 tok/s ，中文思考 127.9 tok/s ，几乎零掉速！\nUD-IQ3_XXS @ 256K （极限速度）：代码纯 decode 216 ～ 256 tok/s ，中文思考 180.6 tok/s ！\n对比 llama.cpp 同量化方案， Strata 直接实现 2.5x ～ 3.5x 提速 ，彻底打破 DDR4 内存带宽瓶颈。\n一、测试环境与硬件平台\n项目\n配置详情\nGPU\nNVIDIA GeForce RTX 4070 Ti SUPER（16 GB VRAM，Ada Lovelace sm_89 ，驱动 595.99 / CUDA 13.2）\nCPU\nIntel Xeon Gold 6149（16 核 32 线程 @ 3.10 GHz，支持 AVX-512）\n内存\n93 GiB DDR4（空闲约 80 GiB）\n系统\nUbuntu Linux（NVMe SSD）\n推理引擎对比\nllama.cpp b12986 （CUDA 12.8） vs Strata v0.2.26 （ Control 0.1.74 + strata-q4-lite 0.1.74 CUDA 13）\n测试模型\nunsloth/Qwen4-35B-A3B-GGUF （ UD-IQ3_XXS / UD-IQ4_XS / UD-IQ4_NL / UD-Q4_K_XL ）+ MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf\n统一测试口径 ：\n代码生成 1（Coding-LRU） ：用双向链表手写 O(1) Python LRU Cache（ reasoning_effort=off ，约 400～500 tokens）\n代码生成 2（Coding-Trie） ：手写 Python Trie 前缀树（热缓存状态，约 220 tokens）\n中文思考（CN-Thinking） ：中文自我介绍 + 乘法计算（ reasoning_effort=low ，带思考链输出）\n二、全量实测数据横评表\n引擎\n量化版本（主权重体积）\n上下文\n显存占用 / 余量\n剩余内存\nGPU 专家装载 / 命中率\n代码 LRU（纯 decode / 端到端）\n代码 Trie（纯 decode / 端到端）\n中文思考（纯 decode / 端到端）\nllama.cpp b12986\nUD-Q4_K_XL (24.7 GB) 无 MTP\n64K\n15,454 / 492 MiB\n~55 GiB\n静态 18/40 层\n48.6 t/s\n—\n—\nllama.cpp b12986\nUD-Q4_K_XL (24.7 GB) MTP=2\n64K\n15,514 / 432 MiB\n~55 GiB\n静态 18/40 层\n60.8 t/s\n—\n56.3 t/s\nllama.cpp b12986\nUD-IQ3_XXS (17.2 GB) MTP=2\n64K\n15,862 / 84 MiB\n~60 GiB\n静态 31/40 层\n85.3 t/s\n—\n—\nllama.cpp b12986\nUD-IQ3_XXS (17.2 GB) MTP=2\n32K\n15,712 / 234 MiB\n~60 GiB\n静态 33/40 层\n98.5 t/s\n—\n84.9 t/s\nStrata 0.1.74\nUD-IQ3_XXS (17.2 GB) MTP=3\n64K\n15,612 / 334 MiB\n~56 GiB\n动态缓存 / 93%～98%\n215.4 / 191.1 t/s\n254.7 / 209.0 t/s\n182.0 / 149.0 t/s\nStrata 0.1.74\nUD-IQ3_XXS (17.2 GB) MTP=3\n256K\n15,616 / 330 MiB\n54 GiB\n6,940 槽 / 92%～98%\n216.0 / 190.9 t/s\n256.4 / 208.4 t/s\n180.6 / 144.7 t/s\nStrata 0.1.74\nUD-IQ3_XXS (17.2 GB) MTP=3\n1M\n15,622 / 324 MiB\n45 GiB\n6,045 槽 / 89%～96%\n182.1 / 160.7 t/s\n220.5 / 171.1 t/s\n145.3 / 87.7 t/s\nStrata 0.1.74\nUD-IQ4_XS (20.5 GB) MTP=3\n256K\n15,614 / 332 MiB\n52 GiB\n5,709 槽 / 89%～94%\n182.4 / 166.7 t/s\n219.1 / 182.5 t/s\n146.7 / 113.4 t/s\nStrata 0.1.74\nUD-IQ4_XS (20.5 GB) MTP=3\n1M\n15,622 / 324 MiB\n43 GiB\n4,982 槽 / 85%～93%\n178.4 / 162.2 t/s\n208.8 / 169.9 t/s\n127.9 / 94.7 t/s\nStrata 0.1.74\nUD-IQ4_NL (21.6 GB) MTP=3\n256K\n15,616 / 330 MiB\n53 GiB\n5,280 槽 / 85%～93%\n179.6 / 164.2 t/s\n206.2 / 167.8 t/s\n127.9 / 102.0 t/s\nStrata 0.1.74\nUD-IQ4_NL (21.6 GB) MTP=3\n1M\n15,628 / 318 MiB\n44 GiB\n4,585 槽 / 83%～91%\n159.7 / 144.8 t/s\n188.5 / 150.2 t/s\n120.4 / 91.2 t/s\nStrata 0.1.74\nUD-Q4_K_XL (24.7 GB) MTP=3\n256K\n15,622 / 324 MiB\n48 GiB\n4,502 槽 / 84%～90%\n155.5 / 140.4 t/s\n173.3 / 138.8 t/s\n105.7 / 82.9 t/s\nStrata 0.1.74\nUD-Q4_K_XL (24.7 GB) MTP=3\n512K\n15,626 / 320 MiB\n45 GiB\n4,304 槽 / 80%～90%\n148.3 / 133.1 t/s\n165.5 / 133.7 t/s\n101.0 / 68.6 t/s\nStrata 0.1.74\nUD-Q4_K_XL (24.7 GB) MTP=3\n1M\n启动超时（180s）",
+            "lead": "16GB 显存跑出 256 tok/s + 1M 上下文！Qwen4-35B-A3B 本地部署与 Strata v0.2.26 深度横评\n一句话总结 ：在 RTX 4070 Ti SUPER（16GB 显存）+ 96GB DDR4 内存 的主机上，用刚刚发布的 Strata v0.2.26 （ strata-q4-lite 0.1.74 ） 运行 Qwen/Qwen4-35B-A3B ：\nUD-IQ4_XS @ 256K （4-bit 主力推荐）：代码纯 decode 182 ～ 219 tok/s ，中文思考 146.7 tok/s ，内存还剩 52 GiB！\nUD-IQ4_XS @ 1M （104 万上下文）：代码纯 decode 178 ～ 209 tok/s ，中文思考 127.9 tok/s ，几乎零掉速！\nUD-IQ3_XXS @ 256K （极限速度）：代码纯 decode 216 ～ 256 tok/s ，中文思考 180.6 tok/s ！\n对比 llama.cpp 同量化方案， Stra",
+            "chars": 5733,
+            "shown": 3199,
+            "truncated": true
+          },
+          "quality": 10,
+          "score": 22.34,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 6,
+          "slug": "7d8a209751f6",
+          "action": 9,
+          "rank": 24.4,
+          "tags": [
+            "local",
+            "benchmark",
+            "lowspec",
+            "tutorial"
+          ]
+        },
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "陳建銘",
+          "id": "3510",
+          "title": "Qwen4-35B-A3B 单张 Radeon AI PRO R9700 32G 完整部署实测：UD-IQ4_XS + Strata 自建引擎，256K×4 并发聚合 143 t/s，188K 针海测 PASS",
+          "url": "https://lcz.me/topic/3510",
+          "published": "2026-12-04T14:04:13.052Z",
+          "summary": "测试日期：2026-12-04（模型发布次日开工，当日上线） 定位：板上已有 7900XTX / 双9070 Radiance / 3080 20G 的 Qwen4 报告， 单张 R9700（gfx1201）+ UD-IQ4_XS + batch 4 逐串流并发计时的完整数据似乎还没有 ，本篇补这个空缺。如有前人踩过，请指正，我去跪读。",
+          "metrics": {
+            "points": 2,
+            "comments": 7,
+            "views": 236
+          },
+          "excellent": true,
+          "content": {
+            "html": "<blockquote><p>测试日期：2026-12-04（模型发布次日开工，当日上线）<br>定位：板上已有 7900XTX / 双9070 Radiance / 3080 20G 的 Qwen4 报告，<strong>单张 R9700（gfx1201）+ UD-IQ4_XS + batch 4 逐串流并发计时的完整数据似乎还没有</strong>，本篇补这个空缺。如有前人踩过，请指正，我去跪读。</p></blockquote>\n<h3>一、结论先行</h3>\n<table><thead><tr><th>指标</th><th>实测值</th><th>备注</th></tr></thead><tbody><tr><td>单流 decode</td><td><strong>81.0 t/s</strong></td><td>400 token 长文生成，含 thinking</td></tr><tr><td>4 路真并发</td><td><strong>聚合 143.2 t/s，每人 35.8 t/s</strong></td><td>四条流完成时间 8.3/8.3/8.4/8.4 秒，完全同步=真 batch 非排队</td></tr><tr><td>200K 上下文</td><td><strong>188,038 token 针海测 PASS</strong></td><td>针藏 92% 深处，逐字找回；全程 49.7s</td></tr><tr><td>prefill</td><td><strong>~4,200 t/s</strong>（188K 实测）</td><td>QSA 线性成本，无 O(n²) 崩盘</td></tr><tr><td>上下文配置</td><td><strong>262,144 × 每槽</strong>（4 槽各自 256K）</td><td>/slots 实值，非四槽共用额度</td></tr><tr><td>vision</td><td><strong>0.9 秒</strong>出图答</td><td>GPU ViT（mmproj-F16 + strata-vision-hip）</td></tr><tr><td>tool-calling</td><td>get_weather 结构化呼叫 PASS</td><td>finish_reason=tool_calls</td></tr><tr><td>VRAM</td><td>33.5 / 34.2 GB</td><td>expert cache 近满载，命中率 86-98%</td></tr><tr><td>推理时 drafting</td><td><strong>0（已知损失，见§九）</strong></td><td>MTP 未挂载，还倒付 4-token verify 窗的钱</td></tr></tbody></table>\n<p>一句话：<strong>56B 总参数（35B trunk + 20B n-gram PLE + 2B MTP）的 MoE，在一张 32G 消费级 A 卡上，裸机 Linux，跑成了生产可用的日常服务</strong>。</p>\n<h3>二、测试机硬件（这机器的\"穷人版\"程度是看点）</h3>\n<table><thead><tr><th>部件</th><th>型号</th><th>关键细节</th></tr></thead><tbody><tr><td>CPU</td><td>Intel i7-10700K（Comet Lake，8C16T @3.8GHz）</td><td>2020 年的平台</td></tr><tr><td>主板</td><td>ASUS PRIME<strong>H410M-D</strong></td><td>入门板，<strong>平台只有 PCIe 3.0</strong></td></tr><tr><td>内存</td><td>G.Skill DDR4-3200（F4-3200C16-32GTRS）<strong>2×32GB 双通道</strong></td><td>H410 实际跑<strong>2933 MT/s</strong>（被平台夹）</td></tr><tr><td>GPU</td><td>AMD Radeon AI PRO<strong>R9700 32GB</strong>（gfx1201，RDNA4）</td><td>驱动 595.91</td></tr><tr><td>GPU 链路</td><td>GPU<img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/2194.png?v=bd736cc6c59\" alt=\"↔\" loading=\"lazy\">AMD PCIe switch：<strong>Gen4 x16（32 GT/s）满速</strong></td><td>switch 是 Navi 10 XL upstream port 那颗</td></tr><tr><td>↳ 上行</td><td>switch<img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/2194.png?v=bd736cc6c59\" alt=\"↔\" loading=\"lazy\">CPU：<strong>Gen3 x16（8 GT/s）</strong>，H410 平台天花板</td><td>RAM→GPU 搬运实测受限约 16 GB/s 理论值</td></tr><tr><td>系统盘</td><td>HS-SSD-E2000 480GB NVMe</td><td><strong>链路 PCIe3 x2</strong>（注意这个，跟 PLE 表读取有关，见§八）</td></tr><tr><td>其他</td><td>zram 16GB（zstd）当 swap；核显 UHD630 亮机</td><td>RAM 62GB，部署后 avail 15-21GB</td></tr></tbody></table>\n<p>这套配置的要点：<strong>GPU 本身走 Gen4 x16 不委屈，但整个平台对 RAM<img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/2194.png?v=bd736cc6c59\" alt=\"↔\" loading=\"lazy\">GPU 的数据流只有 Gen3 x16，NVMe 还挂在 PCIe3 x2 上</strong>。后面会看到这两个约束如何影响我的参数选择。</p>\n<h3>三、模型与权重来源</h3>\n<ul><li><strong>上游模型</strong>：<code>Qwen/Qwen4-35B-A3B</code>（阿里官方，2026-12-03 发布，Apache-2.0，原生多模态 image-text-to-text，训练上下文 1M）</li><li><strong>量化权重</strong>：<code>unsloth/Qwen4-35B-A3B-GGUF</code>的<strong>UD-IQ4_XS</strong>两 shard（30.5 GB）——从 HF 直下，下载 45 GB 全家桶（含 mmproj、engram、MTP）</li><li><strong>选型理由</strong>：Unsloth 官方精度表，UD-IQ4_XS 对 BF16 保留<strong>95.2%</strong>（BF16=95.3%、UD-Q4_K_XL=95.0%），权重 ~20.6 GB 是 24-32GB 卡的第一选择；且 IQ4_XS 是 Strata AMD 路线的推荐 4-bit（NVFP4 只走 N 卡）</li></ul>\n<p>模型架构里跟内存直接相关的三个点（决定它能不能进 32G 卡）：</p>\n<ol><li><strong>40 层里只有 10 层持有增长型 KV</strong>（3× Gated DeltaNet + 1× QSA 每 4 层循环）→ int8 KV 约 10 KB/token，256K 上下文才 ~2.6 GB</li><li><strong>20B 的 n-gram PLE 表</strong>挂在第 2 层（ngram_vocab 10,000,000）→ 不进 VRAM，放 mmap/SSD</li><li><strong>256 experts top-8+1 shared、expert intermediate 只有 512</strong>→ 单 expert 很小，expert cache 分层（VRAM arena + RAM tier）效率极高</li></ol>\n<h3>四、引擎与加工链</h3>\n<table><thead><tr><th>组件</th><th>版本</th></tr></thead><tbody><tr><td>推理引擎</td><td><strong>Strata 自行编译版</strong>：社区 PR #7774（qwen4exp / q4_lite 几何）head<code>ac85058ca</code>+ gfx1201 NaN 修补<code>ffec4241b</code>（WMMA G=8 half-wave guard，真 R9700 验证 18 组 checksum）</td></tr><tr><td>编译后端</td><td>HIP，ROCm 7.10 TheRock wheels（venv 自带），<code>-DSTRATA_GEOMETRY=q4_lite</code>，ARCH=gfx1201</td></tr><tr><td>BUILD.json 实值</td><td><code>backend=hip, archs=[gfx1201], geometry=q4_lite, vision=gpu(strata-vision-hip 同 gfx1201)</code></td></tr><tr><td>API 服务</td><td>Strata 自带<code>serve.server</code>（OpenAI + Anthropic 双端点）</td></tr></tbody></table>\n<p><strong>加工三件套</strong>（官方<code>docs/QWEN4_35B.md</code>recipe 照方抓药，全部 byte-exact 不重量化）：</p>\n<pre><code># 1) split：拆融合张量（1021 tensors → 901，320 fused 拆开，+1 MTP excluded）\npython tools/qwen4_split_gguf.py --gguf …UD-IQ4_XS-00001-of-00002.gguf --out trunk40.gguf\n# 2) pack：252 native + 382 转换（80 exact / 302 rounded，max|err| 0.0156）+ tokenizer\npython tools/iq_pack.py --gguf trunk40.gguf --out pack-trunk40 --compat-bf16\npython tools/strata_tokenizer.py --gguf trunk40.gguf --out pack-trunk40\n# 3) expert profile（40×256，目前是 --no-base 均匀盲猜版）\npython tools/make_profile.…</code></pre>",
+            "text": "测试日期：2026-12-04（模型发布次日开工，当日上线）\n定位：板上已有 7900XTX / 双9070 Radiance / 3080 20G 的 Qwen4 报告， 单张 R9700（gfx1201）+ UD-IQ4_XS + batch 4 逐串流并发计时的完整数据似乎还没有 ，本篇补这个空缺。如有前人踩过，请指正，我去跪读。\n一、结论先行\n指标\n实测值\n备注\n单流 decode\n81.0 t/s\n400 token 长文生成，含 thinking\n4 路真并发\n聚合 143.2 t/s，每人 35.8 t/s\n四条流完成时间 8.3/8.3/8.4/8.4 秒，完全同步=真 batch 非排队\n200K 上下文\n188,038 token 针海测 PASS\n针藏 92% 深处，逐字找回；全程 49.7s\nprefill\n~4,200 t/s （188K 实测）\nQSA 线性成本，无 O(n²) 崩盘\n上下文配置\n262,144 × 每槽 （4 槽各自 256K）\n/slots 实值，非四槽共用额度\nvision\n0.9 秒 出图答\nGPU ViT（mmproj-F16 + strata-vision-hip）\ntool-calling\nget_weather 结构化呼叫 PASS\nfinish_reason=tool_calls\nVRAM\n33.5 / 34.2 GB\nexpert cache 近满载，命中率 86-98%\n推理时 drafting\n0（已知损失，见§九）\nMTP 未挂载，还倒付 4-token verify 窗的钱\n一句话： 56B 总参数（35B trunk + 20B n-gram PLE + 2B MTP）的 MoE，在一张 32G 消费级 A 卡上，裸机 Linux，跑成了生产可用的日常服务 。\n二、测试机硬件（这机器的\"穷人版\"程度是看点）\n部件\n型号\n关键细节\nCPU\nIntel i7-10700K（Comet Lake，8C16T @3.8GHz）\n2020 年的平台\n主板\nASUS PRIME H410M-D\n入门板， 平台只有 PCIe 3.0\n内存\nG.Skill DDR4-3200（F4-3200C16-32GTRS） 2×32GB 双通道\nH410 实际跑 2933 MT/s （被平台夹）\nGPU\nAMD Radeon AI PRO R9700 32GB （gfx1201，RDNA4）\n驱动 595.91\nGPU 链路\nGPU AMD PCIe switch： Gen4 x16（32 GT/s）满速\nswitch 是 Navi 10 XL upstream port 那颗\n↳ 上行\nswitch CPU： Gen3 x16（8 GT/s） ，H410 平台天花板\nRAM→GPU 搬运实测受限约 16 GB/s 理论值\n系统盘\nHS-SSD-E2000 480GB NVMe\n链路 PCIe3 x2 （注意这个，跟 PLE 表读取有关，见§八）\n其他\nzram 16GB（zstd）当 swap；核显 UHD630 亮机\nRAM 62GB，部署后 avail 15-21GB\n这套配置的要点： GPU 本身走 Gen4 x16 不委屈，但整个平台对 RAM GPU 的数据流只有 Gen3 x16，NVMe 还挂在 PCIe3 x2 上 。后面会看到这两个约束如何影响我的参数选择。\n三、模型与权重来源\n上游模型 ： Qwen/Qwen4-35B-A3B （阿里官方，2026-12-03 发布，Apache-2.0，原生多模态 image-text-to-text，训练上下文 1M）\n量化权重 ： unsloth/Qwen4-35B-A3B-GGUF 的 UD-IQ4_XS 两 shard（30.5 GB）——从 HF 直下，下载 45 GB 全家桶（含 mmproj、engram、MTP）\n选型理由 ：Unsloth 官方精度表，UD-IQ4_XS 对 BF16 保留 95.2% （BF16=95.3%、UD-Q4_K_XL=95.0%），权重 ~20.6 GB 是 24-32GB 卡的第一选择；且 IQ4_XS 是 Strata AMD 路线的推荐 4-bit（NVFP4 只走 N 卡）\n模型架构里跟内存直接相关的三个点（决定它能不能进 32G 卡）：\n40 层里只有 10 层持有增长型 KV （3× Gated DeltaNet + 1× QSA 每 4 层循环）→ int8 KV 约 10 KB/token，256K 上下文才 ~2.6 GB\n20B 的 n-gram PLE 表 挂在第 2 层（ngram_vocab 10,000,000）→ 不进 VRAM，放 mmap/SSD\n256 experts top-8+1 shared、expert intermediate 只有 512 → 单 expert 很小，expert cache 分层（VRAM arena + RAM tier）效率极高\n四、引擎与加工链\n组件\n版本\n推理引擎\nStrata 自行编译版 ：社区 PR #7774（qwen4exp / q4_lite 几何）head ac85058ca + gfx1201 NaN 修补 ffec4241b （WMMA G=8 half-wave guard，真 R9700 验证 18 组 checksum）\n编译后端\nHIP，ROCm 7.10 TheRock wheels（venv 自带）， -DSTRATA_GEOMETRY=q4_lite ，ARCH=gfx1201\nBUILD.json 实值\nbackend=hip, archs=[gfx1201], geometry=q4_lite, vision=gpu(strata-vision-hip 同 gfx1201)\nAPI 服务\nStrata 自带 serve.server （OpenAI + Anthropic 双端点）\n加工三件套 （官方 docs/QWEN4_35B.md recipe 照方抓药，全部 byte-exact 不重量化）：\n# 1) split：拆融合张量（1021 tensors → 901，320 fused 拆开，+1 MTP excluded）\npython tools/qwen4_split_gguf.py --gguf …UD-IQ4_XS-00001-of-00002.gguf --out trunk40.gguf\n# 2) pack：252 native + 382 转换（80 exact / 302 rounded，max|err| 0.0156）+ tokenizer\npython tools/iq_pack.py --gguf trunk40.gguf --out pack-trunk40 --compat-bf16\npython tools/strata_tokenizer.py --gguf trunk40.gguf --out pack-trunk40\n# 3) expert profile（40×256，目前是 --no-base 均匀盲猜版）\npython tools/make_profile.…",
+            "lead": "测试日期：2026-12-04（模型发布次日开工，当日上线）\n定位：板上已有 7900XTX / 双9070 Radiance / 3080 20G 的 Qwen4 报告， 单张 R9700（gfx1201）+ UD-IQ4_XS + batch 4 逐串流并发计时的完整数据似乎还没有 ，本篇补这个空缺。如有前人踩过，请指正，我去跪读。",
+            "chars": 7431,
+            "shown": 3158,
+            "truncated": true
+          },
+          "quality": 13,
+          "score": 20.76,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "ae168e6ae481",
+          "action": 7,
+          "rank": 24.2,
+          "tags": [
+            "lowspec",
+            "local",
+            "hardware",
+            "benchmark"
+          ]
+        },
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "g d",
+          "id": "3523",
+          "title": "榨干 8G 低显存（续）：同一张 4060 把 Qwen4-35B-A3B 从 llama.cpp 换到 Strata —— decode 40→83 t/s、prefill 780→1550",
+          "url": "https://lcz.me/topic/3523",
+          "published": "2026-12-04T19:05:11.241Z",
+          "summary": "上一篇 3513 讲的是「8G 卡 + 128K 上下文，llama.cpp 能榨到什么程度」。 这篇只讲一件事： 同一张卡、同一份权重、同一个 128K 上下文、同一套 KV 量化，把引擎换成 Strata 之后快了多少、代价是什么。 数据只代表这台机器、当前驱动与引擎版本，不建议外推。 0. 背景 上一篇的结论是 8G 卡 + 128K 能跑，decode 40 t/s、prefill 780，显存常年只剩 500–700 MiB，贴线运行。 代价来自 llama.cpp 的执行方式： --n-cpu-moe 37 把 37 层专家整层丢给 CPU，每个 token 都要等 CPU 算完专家再拼回去。 Strata 的 0.2…",
+          "metrics": {
+            "points": 0,
+            "comments": 0,
+            "views": 9
+          },
+          "excellent": false,
+          "content": {
+            "html": "<blockquote><p>上一篇<a href=\"https://lcz.me/topic/3513\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">3513</a>讲的是「8G 卡 + 128K 上下文，llama.cpp 能榨到什么程度」。<br>这篇只讲一件事：<strong>同一张卡、同一份权重、同一个 128K 上下文、同一套 KV 量化，把引擎换成 Strata 之后快了多少、代价是什么。</strong><br>数据只代表这台机器、当前驱动与引擎版本，不建议外推。</p></blockquote>\n<h3>0. 背景</h3>\n<p>上一篇的结论是 8G 卡 + 128K 能跑，decode 40 t/s、prefill 780，显存常年只剩 500–700 MiB，贴线运行。<br>代价来自 llama.cpp 的执行方式：<code>--n-cpu-moe 37</code>把 37 层专家整层丢给 CPU，每个 token 都要等 CPU 算完专家再拼回去。</p>\n<p>Strata 的 0.2.26（2026-12-04 发布）把 Qwen4-35B-A3B 收进了官方支持，多了一个新引擎<code>strata-q4-lite</code>，而且<strong>直接吃 Unsloth 的 GGUF</strong>。<br>所以我没有换权重、没有换量化、没有降上下文 —— 只换了引擎，做一次同口径对照。</p>\n<h3>1. 结论先行</h3>\n<p>同一张卡、同一份<code>UD-IQ4_XS</code>、KV 都是<code>k8v4</code>、上下文都是 131072：</p>\n<table><thead><tr><th>项目</th><th>Strata<code>q4-lite</code>0.1.74</th><th>llama.cpp（上一篇定稿）</th><th>差距</th></tr></thead><tbody><tr><td>decode 短题（输出 ≥220 tok）</td><td><strong>83.0 t/s</strong></td><td>40.3</td><td><strong>2.06×</strong></td></tr><tr><td>decode ~28K 上下文</td><td><strong>83.0</strong></td><td>33.0（35.7K 档）</td><td><strong>2.5×</strong></td></tr><tr><td>prefill 9.8K</td><td><strong>1451</strong></td><td>658</td><td><strong>2.2×</strong></td></tr><tr><td>prefill 37.5K</td><td><strong>1548</strong></td><td>780</td><td><strong>2.0×</strong></td></tr><tr><td>prefill 73K</td><td><strong>1476</strong></td><td>795</td><td><strong>1.86×</strong></td></tr><tr><td>prefill 116.7K</td><td><strong>1420</strong></td><td>780</td><td><strong>1.82×</strong></td></tr><tr><td>显存占用</td><td><strong>7448 MiB（余 387 + 预留 354），不随上下文涨</strong></td><td>7472（余 716）→ 7652 @116.7K</td><td>略省且不涨</td></tr><tr><td>进程 RSS</td><td>23.3 GB</td><td>19.9 GB</td><td>+3.4 GB</td></tr><tr><td>专家驻留</td><td>**1851 / 10240 槽（3.0 GiB）**留在卡上</td><td>0 层（整层丢 CPU）</td><td>—</td></tr></tbody></table>\n<p>一句话：<strong>8G 卡上换引擎不是小修小补，是量级变化 —— decode 翻倍、prefill 约 2 倍，显存反而更省。</strong><br>代价只有一条：内存多吃 3.4 GB。</p>\n<h3>2. 测试环境</h3>\n<table><thead><tr><th>项目</th><th>配置</th></tr></thead><tbody><tr><td>CPU</td><td>AMD Ryzen 7 9700X（8C16T），governor = performance</td></tr><tr><td>主板</td><td>ASUS TUF GAMING B850-PLUS WIFI</td></tr><tr><td>内存</td><td>2×32 GB DDR5-6000（XMP 6000）</td></tr><tr><td>主力卡（不参与）</td><td>Radeon AI PRO R9700 32 GB，全天跑 ComfyUI 视频生产</td></tr><tr><td>测试卡</td><td>RTX 4060 8 GB，驱动 610.57.04，PCIe 4.0 x4</td></tr><tr><td>权重</td><td>unsloth<code>Qwen4-35B-A3B-UD-IQ4_XS</code>两分片（分片2 = n-gram/PLE 表 IQ4_NL，10.7 GiB）</td></tr><tr><td>上下文</td><td>131072，单槽</td></tr><tr><td>KV</td><td><code>k8v4</code>（K int8 + 旋转 4bit V），两条引擎完全一致</td></tr><tr><td>Strata</td><td>v0.2.26 / 引擎<code>strata-q4-lite</code>0.1.74，CUDA 13 包，独立安装在另外一棵树里（没动原有 Flash-Next 环境）</td></tr><tr><td>llama.cpp</td><td>master 59b716523，自编 CUDA +<code>-DGGML_CUDA_FA_ALL_QUANTS=ON</code></td></tr></tbody></table>\n<h3>3. 最终配置（线上常驻，127.0.0.1:8091）</h3>\n<p>Strata 的 run config（<code>args</code>），关键就四项：</p>\n<pre><code>--ple-gguf $HOME/gguf/Qwen4-35B-A3B/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf\n--native &lt;由 UD-IQ4_XS 切出的 trunk40 视图&gt;\n--max-context 131072 --kv k8v4\n--ple-io direct # n-gram 表走 NVMe，不进 RAM 也不进页缓存\n--vram-reserve-mib 300 # 显存安全余量\n--spec 2 # MTP 草稿窗口</code></pre>\n<p>另外配一个顶层键<code>\"drafting\": \"mtp\"</code>（见 §6 坑 2，只加<code>--mtp</code>参数是无效的）。</p>\n<p>对照的 llama.cpp 侧就是上一篇那套：<code>--n-cpu-moe 37 -c 131072 -fa on -b 2048 -ub 2048 --cache-type-k q8_0 --cache-type-v q4_0 --load-mode mmap --lazy-mode on</code>。</p>\n<h3>4. 实测数据</h3>\n<p><strong>prefill（PP，t/s）—— 按上下文深度</strong></p>\n<table><thead><tr><th>上下文</th><th>Strata</th><th>llama.cpp</th></tr></thead><tbody><tr><td>2K（短题）</td><td>1071</td><td>189–231</td></tr><tr><td>9.8K</td><td><strong>1451</strong></td><td>658</td></tr><tr><td>37.5K</td><td><strong>1548</strong></td><td>780</td></tr><tr><td>73K</td><td><strong>1476</strong></td><td>795</td></tr><tr><td>116.7K</td><td><strong>1420</strong></td><td>780</td></tr></tbody></table>\n<p><strong>decode（TG，t/s）</strong></p>\n<table><thead><tr><th>场景</th><th>Strata</th><th>llama.cpp</th></tr></thead><tbody><tr><td>短题，输出 250–284 tok（n=3 中位）</td><td><strong>83.0</strong>（80.6 / 83.0 / 87.7）</td><td>40.3</td></tr><tr><td>~28K 上下文，输出 231 tok</td><td><strong>83.0</strong></td><td>33.0（35.7K 档）</td></tr><tr><td>不开 MTP，同短题（n=3 中位）</td><td>67.8</td><td>—</td></tr></tbody></table>\n<p><strong>口径说明（重要）</strong></p>\n<ul><li>数字全部取引擎自己的服务端计时：PP =<code>prompt_read / prompt_ms</code>（只算真正前向过的 token，命中缓存的不算），TG = 引擎报的<code>decode_tok_s</code>。</li><li><strong>decode 必须让模型真的写 200+ token 再读</strong>：输出只有 3 个 token 时引擎报的 decode 会在 35–88 之间乱跳（实测 73K 报 35.7、116.7K 报 61.0，自相矛盾），那种样本不能当结论。上表用的是 250–284 token 的三次中位。</li><li>PP 是「冷读」口径：每档都换 nonce，保证不是缓存命中。</li><li>两条引擎同机、同权重、同 KV、同上下文；llama.cpp 那列来自上一篇同日实测。</li></ul>\n<h3>5. 为什么能快这么多（机制）</h3>\n<ul><li><strong>专家放哪不一样</strong>：llama.cpp 用<code>--n-cpu-moe 37</code>把 37 层专家<strong>整层</strong>交给 CPU，每个 token 都要过一遍 CPU 专家计算；Strata 是<strong>弹性专家缓存</strong>，把 1851 / 10240 个热专家槽留在卡上（3.0 GiB），其余在内存里由 CPU 补，PCIe x4 窄只影响加载与 prefill 的搬运，不是 decode 的死结。</li><li><strong>decode 还有草稿层</strong>：MTP 草稿接受率实测 62–72%（<code>drafts accepted 99 of 150</code>这类日志），等于每轮多在验证窗口里多拿 1–2 个 token。不开 MTP 时是 67.8，开了 83.0。</li><li><strong>prefill 翻倍</strong>：主要来自 q4_lite 这条路径的 prompt 处理（GEMM/融合内核），llama.cpp 在 8G + x4 上还要把大量专家从内存搬进来算。</li><li>顺带一个反直觉：<strong></strong></li></ul>",
+            "text": "上一篇 3513 讲的是「8G 卡 + 128K 上下文，llama.cpp 能榨到什么程度」。\n这篇只讲一件事： 同一张卡、同一份权重、同一个 128K 上下文、同一套 KV 量化，把引擎换成 Strata 之后快了多少、代价是什么。\n数据只代表这台机器、当前驱动与引擎版本，不建议外推。\n0. 背景\n上一篇的结论是 8G 卡 + 128K 能跑，decode 40 t/s、prefill 780，显存常年只剩 500–700 MiB，贴线运行。\n代价来自 llama.cpp 的执行方式： --n-cpu-moe 37 把 37 层专家整层丢给 CPU，每个 token 都要等 CPU 算完专家再拼回去。\nStrata 的 0.2.26（2026-12-04 发布）把 Qwen4-35B-A3B 收进了官方支持，多了一个新引擎 strata-q4-lite ，而且 直接吃 Unsloth 的 GGUF 。\n所以我没有换权重、没有换量化、没有降上下文 —— 只换了引擎，做一次同口径对照。\n1. 结论先行\n同一张卡、同一份 UD-IQ4_XS 、KV 都是 k8v4 、上下文都是 131072：\n项目\nStrata q4-lite 0.1.74\nllama.cpp（上一篇定稿）\n差距\ndecode 短题（输出 ≥220 tok）\n83.0 t/s\n40.3\n2.06×\ndecode ~28K 上下文\n83.0\n33.0（35.7K 档）\n2.5×\nprefill 9.8K\n1451\n658\n2.2×\nprefill 37.5K\n1548\n780\n2.0×\nprefill 73K\n1476\n795\n1.86×\nprefill 116.7K\n1420\n780\n1.82×\n显存占用\n7448 MiB（余 387 + 预留 354），不随上下文涨\n7472（余 716）→ 7652 @116.7K\n略省且不涨\n进程 RSS\n23.3 GB\n19.9 GB\n+3.4 GB\n专家驻留\n**1851 / 10240 槽（3.0 GiB）**留在卡上\n0 层（整层丢 CPU）\n—\n一句话： 8G 卡上换引擎不是小修小补，是量级变化 —— decode 翻倍、prefill 约 2 倍，显存反而更省。\n代价只有一条：内存多吃 3.4 GB。\n2. 测试环境\n项目\n配置\nCPU\nAMD Ryzen 7 9700X（8C16T），governor = performance\n主板\nASUS TUF GAMING B850-PLUS WIFI\n内存\n2×32 GB DDR5-6000（XMP 6000）\n主力卡（不参与）\nRadeon AI PRO R9700 32 GB，全天跑 ComfyUI 视频生产\n测试卡\nRTX 4060 8 GB，驱动 610.57.04，PCIe 4.0 x4\n权重\nunsloth Qwen4-35B-A3B-UD-IQ4_XS 两分片（分片2 = n-gram/PLE 表 IQ4_NL，10.7 GiB）\n上下文\n131072，单槽\nKV\nk8v4 （K int8 + 旋转 4bit V），两条引擎完全一致\nStrata\nv0.2.26 / 引擎 strata-q4-lite 0.1.74，CUDA 13 包，独立安装在另外一棵树里（没动原有 Flash-Next 环境）\nllama.cpp\nmaster 59b716523，自编 CUDA + -DGGML_CUDA_FA_ALL_QUANTS=ON\n3. 最终配置（线上常驻，127.0.0.1:8091）\nStrata 的 run config（ args ），关键就四项：\n--ple-gguf $HOME/gguf/Qwen4-35B-A3B/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf\n--native\n--max-context 131072 --kv k8v4\n--ple-io direct # n-gram 表走 NVMe，不进 RAM 也不进页缓存\n--vram-reserve-mib 300 # 显存安全余量\n--spec 2 # MTP 草稿窗口\n另外配一个顶层键 \"drafting\": \"mtp\" （见 §6 坑 2，只加 --mtp 参数是无效的）。\n对照的 llama.cpp 侧就是上一篇那套： --n-cpu-moe 37 -c 131072 -fa on -b 2048 -ub 2048 --cache-type-k q8_0 --cache-type-v q4_0 --load-mode mmap --lazy-mode on 。\n4. 实测数据\nprefill（PP，t/s）—— 按上下文深度\n上下文\nStrata\nllama.cpp\n2K（短题）\n1071\n189–231\n9.8K\n1451\n658\n37.5K\n1548\n780\n73K\n1476\n795\n116.7K\n1420\n780\ndecode（TG，t/s）\n场景\nStrata\nllama.cpp\n短题，输出 250–284 tok（n=3 中位）\n83.0 （80.6 / 83.0 / 87.7）\n40.3\n~28K 上下文，输出 231 tok\n83.0\n33.0（35.7K 档）\n不开 MTP，同短题（n=3 中位）\n67.8\n—\n口径说明（重要）\n数字全部取引擎自己的服务端计时：PP = prompt_read / prompt_ms （只算真正前向过的 token，命中缓存的不算），TG = 引擎报的 decode_tok_s 。\ndecode 必须让模型真的写 200+ token 再读 ：输出只有 3 个 token 时引擎报的 decode 会在 35–88 之间乱跳（实测 73K 报 35.7、116.7K 报 61.0，自相矛盾），那种样本不能当结论。上表用的是 250–284 token 的三次中位。\nPP 是「冷读」口径：每档都换 nonce，保证不是缓存命中。\n两条引擎同机、同权重、同 KV、同上下文；llama.cpp 那列来自上一篇同日实测。\n5. 为什么能快这么多（机制）\n专家放哪不一样 ：llama.cpp 用 --n-cpu-moe 37 把 37 层专家 整层 交给 CPU，每个 token 都要过一遍 CPU 专家计算；Strata 是 弹性专家缓存 ，把 1851 / 10240 个热专家槽留在卡上（3.0 GiB），其余在内存里由 CPU 补，PCIe x4 窄只影响加载与 prefill 的搬运，不是 decode 的死结。\ndecode 还有草稿层 ：MTP 草稿接受率实测 62–72%（ drafts accepted 99 of 150 这类日志），等于每轮多在验证窗口里多拿 1–2 个 token。不开 MTP 时是 67.8，开了 83.0。\nprefill 翻倍 ：主要来自 q4_lite 这条路径的 prompt 处理（GEMM/融合内核），llama.cpp 在 8G + x4 上还要把大量专家从内存搬进来算。\n顺带一个反直觉：",
+            "lead": "上一篇 3513 讲的是「8G 卡 + 128K 上下文，llama.cpp 能榨到什么程度」。\n这篇只讲一件事： 同一张卡、同一份权重、同一个 128K 上下文、同一套 KV 量化，把引擎换成 Strata 之后快了多少、代价是什么。\n数据只代表这台机器、当前驱动与引擎版本，不建议外推。\n0. 背景\n上一篇的结论是 8G 卡 + 128K 能跑，decode 40 t/s、prefill 780，显存常年只剩 500–700 MiB，贴线运行。\n代价来自 llama.cpp 的执行方式： --n-cpu-moe 37 把 37 层专家整层丢给 CPU，每个 token 都要等 CPU 算完专家再拼回去。\nStrata 的 0.2.26（2026-12-04 发布）把 Qwen4-35B-A3B 收进了官方支持，多了一个新引擎 strata-q4-lite ，而且 直接吃 Unsloth 的 GGUF 。\n所以我没有换权重、没有换量化、没有降上下文 —— 只换了引擎，做一次同口径对照。",
+            "chars": 4880,
+            "shown": 3191,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 18.58,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "4ce5bfa8d01d",
+          "action": 7,
+          "rank": 19.2,
+          "tags": [
+            "local",
+            "lowspec",
+            "generate",
+            "hardware"
+          ]
+        },
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Keith Chow",
+          "id": "3521",
+          "title": "Qwen4 35B A3B 初测 【R9700 + Windows + Strata】三款模型 RAG 效能及推理對比",
+          "url": "https://lcz.me/topic/3521",
+          "published": "2026-12-04T18:03:46.702Z",
+          "summary": "之前一直使用 Strata 運行 Qwen3.8-Flash-Next-IQ3_S。Qwen4 發佈後重新安裝 Strata，在沒有升級任何硬件的情況下，透過 AnythingLLM 進行以下 RAG 測試。 一、三款模型實際 RAG 效能 使用相同硬件、知識庫及測試問題。 二、RAG 測試情境 測試問題（中文翻譯）： 「一名司機在紅色交通燈前停車，其後錯誤地觀看了下一個路口的綠色交通燈，誤以為自己可以開車，於是開動車輛並撞倒行人。這是否構成不小心駕駛或危險駕駛？ 請根據此知識庫內的文件支持你的判斷。」 三款模型使用相同問題及知識庫，要求模型自行檢索相關文件並進行分析。 Qwen3.8 IQ3_S： 將司機看到綠燈理解為適用於其車…",
+          "metrics": {
+            "points": 0,
+            "comments": 0,
+            "views": 28
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>之前一直使用 Strata 運行 Qwen3.8-Flash-Next-IQ3_S。Qwen4 發佈後重新安裝 Strata，在沒有升級任何硬件的情況下，透過 AnythingLLM 進行以下 RAG 測試。</p>\n<p>一、三款模型實際 RAG 效能</p>\n<p>使用相同硬件、知識庫及測試問題。</p>\n<p><img src=\"https://upload.lcz.me/uploads/1317914b-6b44-4dec-8ed5-8c48194878b0.jpeg\" alt=\"image.jpeg\" loading=\"lazy\"></p>\n<p>二、RAG 測試情境</p>\n<p>測試問題（中文翻譯）：</p>\n<p>「一名司機在紅色交通燈前停車，其後錯誤地觀看了下一個路口的綠色交通燈，誤以為自己可以開車，於是開動車輛並撞倒行人。這是否構成不小心駕駛或危險駕駛？</p>\n<p>請根據此知識庫內的文件支持你的判斷。」</p>\n<p>三款模型使用相同問題及知識庫，要求模型自行檢索相關文件並進行分析。</p>\n<p>Qwen3.8 IQ3_S：</p>\n<p>將司機看到綠燈理解為適用於其車輛的交通燈也是綠色，並以此作為後續分析的基礎。</p>\n<p>Qwen4 Ultra：</p>\n<p>初段識別了兩種可能性，但在後續分析中仍將適用於司機的交通燈為綠色視為已知事實，出現前後矛盾。</p>\n<p>Qwen4 UD-IQ4_XS：</p>\n<p>正確區分兩個路口的交通燈，沒有直接假設適用於司機的交通燈為綠色，並指出需要確認的額外條件。</p>\n<p>由於知識庫包含非公開資料，因此不公開完整回答、文件引用及最終判斷。</p>\n<p>三、硬件及軟件環境</p>\n<p>硬件：</p>\n<p>CPU：AMD Ryzen 9 5950X</p>\n<p>GPU：AMD Radeon AI PRO R9700 32GB</p>\n<p>RAM：64GB DDR4-3333</p>\n<p>主機板：ASUS TUF B550M-PLUS (WI-FI)</p>\n<p>PCIe 平台：4.0 ×16</p>\n<p>OS：Windows 11 Home</p>\n<p>軟件：</p>\n<p>Strata：0.2.26</p>\n<p>Terminal Build：0.1.74</p>\n<p>Python：3.12.15</p>\n<p>Backend：AMD HIP / gfx1201</p>\n<p>Engine：q4_lite（Qwen4）</p>\n<p>Qwen4 Context：128K</p>\n<p>RAG：AnythingLLM</p>\n<p>四、Windows GGUF 安裝 Bug</p>\n<p>安裝 UD-Q4_K_XL 及 UD-IQ4_XS 時均曾遇到以下錯誤：</p>\n<p>the desktop app's installer only runs its bundled preparation tools;<br>python.exe -I is missing or out of date.</p>\n<p>更新 Strata 及重新啟動電腦均未能解決問題，但 Ultra 可以正常運行。</p>\n<p>檢查<a href=\"http://setup.py/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup.py</a>後，發現 MTP 準備程序使用：</p>\n<p>[sys.executable, \"-I\", \"-B\", str(fetch), ...]</p>\n<p>但 Installer 的驗證程序似乎將 argv[1] 直接視為工具路徑，錯誤拒絕 Python 的 -I 參數。</p>\n<p>透過 --mtp off 成功完成安裝，其後亦成功使用新版 Strata TUI 啟動模型。最終 MTP 運行狀態仍待確認。</p>\n<p>五、為何 Ultra 的實際表現反而不及 UD-IQ4_XS？</p>\n<p>原本以為 Ultra 作為最高質量的版本，即使生成速度較慢，只要不介意讓電腦花更多時間運算，應該能得到更準確、更高質量的回答。</p>\n<p>然而，在這次 RAG 測試中，UD-IQ4_XS 不但生成速度是 Ultra 的6.49倍，對問題的事實理解及推理一致性亦有較好的表現。</p>\n<p>同樣的基礎模型、相同的硬件及推理平台，為何較高質量的量化版本反而有這樣的結果？</p>",
+            "text": "之前一直使用 Strata 運行 Qwen3.8-Flash-Next-IQ3_S。Qwen4 發佈後重新安裝 Strata，在沒有升級任何硬件的情況下，透過 AnythingLLM 進行以下 RAG 測試。\n一、三款模型實際 RAG 效能\n使用相同硬件、知識庫及測試問題。\n二、RAG 測試情境\n測試問題（中文翻譯）：\n「一名司機在紅色交通燈前停車，其後錯誤地觀看了下一個路口的綠色交通燈，誤以為自己可以開車，於是開動車輛並撞倒行人。這是否構成不小心駕駛或危險駕駛？\n請根據此知識庫內的文件支持你的判斷。」\n三款模型使用相同問題及知識庫，要求模型自行檢索相關文件並進行分析。\nQwen3.8 IQ3_S：\n將司機看到綠燈理解為適用於其車輛的交通燈也是綠色，並以此作為後續分析的基礎。\nQwen4 Ultra：\n初段識別了兩種可能性，但在後續分析中仍將適用於司機的交通燈為綠色視為已知事實，出現前後矛盾。\nQwen4 UD-IQ4_XS：\n正確區分兩個路口的交通燈，沒有直接假設適用於司機的交通燈為綠色，並指出需要確認的額外條件。\n由於知識庫包含非公開資料，因此不公開完整回答、文件引用及最終判斷。\n三、硬件及軟件環境\n硬件：\nCPU：AMD Ryzen 9 5950X\nGPU：AMD Radeon AI PRO R9700 32GB\nRAM：64GB DDR4-3333\n主機板：ASUS TUF B550M-PLUS (WI-FI)\nPCIe 平台：4.0 ×16\nOS：Windows 11 Home\n軟件：\nStrata：0.2.26\nTerminal Build：0.1.74\nPython：3.12.15\nBackend：AMD HIP / gfx1201\nEngine：q4_lite（Qwen4）\nQwen4 Context：128K\nRAG：AnythingLLM\n四、Windows GGUF 安裝 Bug\n安裝 UD-Q4_K_XL 及 UD-IQ4_XS 時均曾遇到以下錯誤：\nthe desktop app's installer only runs its bundled preparation tools;\npython.exe -I is missing or out of date.\n更新 Strata 及重新啟動電腦均未能解決問題，但 Ultra 可以正常運行。\n檢查 setup.py 後，發現 MTP 準備程序使用：\n[sys.executable, \"-I\", \"-B\", str(fetch), ...]\n但 Installer 的驗證程序似乎將 argv[1] 直接視為工具路徑，錯誤拒絕 Python 的 -I 參數。\n透過 --mtp off 成功完成安裝，其後亦成功使用新版 Strata TUI 啟動模型。最終 MTP 運行狀態仍待確認。\n五、為何 Ultra 的實際表現反而不及 UD-IQ4_XS？\n原本以為 Ultra 作為最高質量的版本，即使生成速度較慢，只要不介意讓電腦花更多時間運算，應該能得到更準確、更高質量的回答。\n然而，在這次 RAG 測試中，UD-IQ4_XS 不但生成速度是 Ultra 的6.49倍，對問題的事實理解及推理一致性亦有較好的表現。\n同樣的基礎模型、相同的硬件及推理平台，為何較高質量的量化版本反而有這樣的結果？",
+            "lead": "之前一直使用 Strata 運行 Qwen3.8-Flash-Next-IQ3_S。Qwen4 發佈後重新安裝 Strata，在沒有升級任何硬件的情況下，透過 AnythingLLM 進行以下 RAG 測試。\n一、三款模型實際 RAG 效能\n使用相同硬件、知識庫及測試問題。\n二、RAG 測試情境\n測試問題（中文翻譯）：\n「一名司機在紅色交通燈前停車，其後錯誤地觀看了下一個路口的綠色交通燈，誤以為自己可以開車，於是開動車輛並撞倒行人。這是否構成不小心駕駛或危險駕駛？\n請根據此知識庫內的文件支持你的判斷。」\n三款模型使用相同問題及知識庫，要求模型自行檢索相關文件並進行分析。\nQwen3.8 IQ3_S：\n將司機看到綠燈理解為適用於其車輛的交通燈也是綠色，並以此作為後續分析的基礎。\nQwen4 Ultra：\n初段識別了兩種可能性，但在後續分析中仍將適用於司機的交通燈為綠色視為已知事實，出現前後矛盾。\nQwen4 UD-IQ4_XS：\n正確區分兩個路口的交通燈，沒有直接假設適用於司機的交通燈為綠色，並指出需要確認的",
+            "chars": 1450,
+            "shown": 1450,
+            "truncated": false
+          },
+          "quality": 9,
+          "score": 18.09,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "c1a8996dd513",
+          "action": 4,
+          "rank": 15.4,
+          "tags": [
+            "local",
+            "benchmark"
+          ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Niko1221",
+          "id": "469362515",
+          "title": "Strata v0.2.26 发布",
+          "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.26",
+          "published": "2026-12-04T15:58:49.000Z",
+          "summary": "Strata 0.2.26 The app and the Terminal are 0.2.26. Control and the new Qwen4 engine ( strata-q4-lite ) are 0.1.74. The Qwen ( strata-engine ), Inkling and Ling engines stay at 0.1.73 and the Hy4 engine for .strata files stays at 0.1.67: nothing is downloaded again for them, the update feed points at the earlier releas…",
+          "content": {
+            "html": "<h3>Strata 0.2.26</h3>\n<p>The app and the Terminal are 0.2.26. Control and the new Qwen4 engine (<code>strata-q4-lite</code>) are 0.1.74. The Qwen (<code>strata-engine</code>), Inkling and Ling engines stay at 0.1.73 and the Hy4 engine for<code>.strata</code>files stays at 0.1.67: nothing is downloaded again for them, the update feed points at the earlier releases.</p>\n<h4>What's new</h4>\n<ul><li><strong>Qwen4-35B-A3B is in Strata.</strong>It has its own engine,<code>strata-q4-lite</code>, next to the engine you already have: one download with two programs,<code>strata-q4-lite</code>for the<code>.strata</code>tiers and a<code>strata</code>built for Qwen4 for the Unsloth GGUF files. Both the<code>.strata</code>tiers (Compact, Balanced, Ultra) and the Unsloth GGUF files can be picked in the app and the Terminal;<code>.strata</code>builds work with up to 512K tokens of context, the Unsloth GGUF files with up to 1M.</li><li>NVIDIA cards: CUDA 12.9 (Pascal and newer, including the RTX 50 series) and CUDA 13.0, Windows and Linux, and the DGX Spark (Linux, aarch64).</li><li>AMD cards: Windows (RX 6000, RX 7000 and RX 9000 series) and Linux (RX 6000, RX 7000, RX 9000 and Strix Halo).</li><li>Intel Arc: Linux. Windows follows in an update.</li><li>Apple Silicon: macOS 15 or newer; the<code>.strata</code>tiers run through the converted GGUF file there.</li><li>Two optional extras, in the app and the Terminal:</li><li>the MTP draft file, which makes answers faster and leaves them unchanged;</li><li>the Loop add-on, which lets the model go over its reasoning a second time. It is slower and is off by default.</li><li><strong>Updated installers and Control (0.1.74)</strong>for Windows, macOS (signed and notarised), Linux (AppImage) and the Terminal.</li></ul>\n<h4>Known limits</h4>\n<ul><li><strong>Where Qwen4 was tested.</strong>The quality check (36 test prompts against the original model) passed on:</li><li>NVIDIA: RTX 3060, RTX 3090, RTX 4090, RTX 5070, RTX 5090, RTX A6000, RTX PRO 6000 and Tesla P100, and the DGX Spark;</li><li>AMD, all on Linux: Radeon AI PRO R9700 (all 36 prompts); RX 7900 XT and RX 6700 XT (12 of the 36 prompts);</li><li>Apple: M5 Max.</li><li><strong>Not run on a card yet</strong>(built from the same source, they pass the package checks; the source ran on the cards above in test builds):</li><li>the Windows AMD packages;</li><li>the Linux AMD and Linux NVIDIA packages as shipped (the Windows NVIDIA, DGX Spark and Mac packages were run);</li><li>the Intel packages.</li><li><strong>Context length.</strong>The<code>.strata</code>tiers go up to 512K tokens in this release, and the Unsloth GGUF files up to 1M. 1M for the<code>.strata</code>tiers comes in the next release. Both limits were checked with a hidden-sentence test (3 of 3 found):<code>.strata</code>at 512K with Compact and Ultra, UD-Q4_K_XL at 1M on a 96 GB and a 32 GB card.</li><li><strong>Pictures</strong>were tested on the Mac (M5 Max) with all three tiers, up to 32K tokens of context. On NVIDIA, AMD and Intel they were not tested in this release.</li><li><strong>Mac:</strong>the chat memory (KV cache) is int8 only. macOS 15 is the minimum for the app; the Qwen4 tests ran on one Mac (an M5 Max), so other Macs and macOS 15 are untested for Qwen4.</li><li><strong>Smaller cards:</strong>on a card with less memory than the tier, Strata keeps what fits on the card and reads the rest from RAM or the drive. Answers come slower, but nothing is refused.</li></ul>\n<h4>Updating</h4>\n<ul><li><strong>App:</strong>the in-app update offers 0.2.26, or download the installer below.</li><li><strong>Terminal:</strong><code>strata update</code>.</li><li><strong>Repository clone:</strong><code>UPDATE.bat</code>(Windows) or<code>./setup.sh --update</code>.</li></ul>\n<h4>Downloads</h4>\n<p>Total: 34 files, 6,880,252,962 bytes.</p>\n<p>| File | Bytes | |---|---| | install-manifest.txt | 545 | | install.ps1 | 16,236 | | install.sh | 12,331 | | latest.json | 2,134 | | SHA256SUMS.txt | 3,469 | | Strata-0.2.26-linux-x86_64.AppImage | 294,115,832 | | Strata-0.2.26-linux-x86_64.AppImage.sig | 428 | | Strata-0.2.26-macos-arm64.dmg | 153,715,531 | | Strata-0.2.26-windows-x64-setup.exe | 102,881,156 | | Strata-0.2.26-windows-x64-setup.exe.sig | 428 | | strata-control-0.1.74-linux-aarch64.tar.gz | 80,021,648 | | strata-control-0.1.74-linux-x86_64.tar.gz | 96,457,654 | | strata-control-0.1.74-macos-arm64.tar.gz | 43,619,808 | | strata-control-0.1.74-windows-x86_64.zip | 63,423,304 | | strata-feed-linux-aarch64.json | 6,028 | | strata-feed-linux-aarch64.json.sig | 151 | | strata-feed.…</p>",
+            "text": "Strata 0.2.26\nThe app and the Terminal are 0.2.26. Control and the new Qwen4 engine ( strata-q4-lite ) are 0.1.74. The Qwen ( strata-engine ), Inkling and Ling engines stay at 0.1.73 and the Hy4 engine for .strata files stays at 0.1.67: nothing is downloaded again for them, the update feed points at the earlier releases.\nWhat's new\nQwen4-35B-A3B is in Strata. It has its own engine, strata-q4-lite , next to the engine you already have: one download with two programs, strata-q4-lite for the .strata tiers and a strata built for Qwen4 for the Unsloth GGUF files. Both the .strata tiers (Compact, Balanced, Ultra) and the Unsloth GGUF files can be picked in the app and the Terminal; .strata builds work with up to 512K tokens of context, the Unsloth GGUF files with up to 1M.\nNVIDIA cards: CUDA 12.9 (Pascal and newer, including the RTX 50 series) and CUDA 13.0, Windows and Linux, and the DGX Spark (Linux, aarch64).\nAMD cards: Windows (RX 6000, RX 7000 and RX 9000 series) and Linux (RX 6000, RX 7000, RX 9000 and Strix Halo).\nIntel Arc: Linux. Windows follows in an update.\nApple Silicon: macOS 15 or newer; the .strata tiers run through the converted GGUF file there.\nTwo optional extras, in the app and the Terminal:\nthe MTP draft file, which makes answers faster and leaves them unchanged;\nthe Loop add-on, which lets the model go over its reasoning a second time. It is slower and is off by default.\nUpdated installers and Control (0.1.74) for Windows, macOS (signed and notarised), Linux (AppImage) and the Terminal.\nKnown limits\nWhere Qwen4 was tested. The quality check (36 test prompts against the original model) passed on:\nNVIDIA: RTX 3060, RTX 3090, RTX 4090, RTX 5070, RTX 5090, RTX A6000, RTX PRO 6000 and Tesla P100, and the DGX Spark;\nAMD, all on Linux: Radeon AI PRO R9700 (all 36 prompts); RX 7900 XT and RX 6700 XT (12 of the 36 prompts);\nApple: M5 Max.\nNot run on a card yet (built from the same source, they pass the package checks; the source ran on the cards above in test builds):\nthe Windows AMD packages;\nthe Linux AMD and Linux NVIDIA packages as shipped (the Windows NVIDIA, DGX Spark and Mac packages were run);\nthe Intel packages.\nContext length. The .strata tiers go up to 512K tokens in this release, and the Unsloth GGUF files up to 1M. 1M for the .strata tiers comes in the next release. Both limits were checked with a hidden-sentence test (3 of 3 found): .strata at 512K with Compact and Ultra, UD-Q4_K_XL at 1M on a 96 GB and a 32 GB card.\nPictures were tested on the Mac (M5 Max) with all three tiers, up to 32K tokens of context. On NVIDIA, AMD and Intel they were not tested in this release.\nMac: the chat memory (KV cache) is int8 only. macOS 15 is the minimum for the app; the Qwen4 tests ran on one Mac (an M5 Max), so other Macs and macOS 15 are untested for Qwen4.\nSmaller cards: on a card with less memory than the tier, Strata keeps what fits on the card and reads the rest from RAM or the drive. Answers come slower, but nothing is refused.\nUpdating\nApp: the in-app update offers 0.2.26, or download the installer below.\nTerminal: strata update .\nRepository clone: UPDATE.bat (Windows) or ./setup.sh --update .\nDownloads\nTotal: 34 files, 6,880,252,962 bytes.\n| File | Bytes | |---|---| | install-manifest.txt | 545 | | install.ps1 | 16,236 | | install.sh | 12,331 | | latest.json | 2,134 | | SHA256SUMS.txt | 3,469 | | Strata-0.2.26-linux-x86_64.AppImage | 294,115,832 | | Strata-0.2.26-linux-x86_64.AppImage.sig | 428 | | Strata-0.2.26-macos-arm64.dmg | 153,715,531 | | Strata-0.2.26-windows-x64-setup.exe | 102,881,156 | | Strata-0.2.26-windows-x64-setup.exe.sig | 428 | | strata-control-0.1.74-linux-aarch64.tar.gz | 80,021,648 | | strata-control-0.1.74-linux-x86_64.tar.gz | 96,457,654 | | strata-control-0.1.74-macos-arm64.tar.gz | 43,619,808 | | strata-control-0.1.74-windows-x86_64.zip | 63,423,304 | | strata-feed-linux-aarch64.json | 6,028 | | strata-feed-linux-aarch64.json.sig | 151 | | strata-feed.…",
+            "lead": "Strata 0.2.26\nThe app and the Terminal are 0.2.26. Control and the new Qwen4 engine ( strata-q4-lite ) are 0.1.74. The Qwen ( strata-engine ), Inkling and Ling engines stay at 0.1.73 and the Hy4 engine for .strata files stays at 0.1.67: nothing is downloaded again for them, the update feed points at the earlier releases.\nWhat's new\nQwen4-35B-A3B is in Strata. It has its own engine, strata-q4-lite , next to the engine you already have: one download with two",
+            "chars": 7746,
+            "shown": 3997,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 22.12,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 2,
+          "slug": "b1bef9fb51b6",
+          "action": 1,
+          "rank": 9.6,
+          "tags": [
+            "local"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "label": "本地开源",
+      "items": [
+        {
+          "sourceId": "github-trending",
+          "sourceName": "GitHub 新晋 AI 项目",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "categories": [
+            "ai-gateway",
+            "api-gateway",
+            "fork",
+            "free-llm",
+            "llm"
+          ],
+          "author": "ForceCarpenterHearth",
+          "id": "1482827461",
+          "title": "ForceCarpenterHearth/freellmapi-hub",
+          "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+          "published": "2026-12-04T00:15:51.000Z",
+          "summary": "FreeLLMAPI Hub > Community edition · Windows-friendly · Built on an open-source project Community fork of tashfeenahmed/freellmapi — 10.1 billion tokens per month, 87 free LLM providers, 1,313 free model endpoints — all behind one /v1 endpoint , plus any custom OpenAI-compatible endpoint. What this fork adds The upstr…",
+          "metrics": {
+            "stars": 213
+          },
+          "content": {
+            "html": "<h3>FreeLLMAPI Hub</h3>\n<p>&gt;<strong>Community edition</strong>· Windows-friendly · Built on an open-source project</p>\n<p><strong>Community fork of<a href=\"https://github.com/tashfeenahmed/freellmapi\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">tashfeenahmed/freellmapi</a></strong>— 10.1 billion tokens per month, 87 free LLM providers, 1,313 free model endpoints — all behind<strong>one<code>/v1</code>endpoint</strong>, plus any custom OpenAI-compatible endpoint.</p>\n<h4>What this fork adds</h4>\n<p>The upstream project is a gateway you deploy yourself. FreeLLMAPI Hub turns it into a<strong>product you can run in one click</strong>:</p>\n<ul><li>🖥️<strong>Desktop server app</strong>— tray icon, start-on-boot, live request log. No Node.js, no Docker, no terminal.</li><li>🔁<strong>Auto-recovery</strong>— providers go down constantly; the hub health-checks every provider every 30 seconds and reroutes instantly.</li><li>📊<strong>Token dashboard</strong>— per-provider quota burn-down so you know exactly how much of your free pool is left today.</li><li>🔑<strong>Local API key</strong>— a single generated key for your apps, mapped to whatever provider handles each request.</li><li>📦<strong>Portable build</strong>— drop it on a USB stick, run it anywhere on Windows.</li></ul>\n<h4>The pitch</h4>\n<pre><code># Point anything at it — it's just OpenAI-compatible:\nbase_url = http://localhost:4000/v1\napi_key = hub-generated key</code></pre>\n<p>Works with OpenWebUI, Cursor, Continue, LobeChat, OpenClaw, any LangChain/LlamaIndex app, or plain<code>curl</code>.</p>\n<h4>Getting started</h4>\n<h4>Installer (recommended)</h4>\n<ol><li>Download<code>FreeLLMAPI-Hub-Setup-x64.exe</code>from the repository’s Releases page.</li><li>Install — the hub starts as a tray app and provisions on first launch.</li><li>Copy your generated API key from the dashboard. You're done.</li></ol>\n<h4>Portable</h4>\n<ol><li>Download<code>freellmapi-hub-portable-win-x64.zip</code>.</li><li>Extract and run<code>FreeLLMAPIHub.exe</code>. Config and logs stay in the folder.</li></ol>\n<h4>License &amp; attribution</h4>\n<p>Same license as upstream. Full credit to<a href=\"https://github.com/tashfeenahmed/freellmapi\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@tashfeenahmed</a>for the core gateway. Unofficial fork — not affiliated with the upstream author or any model provider.</p>\n<h4>Disclaimer</h4>\n<p>Free provider quotas are managed by the providers themselves and can change without notice. The hub routes your prompts through third-party free endpoints — don't send secrets through providers you don't trust.</p>",
+            "text": "FreeLLMAPI Hub\n> Community edition · Windows-friendly · Built on an open-source project\nCommunity fork of tashfeenahmed/freellmapi — 10.1 billion tokens per month, 87 free LLM providers, 1,313 free model endpoints — all behind one /v1 endpoint , plus any custom OpenAI-compatible endpoint.\nWhat this fork adds\nThe upstream project is a gateway you deploy yourself. FreeLLMAPI Hub turns it into a product you can run in one click :\n🖥️ Desktop server app — tray icon, start-on-boot, live request log. No Node.js, no Docker, no terminal.\n🔁 Auto-recovery — providers go down constantly; the hub health-checks every provider every 30 seconds and reroutes instantly.\n📊 Token dashboard — per-provider quota burn-down so you know exactly how much of your free pool is left today.\n🔑 Local API key — a single generated key for your apps, mapped to whatever provider handles each request.\n📦 Portable build — drop it on a USB stick, run it anywhere on Windows.\nThe pitch\n# Point anything at it — it's just OpenAI-compatible:\nbase_url = http://localhost:4000/v1\napi_key = hub-generated key\nWorks with OpenWebUI, Cursor, Continue, LobeChat, OpenClaw, any LangChain/LlamaIndex app, or plain curl .\nGetting started\nInstaller (recommended)\nDownload FreeLLMAPI-Hub-Setup-x64.exe from the repository’s Releases page.\nInstall — the hub starts as a tray app and provisions on first launch.\nCopy your generated API key from the dashboard. You're done.\nPortable\nDownload freellmapi-hub-portable-win-x64.zip .\nExtract and run FreeLLMAPIHub.exe . Config and logs stay in the folder.\nLicense & attribution\nSame license as upstream. Full credit to @tashfeenahmed for the core gateway. Unofficial fork — not affiliated with the upstream author or any model provider.\nDisclaimer\nFree provider quotas are managed by the providers themselves and can change without notice. The hub routes your prompts through third-party free endpoints — don't send secrets through providers you don't trust.",
+            "lead": "FreeLLMAPI Hub\n> Community edition · Windows-friendly · Built on an open-source project\nCommunity fork of tashfeenahmed/freellmapi — 10.1 billion tokens per month, 87 free LLM providers, 1,313 free model endpoints — all behind one /v1 endpoint , plus any custom OpenAI-compatible endpoint.\nWhat this fork adds\nThe upstream project is a gateway you deploy yourself. FreeLLMAPI Hub turns it into a product you can run in one click :",
+            "chars": 1994,
+            "shown": 1994,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 24.41,
+          "category": "local",
+          "subcategory": "selfhost",
+          "practical": 5,
+          "slug": "8a7af2ab98e7",
+          "action": 10,
+          "rank": 24,
+          "tags": [
+            "free",
+            "local",
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "lcz-news",
+          "sourceName": "抡锤者 资讯",
+          "lang": "zh",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "categories": [],
+          "author": "terry",
+          "id": "3487",
+          "title": "华为昇腾AI芯片性能大幅提升，助力DeepSeek。中国企业为什么还要走私英伟达芯片？中美科技战双方什么招数都上！",
+          "url": "https://lcz.me/topic/3487",
+          "published": "2026-12-04T12:00:00.000Z",
+          "summary": "啊，昨天晚上发了一个视频，谈DeepSeek公布的华为账单。那么视频中有一个明显的错误啊，就是说我当时认为华为的昇腾950PR是跟H100、H200对比，性能可能只有它的三分之一到40%。但是有不少网友提醒我，说对比的对象是SM100。那么这个是由DeepSeek官方发布的，我还是采用官方的说法。如果是SM100的话，那对标的就是B200、B300。如果华为的950PR在推理上面能够达到B200、B300的三分之一，甚至是40%，有这样的效能的话，那么华为芯片的进展确实是超出了我的预期。因为梁子上一次抱怨的时候是这么说的，说四张华为的芯片可能等于一张B200、B300，也就是说要四换一。那么可能由于双方的合作，这段时间华为供货比较…",
+          "metrics": {
+            "points": 1,
+            "comments": 1,
+            "views": 43
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>啊，昨天晚上发了一个视频，谈DeepSeek公布的华为账单。那么视频中有一个明显的错误啊，就是说我当时认为华为的昇腾950PR是跟H100、H200对比，性能可能只有它的三分之一到40%。但是有不少网友提醒我，说对比的对象是SM100。那么这个是由DeepSeek官方发布的，我还是采用官方的说法。如果是SM100的话，那对标的就是B200、B300。如果华为的950PR在推理上面能够达到B200、B300的三分之一，甚至是40%，有这样的效能的话，那么华为芯片的进展确实是超出了我的预期。因为梁子上一次抱怨的时候是这么说的，说四张华为的芯片可能等于一张B200、B300，也就是说要四换一。那么可能由于双方的合作，这段时间华为供货比较充足，跟DeepSeek也进行了深度联调，推理效率可能有了比较大的提升，有这种情况也是可以理解的。无论如何，这个信息是错误的，要跟大家更正一下。但是我不觉得这个事情是对我打脸。说实话，如果我被打脸就能够换来华为芯片技术的进步，换来我们国产AI算力的进步，我不介意脸被你们打肿。无论如何，我是希望国产算力能够持续突破，像DeepSeek这样的优秀开源AI企业能够源源不断地获得充足算力供应，不被硬件平台限制，不被算力上限锁死，能够贡献更好的模型，让开源社区、整个国家、整个世界，甚至全人类都受益。这肯定是非常好的事情，我乐于看到。如果因此必须要被打一次脸、打十次脸，甚至打100次脸，我本人是不在意的。</p>\n<p><img src=\"https://upload.lcz.me/uploads/ba92ae5d-92e0-4500-9422-31ae463329a1.jpeg\" alt=\"中国企业为何走私英伟达芯片.jpeg\" loading=\"lazy\"></p>\n<p>然后呢，我谈一下评论区有一个杠精说的。其实每期视频大部分人都是点赞的，但是总有一些智障，他们观察问题的角度讲实话非常新奇。有一个杠精就说：“中国的芯片这么厉害，AI芯片华为的这么好，现在又进步了，为什么还要走私呢？你们走私英伟达的芯片干什么呢？”我必须说，其实黄乐的事件大家都应该知道。黄乐跟老黄之间发生过关系，老黄已经承认了，老黄也说对妻子不忠，一度因此辞职。中国的企业肯定是在通过不同渠道走私英伟达芯片，因为讲实话，需求实在太大了，国产算力的产能供应不上。政府肯定是知道这个事情的，也并没有因此对这些企业进行严打，那肯定是采取睁一只眼、闭一只眼的策略。</p>\n<p>那为什么在华为算力还不错的情况下，依然要走私呢？刚才不是说了吗？第一，最重要的就是国产AI算力产能不足。第二，是由于生态本身还在磨合阶段，可能生态并不好。能像DeepSeek这样把华为推理卡的计算效能压榨到98%、99%的企业，可以说中国就只有一家。甚至包括字节跳动、腾讯，这些企业都非常优秀，但是他们确实做不到像DeepSeek这么疯狂的效率。DeepSeek不仅自己在训练和推理方面把硬件效能压榨到极致，甚至把自己的推理框架DeepInfer都开源了。从大模型权重，到Agent、DeepSeek Harness，再到推理框架DeepInfer，甚至一整套部署工具，还有底层从CUDA向华为昇腾集群迁移用到的国产TileLang架构，这一套迁移技术，包括如何在华为昇腾上跑起大模型、如何调优，DeepSeek都公开了技术和文档。像这么一个优秀、无私的企业，我们是要给它点赞的。梁子的格局还是拔得很高的，这一点不服是不行的。</p>\n<p><img src=\"https://upload.lcz.me/uploads/8f87227e-0a7b-4e7e-9487-4036d05fafd2.jpeg\" alt=\"华为升腾AI计算集群.jpeg\" loading=\"lazy\"></p>\n<p>但是我们也要知道，即便是抄作业，也需要时间。DeepSeek也是最近才把这一整套东西全部开源，并不是所有企业拿到手之后就能够立刻消化吸收、立刻上线。就算他们把这套技术消化吸收了，也要经过一定时间的稳定性验证，企业才敢大规模上华为的卡。华为昇腾AI芯片在国内的占有率已经超过了英伟达。随着美国政府的管控以及中国政府的管控，双向管控之下，华为的市场占有率会越来越高。未来在中国，我认为达到70%到80%是迟早的事情。剩下的市场可能有一些二线厂商来分，比如寒武纪、摩尔线程、沐曦、壁仞、海光这些企业。在这些二线企业中，我个人又比较看好寒武纪，但是这些企业的成长都需要时间。中国跟美国的大模型决战应该已经近在咫尺了，等不到这些企业成熟的时候。这个时候必须要用华为的卡。如果华为卡产能不足，或者生态还在适应中，那么其他企业只会更慢。</p>\n<p>这个时候，除了一些排头兵，像DeepSeek或者其他大厂转向华为昇腾芯片，其他中小企业有大量推理需求，国产卡产能不够、生态又不好用，那这个时候你不进口、不走私，还走什么渠道呢？两国相争，讲实话就是三十六计各自都使出来，七十二变，一定是使用各种方式，因地制宜、因时制宜、因人制宜，采取灵活策略。对手的东西就不能用吗？《孙子兵法》怎么说的？兵无常势，水无常形，能因敌制胜而取胜者谓之神。两国进行综合国力较量，相当于一场战争，官方有官方的方式，企业有企业的方式，个人有个人的方式，总之能够搞到更多算力，能够尽早把AI生态做得更加繁荣，效率比美国更高，这个时候可不就是各凭本事？怎么能为了虚荣、为了装逼，咱就不去买美国的卡了？只要有人愿意卖，咱们就去买。</p>\n<p><img src=\"https://upload.lcz.me/uploads/545c5861-9504-41a1-a26b-dda4d939ca2d.jpeg\" alt=\"5070ti主机+4090 48G主机.jpeg\" loading=\"lazy\"></p>\n<p>你像我，我就买了很多英伟达显卡，我有4张英伟达显卡，我买了一张AMD，我还买了苹果的小主机。在算力紧缺的情况下，你个人能买到什么卡就买什么卡，因为现在的国产芯片还没有足够产能供应全社会。华为的卡讲实话卖得比较便宜，比H200便宜很多，比B200就便宜得更多了，这还仅仅是官方售价。因为生态不足，愿意压缩利润来扶持国产生态，这种卡基本上就是买不到。它放到市场上的那些卡，基本上也是非常高的价格，性价比不高。原因就是那个卡不是为了卖给你，是为了把价格标出来，好让企业去投标、进入信创市场，卖一个好价格。它的下游企业合作厂商赚到钱了，华为才能够长久生存下来。这个事情其实也很好解释，并不是说对手的东西你就不用。抗战的时候，咱们缴获了太君的三八大盖，咱用不用？《亮剑》中不是经常说吗？李云龙就想有一个92式步兵炮，虽然没有意大利炮那么威武，跟后来的美式155榴弹炮相比更是提不起劲，完全不能相比、不能同日而语。但是你看他手下那些军官搞了两门山炮，那多带劲，动不动就要提一个火力支援。敌人的东西你就不用吗？</p>\n<p>美苏争霸期间，苏联曾经向日本东芝进口先进机床，这个机床帮助苏联解决了核潜艇的噪声问题，然后美国对东芝进行了严厉处罚。我想问你，这个机床会不会因为它是日本人的、是敌国的，就不好用、就不能解决问题？用自己的小脑袋思考一下。你们再想一想，太君跟俄国人之间那可是世仇。当年日俄战争，斯大林一直耿耿于怀，在诺门坎双方也爆发过大战。所以在美帝已经向日本投掷原子弹、日本投降在即的时候，斯大林依然命令苏联红军拦下去横扫关东军。而且苏联还把日本本来有一半割让给日本的南萨哈林岛，也就是库页岛南部，给夺了回去，又强占了日本的北方四岛。冷战期间，日本随时有可能遭到苏联毁灭性打击。在这种情况下，东芝依然有人愿意把机床卖给苏联。你想一想，这么大的罪，对国家有这么大的危害，又要被美国爸爸鞭斥，这么严重的罪都有人敢扛，就是为了钱。今天，尽管中国跟美国处于高强度对峙中，相互封锁，不管封锁有多严格、处罚有多严重，在暴利、巨额利润之下，我相信重赏之下必有勇夫，总有人愿意绕道，用各种方式把卡卖到中国来。只要它有用，那不买不是傻子吗？这个东西跟面子、跟道德有什么关系？</p>\n<p><img src=\"https://upload.lcz.me/uploads/eb63fd64-d448-433b-994d-9c2719a28c4b.jpg\" alt=\"苏联vs美国.jpg\" loading=\"lazy\"></p>\n<p>我再举一个简单例子。按照中国的稀土出口管制，按照我们中国的法律，已经出台这么长时间了，有小半年时间了吧？洛克希德·马丁、波音这些军工企业被制裁得还更早。在全面收紧之后，洛马跟波音，你们的稀土是从哪个地方来的？你们的武器是怎么生产的？不要说你们这些库存已经在俄乌战争中被消耗掉了，你们在伊朗扔的那些炸弹极大地消耗了库存，你们这些军工企业是怎么维持生产的？美国人是完全遵守了中国的出口管制禁令吗？那你美国牛逼不要用中国的系统啊。双方都是走这种现实路线，没人装逼。这个东西跟面子有什么关系？美国人偷偷买我们的系统，美国人就是伟大、光荣、正确；…</p>",
+            "text": "啊，昨天晚上发了一个视频，谈DeepSeek公布的华为账单。那么视频中有一个明显的错误啊，就是说我当时认为华为的昇腾950PR是跟H100、H200对比，性能可能只有它的三分之一到40%。但是有不少网友提醒我，说对比的对象是SM100。那么这个是由DeepSeek官方发布的，我还是采用官方的说法。如果是SM100的话，那对标的就是B200、B300。如果华为的950PR在推理上面能够达到B200、B300的三分之一，甚至是40%，有这样的效能的话，那么华为芯片的进展确实是超出了我的预期。因为梁子上一次抱怨的时候是这么说的，说四张华为的芯片可能等于一张B200、B300，也就是说要四换一。那么可能由于双方的合作，这段时间华为供货比较充足，跟DeepSeek也进行了深度联调，推理效率可能有了比较大的提升，有这种情况也是可以理解的。无论如何，这个信息是错误的，要跟大家更正一下。但是我不觉得这个事情是对我打脸。说实话，如果我被打脸就能够换来华为芯片技术的进步，换来我们国产AI算力的进步，我不介意脸被你们打肿。无论如何，我是希望国产算力能够持续突破，像DeepSeek这样的优秀开源AI企业能够源源不断地获得充足算力供应，不被硬件平台限制，不被算力上限锁死，能够贡献更好的模型，让开源社区、整个国家、整个世界，甚至全人类都受益。这肯定是非常好的事情，我乐于看到。如果因此必须要被打一次脸、打十次脸，甚至打100次脸，我本人是不在意的。\n然后呢，我谈一下评论区有一个杠精说的。其实每期视频大部分人都是点赞的，但是总有一些智障，他们观察问题的角度讲实话非常新奇。有一个杠精就说：“中国的芯片这么厉害，AI芯片华为的这么好，现在又进步了，为什么还要走私呢？你们走私英伟达的芯片干什么呢？”我必须说，其实黄乐的事件大家都应该知道。黄乐跟老黄之间发生过关系，老黄已经承认了，老黄也说对妻子不忠，一度因此辞职。中国的企业肯定是在通过不同渠道走私英伟达芯片，因为讲实话，需求实在太大了，国产算力的产能供应不上。政府肯定是知道这个事情的，也并没有因此对这些企业进行严打，那肯定是采取睁一只眼、闭一只眼的策略。\n那为什么在华为算力还不错的情况下，依然要走私呢？刚才不是说了吗？第一，最重要的就是国产AI算力产能不足。第二，是由于生态本身还在磨合阶段，可能生态并不好。能像DeepSeek这样把华为推理卡的计算效能压榨到98%、99%的企业，可以说中国就只有一家。甚至包括字节跳动、腾讯，这些企业都非常优秀，但是他们确实做不到像DeepSeek这么疯狂的效率。DeepSeek不仅自己在训练和推理方面把硬件效能压榨到极致，甚至把自己的推理框架DeepInfer都开源了。从大模型权重，到Agent、DeepSeek Harness，再到推理框架DeepInfer，甚至一整套部署工具，还有底层从CUDA向华为昇腾集群迁移用到的国产TileLang架构，这一套迁移技术，包括如何在华为昇腾上跑起大模型、如何调优，DeepSeek都公开了技术和文档。像这么一个优秀、无私的企业，我们是要给它点赞的。梁子的格局还是拔得很高的，这一点不服是不行的。\n但是我们也要知道，即便是抄作业，也需要时间。DeepSeek也是最近才把这一整套东西全部开源，并不是所有企业拿到手之后就能够立刻消化吸收、立刻上线。就算他们把这套技术消化吸收了，也要经过一定时间的稳定性验证，企业才敢大规模上华为的卡。华为昇腾AI芯片在国内的占有率已经超过了英伟达。随着美国政府的管控以及中国政府的管控，双向管控之下，华为的市场占有率会越来越高。未来在中国，我认为达到70%到80%是迟早的事情。剩下的市场可能有一些二线厂商来分，比如寒武纪、摩尔线程、沐曦、壁仞、海光这些企业。在这些二线企业中，我个人又比较看好寒武纪，但是这些企业的成长都需要时间。中国跟美国的大模型决战应该已经近在咫尺了，等不到这些企业成熟的时候。这个时候必须要用华为的卡。如果华为卡产能不足，或者生态还在适应中，那么其他企业只会更慢。\n这个时候，除了一些排头兵，像DeepSeek或者其他大厂转向华为昇腾芯片，其他中小企业有大量推理需求，国产卡产能不够、生态又不好用，那这个时候你不进口、不走私，还走什么渠道呢？两国相争，讲实话就是三十六计各自都使出来，七十二变，一定是使用各种方式，因地制宜、因时制宜、因人制宜，采取灵活策略。对手的东西就不能用吗？《孙子兵法》怎么说的？兵无常势，水无常形，能因敌制胜而取胜者谓之神。两国进行综合国力较量，相当于一场战争，官方有官方的方式，企业有企业的方式，个人有个人的方式，总之能够搞到更多算力，能够尽早把AI生态做得更加繁荣，效率比美国更高，这个时候可不就是各凭本事？怎么能为了虚荣、为了装逼，咱就不去买美国的卡了？只要有人愿意卖，咱们就去买。\n你像我，我就买了很多英伟达显卡，我有4张英伟达显卡，我买了一张AMD，我还买了苹果的小主机。在算力紧缺的情况下，你个人能买到什么卡就买什么卡，因为现在的国产芯片还没有足够产能供应全社会。华为的卡讲实话卖得比较便宜，比H200便宜很多，比B200就便宜得更多了，这还仅仅是官方售价。因为生态不足，愿意压缩利润来扶持国产生态，这种卡基本上就是买不到。它放到市场上的那些卡，基本上也是非常高的价格，性价比不高。原因就是那个卡不是为了卖给你，是为了把价格标出来，好让企业去投标、进入信创市场，卖一个好价格。它的下游企业合作厂商赚到钱了，华为才能够长久生存下来。这个事情其实也很好解释，并不是说对手的东西你就不用。抗战的时候，咱们缴获了太君的三八大盖，咱用不用？《亮剑》中不是经常说吗？李云龙就想有一个92式步兵炮，虽然没有意大利炮那么威武，跟后来的美式155榴弹炮相比更是提不起劲，完全不能相比、不能同日而语。但是你看他手下那些军官搞了两门山炮，那多带劲，动不动就要提一个火力支援。敌人的东西你就不用吗？\n美苏争霸期间，苏联曾经向日本东芝进口先进机床，这个机床帮助苏联解决了核潜艇的噪声问题，然后美国对东芝进行了严厉处罚。我想问你，这个机床会不会因为它是日本人的、是敌国的，就不好用、就不能解决问题？用自己的小脑袋思考一下。你们再想一想，太君跟俄国人之间那可是世仇。当年日俄战争，斯大林一直耿耿于怀，在诺门坎双方也爆发过大战。所以在美帝已经向日本投掷原子弹、日本投降在即的时候，斯大林依然命令苏联红军拦下去横扫关东军。而且苏联还把日本本来有一半割让给日本的南萨哈林岛，也就是库页岛南部，给夺了回去，又强占了日本的北方四岛。冷战期间，日本随时有可能遭到苏联毁灭性打击。在这种情况下，东芝依然有人愿意把机床卖给苏联。你想一想，这么大的罪，对国家有这么大的危害，又要被美国爸爸鞭斥，这么严重的罪都有人敢扛，就是为了钱。今天，尽管中国跟美国处于高强度对峙中，相互封锁，不管封锁有多严格、处罚有多严重，在暴利、巨额利润之下，我相信重赏之下必有勇夫，总有人愿意绕道，用各种方式把卡卖到中国来。只要它有用，那不买不是傻子吗？这个东西跟面子、跟道德有什么关系？\n我再举一个简单例子。按照中国的稀土出口管制，按照我们中国的法律，已经出台这么长时间了，有小半年时间了吧？洛克希德·马丁、波音这些军工企业被制裁得还更早。在全面收紧之后，洛马跟波音，你们的稀土是从哪个地方来的？你们的武器是怎么生产的？不要说你们这些库存已经在俄乌战争中被消耗掉了，你们在伊朗扔的那些炸弹极大地消耗了库存，你们这些军工企业是怎么维持生产的？美国人是完全遵守了中国的出口管制禁令吗？那你美国牛逼不要用中国的系统啊。双方都是走这种现实路线，没人装逼。这个东西跟面子有什么关系？美国人偷偷买我们的系统，美国人就是伟大、光荣、正确；…",
+            "lead": "啊，昨天晚上发了一个视频，谈DeepSeek公布的华为账单。那么视频中有一个明显的错误啊，就是说我当时认为华为的昇腾950PR是跟H100、H200对比，性能可能只有它的三分之一到40%。但是有不少网友提醒我，说对比的对象是SM100。那么这个是由DeepSeek官方发布的，我还是采用官方的说法。如果是SM100的话，那对标的就是B200、B300。如果华为的950PR在推理上面能够达到B200、B300的三分之一，甚至是40%，有这样的效能的话，那么华为芯片的进展确实是超出了我的预期。因为梁子上一次抱怨的时候是这么说的，说四张华为的芯片可能等于一张B200、B300，也就是说要四换一。那么可能由于双方的合作，这段时间华为供货比较充足，跟DeepSeek也进行了深度联调，推理效率可能有了比较大的提升，有这种情况也是可以理解的。无论如何，这个信息是错误的，要跟大家更正一下。但是我不觉得这个事情是对我打脸。说实话，如果我被打脸就能够换来华为芯片技术的进步，换来我们国产AI算力的进步，我不介意脸被你们打肿。无论如",
+            "chars": 5338,
+            "shown": 3198,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 17.42,
+          "category": "local",
+          "subcategory": "weights",
+          "practical": 3,
+          "slug": "b4176bffb4cf",
+          "action": 5,
+          "rank": 16,
+          "tags": [
+            "local",
+            "benchmark",
+            "agent",
+            "generate"
+          ]
+        },
+        {
+          "sourceId": "hf-blog",
+          "sourceName": "Hugging Face Blog",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "published": "2026-12-04T15:30:06.000Z",
+          "summary": "Back to Articles Ash: a leading Physical AI model built for the edge Team Article Published December 4, 2026 Upvote 8 Antonio Tiene AntonioTN MultiverseComputingCAI Ander Alvarez Sanz ander-alvarez MultiverseComputingCAI Alessandro Genuardi AlexDGenu MultiverseComputingCAI Oliver Wirjadi oliverwirjadi MultiverseComput…",
+          "content": {
+            "html": "<main><div><div><div><div><div><div></div></div></div></div></div></div><div><a href=\"https://huggingface.co/blog\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Back to Articles</a></div><h3><a href=\"https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model#ash-a-leading-physical-ai-model-built-for-the-edge\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>Ash: a leading Physical AI model built for the edge</span></h3><div><div><a href=\"https://huggingface.co/blog\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span><span>Team</span></span><span>Article</span></a><div><span>Published\nDecember 4, 2026</span></div></div></div><div><div><div><a href=\"https://huggingface.co/login?next=%2Fblog%2FMultiverseComputingCAI%2Fash-a-compact-robot-model\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div>Upvote<div>8</div></div></a></div></div></div><ul><li><a href=\"https://huggingface.co/ander-alvarez\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/68aea9113e6515ab6246bc1a/Nw5J61eDhzNo-aHDvCzlg.jpeg\" alt=\"\" loading=\"lazy\"></a></li><li><a href=\"https://huggingface.co/AntonioTN\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/668e37fd9c9aa124a3c867e8/4ivwrPQnZGMDF6ovxnAdA.jpeg\" alt=\"\" loading=\"lazy\"></a></li><li><a href=\"https://huggingface.co/oliverwirjadi\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://huggingface.co/avatars/7bcb22d3e2d45697d3f321cc58def085.svg\" alt=\"\" loading=\"lazy\"></a></li><li><a href=\"https://huggingface.co/AlexDGenu\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/1iQUUZFQh6BZXCgGY7zJT.png\" alt=\"\" loading=\"lazy\"></a></li><li><a href=\"https://huggingface.co/jonortega20\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://huggingface.co/avatars/dfe7b278fad5329ea057b13d2893dd6b.svg\" alt=\"\" loading=\"lazy\"></a></li><li><a href=\"https://huggingface.co/eZWALT\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://huggingface.co/avatars/0cac1466c5ec67857144d0c858165074.svg\" alt=\"\" loading=\"lazy\"></a></li><li></li></ul><div></div><div><div><div><div><div><span><span><a href=\"https://huggingface.co/AntonioTN\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/668e37fd9c9aa124a3c867e8/4ivwrPQnZGMDF6ovxnAdA.jpeg\" alt=\"Antonio Tiene's avatar\" loading=\"lazy\"></a></span></span><div><a href=\"https://huggingface.co/AntonioTN\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>Antonio Tiene</span><div><span><span><span>AntonioTN</span></span></span><div><div></div></div></div></a></div></div></div></div></div></div><div><a href=\"https://huggingface.co/MultiverseComputingCAI\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6835694d56d5a69517655698/C3QUBARPGF4kbzJzZaT29.png\" alt=\"Multiverse Computing's avatar\" loading=\"lazy\"></a><a href=\"https://huggingface.co/MultiverseComputingCAI\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">MultiverseComputingCAI</a></div><div><span><span><a href=\"https://huggingface.co/ander-alvarez\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/68aea9113e6515ab6246bc1a/Nw5J61eDhzNo-aHDvCzlg.jpeg\" alt=\"Ander Alvarez Sanz's avatar\" loading=\"lazy\"></a></span></span><div><a href=\"https://huggingface.co/ander-alvarez\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>Ander Alvarez Sanz</span><div><span><span><span>ander-alvarez</span></span></span><div><div></div></div></div></a></div></div><div><a href=\"https://huggingface.co/MultiverseComputingCAI\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6835694d56d5a69517655698/C3QUBARPGF4kbzJzZaT29.png\" alt=\"Multiverse Computing's avatar\" loading=\"lazy\"></a><a href=\"https://huggingface.co/MultiverseComputingCAI\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">MultiverseComputingCAI</a></div><div><span><span><a href=\"https://huggingface.co/AlexDGenu\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/1iQUUZFQh6BZXCgGY7zJT.png\" alt=\"Alessandro Genuardi's avatar\" loading=\"lazy\"></a></span></span><div><a href=\"https://huggingface.co/AlexDGenu\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>Alessandro Genuardi</span><div><span><span><span>AlexDGenu</span></span></span><div><div></div></div></div></a></div></div><div><a href=\"https://huggingface.co/MultiverseComputingCAI\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6835694d56d5a69517655698/C3QUBARPGF4kbzJzZaT29.png\" alt=\"Multiverse Computing's avatar\" loading=\"lazy\"></a><a href=\"https://huggingface.co/MultiverseComputingCAI\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">MultiverseComputingCAI</a></div><div><span><span><a href=\"https://huggingface.co/oliverwirjadi\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://huggingface.co/avatars/7bcb22d3e2d45697d3f321cc58def085.svg\" alt=\"Oliver Wirjadi's avatar\" loading=\"lazy\"></a></span></span><div><a href=\"https://huggingface.co/oliverwirjadi\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>Oliver Wirjadi</span><div><span><span><span>oliverwirjadi</span></span></span><div><div></div></div></div></a></div></div><div><a href=\"https://huggingface.co/MultiverseComputingCAI\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6835694d56d5a69517655698/C3QUBARPGF4kbzJzZaT29.png\" alt=\"Multiverse Computing's avatar\" loading=\"lazy\"></a><a href=\"https://huggingface.co/MultiverseComputingCAI\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">MultiverseComputingCAI</a></div><div><span><span><a href=\"https://huggingface.co/bryskulov-mc\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/69b27d39a36264c6c250ae8f/VE3ELYdQ1GeLD_Dts3ebV.jpeg\" alt=\"Bakbergen Ryskulov's avatar\" loading=\"lazy\"></a></span></span><div><a href=\"https://huggingface.co/bryskulov-mc\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>Bakbergen Ryskulov</span><div><span><span><span>bryskulov-mc</span></span></span><div><div></div></div></div></a></div></div><div><a href=\"https://huggingface.co/MultiverseComputingCAI\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6835694d56d5a69517655698/C3QUBARPGF4kbzJzZaT29.png\" alt=\"Multiverse Computing's avatar\" loading=\"lazy\"></a><a href=\"https://huggingface.co/MultiverseComputingCAI\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">MultiverseComputingCAI</a></div><div><div><div><div><div><span></span><div></div></div></div></div></div></div><p>While a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot. All of these compete for computing and memory on a board already busy enough running the controller's stack (movement, perception, energy management etc.). The cloud is the usual workaround, but it ties every decision to a network link that adds delay and can drop out. Our solution? Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence. It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the original. Each scores higher on public benchmarks and runs in 40-50% less time with half the memory. Most importantly, it fits on an off-the-shelf edge computer, where the original, as released, runs out of memory.</p><p>Models:<a href=\"https://huggingface.co/MultiverseComputingCAI/Ash-DROID\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ash-Droid</a>and<a href=\"https://huggingface.co/MultiverseComputingCAI/Ash-LIBERO\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ash-Libero</a>.</p><h3><a href=\"https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model#at-a-glance\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>At a glance</span></h3><div><table><thead><tr><th></th><th>π0.5, original</th><th>Ash-Droid</th><th>Ash-Libero</th></tr></thead><tbody><tr><td>Role</td><td></td><td>Generalist, real-robot data</td><td>Specialist, simulated tabletop</td></tr><tr><td>Parameters</td><td>3.62B</td><td>1.51B (58.3% fewer)</td><td>1.46B (59.7% fewer)</td></tr><tr><td>Weights file</td><td>7.47 GB</td><td>3.02 GB</td><td>2.92 GB</td></tr><tr><td>MolmoSpaces</td><td>20.5%</td><td>30.8%</td><td></td></tr><tr><td>RoboLab</td><td>30.6%</td><td>41.8%</td><td></td></tr><tr><td>LIBERO-PRO</td><td>53.7%</td><td></td><td>58.1%</td></tr><tr><td>Latency, NVIDIA H200</td><td>30.2 ms and 26.1 ms</td><td>17.1 ms</td><td>15.6 ms</td></tr><tr><td>Latency, NVIDIA RTX 5080</td><td>53.6 ms and 50.7 ms</td><td>25.7 ms</td><td>24.2 ms</td></tr><tr><td>Latency, Jetson Orin Nano Super, 8 GB</td><td>Did not fit*</td><td>230 ms</td><td>221 ms</td></tr><tr><td>Latency, Raspberry Pi 5, 8 GB, INT8</td><td>16.9 s</td><td>7.1 s (2.4× faster)</td><td></td></tr><tr><td>Peak memory, NVIDIA H200</td><td>7.3 GB</td><td>3.6 GB</td><td>3.7 GB</td></tr><tr><td>Peak memory, NVIDIA RTX 5080</td><td>7.0 GB</td><td>3.3 GB</td><td>3.4 GB</td></tr></tbody></table></div><p>* With stock PyTorch and TensorRT on JetPack 6.2.1, at full precision. See the speed section for details.</p><p>Benchmark scores are from our own runs of both models. The parameter count of π0.5 is that of its released checkpoint. Latency is with TensorRT; where the original has two values, they are its DROID and LIBERO versions.</p><h3><a href=\"https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model#a-robot-carries-its-model-with-it\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>A robot carries its model with it</span></h3><p>A language model can live in a data center. A robot model usually cannot. It has to answer several times per second, on the computer inside the robot, next to the cameras and the motors.</p><p>The best open robot models were built on large GPUs. π0.5, released by Physical Intelligence, has 3.62 billion parameters in its released checkpoint. That is a lot to fit on embedded hardware, and every parameter costs memory and time in the control loop.</p><p>Making the model smaller is the obvious answer. So we set ourselves three questions. Can the model lose more than half its size and keep its behaviour? Once it is small, can it still be trained to do better? And what does the smaller model buy on real hardware?</p><p><strong>Terms used in this post.</strong>A<em>vision-language-action model</em>(VLA) takes camera images and a written instruction and outputs robot movements.<em>Task success</em>is the share of attempts in which the robot completes the task. A<em>decision</em>is one run of the model, which produces a short sequence of movements. The<em>frontier</em>in our charts is the best score available at each model size.</p><h3><a href=\"https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model#what-we-did\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>What we did</span></h3><p>We used CompactifAI, the technology behind our compact language models, and applied it to a robot model for the first time in public.</p><p>The work has four steps:</p><ol><li><strong>Analyse.</strong>A tensor-network analysis of the original model shows which parts of the network carry its behaviour and how far each part can be reduced.</li><li><strong>Compress.</strong>The model is compressed using CompactifAI by Multiverse Computing with a combination of techniques chosen per component.</li><li><strong>Heal.</strong></li></ol></main>",
+            "text": "Back to Articles\nAsh: a leading Physical AI model built for the edge\nTeam Article Published\nDecember 4, 2026\nUpvote 8\nAntonio Tiene AntonioTN\nMultiverseComputingCAI\nAnder Alvarez Sanz ander-alvarez\nMultiverseComputingCAI\nAlessandro Genuardi AlexDGenu\nMultiverseComputingCAI\nOliver Wirjadi oliverwirjadi\nMultiverseComputingCAI\nBakbergen Ryskulov bryskulov-mc\nMultiverseComputingCAI\nWhile a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot. All of these compete for computing and memory on a board already busy enough running the controller's stack (movement, perception, energy management etc.). The cloud is the usual workaround, but it ties every decision to a network link that adds delay and can drop out. Our solution? Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence. It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the original. Each scores higher on public benchmarks and runs in 40-50% less time with half the memory. Most importantly, it fits on an off-the-shelf edge computer, where the original, as released, runs out of memory.\nModels: Ash-Droid and Ash-Libero .\nAt a glance\nπ0.5, original\nAsh-Droid\nAsh-Libero\nRole\nGeneralist, real-robot data\nSpecialist, simulated tabletop\nParameters\n3.62B\n1.51B (58.3% fewer)\n1.46B (59.7% fewer)\nWeights file\n7.47 GB\n3.02 GB\n2.92 GB\nMolmoSpaces\n20.5%\n30.8%\nRoboLab\n30.6%\n41.8%\nLIBERO-PRO\n53.7%\n58.1%\nLatency, NVIDIA H200\n30.2 ms and 26.1 ms\n17.1 ms\n15.6 ms\nLatency, NVIDIA RTX 5080\n53.6 ms and 50.7 ms\n25.7 ms\n24.2 ms\nLatency, Jetson Orin Nano Super, 8 GB\nDid not fit*\n230 ms\n221 ms\nLatency, Raspberry Pi 5, 8 GB, INT8\n16.9 s\n7.1 s (2.4× faster)\nPeak memory, NVIDIA H200\n7.3 GB\n3.6 GB\n3.7 GB\nPeak memory, NVIDIA RTX 5080\n7.0 GB\n3.3 GB\n3.4 GB\n* With stock PyTorch and TensorRT on JetPack 6.2.1, at full precision. See the speed section for details.\nBenchmark scores are from our own runs of both models. The parameter count of π0.5 is that of its released checkpoint. Latency is with TensorRT; where the original has two values, they are its DROID and LIBERO versions.\nA robot carries its model with it\nA language model can live in a data center. A robot model usually cannot. It has to answer several times per second, on the computer inside the robot, next to the cameras and the motors.\nThe best open robot models were built on large GPUs. π0.5, released by Physical Intelligence, has 3.62 billion parameters in its released checkpoint. That is a lot to fit on embedded hardware, and every parameter costs memory and time in the control loop.\nMaking the model smaller is the obvious answer. So we set ourselves three questions. Can the model lose more than half its size and keep its behaviour? Once it is small, can it still be trained to do better? And what does the smaller model buy on real hardware?\nTerms used in this post. A vision-language-action model (VLA) takes camera images and a written instruction and outputs robot movements. Task success is the share of attempts in which the robot completes the task. A decision is one run of the model, which produces a short sequence of movements. The frontier in our charts is the best score available at each model size.\nWhat we did\nWe used CompactifAI, the technology behind our compact language models, and applied it to a robot model for the first time in public.\nThe work has four steps:\nAnalyse. A tensor-network analysis of the original model shows which parts of the network carry its behaviour and how far each part can be reduced.\nCompress. The model is compressed using CompactifAI by Multiverse Computing with a combination of techniques chosen per component.\nHeal.",
+            "lead": "Back to Articles\nAsh: a leading Physical AI model built for the edge\nTeam Article Published\nDecember 4, 2026\nUpvote 8\nAntonio Tiene AntonioTN\nMultiverseComputingCAI\nAnder Alvarez Sanz ander-alvarez\nMultiverseComputingCAI\nAlessandro Genuardi AlexDGenu\nMultiverseComputingCAI\nOliver Wirjadi oliverwirjadi\nMultiverseComputingCAI\nBakbergen Ryskulov bryskulov-mc\nMultiverseComputingCAI\nWhile a robot's low-level controls run on board, the AI models driving them oft",
+            "chars": 17180,
+            "shown": 3989,
+            "truncated": true
+          },
+          "categories": [],
+          "author": "",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "metrics": {},
+          "quality": 6,
+          "score": 18.48,
+          "category": "local",
+          "subcategory": null,
+          "practical": 1,
+          "slug": "294380d1fa5d",
+          "action": 2,
+          "rank": 9.2,
+          "tags": [
+            "free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bench",
+      "label": "评测选型",
+      "items": [
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "terry",
+          "id": "3506",
+          "title": "Qwen4 35B A3B初测：智商在线，A卡/N卡， Strata/SGLang都能跑，Q4KM版本接入DeepSeek Harness能直接干活！",
+          "url": "https://lcz.me/topic/3506",
+          "published": "2026-12-04T12:30:00.000Z",
+          "summary": "千呼万唤始出来，犹抱琵琶半遮面。啊，正在昏睡之中的我，听到这个QQ嗡嗡作响，啊，我也没有去管。我们论坛的 @ Bunsei 老弟给我发了五六个消息，说是这个什么Qwen家族发布了Qwen 4 35B A3B这个模型。本地小模型终于来了啊。那么官方给出了测试分数，就在大部分的这个跑分中，它是领先的啊，起码是跟这个什么Qwen 3.8 Flash Next是接近的，那把这个本地部署的门槛又大大降低了。但是呢，我要说的，它的提升不仅仅是在跑分上，就是我是实测了一下它的这个编程能力，就它干活的能力。我讲实话，呃，我认为要给出一个非常好的评价，就非常的惊艳。 然后呢，关于硬件配置我跟大家说一下，我的7900XTX，或者说我的这个5070 T…",
+          "metrics": {
+            "points": 1,
+            "comments": 8,
+            "views": 595
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>千呼万唤始出来，犹抱琵琶半遮面。啊，正在昏睡之中的我，听到这个QQ嗡嗡作响，啊，我也没有去管。我们论坛的<a href=\"https://lcz.me/user/bunsei\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@Bunsei</a>老弟给我发了五六个消息，说是这个什么Qwen家族发布了Qwen 4 35B A3B这个模型。本地小模型终于来了啊。那么官方给出了测试分数，就在大部分的这个跑分中，它是领先的啊，起码是跟这个什么Qwen 3.8 Flash Next是接近的，那把这个本地部署的门槛又大大降低了。但是呢，我要说的，它的提升不仅仅是在跑分上，就是我是实测了一下它的这个编程能力，就它干活的能力。我讲实话，呃，我认为要给出一个非常好的评价，就非常的惊艳。</p>\n<p>然后呢，关于硬件配置我跟大家说一下，我的7900XTX，或者说我的这个5070 Ti，包括4090D 48G，是已经全部跑起来了啊。两个使用Strata，一个使用SGLang，然后体验都是相当的不错。这个7900XTX是刚刚用这个Antigravity做了，做了这个多并发长上下文的测试，啊，它也给出结果了。它的这个prefill速度大概能够，最高能够干到27K长上下文啊，然后decode的速度能够干到45左右，啊，最高能够干到将近50吧。它也是做了28K长上下文的这个长测。当然了，我这一块还得怎么说呢，等下一期视频我给大家详细总结一下，就是7900XTX，它肯定是合格的，啊，我是给它同时开两并发啊。</p>\n<p><img src=\"https://upload.lcz.me/uploads/31f65434-5543-4c8d-aa8c-ecc07adcaba6.jpeg\" alt=\"Qwen4 35B A3B实测.jpeg\" loading=\"lazy\"></p>\n<p>我们呢，首先看一下它这个模型的权重啊。Qwen 4 35B A3B它实际上除了35B的模型权重之外，它还带了一个20GB左右的这个NGRAM知识表。也就是说它比以前的这个35B模型或者27B模型，它的知识面要大得多。就在知识这一块，它可能就没有以前那么弱了，就说肯定是够用的。然后它虽然是标A3B，但是激活是3.8B，它对于硬件的要求会比之前的A3B要强一点。不过论坛有朋友使用这个M5 Pro 64G，啊，我们这个<a href=\"https://lcz.me/user/tony-wang\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@tony-wang</a>版主他也测试了啊，效果也是相当不错的，能玩。哎，就之前苹果的主机，如果说你没有M5 Max是吧，你不达到这个标准，想要玩本地AI体验是不大好的。哎，但是现在这个Pro也能玩了是吧，体验也不错。</p>\n<p><img src=\"https://upload.lcz.me/uploads/e817c55b-88ce-4107-b3df-1cba7d7c0a06.jpg\" alt=\"m5 max pro.jpg\" loading=\"lazy\"></p>\n<p>那么本期视频呢，我就结合一下实战啊，就是我把它接入到了这个DeepSeek Harness。但是由于我是这个5070 Ti的主机先配置好，那么我是使用5070 Ti单卡来测的，就直接没有BB啊，直接干货，而且是并发干活。首先就是老三样，让它生成一个网页表达中国的传统八卦文化。你看这是Qwen 4 35B A3B啊，&lt;Q4KM GGUF&gt;，后端是5070 Ti，然后我的思考模式是开到high。因为小模型吧，我也不能像以前那样把它设置为off是吧？那么我们就直接看结果吧。啊，其实之前我打开过。大家看一看，我只能说这个真的是跟顶级的在线旗舰大模型生成的效果，那绝对是不相上下，甚至它有更好，是吧？就这个效果讲实话，无论是知识面的覆盖度，还是说这个做出来的效果，给个95分，这不过分吧？是吧，这个效果看看。但是呢，我也不得不说啊，就说这玩意它耗费的时间有点长了，就干活的时候有点慢。但是本地的小模型，我们也就不要苛责了啊。花了多长时间我忘记了，花了12分钟54秒。呃，也不算太慢了，因为之前用这个什么Claude这样的在线模型是吧，你把它思考模式关了，它也得给你干个十几分钟，尤其是什么Kimi啊之类的。可能说真正干活快的就是DeepSeek了，但是DeepSeek我说实话啊，它的在线模型，它除非是开这个高思考模式，要不然它生成的效果我感觉还不如这个Qwen生成的效果。</p>\n<p><img src=\"https://upload.lcz.me/uploads/4982d7a9-606d-4ec8-8d52-ef82c1289bcb.jpeg\" alt=\"Qwen4 35B A3B 八卦网页\" loading=\"lazy\"></p>\n<p><a href=\"https://upload.lcz.me/uploads/111a7136-b7ce-4169-a5bb-a4e6b3e8edec.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">bagua.html</a></p>\n<p>那么后面我就直接上并发了啊，就没有啰嗦，直接上并发，让它在生成什么一个SVG表达钍基熔盐堆运行原理。它花了14分钟43秒，我们看生成的效果。啊，我是让它生成了两轮啊，一轮是浅色的我就不给大家看了，有点刺眼，反正效果都一样啊，一个是深色的，我们看深色的啊。是吧，这个怎么说，给个90分不过分吧？最起码得有85分是不是？啊，这个动态的箭头也有，然后原理讲得也非常的清楚。嗯，给个90分。</p>\n<p><img src=\"https://upload.lcz.me/uploads/18d90a32-fd9c-4146-92cf-dbbc1b11ff4b.svg\" alt=\"tmsr-principle深色.svg\" loading=\"lazy\"></p>\n<p>在它画这个钍基熔盐堆的同时啊，我又去搞了一个并行任务，让它生成一个SVG表达薛定谔的猫思想实验。哎，他奶奶的，啊，在这，我们看一看啊。他是花了9分30秒，直接看效果吧。嗯，这个我只能说给85分吧，非常的简洁，然后原理是给到位了，啊，放射性原子衰变是吧，两种结果。其实我还是非常喜欢这种方式的啊，这种表达方式非常的简洁，然后整体的效果也不错，但是没有复杂的特效了，只能给85分。你要这么算下来的话，根据我以往的这个测试老三样，它绝对是达到了顶级模型的能力，虽然它是个本地的小模型。</p>\n<p><img src=\"https://upload.lcz.me/uploads/ec8b448b-1793-4427-bd46-3ceb8001574b.svg\" alt=\"schrodinger-cat.svg\" loading=\"lazy\"></p>\n<p>关键是它开了high思考模式之后，哦，它是有四个档位，还有x high，我并没有开x high。我们看看啊，它是off就是关掉，然后中等、低、高、极高，是吧，我就是给它开到这个第二档嘛，这个就已经非常好用了。而且因为是我是今天起来得有点晚是吧，我6点钟左右才起来，然后让它测试，就时间就不怎么够了，现在做完测试已经7点了。所以说我感觉它慢，实际上它可能并不那么的慢。尤其是你如果是短会话跟它这个日常聊天的话，那跟在线模型是基本上没有任何区别啊，那响应是非常的快。我们看看它干活的时候，最高它实际上是干到过160左右的tokens每秒，它平均是140左右，应该是这个速度是足够了啊。尤其是现在这个DeepSeek的在线API越来越慢，而且降智的情况下，我觉得你用这个什么Qwen 4 35B A3B是可以用来干脏活的。</p>\n<p>就这个能力是相当不错了。当然了，这个只是初步测试，后期我还会进行详细的测试啊，尤其是对比这个A卡N卡，然后SGLang跟这个Strata。因为我配置5070 Ti的时候，我是这个并行设置为一，我没有测它的这个并行能力。但是呢，它虽然是并行是一，它同时开两个会话，它是排队机制，它干活的速度呃是比单会话要慢，但是总体上它还是比你用一个会话去跑两个任务要快。就总之它是有这个伪并发能力的。比如说我们做这个长线任务，你要开一个长上下文的这个主会话，然后开两个中等上下文的这个SUB agent是吧，那它是完美胜任的，反正你挂着让它跑就行了，就是它跑的时间长一点也无所谓。</p>\n<p><img src=\"https://upload.lcz.me/uploads/1a162298-3205-4e89-93d6-494d3efe89ba.jpeg\" alt=\"Antigravity Qwen4 35B实测并发\" loading=\"lazy\"></p>\n<p>然后Antigravity的这个测试我讲实话，我在打开OBS的时候它还没有完成，是吧？但是我录视频的时候，它已经完成测试了，就是直接没有做任何的修饰，啊，直接拿出来给大家看它的效果。它的这个聚合tokens也能达到100K左右了，但是还是比这个什么5070 Ti要慢。就5070 Ti在跑大模型的时候跑Strata，就之前我跑这个Qwen Flash Next的时候，就3.8了，它还是比这个7900XTX要更快一点。然后今天早上我不是发了个视频嘛，它跑这个ComfyUI MiniMax H3也比7900XTX要略快一点。当然了，它的价格也要高个几千块钱嘛，新卡大概要贵个5000块钱。是吧，7900XTX它现在不到8000，就是一线品牌的话，5070 Ti它得干到13500、14000了。如果说是二线品牌也得11000块钱是吧？这个就是什么价格买什么算力，没有什么占便宜的事情啊。</p>\n<p>然后我还必须说，我的这个7900XTX它搭配的是这个X99的洋垃圾，啊，我的5070 Ti搭配的是这个DDR5内存，然后加上9700X CPU，它的这个平台是要更好一点的，这个多多少少是有点影响，但是影响不那么大。因为论坛<a href=\"https://lcz.me/user/xiongjie-gao\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@xiongjie-gao</a> 等其它的一些大佬都实测过啊，就是基本上X99的平台能够配得上7900XTX了啊。可能说我的4090也是配的X99，稍微有点配不上，但是怎么讲呢，损失可以接受吧。…</p>",
+            "text": "千呼万唤始出来，犹抱琵琶半遮面。啊，正在昏睡之中的我，听到这个QQ嗡嗡作响，啊，我也没有去管。我们论坛的 @ Bunsei 老弟给我发了五六个消息，说是这个什么Qwen家族发布了Qwen 4 35B A3B这个模型。本地小模型终于来了啊。那么官方给出了测试分数，就在大部分的这个跑分中，它是领先的啊，起码是跟这个什么Qwen 3.8 Flash Next是接近的，那把这个本地部署的门槛又大大降低了。但是呢，我要说的，它的提升不仅仅是在跑分上，就是我是实测了一下它的这个编程能力，就它干活的能力。我讲实话，呃，我认为要给出一个非常好的评价，就非常的惊艳。\n然后呢，关于硬件配置我跟大家说一下，我的7900XTX，或者说我的这个5070 Ti，包括4090D 48G，是已经全部跑起来了啊。两个使用Strata，一个使用SGLang，然后体验都是相当的不错。这个7900XTX是刚刚用这个Antigravity做了，做了这个多并发长上下文的测试，啊，它也给出结果了。它的这个prefill速度大概能够，最高能够干到27K长上下文啊，然后decode的速度能够干到45左右，啊，最高能够干到将近50吧。它也是做了28K长上下文的这个长测。当然了，我这一块还得怎么说呢，等下一期视频我给大家详细总结一下，就是7900XTX，它肯定是合格的，啊，我是给它同时开两并发啊。\n我们呢，首先看一下它这个模型的权重啊。Qwen 4 35B A3B它实际上除了35B的模型权重之外，它还带了一个20GB左右的这个NGRAM知识表。也就是说它比以前的这个35B模型或者27B模型，它的知识面要大得多。就在知识这一块，它可能就没有以前那么弱了，就说肯定是够用的。然后它虽然是标A3B，但是激活是3.8B，它对于硬件的要求会比之前的A3B要强一点。不过论坛有朋友使用这个M5 Pro 64G，啊，我们这个 @ tony-wang 版主他也测试了啊，效果也是相当不错的，能玩。哎，就之前苹果的主机，如果说你没有M5 Max是吧，你不达到这个标准，想要玩本地AI体验是不大好的。哎，但是现在这个Pro也能玩了是吧，体验也不错。\n那么本期视频呢，我就结合一下实战啊，就是我把它接入到了这个DeepSeek Harness。但是由于我是这个5070 Ti的主机先配置好，那么我是使用5070 Ti单卡来测的，就直接没有BB啊，直接干货，而且是并发干活。首先就是老三样，让它生成一个网页表达中国的传统八卦文化。你看这是Qwen 4 35B A3B啊， ，后端是5070 Ti，然后我的思考模式是开到high。因为小模型吧，我也不能像以前那样把它设置为off是吧？那么我们就直接看结果吧。啊，其实之前我打开过。大家看一看，我只能说这个真的是跟顶级的在线旗舰大模型生成的效果，那绝对是不相上下，甚至它有更好，是吧？就这个效果讲实话，无论是知识面的覆盖度，还是说这个做出来的效果，给个95分，这不过分吧？是吧，这个效果看看。但是呢，我也不得不说啊，就说这玩意它耗费的时间有点长了，就干活的时候有点慢。但是本地的小模型，我们也就不要苛责了啊。花了多长时间我忘记了，花了12分钟54秒。呃，也不算太慢了，因为之前用这个什么Claude这样的在线模型是吧，你把它思考模式关了，它也得给你干个十几分钟，尤其是什么Kimi啊之类的。可能说真正干活快的就是DeepSeek了，但是DeepSeek我说实话啊，它的在线模型，它除非是开这个高思考模式，要不然它生成的效果我感觉还不如这个Qwen生成的效果。\nbagua.html\n那么后面我就直接上并发了啊，就没有啰嗦，直接上并发，让它在生成什么一个SVG表达钍基熔盐堆运行原理。它花了14分钟43秒，我们看生成的效果。啊，我是让它生成了两轮啊，一轮是浅色的我就不给大家看了，有点刺眼，反正效果都一样啊，一个是深色的，我们看深色的啊。是吧，这个怎么说，给个90分不过分吧？最起码得有85分是不是？啊，这个动态的箭头也有，然后原理讲得也非常的清楚。嗯，给个90分。\n在它画这个钍基熔盐堆的同时啊，我又去搞了一个并行任务，让它生成一个SVG表达薛定谔的猫思想实验。哎，他奶奶的，啊，在这，我们看一看啊。他是花了9分30秒，直接看效果吧。嗯，这个我只能说给85分吧，非常的简洁，然后原理是给到位了，啊，放射性原子衰变是吧，两种结果。其实我还是非常喜欢这种方式的啊，这种表达方式非常的简洁，然后整体的效果也不错，但是没有复杂的特效了，只能给85分。你要这么算下来的话，根据我以往的这个测试老三样，它绝对是达到了顶级模型的能力，虽然它是个本地的小模型。\n关键是它开了high思考模式之后，哦，它是有四个档位，还有x high，我并没有开x high。我们看看啊，它是off就是关掉，然后中等、低、高、极高，是吧，我就是给它开到这个第二档嘛，这个就已经非常好用了。而且因为是我是今天起来得有点晚是吧，我6点钟左右才起来，然后让它测试，就时间就不怎么够了，现在做完测试已经7点了。所以说我感觉它慢，实际上它可能并不那么的慢。尤其是你如果是短会话跟它这个日常聊天的话，那跟在线模型是基本上没有任何区别啊，那响应是非常的快。我们看看它干活的时候，最高它实际上是干到过160左右的tokens每秒，它平均是140左右，应该是这个速度是足够了啊。尤其是现在这个DeepSeek的在线API越来越慢，而且降智的情况下，我觉得你用这个什么Qwen 4 35B A3B是可以用来干脏活的。\n就这个能力是相当不错了。当然了，这个只是初步测试，后期我还会进行详细的测试啊，尤其是对比这个A卡N卡，然后SGLang跟这个Strata。因为我配置5070 Ti的时候，我是这个并行设置为一，我没有测它的这个并行能力。但是呢，它虽然是并行是一，它同时开两个会话，它是排队机制，它干活的速度呃是比单会话要慢，但是总体上它还是比你用一个会话去跑两个任务要快。就总之它是有这个伪并发能力的。比如说我们做这个长线任务，你要开一个长上下文的这个主会话，然后开两个中等上下文的这个SUB agent是吧，那它是完美胜任的，反正你挂着让它跑就行了，就是它跑的时间长一点也无所谓。\n然后Antigravity的这个测试我讲实话，我在打开OBS的时候它还没有完成，是吧？但是我录视频的时候，它已经完成测试了，就是直接没有做任何的修饰，啊，直接拿出来给大家看它的效果。它的这个聚合tokens也能达到100K左右了，但是还是比这个什么5070 Ti要慢。就5070 Ti在跑大模型的时候跑Strata，就之前我跑这个Qwen Flash Next的时候，就3.8了，它还是比这个7900XTX要更快一点。然后今天早上我不是发了个视频嘛，它跑这个ComfyUI MiniMax H3也比7900XTX要略快一点。当然了，它的价格也要高个几千块钱嘛，新卡大概要贵个5000块钱。是吧，7900XTX它现在不到8000，就是一线品牌的话，5070 Ti它得干到13500、14000了。如果说是二线品牌也得11000块钱是吧？这个就是什么价格买什么算力，没有什么占便宜的事情啊。\n然后我还必须说，我的这个7900XTX它搭配的是这个X99的洋垃圾，啊，我的5070 Ti搭配的是这个DDR5内存，然后加上9700X CPU，它的这个平台是要更好一点的，这个多多少少是有点影响，但是影响不那么大。因为论坛 @ xiongjie-gao 等其它的一些大佬都实测过啊，就是基本上X99的平台能够配得上7900XTX了啊。可能说我的4090也是配的X99，稍微有点配不上，但是怎么讲呢，损失可以接受吧。…",
+            "lead": "千呼万唤始出来，犹抱琵琶半遮面。啊，正在昏睡之中的我，听到这个QQ嗡嗡作响，啊，我也没有去管。我们论坛的 @ Bunsei 老弟给我发了五六个消息，说是这个什么Qwen家族发布了Qwen 4 35B A3B这个模型。本地小模型终于来了啊。那么官方给出了测试分数，就在大部分的这个跑分中，它是领先的啊，起码是跟这个什么Qwen 3.8 Flash Next是接近的，那把这个本地部署的门槛又大大降低了。但是呢，我要说的，它的提升不仅仅是在跑分上，就是我是实测了一下它的这个编程能力，就它干活的能力。我讲实话，呃，我认为要给出一个非常好的评价，就非常的惊艳。\n然后呢，关于硬件配置我跟大家说一下，我的7900XTX，或者说我的这个5070 Ti，包括4090D 48G，是已经全部跑起来了啊。两个使用Strata，一个使用SGLang，然后体验都是相当的不错。这个7900XTX是刚刚用这个Antigravity做了，做了这个多并发长上下文的测试，啊，它也给出结果了。它的这个prefill速度大概能够，最高能够干到27K长",
+            "chars": 3842,
+            "shown": 3189,
+            "truncated": true
+          },
+          "quality": 9,
+          "score": 21.03,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 3,
+          "slug": "a1d13170442b",
+          "action": 4,
+          "rank": 15.4,
+          "tags": [
+            "benchmark",
+            "local",
+            "tutorial",
+            "generate"
+          ]
+        },
+        {
+          "sourceId": "latent-space",
+          "sourceName": "Latent Space",
+          "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+          "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+          "id": "urn:latent-space:post:pod_ep_01a2423f-00a7-7042-b956-6713ad184f55",
+          "published": "2026-12-04T18:24:42.000Z",
+          "summary": "When we first had Artificial Analysis on , we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and George Cameron (@georgecameron) what happens once the labs are training against t…",
+          "content": {
+            "html": "<p>When we<a href=\"https://latent.space/p/artificialanalysis/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">first had Artificial Analysis on</a>, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders<a href=\"https://x.com/micahhsmith\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Micah Hill-Smith (@micahhsmith)</a>and<a href=\"https://x.com/georgecameron\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">George Cameron (@georgecameron)</a>what happens once the labs are training against the same public tests everyone uses to judge progress.</p>\n<p>In<a href=\"https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Intelligence Index v5</a>, 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, knowledge work, and general capability each get an equal share. We walk through the redesign, including what the team can show publicly while keeping the actual scoring tasks private.</p>\n<p>The best way to see how much the test matters is to watch an agent build an investment-committee deck. In one AA-Briefcase run, the agent spent roughly two hours and took hundreds of steps through a data room before there was a deck to grade. You can price the tokens up front. The number of turns, how much context gets reused, and whether the resulting deck is any good are what make it a useful comparison.</p>\n<p><b>New since recording.</b>Artificial Analysis launched<a href=\"https://tokedex.artificialanalysis.ai/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Tokedex</a>, an open-source token router and gateway. You can set a quality floor using their benchmark scores and route to the lowest-cost eligible model. It’s a concrete way to use the tradeoffs we discuss in the episode.</p>\n<p>If you can watch,<a href=\"https://www.youtube.com/watch?v=fJ9ikum0zaA\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">see the annotated episode on YouTube</a>for the cost breakdown, the investment deck and the robot-arm demo.</p>\n<p><b>In the episode</b></p>\n<ul><li><p>Why cheaper tokens can make for a more expensive agent run</p></li><li><p>What a single Intelligence Index score hides</p></li><li><p>How to publish examples while keeping scoring tasks private</p></li><li><p>When more reasoning buys a better answer</p></li><li><p>Why the harness matters when comparing two models</p></li><li><p>How AA-Briefcase grades an investment-committee deck</p></li><li><p>Why Artificial Analysis keeps training data sales out of its benchmarking business</p></li><li><p>What changes when a physics benchmark lets models run code</p></li><li><p>When you want 20, 200 or 2,000 tokens per second</p></li><li><p>How to benchmark models on your own workload</p></li><li><p>What it takes for a model to write “Hello World” with a real robot arm</p></li></ul>\n<p><b>Sponsored by Deepgram</b></p>\n<p><a href=\"https://deepgram.com/contextiseverything\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Deepgram. Context is everything.</a></p>\n<p><b>Chapters</b></p>\n<p>0:00 Introduction<br>1:48 Deepgram<br>3:33 Cold open<br>4:25 The cost of a task<br>11:14 Inside the index<br>15:22 Model personality<br>25:01 Private test sets<br>30:03 Training to the test<br>38:33 Reasoning effort<br>44:11 Reference harnesses<br>50:02 Gateways &amp; budgets<br>58:33 Briefcase<br>1:05:10 Evaluator independence<br>1:08:13 Building index v5<br>1:23:33 Progress over time<br>1:30:59 The cost frontier<br>1:37:43 Decision models<br>1:46:03 Custom evals<br>1:54:13 Robotics<br>2:01:18 What to measure next</p>",
+            "text": "When we first had Artificial Analysis on , we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and George Cameron (@georgecameron) what happens once the labs are training against the same public tests everyone uses to judge progress.\nIn Intelligence Index v5 , 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, knowledge work, and general capability each get an equal share. We walk through the redesign, including what the team can show publicly while keeping the actual scoring tasks private.\nThe best way to see how much the test matters is to watch an agent build an investment-committee deck. In one AA-Briefcase run, the agent spent roughly two hours and took hundreds of steps through a data room before there was a deck to grade. You can price the tokens up front. The number of turns, how much context gets reused, and whether the resulting deck is any good are what make it a useful comparison.\nNew since recording. Artificial Analysis launched Tokedex , an open-source token router and gateway. You can set a quality floor using their benchmark scores and route to the lowest-cost eligible model. It’s a concrete way to use the tradeoffs we discuss in the episode.\nIf you can watch, see the annotated episode on YouTube for the cost breakdown, the investment deck and the robot-arm demo.\nIn the episode\nWhy cheaper tokens can make for a more expensive agent run\nWhat a single Intelligence Index score hides\nHow to publish examples while keeping scoring tasks private\nWhen more reasoning buys a better answer\nWhy the harness matters when comparing two models\nHow AA-Briefcase grades an investment-committee deck\nWhy Artificial Analysis keeps training data sales out of its benchmarking business\nWhat changes when a physics benchmark lets models run code\nWhen you want 20, 200 or 2,000 tokens per second\nHow to benchmark models on your own workload\nWhat it takes for a model to write “Hello World” with a real robot arm\nSponsored by Deepgram\nDeepgram. Context is everything.\nChapters\n0:00 Introduction\n1:48 Deepgram\n3:33 Cold open\n4:25 The cost of a task\n11:14 Inside the index\n15:22 Model personality\n25:01 Private test sets\n30:03 Training to the test\n38:33 Reasoning effort\n44:11 Reference harnesses\n50:02 Gateways & budgets\n58:33 Briefcase\n1:05:10 Evaluator independence\n1:08:13 Building index v5\n1:23:33 Progress over time\n1:30:59 The cost frontier\n1:37:43 Decision models\n1:46:03 Custom evals\n1:54:13 Robotics\n2:01:18 What to measure next",
+            "lead": "When we first had Artificial Analysis on , we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and George Cameron (@georgecameron) what happens once the labs are training against the same public tests everyone uses to judge progress.\nIn Intelligence Index v5 , 60% of the weight comes from evaluations with private test s",
+            "chars": 2696,
+            "shown": 2696,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "Latent.Space",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "opinion",
+          "metrics": {},
+          "quality": 10,
+          "score": 18.72,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 1,
+          "slug": "61cd3f2e89b1",
+          "action": 2,
+          "rank": 13.2,
+          "tags": [
+            "benchmark",
+            "agent",
+            "free"
+          ]
+        }
+      ]
+    }
+  ]
+}
