@@ -1,0 +1,383 @@
+{
+  "day": "2026-12-05",
+  "reviewedAt": "2026-12-04T19:22:32.679Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 14,
+  "blocked": [
+    "a546cf047639",
+    "9d2088865661",
+    "14801dcea69b",
+    "b1bef9fb51b6",
+    "b4176bffb4cf",
+    "294380d1fa5d"
+  ],
+  "survivors": 8,
+  "items": [
+    {
+      "slug": "a546cf047639",
+      "title": "sarvarbekabdupattoyev/dictator-win",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "local",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 7521,
+      "excerpt": "English | [O'zbekcha](README.uz.md) | [Русский](README.ru.md) Dictator for Windows Website: diktator.uz — download and full description in English, Russian and Uzbek. Feedback: [abdupattoyevsarvar@gmail.com](mailto:abdupattoyevsarvar@gmail.com) · Telegram Privacy: [PRIVACY.md](PRIVACY.md). A Windows port of Telegram's Dictator for macOS. An AI agent ( Hermes Agent ) runs on your PC. It reads and writes in Telegram on your behalf (within the permissions you give it), controls Windows, and types your voice dictation into any app. You talk to the agent in the app's chat window or through your ow…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "这是一篇关于 Dictator for Windows 的介绍，缺乏实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（这是一篇关于 Dictator for Windows 的介绍，缺乏实践性内容。）"
+      ]
+    },
+    {
+      "slug": "9d2088865661",
+      "title": "Expanding AI access for California’s public servants",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 158,
+      "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "OpenAI News",
+      "domain": "openai.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "这篇文章是关于 California 公务员获取 ChatGPT Enterprise 的新闻，缺乏实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（这篇文章是关于 California 公务员获取 ChatGPT Enterprise 的新闻，缺乏实践性内容。）"
+      ]
+    },
+    {
+      "slug": "bc1e42ee571d",
+      "title": "RTX 3080 20G 單卡跑 Qwen4-35B-A3B｜Strata 雙槽各 256K 實測",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 2795,
+      "excerpt": "之前在同一台機器上跑的是 Qwen3.8 Flash-Next IQ3_S，主要接 Hermes 做日常任務。這次想試 Qwen4-35B-A3B，順便看看 單張 RTX 3080 20GB、搭配 64GB RAM，能不能同時跑兩路長對話，又保留圖片輸入 。 之前的 Strata 部署帖 先把 Qwen4 跑起來 我先用支援 Qwen4 的 Strata 建置，帶上 #7782 的 API 和 chat template 相容修補，再準備 35B 的 GGUF 和對應的 expert pack。服務起來後，我先確認文字輸出，再確認 tool call 能透過 API 正常回傳。接 Hermes 這一步尤其重要，因為一般聊天能回覆之後，還要確認 agent 能叫工具並接著跑下一步。 Strata Qwen4 相容修補 #7782 雙槽各 256K 怎麼設 Strata 的服務 JSON 設 parallel: 2 ，每個 slot 的 context 上限設 262144 。這次用的是下面這組引擎參數。 --max-context 262144 --kv int8 --kv-resident 20480 --expert-cache auto --prefill auto --vram-reserve-mib 700 --spec 2 在這張 20GB 卡上，KV 和 expert…",
+      "quality": 10,
+      "practical": 8,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这篇文章提供了实测数据和步骤，属于实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "14801dcea69b",
+      "title": "November sponsors-only newsletter",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 544,
+      "excerpt": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "这篇文章是关于作者的月度新闻通讯，缺乏实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（这篇文章是关于作者的月度新闻通讯，缺乏实践性内容。）"
+      ]
+    },
+    {
+      "slug": "7d8a209751f6",
+      "title": "16GB 显存跑出 256 tok/s + 1M 上下文！Qwen4-35B-A3B 本地部署与 Strata v0.2.26 深度横评",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "benchmark",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 5733,
+      "excerpt": "16GB 显存跑出 256 tok/s + 1M 上下文！Qwen4-35B-A3B 本地部署与 Strata v0.2.26 深度横评 一句话总结 ：在 RTX 4070 Ti SUPER（16GB 显存）+ 96GB DDR4 内存 的主机上，用刚刚发布的 Strata v0.2.26 （ strata-q4-lite 0.1.74 ） 运行 Qwen/Qwen4-35B-A3B ： UD-IQ4_XS @ 256K （4-bit 主力推荐）：代码纯 decode 182 ～ 219 tok/s ，中文思考 146.7 tok/s ，内存还剩 52 GiB！ UD-IQ4_XS @ 1M （104 万上下文）：代码纯 decode 178 ～ 209 tok/s ，中文思考 127.9 tok/s ，几乎零掉速！ UD-IQ3_XXS @ 256K （极限速度）：代码纯 decode 216 ～ 256 tok/s ，中文思考 180.6 tok/s ！ 对比 llama.cpp 同量化方案， Strata 直接实现 2.5x ～ 3.5x 提速 ，彻底打破 DDR4 内存带宽瓶颈。 一、测试环境与硬件平台 项目 配置详情 GPU NVIDIA GeForce RTX 4070 Ti SUPER（16 GB VRAM，Ada Lovelace sm_89 ，驱动 595.99…",
+      "quality": 10,
+      "practical": 6,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这篇文章提供了实测数据和步骤，属于实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "ae168e6ae481",
+      "title": "Qwen4-35B-A3B 单张 Radeon AI PRO R9700 32G 完整部署实测：UD-IQ4_XS + Strata 自建引擎，256K×4 并发聚合 143 t/s，188K 针海测 PASS",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "local",
+        "hardware",
+        "benchmark"
+      ],
+      "bodyChars": 7431,
+      "excerpt": "测试日期：2026-12-04（模型发布次日开工，当日上线） 定位：板上已有 7900XTX / 双9070 Radiance / 3080 20G 的 Qwen4 报告， 单张 R9700（gfx1201）+ UD-IQ4_XS + batch 4 逐串流并发计时的完整数据似乎还没有 ，本篇补这个空缺。如有前人踩过，请指正，我去跪读。 一、结论先行 指标 实测值 备注 单流 decode 81.0 t/s 400 token 长文生成，含 thinking 4 路真并发 聚合 143.2 t/s，每人 35.8 t/s 四条流完成时间 8.3/8.3/8.4/8.4 秒，完全同步=真 batch 非排队 200K 上下文 188,038 token 针海测 PASS 针藏 92% 深处，逐字找回；全程 49.7s prefill ~4,200 t/s （188K 实测） QSA 线性成本，无 O(n²) 崩盘 上下文配置 262,144 × 每槽 （4 槽各自 256K） /slots 实值，非四槽共用额度 vision 0.9 秒 出图答 GPU ViT（mmproj-F16 + strata-vision-hip） tool-calling get_weather 结构化呼叫 PASS finish_reason=tool_calls VRAM 33.5 / 34.2 GB…",
+      "quality": 13,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这篇文章提供了实测数据和步骤，属于实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "4ce5bfa8d01d",
+      "title": "榨干 8G 低显存（续）：同一张 4060 把 Qwen4-35B-A3B 从 llama.cpp 换到 Strata —— decode 40→83 t/s、prefill 780→1550",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 4880,
+      "excerpt": "上一篇 3513 讲的是「8G 卡 + 128K 上下文，llama.cpp 能榨到什么程度」。 这篇只讲一件事： 同一张卡、同一份权重、同一个 128K 上下文、同一套 KV 量化，把引擎换成 Strata 之后快了多少、代价是什么。 数据只代表这台机器、当前驱动与引擎版本，不建议外推。 0. 背景 上一篇的结论是 8G 卡 + 128K 能跑，decode 40 t/s、prefill 780，显存常年只剩 500–700 MiB，贴线运行。 代价来自 llama.cpp 的执行方式： --n-cpu-moe 37 把 37 层专家整层丢给 CPU，每个 token 都要等 CPU 算完专家再拼回去。 Strata 的 0.2.26（2026-12-04 发布）把 Qwen4-35B-A3B 收进了官方支持，多了一个新引擎 strata-q4-lite ，而且 直接吃 Unsloth 的 GGUF 。 所以我没有换权重、没有换量化、没有降上下文 —— 只换了引擎，做一次同口径对照。 1. 结论先行 同一张卡、同一份 UD-IQ4_XS 、KV 都是 k8v4 、上下文都是 131072： 项目 Strata q4-lite 0.1.74 llama.cpp（上一篇定稿） 差距 decode 短题（输出 ≥220 tok） 83.0 t/s 40.3 2.06× decode…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了实测数据和对照实验结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "c1a8996dd513",
+      "title": "Qwen4 35B A3B 初测 【R9700 + Windows + Strata】三款模型 RAG 效能及推理對比",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 1450,
+      "excerpt": "之前一直使用 Strata 運行 Qwen3.8-Flash-Next-IQ3_S。Qwen4 發佈後重新安裝 Strata，在沒有升級任何硬件的情況下，透過 AnythingLLM 進行以下 RAG 測試。 一、三款模型實際 RAG 效能 使用相同硬件、知識庫及測試問題。 二、RAG 測試情境 測試問題（中文翻譯）： 「一名司機在紅色交通燈前停車，其後錯誤地觀看了下一個路口的綠色交通燈，誤以為自己可以開車，於是開動車輛並撞倒行人。這是否構成不小心駕駛或危險駕駛？ 請根據此知識庫內的文件支持你的判斷。」 三款模型使用相同問題及知識庫，要求模型自行檢索相關文件並進行分析。 Qwen3.8 IQ3_S： 將司機看到綠燈理解為適用於其車輛的交通燈也是綠色，並以此作為後續分析的基礎。 Qwen4 Ultra： 初段識別了兩種可能性，但在後續分析中仍將適用於司機的交通燈為綠色視為已知事實，出現前後矛盾。 Qwen4 UD-IQ4_XS： 正確區分兩個路口的交通燈，沒有直接假設適用於司機的交通燈為綠色，並指出需要確認的額外條件。 由於知識庫包含非公開資料，因此不公開完整回答、文件引用及最終判斷。 三、硬件及軟件環境 硬件： CPU：AMD Ryzen 9 5950X GPU：AMD Radeon AI PRO R9700 32GB RAM：64GB DDR4-3333 主機板：ASUS TU…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了实测数据和对照实验结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "b1bef9fb51b6",
+      "title": "Strata v0.2.26 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 7746,
+      "excerpt": "Strata 0.2.26 The app and the Terminal are 0.2.26. Control and the new Qwen4 engine ( strata-q4-lite ) are 0.1.74. The Qwen ( strata-engine ), Inkling and Ling engines stay at 0.1.73 and the Hy4 engine for .strata files stays at 0.1.67: nothing is downloaded again for them, the update feed points at the earlier releases. What's new Qwen4-35B-A3B is in Strata. It has its own engine, strata-q4-lite , next to the engine you already have: one download with two programs, strata-q4-lite for the .strata tiers and a strata built for Qwen4 for the Unsloth GGUF files. Both the .strata tiers (Compact, B…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章没有实测数据或步骤，只是发布公告。"
+      },
+      "blocked": [
+        "模型复核不通过（文章没有实测数据或步骤，只是发布公告。）"
+      ]
+    },
+    {
+      "slug": "8a7af2ab98e7",
+      "title": "ForceCarpenterHearth/freellmapi-hub",
+      "category": "local",
+      "subcategory": "selfhost",
+      "tags": [
+        "free",
+        "local",
+        "agent"
+      ],
+      "bodyChars": 1994,
+      "excerpt": "FreeLLMAPI Hub > Community edition · Windows-friendly · Built on an open-source project Community fork of tashfeenahmed/freellmapi — 10.1 billion tokens per month, 87 free LLM providers, 1,313 free model endpoints — all behind one /v1 endpoint , plus any custom OpenAI-compatible endpoint. What this fork adds The upstream project is a gateway you deploy yourself. FreeLLMAPI Hub turns it into a product you can run in one click : 🖥️ Desktop server app — tray icon, start-on-boot, live request log. No Node.js, no Docker, no terminal. 🔁 Auto-recovery — providers go down constantly; the hub health…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了开源项目的详细介绍和使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "b4176bffb4cf",
+      "title": "华为昇腾AI芯片性能大幅提升，助力DeepSeek。中国企业为什么还要走私英伟达芯片？中美科技战双方什么招数都上！",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "benchmark",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 5338,
+      "excerpt": "啊，昨天晚上发了一个视频，谈DeepSeek公布的华为账单。那么视频中有一个明显的错误啊，就是说我当时认为华为的昇腾950PR是跟H100、H200对比，性能可能只有它的三分之一到40%。但是有不少网友提醒我，说对比的对象是SM100。那么这个是由DeepSeek官方发布的，我还是采用官方的说法。如果是SM100的话，那对标的就是B200、B300。如果华为的950PR在推理上面能够达到B200、B300的三分之一，甚至是40%，有这样的效能的话，那么华为芯片的进展确实是超出了我的预期。因为梁子上一次抱怨的时候是这么说的，说四张华为的芯片可能等于一张B200、B300，也就是说要四换一。那么可能由于双方的合作，这段时间华为供货比较充足，跟DeepSeek也进行了深度联调，推理效率可能有了比较大的提升，有这种情况也是可以理解的。无论如何，这个信息是错误的，要跟大家更正一下。但是我不觉得这个事情是对我打脸。说实话，如果我被打脸就能够换来华为芯片技术的进步，换来我们国产AI算力的进步，我不介意脸被你们打肿。无论如何，我是希望国产算力能够持续突破，像DeepSeek这样的优秀开源AI企业能够源源不断地获得充足算力供应，不被硬件平台限制，不被算力上限锁死，能够贡献更好的模型，让开源社区、整个国家、整个世界，甚至全人类都受益。这肯定是非常好的事情，我乐于看到。如果因此必须要被打一次脸、打十次…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章没有实测数据或步骤，只是新闻转述。"
+      },
+      "blocked": [
+        "模型复核不通过（文章没有实测数据或步骤，只是新闻转述。）"
+      ]
+    },
+    {
+      "slug": "294380d1fa5d",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "category": "local",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 17180,
+      "excerpt": "Back to Articles Ash: a leading Physical AI model built for the edge Team Article Published December 4, 2026 Upvote 8 Antonio Tiene AntonioTN MultiverseComputingCAI Ander Alvarez Sanz ander-alvarez MultiverseComputingCAI Alessandro Genuardi AlexDGenu MultiverseComputingCAI Oliver Wirjadi oliverwirjadi MultiverseComputingCAI Bakbergen Ryskulov bryskulov-mc MultiverseComputingCAI While a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章没有实测数据或步骤，只是介绍了一项研究成果。"
+      },
+      "blocked": [
+        "模型复核不通过（文章没有实测数据或步骤，只是介绍了一项研究成果。）"
+      ]
+    },
+    {
+      "slug": "a1d13170442b",
+      "title": "Qwen4 35B A3B初测：智商在线，A卡/N卡， Strata/SGLang都能跑，Q4KM版本接入DeepSeek Harness能直接干活！",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "local",
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 3842,
+      "excerpt": "千呼万唤始出来，犹抱琵琶半遮面。啊，正在昏睡之中的我，听到这个QQ嗡嗡作响，啊，我也没有去管。我们论坛的 @ Bunsei 老弟给我发了五六个消息，说是这个什么Qwen家族发布了Qwen 4 35B A3B这个模型。本地小模型终于来了啊。那么官方给出了测试分数，就在大部分的这个跑分中，它是领先的啊，起码是跟这个什么Qwen 3.8 Flash Next是接近的，那把这个本地部署的门槛又大大降低了。但是呢，我要说的，它的提升不仅仅是在跑分上，就是我是实测了一下它的这个编程能力，就它干活的能力。我讲实话，呃，我认为要给出一个非常好的评价，就非常的惊艳。 然后呢，关于硬件配置我跟大家说一下，我的7900XTX，或者说我的这个5070 Ti，包括4090D 48G，是已经全部跑起来了啊。两个使用Strata，一个使用SGLang，然后体验都是相当的不错。这个7900XTX是刚刚用这个Antigravity做了，做了这个多并发长上下文的测试，啊，它也给出结果了。它的这个prefill速度大概能够，最高能够干到27K长上下文啊，然后decode的速度能够干到45左右，啊，最高能够干到将近50吧。它也是做了28K长上下文的这个长测。当然了，我这一块还得怎么说呢，等下一期视频我给大家详细总结一下，就是7900XTX，它肯定是合格的，啊，我是给它同时开两并发啊。 我们呢，首先看一下它这个模型的权重…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "61cd3f2e89b1",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 2696,
+      "excerpt": "When we first had Artificial Analysis on , we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and George Cameron (@georgecameron) what happens once the labs are training against the same public tests everyone uses to judge progress. In Intelligence Index v5 , 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, knowledge work, and general capability each get an equal share. We walk through the redesign, inc…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
