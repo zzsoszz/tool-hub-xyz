@@ -1,8 +1,8 @@
 {
   "day": "2026-12-04",
-  "reviewedAt": "2026-12-03T21:48:24.256Z",
+  "reviewedAt": "2026-12-04T11:15:51.041Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 7 条，解析到 7 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,14 +15,95 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 7,
+  "total": 35,
   "blocked": [
+    "1c42a9f7970d",
+    "da39a3ee5e6b",
     "ee4be3cb690d",
     "48cd50e2ad52",
-    "feca335cc367"
+    "051b48ea5d22"
   ],
-  "survivors": 4,
+  "survivors": 30,
   "items": [
+    {
+      "slug": "82128953f6ed",
+      "title": "R9700显卡在ComfyUI 上 H3 分段接力长片的实测分享",
+      "category": "apps",
+      "subcategory": "video",
+      "tags": [
+        "generate",
+        "hardware",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 10264,
+      "excerpt": "用 latent 钉帧做长视频：ComfyUI 上 H3 分段接力长片的实测手册 本工作流来自论坛 @ ralfzhu 、 @ koala 两位老师的分享。 @ ralfzhu ：长片分段接力的思路与分段策略（他用 26 段拼出 4 分 18 秒的 MV）。 @ koala ：先把脸修好再超分的处理顺序，以及 RelayVSR 2× 超分的落地方式。 本文做的是在此基础上把参数全部量化、双卡对照、补上客观验收方法，并如实记下踩到的坑。感谢两位开路。 免责声明 本文的工作流是 AI 辅助探索、生成与整理出来的——方向是对的，但细节上难免有疏漏，也不存在\"照抄必成\"这回事。 文中所有数字都来自 一台特定机器 + 一套特定版本 （ComfyUI 0.46.2 / ROCm 7.1 / 钉帧插件 v0.7.1 / R9700 32G）的实测。换显卡、换驱动、换插件版本、换模型权重，数字都会变，结论也可能不再成立。有些坑我们踩过了写在文中，更多坑一定还没被踩到。 请把它当参考，不要当标准答案 ，按自己的显存、目标时长和内容需求去调整参数。涉及商用出片（尤其是修脸模型的许可条款）请自行核对授权，本文不构成任何可用性承诺。 这是干什么用的（不看技术也能看懂） 一句话：让 AI 生成的人物视频，从\"只能出十几秒\"变成\"能出一分钟以上\"，而且中途不换脸、不闪、声音不断。 现在的视频生成模型一次只吃…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容为实测分享，提供了详细的步骤和数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "1c42a9f7970d",
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "money",
+        "local",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 5872,
+      "excerpt": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样 听雨 2026-12-04 14:30:35 来源： 量子位 全组共用一个AI同事，超丝滑！ 听雨 发自 凹非寺 量子位|公众号QbitAI 豆包工作可以在飞书里变成「AI同事」了！ 不是那种藏在独立对话框里、问一句答一句的聊天机器人，而是能直接融入整个团队、和大家并肩协同干活的全新形态！ 有自己的专属工牌、部门和直属上级，能进企业通讯录，权限可按需配置。 它能干的活也远不止回消息： 群里被@直接接任务、跨群找同事对齐进度、读写云文档和多维表格，甚至还能直接钻进业务系统里查数、填台账、走审批～ 不信？先看它刚给我们交出来的一套上线物料—— 活动页、宣传主图、15秒短视频，齐活了： 视频来源 更离谱的是，中间不管换谁接手、临时改哪条规则，它都能顺着上下文往下接，甚至自己摸去别的群找人要素材授权： 这位能进群干活的「新员工」，正是9月发布的豆包工作伙伴全面升级后的 豆包工作AI同事 。 就在12月3日，它正式面向所有飞书企业客户全量开放，开通还直接送14天免费试用额度。 （听说在此之前，已经有元气森林、名创优品、博世中国等上千家企业把它招进团队共创了） 相比常见的个人AI助手，豆包工作AI同事直接深入组织的业务现场，和多个团队成员一起协同工作。 为了摸清这位「带编制」的AI同事到底有多能打，我们干脆在飞书里给它办了次正…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "benchmark",
+        "agent",
+        "lowspec",
+        "generate"
+      ],
+      "bodyChars": 4942,
+      "excerpt": "周五 04 派早报：微信适配液态玻璃和 iPhone Duo 等 你升级微信了吗？ 8 分钟阅读 早报速览 Apple 公布 2026 年度应用榜单 0 OpenAI 的近期动态 2 谷歌发布 Gemini 4 Live 系列实时音频模型 0 Home Assistant 调整新集成准入机制 0 索尼发布 UAB-C200 紧凑型解码器 0 看看就行的其他消息 16 Apple 公布 2026 年度应用榜单 12 月 3 日，Apple 公司公布了 2026 的年度应用，摄影工具《(Not Boring) Camera》荣获年度 iPhone App，年度 iPad App 则由原型设计工具《Mockup》拿下，年度 Mac App 则为待办事项工具《Things 3》，年度 Apple Vision Pro 应用则是空间画廊《Museas》；年度 iPhone 与 iPad 游戏则由《明日方舟：终末地》拿下。 来源 3 1 OpenAI 的近期动态 OpenAI 于 12 月 3 日宣布扩大旗下个人 AI 智能体 Dots 的开放范围，面向全球受支持地区的 ChatGPT Plus 订阅用户陆续推送，同时将服务覆盖范围扩展至欧洲经济区、英国及瑞士。据悉，Dots 最初于今年 9 月推出，拥有独立的云端计算机，可结合用户的历史对话、个人偏好及已连接的第三方服务，在后台持续执行任务…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为新闻转述，没有实测数据或步骤。）"
+      ]
+    },
     {
       "slug": "ee4be3cb690d",
       "title": "Building for two complementary modes of AI work",
@@ -42,11 +123,36 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "内容没有实测数据或步骤，仅为概念性讨论。"
+        "reason": "内容为理论讨论，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（内容没有实测数据或步骤，仅为概念性讨论。）"
+        "模型复核不通过（内容为理论讨论，没有实测数据或步骤。）"
       ]
+    },
+    {
+      "slug": "38a84a8f1228",
+      "title": "Chrome 开始淘汰旧时代的 HTTPS 加密证书",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [
+        "money",
+        "tutorial",
+        "free",
+        "privacy"
+      ],
+      "bodyChars": 1347,
+      "excerpt": "新时代来的就是快，昨天才语焉不详的 说 AI 破解了什么，但又没说破解了什么 。 仅仅过去一天，Google Chrome 就开始动手了。 12 月 3 日，Google 发布公告 ，宣布从 2027 年 3 月 15 日起，Chrome 将停止信任使用 ECDSA P-256 密钥的 CA（证书颁发机构）。 届时，受到影响的网站将出现全屏安全警告。 ECDSA P-256 是什么？ 这是一种被广泛使用的椭圆曲线数字签名算法，用于 HTTPS 连接中的身份认证，帮助浏览器确认你访问的网站是真是假。 Google 已经联系了所有使用受影响密钥的证书颁发机构，同时强烈建议网站运营者更换自身的 ECDSA P-256 密钥。 留给受影响的证书颁发机构的时间，只有三个多月。 青小蛙使用的证书，是 PKCS #1 RSA 加密，不属于这次淘汰的范围以内。 为什么偏偏先淘汰 P-256？ 同样不具备抗量子计算能力的 RSA、ECDSA P-384 等传统算法，并未被列入此次淘汰名单。 Google 甚至建议证书颁发机构使用符合 CNSA 1.0 安全标准的算法作为过渡，例如 RSA-3072、ECDSA P-384。 如果只是为了防范未来的量子计算攻击，那么这些传统算法最终都需要淘汰。 为什么偏偏是 P-256？为什么只给了三个多月的时间？ 这或许与近期 AI 在密码学领域取得的突破有关。…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容为技术分析，提供了背景和解释。"
+      },
+      "blocked": []
     },
     {
       "slug": "48cd50e2ad52",
@@ -67,11 +173,130 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "内容没有实测数据或步骤，仅为概念性讨论。"
+        "reason": "内容为理论讨论，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（内容没有实测数据或步骤，仅为概念性讨论。）"
+        "模型复核不通过（内容为理论讨论，没有实测数据或步骤。）"
       ]
+    },
+    {
+      "slug": "35b5a32b27c1",
+      "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1100,
+      "excerpt": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts. L2D introduces 1) prompt-to-design proposals grounded in measured physics, where language decides what to change a…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这是一篇研究论文，介绍了一个名为 L2D 的框架，用于机器人设计和控制。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "ab523fc34d9a",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1126,
+      "excerpt": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-ra…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这是一篇研究论文，介绍了一个名为 LiteCa 的框架，用于 Diffusion Transformers 的特征缓存加速。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "8577dd67396a",
+      "title": "Learning to Learn Experiential Knowledge",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1639,
+      "excerpt": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这是一篇研究论文，介绍了一个方法，用于学习经验知识，并将其应用于语言模型。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "25de8e0d4639",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1101,
+      "excerpt": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal dif…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这是一篇研究论文，介绍了一个名为 WDDQ 的框架，用于训练视频分散世界模型。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "4e512b83c038",
+      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 1320,
+      "excerpt": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation while leveraging the latent space of a standard frozen visual encoder. To achieve strong single-pass performance, we introduce a new self-compression loss that trains the one-step prediction to match the model's current few-step generation from the same starting p…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这是一篇研究论文，介绍了一个名为 Sphere Encoders 的方法，用于单步文本到图像生成。"
+      },
+      "blocked": []
     },
     {
       "slug": "051b48ea5d22",
@@ -93,9 +318,96 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "pass",
-        "reason": "内容介绍了一个开源项目 OpenWork，并提供了下载链接和使用说明。"
+        "verdict": "fail",
+        "reason": "这似乎是一个软件项目的介绍，而不是研究论文，分类不符。"
       },
+      "blocked": [
+        "模型复核不通过（这似乎是一个软件项目的介绍，而不是研究论文，分类不符。）"
+      ]
+    },
+    {
+      "slug": "5553e1e2754b",
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 3849,
+      "excerpt": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6 听雨 2026-12-04 14:37:47 来源： 量子位 听雨 发自 凹非寺 量子位|公众号QbitAI 硅谷老冤家奥特曼和马斯克突然握手言和了？？ 就在刚刚，OpenAI官宣撤回对AI编程神器Grok Build （原名Cursor） 的断供决定，与SpaceX签下一纸全新合作协议。 不仅原有的模型直连服务全部恢复，OpenAI甚至把前几天刚发布的看家旗舰GPT-6.2 Astra，连同6.2 Sol在内的全系GPT-6模型，一股脑塞进了死对头的工具箱里。 要知道，就在今年8月，因为SpaceX砸下600亿美元全资收购Cursor母公司Anysphere，OpenAI当场翻脸。 不仅公开指责马斯克旗下公司「有违约前科、无法信任」，还下达了11月12日彻底切断接口的最后通牒。 当时马斯克还在X上冷笑回怼： 我毫不在乎。 结果大限刚过不到一个月，两边就上演了一出世纪大和解。 评论区的网友直接看傻了，有人调侃： 当初是你要分开，分开就分开，现在又要用真爱，把我哄回来～ 水火不容的硅谷头号宿敌，怎么说抱团就抱团了？ 三个月，从决裂到真香 把时间拨回今年夏天，这两家公司的火药味浓到能直接原地爆炸。 今年5月，马斯克向OpenAI索赔1500亿美元的世纪诉讼，刚被联邦陪审团以「超过诉讼时效」为由驳回。 7月，两人在X上公开对…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "310d4869df78",
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 3060,
+      "excerpt": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and started asking it the questions he would normally ask a coworker. A surprising amount of the answer was already in Slack. That’s the easiest way into this episode. The more interesting question is what happens when the same bot joins a Slack thread with your coworkers, comes to a meeting, and can pick up the work afterward. We sat down with Matt and Lauren Tan (@poteto)…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0d4501865399",
+      "title": "llama.cpp v1.1.1 发布",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 21031,
+      "excerpt": "Overview llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support and MiniCPM5 MoE, reworks the decision-model batch API into pool spans and attention scopes, and brings background tasks for the built-in shell tool in llama-server together with the matching task list in Llama Chat. It also fixes a long list of core and server issues (shared SWA cell reuse, the KV cache rotation node budget, checkpoint replay at temp 0, CORS with multiple origins), extends chat/Jinja parsing and the conversion pipeline, adds Hugging Face dataset sharing and a shared…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "887bbd338ce8",
+      "title": "Linear? Representation? Hypothesis?",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 1048,
+      "excerpt": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each. Applying these criteria clarifies when studies invoking the LRH provide evidence for the same claim and when they address different questions. The evidence broadly supports linear decodability, with more variable findings for geometry, transfer, and behavioral con…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -116,10 +428,28 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容介绍了一个开源测试库 Ephyra，提供了使用示例和实验结果。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2097cc7d25d8",
+      "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "benchmark"
+      ],
+      "bodyChars": 1770,
+      "excerpt": "Developing sovereign large language models for low-resource languages requires strengthening language-specific knowledge without eroding the reasoning, coding, multilingual, and agentic abilities of frontier-scale pretrained models. We present VAI-1.3, a sovereign Vietnamese LLM built from the pretrained Nemotron 3 Super 120B-A12B Base model. Rather than adapting an already aligned model, VAI-1.3 rebuilds an end-to-end adaptation and post-training pipeline: continual pretraining (CPT), two-stage supervised fine-tuning (SFT-8K and SFT-128K), multi-environment reinforcement learning with verifi…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -141,10 +471,51 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容提供了实测数据和benchmark结果，比较了不同硬件配置的性能。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "60fddbc30924",
+      "title": "QWEN 4.0 35B X99 4060TI 8G 32G内存 190K测试速度28/S",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 2579,
+      "excerpt": "测试平台：Xeon E5-2697 v4（X99）/ RTX 4060Ti 8G / 32G 内存 / 1T 固态 / llama.cpp b12974 CUDA 12.4 主测模型：Qwen4-35B-A3B-UD-IQ4_XS；对照：IQ3_XXS 0. 结论先行 Qwen4-35B-A3B 是 MoE 模型（总参 35B、激活约 3B），8G 显卡 + 32G 内存就能跑。实测信息输出速度 IQ4_XS 占优：28.00 tok/s ，对照 IQ3_XXS 为 24.55 tok/s。低配小显存、小内存本地部署完全可行、可用。 1. 硬件与软件平台 项目 配置 CPU Xeon E5-2697 v4（X99 平台） GPU RTX 4060Ti 8G 内存 32G DDR4 硬盘 1T 固态 推理引擎 llama.cpp b12974（CUDA 12.4，含 qwen4 支持） 主测模型 Qwen4-35B-A3B-UD-IQ4_XS（2 分片） 对照模型 Qwen4-35B-A3B-UD-IQ3_XXS 视觉投影 mmproj-F16.gguf（可选，默认关闭） 2. 核心启动参数 --model D:\\QWEN4\\model-iq4\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf --host 127.0.0.1 --port 8…",
+      "quality": 9,
+      "practical": 7,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b18a8b28a8c0",
+      "title": "A卡性价比组合：双 9070用Radiance跑Qwen4-35B-A3B，256K 稳飙 260+ t/s，4 并发干到 726 t/s",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "benchmark",
+        "local"
+      ],
+      "bodyChars": 8410,
+      "excerpt": "有点标题党了，其实一块是 9070 XT 买来的时候才 4000 出头，本想再加多一块 XT 但是这卡也跟着溢价，看看自己的钱包还是选择了 9070。 我把 9070 XT 锁了功耗到 245W 和 9070 一样，然后折腾了一下最新发布的 Qwen4-35B-A3B（IQR-V4） 。因为 Radiance 官方 2.4.1 还没合并 Qwen4 支持，这次直接拉了 zihaomu 大佬的分支本地编译，全程 Gemini Neon 给我配置的，跑完一遍全量基准下来的结论就是—— 好家伙，这玩意儿在双 9070 上快得有点不讲武德了 。 结论先给 全显存常驻 + 256K 大窗不掉速 ：模型原生支持 1M（ 1,048,576 ） 上下文，本次生产配置开到 256K（ 262,144 ） 。模型文件虽然有 39.27 GiB ，但里面 19.07 GiB 是 PLE n-gram 查表权重（天生放内存就行），真正要进显卡的权重和专家全加起来每卡才 9.57 GiB ！32G 双卡 100% 全权重驻显存，零 PCIe 换页 ，一路从 2K 干到 196K ，解码还能稳在 260–292 t/s ，实测 258K （逼近本次 262K 配置上限）都有 254.4 t/s 。 Prefill 像吞钞机 ： 2K 首字 0.13 秒 （ 15,907 t/s ）， 131K 也就 10…",
+      "quality": 7,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -166,10 +537,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容提供了一个开源项目 llama.cpp 的更新信息，包括编译选项和测试结果。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -191,13 +559,266 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "标签与内容明显不符，tutorial 不适用于本条内容"
-      },
-      "blocked": [
-        "模型复核不通过（标签与内容明显不符，tutorial 不适用于本条内容）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c50d65a21973",
+      "title": "llama.cpp b12974 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1995,
+      "excerpt": "hexagon: CONV_2D/3D Cin chunking and cost-based tile solver (#32989) hexagon: CONV_2D/3D Cin chunking and cost-based tile solver stage input channels in chunks stage per (channel, kd) channel stride > 24-bit 2D DMA stride limit split weight packing into work items replace first-fit tile selection with a solver use fastdiv for the dilation division in the per-channel stage path hexagon: conv-2d/3d rebase and fixes (guards for corner cases, etc) hexagon: add mixed f16/f32 inputs, improve spad allocation and cleanup kparams hexagon: conv-2d remove replace all divs and further cleanup kparams ---…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "75c0e1c1d12b",
+      "title": "向 PQC 迁移：一行配置，为 macOS 的 SSH 连接启用后量子加密",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "lowspec",
+        "tutorial",
+        "money",
+        "privacy"
+      ],
+      "bodyChars": 3308,
+      "excerpt": "昨天，Anthropic、OpenAI、苹果、谷歌、微软等八大科技巨头罕见发表联合声明，呼吁加速 向后量子密码学 （PQC）迁移。 但如何迁移？具体怎么做？今天就开始第一步吧。 为 macOS 的 SSH 连接，激活后量子算法 1. SSH 加密连接 SSH 是一种加密网络协议，常用于远程管理服务器、传输文件、建立网络隧道等。它会在你的电脑与服务器之间建立一条加密通信通道，防止通信内容被窃听。 而这条加密隧道，一直使用传统密钥交换算法，也正是此次传说中「可能被破解」的算法。 有趣的是， macOS 自带的 SSH 客户端早已支持后量子密钥交换算法，但苹果却通过系统配置文件，让系统优先使用传统算法。 2. 看看你正在使用什么算法 打开 Mac 的终端，运行： ssh -v git@github.com 2>&1 | grep 'kex: algorithm' 这条命令会让 Mac 与 GitHub 建立 SSH 连接，并显示实际使用的密钥交换算法： 如果看到： debug1: kex: algorithm: ecdh-sha2-nistp256 就说明当前连接使用的依旧是传统密钥交换算法。 如果已经是 mlkem768x25519-sha256 或以 sntrup761x25519-sha512 开头的算法，那么恭喜你，已经用上了后量子密钥交换算法，无需修改。 3. 添加一行配置…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9f75c5a87eca",
+      "title": "Strata v0.2.25 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 9955,
+      "excerpt": "Strata 0.2.25 The app and the Terminal are 0.2.25. Control and every engine (Qwen, Inkling and the new Ling, on every backend) are 0.1.73. The Hy4 engine for .strata files (0.1.67) has no changes, so nothing is downloaded for it. What's new Ling-3.2-Air (inclusionAI) runs in Strata. It has its own engine ( strata-ling32 ) for NVIDIA cards (CUDA 12 and 13, Windows and Linux, and the DGX Spark), AMD cards (Windows and Linux), Intel cards (Windows and Linux) and Apple Silicon. It reads pictures, works with up to 128K tokens by default, and has an optional draft layer (MTP) that Strata switches o…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d2ddba15ba02",
+      "title": "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs",
+      "category": "hardware",
+      "subcategory": "edge",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1874,
+      "excerpt": "Looped language models reuse weights across rounds, allowing deeper computation to improve reasoning within a fixed weight memory budget. This makes them attractive for smartphones. Sharing weights saves parameters, but generating each token still requires multiple sequential rounds of computation, slowing autoregressive decoding. We use self-speculative decoding on mobile NPUs to accelerate generation. Cross-round methods let a draft token start its first round while an earlier token advances through later rounds. This exposes parallelism within a decoding step, but existing methods struggle…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "64b5eb083599",
+      "title": "matheusmongarde/zapflow",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "lowspec",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 19701,
+      "excerpt": "ZapFlow OS Seu WhatsApp virou CRM. Grátis, aberto e rodando no seu PC ou VPS. Atendimento, funil, Pix, agenda e agentes de IA no mesmo lugar, sem mensalidade. ![Licença MIT ](./LICENSE) ![Node 22.13+ ](https://nodejs.org) ![React 19 ](https://react.dev) ![WhatsApp ](#whatsapp) ![Open source ](#) 🚧 Pedágio O ZapFlow é grátis. O pedágio não custa nada, só faz isso aqui antes de instalar: [ ] Entrar no grupo do WhatsApp [ ] Seguir o @achillessjunior no X [ ] Seguir o @mongarde_ no X [ ] Seguir o @joaoedicao no X [ ] Cadastrar seu projeto no Mamãe Virei Dev [ ] Dar uma estrela no Clara Finance […",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "09d03e6476a6",
+      "title": "seeARMS/keystone",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 71019,
+      "excerpt": "Keystone A free, virtual AI Key and AI Port for UniFi Protect. Website · Dashboard demo · [Install](#quick-start) · [Turn on features](#after-adopting-in-protect) · [Hardware](#hardware--sizing) · FAQ ![Latest Keystone release ](https://github.com/seeARMS/keystone/releases/latest) ![CI status on main ](https://github.com/seeARMS/keystone/actions/workflows/ci.yml?query=branch%3Amain) ![Apache 2.0 license ](LICENSE) ![Sponsor Keystone ](https://github.com/sponsors/seeARMS) UniFi Protect's best AI features — plain-English search, detailed event descriptions, face and license plate recognition, a…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f399a741e29a",
+      "title": "ollama v0.40.21 发布",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 797,
+      "excerpt": "Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. What's Changed build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/ollama/pull/20138 llama.cpp: version bump b12973 by @dhiltgen in https://github.com/ollama/ollama/pull/20145 docs: document licenses field in show api by @mintlify[bot] in https://github.com/ollama/ollama/pull/20125 New Contributors @mintlify[bot] made their first contribution in https://github.com/ollama/ollama/pull/20125 @sarahwu185 made their first contribution in https://github.com/ollama/ollama/pull/20138 Full Changelog : https://githu…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "fb52af555d34",
+      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+      "category": "local",
+      "subcategory": "quantize",
+      "tags": [],
+      "bodyChars": 1540,
+      "excerpt": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing how cross-task gradients interact during post-training reveals two properties. First, transfer flips sign across action-denoising noise levels: tasks that aid coarse motion at high noise can interfere with fine control at low noise. Second, transfer differs across vision, language, and action modules: tasks cooperating in one module can cl…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "dbb2285f26a4",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 15396,
+      "excerpt": "Back to Articles Welcome Qwen 4: Cutting-edge intelligence on-device Published December 4, 2026 Update on GitHub Upvote 110 merve merve Adina Yakefu AdinaY Pedro Cuenca pcuenq Albert Villanova del Moral albertvillanova Jun Kim Jundot Anton Vlasjuk AntonV Xuan-Son Nguyen ngxson ben burtenshaw burtenshaw Aritra Roy Gosthipaty ariG23498 Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face! Following the architectural preview in Qwen3.8-Flash-Next, Qwen4-35B-A3B brings Qwen's full next-generation hybrid design into production. It is a natively multimodal Mixture-of-Experts (MoE) model wi…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "759542a3e479",
+      "title": "向 PQC 迁移：一行配置，为 Windows 的 SSH 连接启用后量子加密",
+      "category": "money",
+      "subcategory": "client",
+      "tags": [
+        "tutorial",
+        "free",
+        "money",
+        "privacy"
+      ],
+      "bodyChars": 2862,
+      "excerpt": "早上，青小蛙介绍了如何 为 macOS 的 SSH 连接启用后量子加密 ，现在来看看 Windows 这边的情况。 相比 macOS，Windows 10/11 用户可能面临一个更基础的问题： 系统自带的 SSH 客户端，压根就不支持后量子算法。 同样使用以下命令测试： ssh -vT git@github.com 2>&1 | Select-String \"kex: algorithm:\" 如果不是 sntrup、mlkem 开头的算法名称，那么就是在使用传统的密钥交换算法。 1. 为什么要启用后量子加密？ SSH 是一种加密网络协议，常用于远程管理服务器、传输文件、建立网络隧道，以及通过 Git 上传、下载代码。它会在你的电脑与服务器之间建立一条加密通信通道，防止通信内容泄漏。 传统的密钥交换算法，「可能」、「大概」、「也许」会被破解，谁知道呢。 现在，大家都呼吁立即 向后量子密码学 （PQC）迁移，以便能应对量子计算机，以及 AI 对算法的研究，而带来的安全威胁。 尤其是「现在收集，未来解密」（Harvest Now, Decrypt Later）攻击：攻击者可以先保存今天的加密通信数据，等到未来具备破解能力时，再进行解密。 而启用后量子密钥交换算法，就是为了提前防范这种攻击。 2. 检查 Windows 是否支持后量子算法 以下命令兼容 Windows 11 / 10。…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b74721f0cd0c",
+      "title": "论坛AMD大神出手优化，7900XTX AI视频生成提速3倍接近5070Ti，搭配X99洋垃圾，128G DDR3 内存跑LLM & ComfyUI全能，再度成六边形战士！",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "lowspec",
+        "agent",
+        "generate",
+        "local"
+      ],
+      "bodyChars": 3374,
+      "excerpt": "我必须给7900XTX这张AI神卡道歉啊，因为论坛一直以来都是推崇这张卡，然后前一段时间我说它跑这个大模型是非常不错的，性价比很高，也能买到什么蓝宝石白金版超白金版，或者什么撼讯这种，一线品牌大厂的新卡，它没有什么洋垃圾的这种，就是保修不佳的这个痛点，而且它现在的价格也不贵啊也就是8000块钱，甚至还不到，那它的涡轮版也是将近8000块钱了，那个我是不太推荐的，涡轮版有点吵。 但是呢，我是说它跑这个MiniMax H3被5070 Ti吊打，甚至还不如4060 Ti，不过当时我也在视频中说了，我说论坛有很多大神，他们是有自己的工作流的啊，就说能够优化，而且 @ xiongjie-gao 他之前不是发过帖子吗？说优化，我当时呢没有自己去读 @ xiongjie-gao 的 帖子 ，我当时让这个Codex来部署工作流，他也没有去读 @ xiongjie-gao 的 帖子 啊，这个导致Codex自己用了一个工作流，跑出来的效果不是很理想，我们论坛的大神 @ perter ，他也发布了一个用5070跑的这个速度，也是相当的快，然后我在视频中跟大家就说，可能A卡还是在MiniMax H3、在这个ComfyUI生态领域，它还是太拉了，就买来跑大模型就行了，当然了它跑这个视频也能跑，只不过效果比较拉。 但是呢，论坛有不少网友后来留言说，这个优化流程他们是知道的啊，他们能搞定，这个叫YGO还是YG…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0a997a08f61c",
+      "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+      "category": "bench",
+      "subcategory": null,
+      "tags": [
+        "money"
+      ],
+      "bodyChars": 4019,
+      "excerpt": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇 量子位的朋友们 2026-12-04 14:29:50 来源： 量子位 12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行 12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行。千余位一线投资人、前沿科技创业者与产业先锋齐聚一堂，围绕股权投资、人工智能、未来产业、创新医疗及新一代创业者等核心议题展开深度对话，打造聚焦核心圈层的创投对接平台。 两天时间里，第二十六届中国股权投资年度大会、AI大会、创新医疗大会、LOOK大会、未来产业大会、VENTURE50 DAY等活动轮番登场，此外，大会通过SuperLink Show、主题闭门会、投资界之夜等特色活动及多元场景，推动投资机构、产业资本与创新企业之间的交流合作，共同探讨行业变化中的新趋势与新机会。 资本重构价值锚点，投资逻辑深度解读 作为大会的重要板块，第二十六届中国股权投资年度大会围绕一级市场发展趋势、资本结构变化、投资策略调整与退出机制等议题展开深入讨论。 清科集团创始人、董事长，清科控股董事长兼CEO倪正东以“一级市场的真话时刻”为题发表开场演讲，2026年，中国股权投资市场经历了不平凡的一年，“上半年，AI和具身企业融资加速，多家AI半导体企业集中IPO；年…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
     }
   ]
 }
