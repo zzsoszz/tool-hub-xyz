@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2026-12-03T21:47:43.091Z",
+  "collectedAt": "2026-12-04T11:15:13.580Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -245,10 +245,20 @@
           "id": "~deepseek/deepseek-v4-flash-latest",
           "url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest",
           "context": 1048576,
-          "promptPerMillion": 0.04488,
-          "completionPerMillion": 0.13463999999999998,
+          "promptPerMillion": 0.045599999999999995,
+          "completionPerMillion": 0.27,
           "free": false,
           "created": 1785606009
+        },
+        {
+          "name": "DeepSeek: DeepSeek V4 Flash 0731",
+          "id": "deepseek/deepseek-v4-flash-0731",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
+          "context": 1048576,
+          "promptPerMillion": 0.0458,
+          "completionPerMillion": 0.27,
+          "free": false,
+          "created": 1785478908
         },
         {
           "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
@@ -351,16 +361,6 @@
           "created": 1795227585
         },
         {
-          "name": "NVIDIA: Nemotron 3.5 Lightning",
-          "id": "nvidia/nemotron-3.5-lightning",
-          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-          "context": 1048576,
-          "promptPerMillion": 0.06,
-          "completionPerMillion": 0.16,
-          "free": false,
-          "created": 1786452751
-        },
-        {
           "name": "Amazon: Nova Lite 1.0",
           "id": "amazon/nova-lite-v1",
           "url": "https://openrouter.ai/amazon/nova-lite-v1",
@@ -369,6 +369,16 @@
           "completionPerMillion": 0.24,
           "free": false,
           "created": 1733437363
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Lightning",
+          "id": "nvidia/nemotron-3.5-lightning",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+          "context": 262144,
+          "promptPerMillion": 0.06,
+          "completionPerMillion": 0.16,
+          "free": false,
+          "created": 1786452751
         },
         {
           "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
@@ -399,16 +409,6 @@
           "completionPerMillion": 0.15,
           "free": false,
           "created": 1788206780
-        },
-        {
-          "name": "Z.ai: GLM 4.7 Flash",
-          "id": "z-ai/glm-4.7-flash",
-          "url": "https://openrouter.ai/z-ai/glm-4.7-flash",
-          "context": 131072,
-          "promptPerMillion": 0.060500000000000005,
-          "completionPerMillion": 0.39999999999999997,
-          "free": false,
-          "created": 1768833913
         }
       ]
     }
@@ -421,8 +421,8 @@
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "6f290fb35660eb18ac9992feedc86a9f84c6f9346e7246a9fdc10e819f992eb1",
-      "bytes": 919485
+      "sha256": "87a8feaafadb4d851a0927f58e06ad7b5a54e15145ff97e43d0b838e0d1b5055",
+      "bytes": 919518
     }
   ]
 }
