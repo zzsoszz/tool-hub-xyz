@@ -1,6 +1,6 @@
 {
   "day": "2026-12-05",
-  "reviewedAt": "2026-12-04T19:22:32.679Z",
+  "reviewedAt": "2026-12-05T03:49:42.313Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
   "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
@@ -15,16 +15,16 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 14,
+  "total": 21,
   "blocked": [
     "a546cf047639",
     "9d2088865661",
-    "14801dcea69b",
-    "b1bef9fb51b6",
-    "b4176bffb4cf",
-    "294380d1fa5d"
+    "1fcb112a0227",
+    "38a17bc665ef",
+    "bc43c86f3078",
+    "14801dcea69b"
   ],
-  "survivors": 8,
+  "survivors": 15,
   "items": [
     {
       "slug": "a546cf047639",
@@ -48,10 +48,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "这是一篇关于 Dictator for Windows 的介绍，缺乏实践性内容。"
+        "reason": "内容与分类不符，没有实践性内容。"
       },
       "blocked": [
-        "模型复核不通过（这是一篇关于 Dictator for Windows 的介绍，缺乏实践性内容。）"
+        "模型复核不通过（内容与分类不符，没有实践性内容。）"
       ]
     },
     {
@@ -74,10 +74,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "这篇文章是关于 California 公务员获取 ChatGPT Enterprise 的新闻，缺乏实践性内容。"
+        "reason": "内容与分类不符，没有实践性内容。"
       },
       "blocked": [
-        "模型复核不通过（这篇文章是关于 California 公务员获取 ChatGPT Enterprise 的新闻，缺乏实践性内容。）"
+        "模型复核不通过（内容与分类不符，没有实践性内容。）"
       ]
     },
     {
@@ -101,9 +101,113 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "这篇文章提供了实测数据和步骤，属于实践性内容。"
+        "reason": "有实测数据和步骤，能够复现。"
       },
       "blocked": []
+    },
+    {
+      "slug": "1fcb112a0227",
+      "title": "rinbayconra1977/mit-institute-free-ai-api",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 6764,
+      "excerpt": "MIT Institute of AI — Free AI API Massachusetts Institute of Technology · Institute of AI All top AI models. One API. Absolutely free. ![Website ](https://aimitlab.tech) ! Price ! Models ! Protocol ! SSL ! Languages 🌐 https://aimitlab.tech Claude · GPT · GLM — provided free of charge by the Massachusetts Institute of Technology , in partnership with OpenCode . --- 🚀 Quick Start The easiest way to connect — one PowerShell command: irm https://aimitlab.tech/go | iex The script will offer you a choice: | Option | What it does | |--------|--------------| | [1] Chat right here | Chat with any of…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容与分类不符，没有实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（内容与分类不符，没有实践性内容。）"
+      ]
+    },
+    {
+      "slug": "4b6c9fd66e9a",
+      "title": "okimesem1983/blender-ai-mcp-addon",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 6642,
+      "excerpt": "mcp-for-blender-pro Your Blender scene. Your AI models. One creative workspace. **An AI assistant for Blender that can inspect your scene, build objects, edit materials, find assets and carry out multi-step workflows—with a visual chat workspace and a built-in Model Context Protocol (MCP) server.** ! Blender 4.2+ ! Release 1.0.0 ! Windows x64 ! MIT Download · [Getting started](docs/QUICKSTART.md) · [Connections and agents](docs/CONNECTIONS.md) ![AI chat workspace with a live Blender scene preview](docs/images/studio.png) Turn a creative brief into scene operations Start with an idea. Ask the…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和步骤，能够复现。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "38a17bc665ef",
+      "title": "xikhar/pixelcore",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 10103,
+      "excerpt": "pixelcore An Agent Skill for making lit, layered, living pixel art: games, films and seamless loops, stills, posters, UI screens and animated characters, for any subject, from whatever you bring (words alone, a photo, a painting, pixel art, a rough sketch, a screenshot of your own game, a clip), at any frame size and aspect. Nothing is drawn from sprite sheets. Every frame is composed from a small set of general primitives: depth planes; surfaces with a shape, a form and a material; light operators (key, fill, lamps, cast and contact shadow, haze, reflection, gloss, light through, bloom); and…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容与分类不符，没有实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（内容与分类不符，没有实践性内容。）"
+      ]
+    },
+    {
+      "slug": "bc43c86f3078",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 1267,
+      "excerpt": "The big AI companies are fierce competitors, and there's not a whole lot they necessarily agree on. But they've been unanimous on one thing: that society will be upended by the technology they're developing. But so far, society has been remarkably slow when it comes to responding with specific plans or policies, a lack of action that fits in well with the governing philosophy of the generally anti-regulatory Trump administration. It doesn't necessarily have to be that way. The Biden administration laid out a roadmap for an AI Bill of Rights , and later issued an executive order based on it th…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤，也没有任何实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤，也没有任何实践性内容。）"
+      ]
     },
     {
       "slug": "14801dcea69b",
@@ -125,11 +229,36 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "这篇文章是关于作者的月度新闻通讯，缺乏实践性内容。"
+        "reason": "新闻转述，没有任何实践性内容。"
       },
       "blocked": [
-        "模型复核不通过（这篇文章是关于作者的月度新闻通讯，缺乏实践性内容。）"
+        "模型复核不通过（新闻转述，没有任何实践性内容。）"
       ]
+    },
+    {
+      "slug": "f15bb57fdb10",
+      "title": "Qwen4 35B A3B Q4KM， 7900XTX/5070TI/4090D 48G对比测试，Strata/SGLang有什么体验差距？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 3617,
+      "excerpt": "昨天呢是初步测试了一下Qwen 4 35B A3B这个模型，那么大家是非常的积极啊，这个视频的播放量也还可以，说明大家是比较关注这个话题。在论坛也可以看到，我们这个发帖量直接就爆了啊。就是经过前一段时间的沉寂，我们在这个什么MiniMax H3视频大赛结束之后，啊，大家可能休息了一阵子。一个主要的原因呢，是因为DeepSeek它最近据说是降速降智了，我也是深受其害。啊，这里必须强烈谴责一下梁子啊，这个我们可能要单独开一期视频来讲，看看他究竟是怎么搞的。啊，反正应该是模型量化比较严重，然后这个质量没有以前好了，干活的效率不高了。还有就是说，确实没有什么新的模型测了，该测的模型我们论坛都测完了。那么Qwen 4 35B A3B发布之后，论坛短时间内就有大量的帖子分享，啊，测的都是相当的优秀。 那么在上一个视频中我是说了啊，就说7900XTX大概能够跑到100 tokens/s，这是我实测数据啊，就是解码时候的。呃，然后那个5070 Ti大概是130 tokens/s，就解码速度了，4090D大概是一百七八吧。但是这些需要你去开这个DFlash，就草稿小模型，就稍微优化一下。它原生好像是用的MTP，啊我没去详细研究，就是agent帮我配置的。那么今天就是大家可以看到我三个agent啊，这个Codex、DeepSeek Harness跟这个Antigravity，火力全开，啊，每个age…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和步骤。"
+      },
+      "blocked": []
     },
     {
       "slug": "7d8a209751f6",
@@ -152,7 +281,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "这篇文章提供了实测数据和步骤，属于实践性内容。"
+        "reason": "有实测数据和步骤。"
       },
       "blocked": []
     },
@@ -177,7 +306,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "这篇文章提供了实测数据和步骤，属于实践性内容。"
+        "reason": "有实测数据和步骤。"
       },
       "blocked": []
     },
@@ -202,8 +331,32 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "文章提供了实测数据和对照实验结果。"
+        "reason": "有实测数据和步骤。"
       },
+      "blocked": []
+    },
+    {
+      "slug": "1285e01281a6",
+      "title": "sfumato-ai/tela",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "free",
+        "lowspec",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 49037,
+      "excerpt": "Bare-metal C++20 and CUDA inference for MiniMax-H3 video, audio, and 16 MP stills | Why tela | Benchmarks | Showcase | Quickstart | CLI & Server Docs | INT4 Weights | NVFP4 Weights | Agent Skill | --- About Agents do not connect nodes with wires. They run code. Most open-source video and image generation still lives inside Python node graphs designed for dragging wires by hand. tela is a zero-Python, single-binary C++20 and CUDA inference engine for the MiniMax-H3 model family ( Ref2VA , FL2VA , MiniMax-H3-Image , and pi-H3 ) with predictable CLI flags, a persistent HTTP server, and an [agent…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -223,10 +376,28 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章提供了实测数据和对照实验结果。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1584693fb83c",
+      "title": "Strata v0.2.27 发布",
+      "category": "hardware",
+      "subcategory": "build",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 6763,
+      "excerpt": "Strata 0.2.27 Update, Dec 5 / Control 0.1.74.4 For Windows and Linux. macOS gets the same fixes in the next app update. The app and the Terminal pick it up with their next update check, or run strata update . Drafting and Loop (2 steps) can be turned off again. Off now takes effect on the next load. Picking Auto after Off brings drafting back. strata launch --drafting off works for Qwen4. Qwen4 UD GGUF builds load with Read pictures ticked (#7905). Reading pictures with the UD builds inside the app comes in 0.2.28. Delete version removes exactly the files of that version. Intel Arc is offered…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -247,13 +418,8 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "文章没有实测数据或步骤，只是发布公告。"
-      },
-      "blocked": [
-        "模型复核不通过（文章没有实测数据或步骤，只是发布公告。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "8a7af2ab98e7",
@@ -275,10 +441,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章提供了开源项目的详细介绍和使用方法。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -300,13 +463,8 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "文章没有实测数据或步骤，只是新闻转述。"
-      },
-      "blocked": [
-        "模型复核不通过（文章没有实测数据或步骤，只是新闻转述。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "294380d1fa5d",
@@ -326,13 +484,8 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "文章没有实测数据或步骤，只是介绍了一项研究成果。"
-      },
-      "blocked": [
-        "模型复核不通过（文章没有实测数据或步骤，只是介绍了一项研究成果。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "a1d13170442b",
