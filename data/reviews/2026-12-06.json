@@ -1,0 +1,503 @@
+{
+  "day": "2026-12-06",
+  "reviewedAt": "2026-12-05T18:54:26.891Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 20,
+  "blocked": [
+    "1810a4a1212c",
+    "9419ed22e9bf",
+    "f7bdffcb17bc"
+  ],
+  "survivors": 17,
+  "items": [
+    {
+      "slug": "1810a4a1212c",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 53522,
+      "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are muc…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容与标题不符，没有实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（内容与标题不符，没有实践性内容。）"
+      ]
+    },
+    {
+      "slug": "98077effb599",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "lowspec",
+        "free"
+      ],
+      "bodyChars": 1306,
+      "excerpt": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, converter. Files are not uploaded, everything stays on your device, the model downloads once and then…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "Hacker News (AI)",
+      "domain": "offlaneai.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容实践性强，有具体的工具和方法介绍。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "723936ccd21e",
+      "title": "H3 钉帧接力做一条 43 秒数字人讲解片（R9700 显卡ComfyUI 1080p → 4K 全流程）",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "agent",
+        "generate",
+        "benchmark",
+        "hardware"
+      ],
+      "bodyChars": 7341,
+      "excerpt": "从手册到成片：用 H3 钉帧接力做一条 43 秒数字人讲解片（1080p → 4K 全流程） 上一篇 （ R9700 显卡在 ComfyUI 上 H3 分段接力长片的实测分享 ）讲的是方法本身：钉 latent 不钉图、管轮次不管时长、三个客观指标替代感觉。那是参数手册。 这一篇是 拿那本手册真去做一条片子 的记录。同一条链、同一台机器，但这次有具体需求：一个固定形象，对着镜头讲完一段 43 秒的技术讲解，不能崩脸、不能换音色、不能看出接缝。做完之后顺手走了 RelayVSR 2× 到 4K。 写这篇的原因很简单：手册能让你把片子跑出来，但 跑出来和能交付之间还隔着一段 。这段路的坑，上一篇里没有——因为上一篇没有交付过一部完整的讲解片。 本工作流来自论坛 @ ralfzhu 、 @ koala 两位老师的分享。 @ ralfzhu 给了长片分段接力的思路与分段策略， @ koala 给了先修脸后超分的顺序和 RelayVSR 的落地方式。这篇是在两位的地基上盖的一层楼。 免责声明 本文所有数字来自一台特定机器、一套特定版本的实测日志（ComfyUI 0.46.2 / ROCm 7.1 / 钉帧插件 v0.7.1 / R9700 32G）。换卡、换驱动、换权重，数字都会变。AI 辅助探索整理，细节难免有疏漏，请当参考而不是标准答案，按自己的情况调。 成片 先看片，再看方法。43.…",
+      "quality": 11,
+      "practical": 6,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容实践性强，有具体的工作流程和实测数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "d305b88d8755",
+      "title": "洋垃圾双 7900 XTX 跑 MiniMax H3｜15 秒双卡 5:57，对照原帖 4090D 48G 的 10:44",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "benchmark",
+        "generate",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 3093,
+      "excerpt": "一句话结论 同一台双 RX 7900 XTX 主机，沿用 老特的 两份 MiniMax H3 工作流做对照。15 秒用例在双卡上，从 CK INT8 稠密注意力的 10:58 降到全程 SOL 的 5:57 ，省时 45.7% 。首步用稠密注意力、后三步用 SOL，则是 7:21 。5 秒原提示词在全程 SOL 下，单卡和双卡都多生成了一只狐狸。把正向提示词改得更明确以后，这个 seed 的两版样片都只剩一只，耗时基本一样。 测试口径 工作流来自 老特的原帖 。5 秒狐狸为 124 帧，15 秒靶场为 362 帧（输入 360 帧，成片约 15.08 秒）。两份均为 1344×768、24 fps、H3 原生音频。 固定 seed 20261128 、4 步 Turbo、 res_multistep + simple 、denoise 1.0 、 BasicGuider 。主表沿用原提示词。DiT 用 minimax_h3_fl2va_pruned_int8_convrot ，文本编码器用 qwen3vl_32b_minimax_h3_int4_convrot ，视频 VAE 用 minimax_h3_sol_vae_int8_convrot ，音频 VAE 用 minimax_h3_audio_vae_fp32 ，LoRA 用官方 768p 四步 bf16 版，强度 1.0。…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容实践性强，有具体的工作流程和实测数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "9419ed22e9bf",
+      "title": "2026-12 localLLM的综合比较：如果你可以跑QFN，且qwen4-35B-A3B的综合性能不超过QFN的3倍，那就还是用QFN吧。",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark",
+        "local",
+        "agent",
+        "hardware"
+      ],
+      "bodyChars": 831,
+      "excerpt": "老规矩，本文无任何AI含量。 为了控制变量，本测试在strata Engine v0.1.73中。 QFN使用nvidia版本的NVFP4。 qwen4-35B-A3B是UD-Q4K-XL量化版本。 均使用xhigh思考长度。 100个session，分别涵盖coding、现实信息检索、驱动Agent进行电脑操作。 环境为DSH V0.2.2-rc.5。 简单的结论： 如果你的电脑无法高效运行QFN，那么Qwen4-35B-A3B就是打开你本地LLM的金钥匙。 Qwen4-35B-A3B之比GPT6 Luna低三分。 如果你的电脑能高效运行QFN（prefill和decode在你可以接受的速度），且Qwen4-35B-A3B的单流性能没超过QFN的3倍，那就还是QFN吧。 最终结果： 指标 Qwen4-35B-A3B Qwen3.8-Flash-Next 累计 token，含缓存读取 2.44× 1.00× 未缓存输入 token 1.84× 1.00× 缓存读取 token 2.49× 1.00× 生成 token 5.03× 1.00× 思考 token，估算区间 7.92–12.51× 1.00× 思考文本字符数 11.51× 1.00× 最终回答字符数 0.91× 1.00× 模型请求次数 1.33× 1.00× 工具调用次数 1.07× 1.00× 第一次模型请求首 t…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [
+        "内容过少（摘要 14 字，要求至少 40 字）"
+      ],
+      "warnings": [],
+      "agent": null,
+      "blocked": [
+        "内容过少（摘要 14 字，要求至少 40 字）"
+      ]
+    },
+    {
+      "slug": "b958e3ab460b",
+      "title": "【作业归档】【3090单卡】部署strata qwen4 35B过程记录及性能实测",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "benchmark",
+        "lowspec",
+        "hardware"
+      ],
+      "bodyChars": 8779,
+      "excerpt": "单卡 RTX 3090 跑 Qwen4-35B-A3B：Strata 0.1.74 部署方案与实测性能基线 机器：单卡 RTX 3090 24G（Windows 原生）· 引擎：Strata 0.1.74 · 模型：Unsloth UD-IQ4_XS（专家缓存全驻留） 结论先行： 单流 decode 五场景均值 221.1 tok/s （Q4_K_M 基线 187.1，+18.2%），峰值 236.8； 社区标准 benchmark 单并发 avg 213.97 / max 236.40 tok/s ，已提交 llm_speedtest 天梯榜（单卡 3090 的首条 Qwen4 记录）。 收益的真正来源不是量化本身，而是 IQ4_XS 主体小 3.16 GB，刚好把全部 10,240 个专家塞进 24 GB 显存 ，做到 100% 专家命中、零 PCIe 换入。 1. 硬件与运行环境 项目 配置 显卡 NVIDIA RTX 3090 24 GB（GDDR6X，936 GB/s）；另有 RTX 3070 8G 仅作显示输出，不参与推理 CPU AMD Ryzen 7 5700X（8 核 16 线程） 内存 128 GB 系统 Windows 10 专业版 22H2（19045） 驱动 NVIDIA 610.62 推理框架 Strata 0.1.74（q4lite 构建，Windo…",
+      "quality": 12,
+      "practical": 10,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容实践性强，有具体的部署方案和实测性能基线。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "7601547c91c3",
+      "title": "12G 甜点卡也能起飞：RTX 4070 + 32G DDR4 跑 Strata 0.2.26 + Qwen4-35B-A3B，128K 大窗 + 视觉实测飙到 116 t/s！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 3397,
+      "excerpt": "看论坛里大佬们用双 9070、PRO 6000 跑得风生水起，今天我也把手头这台主力桌面机（ RTX 4070 12G + 32G DDR4 ）彻底折腾了一遍 Strata 0.2.26 + Qwen4-35B-A3B（UD-IQ4_XS） ，顺便把 128K 上下文 + 原生视觉多模态 + DeepSeek Harness 联动 全部跑通了。 实测调优完之后效果有点惊喜，整理一份 有图有真相 的完整实测和避坑报告，给同样用 12G 甜点卡 + 32G 内存的兄弟抄作业。 结论先给 49K 长上下文热缓存实测飙到 109.5 – 116.2 t/s ：在 DeepSeek Harness 真实多轮 Agent 会话（上下文 ~48.5K–49.4K tokens）下，连续多轮 Decode 稳在 109.5–116.2 t/s ，MTP 接受率高达 98.7%（152/154） ；首次冷启动代码生成也有 59.8 t/s 。 零 SSD 持续损耗 ：调优后冷专家 7.28 GiB 全锁页进内存（ no file reads ） ，不再运行期频繁读盘，更不会持续写盘伤 SSD 寿命。 128K 大窗 + 视觉白送 ： 16,384 个 QSA KV 槽位常驻 4070 显存，剩下流式放内存； qwen3vl_merger 视觉塔（27 层）自动走 CPU 按需加载，不抢 12G 显…",
+      "quality": 10,
+      "practical": 9,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容实践性强，有具体的部署方案和实测数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "f443d62e8329",
+      "title": "挑战全论坛最差/杂硬件跑LLM - X99 E5 2666 128gb ddr3 + RTX2060s feat Qwen4 35b a3b",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "benchmark",
+        "local"
+      ],
+      "bodyChars": 4337,
+      "excerpt": "【交作业】X99 + 123G + 单 2060 SUPER 8G：Qwen4-35B-A3B 无审查版 192K 上下文实测 最近模仿大家的建议，组装了一套x99 128gb，无奈没有预算买任何显卡，只能把现有的显卡拿出来酬和一下，给小显存的人一个参考： X99 + E5-2666 v3 + 单张 RTX 2060 SUPER 8G，引擎用 PolyStrata，模型是 Qwen4-35B-A3B 的 abliterated 版本，日常直接开 192K 上下文。 先 说结果：单请求 Decode 大约 49.6–56.3 tok/s。4K 输入首字约 6.16 秒，8K 约 10.32 秒，16K 约 18.70 秒，32K 约 36.89 秒，64K 约 81.37 秒，128K 约 213.0 秒，188K 约 367.6 秒。192K 上限能完整跑通，没有 OOM，也没有掉进 SSD 回读。 一、整机配置 CPU：Intel Xeon E5-2666 v3，10 核 20 线程，2.90 GHz（LGA2011-3 / DDR3 平台） 主板：JGINYUE X99-TI D3 PLUS 内存：DDR3 32 GB × 4 = 128 GB，Configured Speed 1600 MT/s；系统可用约 123 GiB 显卡：NVIDIA RTX 2060 SUPER…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测数据"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "798a912d82f4",
+      "title": "一张 32G 的 4080 SUPER 把 Qwen4-35B-A3B 跑到 190K 上下文 328 tok/s：tqLLM 2.0.0 实测，附五个坑",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 2739,
+      "excerpt": "一张 32G 的 4080 SUPER 把 Qwen4-35B-A3B 跑到 190K 上下文 328 tok/s：tqLLM 2.0.0 实测，附五个坑 手上只有一张 RTX 4080 SUPER 32G，一直想看看 Qwen4-35B-A3B 这种 MoE（35B 总参数、3B 激活）在单卡上到底能跑多快、能吃多长。这次用 tqLLM 2.0.0（build 04ec2c9）加 Unsloth 的 UD-Q4_K_XL 完整测了一轮，有惊喜，也有好几个坑，都写出来。 先说结论 32K 输入：预填 6,136 tok/s，解码 397 tok/s 131K 输入：预填 5,662，解码 339，端到端 24 秒 190K 输入：预填 4,819，解码 328，端到端 40 秒，5 次全过 190K 是稳定上限 ；200K 开始偶发失败（5 次里崩 2 次），212K 必崩 配置里写的 262K，这张卡跑不了，原因不是没调好，是显存放不下 怎么测的 三道不同的\"大海捞针\"题。每道题把三组随机 key/value 埋在长文大约 10%、50%、90% 的位置，要求模型按 JSON 把 value 原样吐回来。每次请求都是全新文本，不吃前缀缓存；温度 0、关思考、max_tokens 512。每个档位跑 3 次取中位数（190K 跑 5 次），速度全部读服务端 timings，不拿客…",
+      "quality": 12,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测数据"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "09d10c328b38",
+      "title": "7900 XTX 24G 单卡跑 Qwen4-35B-A3B 个人长会话：三款权重实用向横评",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 12841,
+      "excerpt": "7900 XTX 24G 单卡跑 Qwen4-35B-A3B 个人长会话：三款权重实用向横评 发帖版 · 2026-12-05 · 单张 RX 7900 XTX 24G，全部数据本机实测，原始日志可复现 论坛里 Qwen4-35B-A3B 的几篇（3520 的 IQ4_XS 横评、3525/3544 的 Q4_K_M、3551 的 DF2 优化） 基本都在追「单次能跑多快」「能不能并发」。 我这边场景不一样，先说清楚： 我的用途：单人、长会话、不并发 一张卡独占 ，24G 全部给一个会话，不跟别人抢。 一个用户 ，不是多租户。 长会话 ：上下文一路累积，从几十 K 涨到 400K～512K，是常态不是极限测试。 不并发 ：串行，一次一个请求。 短输出 ：agent 场景每轮就吐几十到一百多 token，不是让它写长文。 prompt 有稳定前缀 ：系统提示 + 历史对话，前缀基本不动。 这个场景下最要紧的三件事是 ：上下文涨上去之后还稳不稳、内存会不会爆、JSON 能不能稳定吐对。 「并发吞吐」和「单次峰值速度」对我意义不大。 一天测完三款权重 × 512K × 视觉 × 长会话模式。结论先给。 一、结论 一句条件化 system prompt，把三款权重的长上下文正确率从 5/8 全部提到 8/8，TTFT 零代价。 纯文本题完全不受影响。 同一句 prompt 让 Q4_K_…",
+      "quality": 12,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测数据"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "f7bdffcb17bc",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec"
+      ],
+      "bodyChars": 4781,
+      "excerpt": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮 梦瑶 2026-12-05 17:22:59 来源： 量子位 循环放进编码器，真的更有用吗？ henry 发自 凹非寺 量子位 | 公众号 QbitAI 把DeepSeek V4.1-Flash爆改成最近大火的Loop Transformer，会发生什么？ 答案是：同样循环 8轮 ，每个token的全局KV占用，只有此前的 1/36.8 ！ 这一结果，就来自加州大学圣迭戈分校、清华大学和南京大学等机构的最新研究： 研究中，团队在DeepSeek V4.1-Flash的架构上，把编码器里的18层圈成一个循环块，用同一组权重连续跑了8轮。 这样一来，不仅每个Token的全局KV缓存占用降到了传统方案的1/36.8，还让同一台机器的并发承载能力大幅提升。 在4张GB200的实测上，传统的逐层逐轮缓存方案，连1个128K请求都放不下，直接爆显存；换用论文新方法后，却一口气装下了 38个！ 在另一组8K输入、1K输出的并发测试中，新方案的峰值吞吐也达到了传统基线的 3.6倍 。 这是怎么做到的？ 同一组层能跑8次，KV 为什么要存8份？ 总的来说，这篇论文的核心思路是 把Loop Transformer的多轮循环计算，嫁接到DeepSeek V4.1-Flash的共享缓存架构（CED）里，并让不同轮次共用同一份历史缓…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有实测数据"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有实测数据）"
+      ]
+    },
+    {
+      "slug": "8286e7657ab2",
+      "title": "Qwen4-35B-A3B 三显卡横测：AMD 395 128GB统一内存 / A卡 7900 XTX 24G / N卡 5060Ti 16G，llama.cpp",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 4927,
+      "excerpt": "前言 Qwen4-35B-A3B（56.4B MoE，每 token 激活 ~3B，256 路由专家，含 10.7GB engram PLE 表）这个模型有意思的地方在于：它把\"offload 什么\"变成了一个有明确代价差异的选择题。 我把手头三台机器全跑了一遍完整基准： 机器 A 机器 B 机器 C 设备形态 零刻 GTR9 Pro 整机 自建主机 PVE 显卡直通 VM GPU Ryzen AI Max+ 395 集成 Radeon 8060S（gfx1151） RX 7900 XTX 24GB（gfx1100） RTX 5060 Ti 16GB 显存 UMA 统一内存 124GB 24GB GDDR6 16GB GDDR7 内存 128GB（与 GPU 同一份带宽账） DDR4-3200 32GB×4 宿主分配 20GB，VM 可用 15GB CPU Ryzen AI Max+ 395 i9-12900K i9-9900T（16 vCPU） 后端 ROCm 7.2.2 ROCm CUDA llama.cpp b12977 b13004 b4155（master） 模型：Qwen4-35B-A3B-UD-Q4_K_M，32.8GB。公共参数：q4_0 KV / FA on / mmap / parallel 1 / ngl 99；MTP = draft-mtp n-max 3…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测数据"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "d8b8806b2d64",
+      "title": "RTX 5060 Ti 16Gb basalt Qwen4-35B-A3B-NVFP4 測速",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 2930,
+      "excerpt": "2026-12-06 00:35 ｜ pc17 ｜ basalt v0.6.2 ｜ 實測：銀月 服務： basalt.service （user unit）→ http://127.0.0.1:8080/v1 （OpenAI＋Anthropic 雙協定） TL;DR 項目 實測 條件 decode 單流 中位 ~160 tok/s （4 次 150.4–170.7） 512 tok、temp 0、夜間 idle prefill @12K ~2.4k tok/s （TTFT ~5.0s） 12,151／12,211 tok，2 次 prefill @53K ~3.2k tok/s （TTFT 16.2–16.6s） 53,132／53,180 tok，2 次 conc8 聚合 77.9 tok/s （每串 ~9.7） 8 串 ×128 tok、13.1s 推測解碼 spec=8（draft window 8）；接受率樣本 55–69% engine.log 12-05 舊 run 1. 硬體規格 1.1 顯示卡（basalt 用） 卡 型號 VRAM 用途 NVIDIA GeForce RTX 5060 Ti （GB206、SM120、driver 580.196.07、PCIe Gen3 x4 、power limit 180W） 16,311 MiB basalt （本報告）…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测数据"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "48d299f85fdb",
+      "title": "llama.cpp b13019 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1698,
+      "excerpt": "ggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan (#33689) Declare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from input-only \"r\" to early-clobber output \"=&r\" to match the other mova.x.m blocks. Assisted-by: Antigravity Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) U…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c61366cae688",
+      "title": "Strata v0.2.28 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec"
+      ],
+      "bodyChars": 8583,
+      "excerpt": "Strata 0.2.28 The app and the Terminal are 0.2.28, Control is 0.1.75.0. The only new engine package is the Mac one: the Qwen4 engine ( strata-q4-lite ) 0.1.74.1 for Apple Silicon. The other engines are the ones from the earlier releases: the Qwen4 engine ( strata-q4-lite , 0.1.74; 0.1.74.1 on AMD Radeon RX 6000, 7000 and 9000 on Linux), the Qwen, Inkling and Ling engines (0.1.73) and the Hy4 engine (0.1.67). The update feed points at them and nothing is downloaded again for them. What's new Downloads. A download service runs in the background with a queue, per-file progress, speed and time le…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "73f70a21f80e",
+      "title": "实战：自建技术论坛从 0 到「AI 自动审核 + 微信扫码登录 + 积分体系」全过程",
+      "category": "local",
+      "subcategory": "selfhost",
+      "tags": [
+        "local",
+        "agent",
+        "money",
+        "privacy"
+      ],
+      "bodyChars": 6609,
+      "excerpt": "实战：自建技术论坛从 0 到「AI 自动审核 + 微信扫码登录 + 积分体系」全过程 2026-12-05 · 89 号机器 · 知了论坛建设实录 涉及 IP、密钥等敏感信息均已脱敏或虚构（域名统一用 example.com / 占位符表示），机制与做法真实可复现。文末「附：论坛 Demo 链接」为真实地址，仅限内部使用。 一、为什么要搭这个论坛 目标很朴素：受锤子启发，也想做个由Ai管理的论坛，目前的板块（软硬件、AI、编程、无线电、天文、英语、GIS）， 已实现由 AI 管理员来运营 ——发帖审核、质量评定、积分发放这些琐事交给自动化，人只管定规则。 最终形态： 用户浏览器 / 微信扫码 │ https://bbs1.example.com:44301 ← 家宽动态IP + DDNS + 光猫端口转发 │ 本机 OpenResty（按 SNI 分流，泛域名证书） │ Discourse（Docker，127.0.0.1:3169） ├── 数据库：复用已有的 PostgreSQL（独立 discourse 库） ├── redis：独立容器 └── 上传目录：挂到 2T 数据盘 旁路系统： · wx38 桥接（FastAPI）—— 微信扫码登录的 SSO 提供方 · task-planner 定时任务 —— 审核巡逻、积分评定 · OpenCode 无头实例 —— 充当\"AI…",
+      "quality": 11,
+      "practical": 5,
+      "sourceName": "抡锤者 建站与网络赚钱",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a634ba72ca13",
+      "title": "ollama v0.40.22-rc0 发布",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 560,
+      "excerpt": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127 mlxrunner: persist inactive conversation caches by @dhiltgen in https://github.com/ollama/ollama/pull/19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in https://github.com/ollama/ollama/pull/20157 Full Changelog : https://github.com/ollama/ollama/compare/v0.40.21...v0.40.22-rc0",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "db19b0f67bcf",
+      "title": "单卡 7900XTX 跑 Strata + Qwen4-35B-A3B-UD-Q4_K_XL 的优化调试情况：Prefill 超 6000 t/s，Decode 近 130 t/s",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1484,
+      "excerpt": "在Strata 0.2.27/0.2.28的基础上进行了优化调整，为便于与iq3_s对比，ctx 仍设为 262144，测试了4k、16k和32k 上下文的情况，以下是AI总结的与原版相比的改动之处： q4（Qwen4-35B-A3B UD-Q4_K_XL）调优 vs 原版 Strata 的改动 ① 配置修正（根因，非补丁） 配置里 arch 原写成 qwen35moe ，serve 的 Qwen4 族 wiring 全部早退 → 草稿边车从未挂上（当时 decode 只有 70–74）。改为 qwen4exp_q4_lite 后才吃到正常路径。这不是改引擎，是原版配置的键名必须精确匹配族名。 ② 自建引擎（唯一真正的代码改动） 官方 v0.2.27/v0.2.28 引擎的 DFlash2 加载器硬编码 Flash-Next 草稿形状（32 头/2560 隐藏），RadixArk 的 Qwen4 草稿包直接被拒；上游通用化 PR #7797/#7998 尚未合入 。 所以在 main（v0.2.28, f60fcb3）上 git apply PR #7797 自建 q4_lite/HIP 引擎： ~/strata-df2/engine/build-hip-q4-df2 ，标 0.1.75.0+df2q4 。编译选项照抄生产 build-hip-q4（gfx1100、MMQ 组保留…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8938fbe6a532",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 5284,
+      "excerpt": "Claude预训练loss曲线公开！烧掉的算力远低预期 梦瑶 2026-12-05 17:19:34 来源： 量子位 Anthropic公开历代Claude训练底牌 晏林 发自 凹非寺 量子位 | 公众号 QbitAI A社这波啊，是真把自家历代Claude的训练底牌给大曝特曝了。 从2022年的早期模型，到最新旗舰，甚至连尚未对外发布的内部模型，预训练损失曲线都被一口气晒了出来。 而主动放出这些重磅数据的，正是 Anthropic联合创始人、Scaling Law奠基人之一Jared Kaplan 。 整篇报告信息量可谓相当大，贴心的我，也直接给大家浅浅梳理一波重点： Claude最强战力还藏在内部，至少两款未公开模型的预训练Loss低于Fable 5.2。 今年绝大多数Claude模型训练算力不足10²⁶ FLOPs，部分甚至远低于这一数字。 预训练几乎原地踏步，模型能力照样狂飙，GPT-4o到o3就是典型案例。 限制预训练，反而可能放大AI安全风险，迫使大厂进一步加码强化学习。 AI自主研发下一代AI，已成为两大顶尖实验室重点关注的风险。 但更值得关注的是，Kaplan这次主动公开家底，居然是为了跟OpenAI首席科学家Jakub Pachocki展开一场技术辩论。 双方争论的焦点，已经从如何让AI变得更强， 转向了如何控制AI变强的速度。 甚至在Kaplan看来，一旦给预…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "607ff95ec3cd",
+      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 7055,
+      "excerpt": "Drop the FFN · A Column Attention Transformer for TinyStories 简体中文 · Try it on CPU · Validation results This 107M-parameter language model replaces the static feed-forward network (FFN) in all eight Transformer blocks with column attention . Ordinary causal attention lets each token look back at earlier tokens. Column attention lets that token use its own activations to decide how to mix its 512 channels. Why this project exists We want capable language models to run directly on personal computers and robots, with less reliance on cloud inference. A consumer GPU can have enough compute to run…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "HN 检索（本地推理生态）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
