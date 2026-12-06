@@ -1,0 +1,625 @@
+{
+  "day": "2026-12-07",
+  "reviewedAt": "2026-12-06T18:52:11.420Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 26,
+  "blocked": [
+    "39d1e36f9c18",
+    "8feaca0258bf",
+    "aa9a7a7beb7d",
+    "4746fa1e099e"
+  ],
+  "survivors": 22,
+  "items": [
+    {
+      "slug": "39d1e36f9c18",
+      "title": "【实测】7900xt单卡 + Avalon + qwen4-35b-a3b调优结果，单流480K长上下文prefill最高5000+ decode 120+，多路聚合decode最大271",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "benchmark",
+        "local",
+        "tutorial",
+        "hardware"
+      ],
+      "bodyChars": 5253,
+      "excerpt": "配置 项目 配置 CPU Intel Xeon E5-2686 v4（18 核 36 线程，2.3 GHz 基频） 内存 64 GB DDR3-1600 REG ECC（4×16 GB 四通道） 显卡 Radeon RX 7900 XT 20 GB（gfx1100，RDNA3） 主板 / 总线 华南X99-TF，PCIe 3.0 x16（实测 H2D 12.7 GB/s） 系统盘 NVMe SSD，Ubuntu 24.04.5 LTS 计算栈 ROCm 10.2（TheRock 用户态解包，不装 amdgpu-dkms，走内核自带 amdgpu） 推理引擎 Avalon （llama.cpp 派生） 0.8.0-dev ，commit fb78456 模型 Qwen4-35B-A3B-Avalon-GGUF IQ4K，39.13 GB，5.09 bpw，MTP 头（单独文件，非该仓库）： https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF 上下文长度设置 480K， Avalon 的 QSA 选择器硬上限是 491,520 （ qsa_tiles_max_kv = 480<<10 ），超过就 GGML_ASSERT 崩。所以 -c 500K 只是“允许分配”， 真正 500K 的请求仍然跑不了 ，实际可用上限还是 480K 左右。…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [
+        "内容过少（摘要 2 字，要求至少 40 字）"
+      ],
+      "warnings": [],
+      "agent": null,
+      "blocked": [
+        "内容过少（摘要 2 字，要求至少 40 字）"
+      ]
+    },
+    {
+      "slug": "8feaca0258bf",
+      "title": "YouTube is demonetizing AI music",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 690,
+      "excerpt": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, but now it will cover singing voices too. In a blog post announcing the move , Universal Music Group's Chief Digital Officer Michael Nash, said that \"YouTube is taking a very meaningful step by excluding fully AI-generated…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只转述新闻，没有实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（只转述新闻，没有实践性内容。）"
+      ]
+    },
+    {
+      "slug": "2d7a8f438ef0",
+      "title": "抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "lowspec",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 2443,
+      "excerpt": "12 月 3 日，抖音开放平台宣布推出官方 CLI，让 AI Agent 能过操作你的抖音账号。 早期版本一口气列出了 47 条命令 ，包括搜索全站视频和用户、上传和发布作品、读取和回复评论、查看观看历史和点赞记录，还能管理 AI 分身。 第二天，更新后的 1.0.12 只剩 9 条公开命令，净少了 38 条。 搜索、上传投稿、评论和 AI 分身的入口都没了。 现在只剩下 查看自己发布的作品、查看自己的收藏，以及获取作品文本 。 装了 13 个版本，数了一遍 前两天听说了这个 CLI，放到待办列表中还没体验，就听说看砍了不少功能。 于是，青小蛙让 AI 帮我测试一下，从官方 CDN 找到了 1.0.0 到 1.0.12 的 13 个 Mac 安装包，核对 SHA-256 后，在隔离环境里逐版安装，把每条命令的帮助都跑了一遍。全程没有扫码登录。 保留的 9 条命令 查看自己发布的作品（ video list ） 查看自己收藏的作品（ user favorites ） 获取自己发布的作品文本（ video text ） 解析自己发布的作品文本（ video parse ，与上一条调用同一个接口） 扫码登录（ auth login ） 查看登录状态（ auth status ） 退出登录（ auth logout ） 检查更新或升级 CLI（ self update ） 查看命令帮助（…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了抖音官方CLI的功能测试和对比。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "76016600b8bf",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "benchmark",
+        "tutorial",
+        "local"
+      ],
+      "bodyChars": 5022,
+      "excerpt": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness henry 2026-12-06 12:13:24 来源： 量子位 Agent框架也有苦涩的教训 henry 发自 凹非寺 量子位 | 公众号 QbitAI 把精心设计的Agent脚手架全拆了，只留一个bash终端，居然比OpenAI、Anthropic和Google官方的原生框架还能打！ 最近，来自微软亚洲研究院 （MSRA） 联合西安交通大学、浙江大学、复旦大学的研究团队，推出了一款开源Agent Harness —— Freehand 。 在Freehand中，团队去掉了动辄几千词的系统提示词规矩、几十个预设专用工具，以及固定阈值的自动上下文压缩。 取而代之的是 只给大模型约200词的运行说明、一个可自设超时的 bash 工具、一份模型可自行编辑的本地记忆文件，外加每轮一行实时显示开销的资源仪表盘。 在横跨5大领域基准、3大前沿模型 （GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon） 的全面评测中，Freehand的平均得分不仅高出各家官方Harness （Codex、Claude Code、Gemini CLI） 5.1%，还将单任务平均成本砍掉了49% ，更在同机同步复测中跑出了最快的平均速度。 目前，该项目已在GitHub开源 （采用MIT协议） 并正式上…",
+      "quality": 9,
+      "practical": 7,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "介绍了MSRA全新开源Agent框架，包括其功能和性能测试。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "12e3e18bd6d9",
+      "title": "单卡 7900 XTX 跑 Qwen4-35B-A3B 非审查版（q4_lite 几何 + 视觉）：完整部署实录、避坑指南与实测数据",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "benchmark",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 16303,
+      "excerpt": "之前用的是qwen flash next，现在全面替换成qwen4。 硬件：Xeon E5-2696 v3 / 125 GiB 内存 / 单张 RX 7900 XTX（gfx1100，24 GB） 系统：Ubuntu 24.04.5（内核 6.8.0-147） 引擎：Strata 上游 main（engine 0.1.75.2）+ -DSTRATA_GEOMETRY=q4_lite 模型： AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF 的 AD-Q4_K_M 单文件 结果： 文本 68–75 tok/s，prefill 4500–4750 tok/s，131072 上下文可用，视觉可用 用的是qwen4 Q4 K M非审查模型 模型下载地址： https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF/tree/main 速度（7900 XTX 单卡，--spec 2，--kv int8） 项目 结果 decode 67.4 / 68.4 / 68.5 tok/s（三次测试中位数 68.4）；思考模式为 71–76 prefill 稳定在 4500–4750 tok/s（1K 时 1368，2.4K 时 3510） 32K 上下文 decode 64.8 tok/s 视觉 左红…",
+      "quality": 10,
+      "practical": 6,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了单卡 7900 XTX 跑 Qwen4-35B-A3B 非审查版的完整部署实录、避坑指南与实测数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "aa9a7a7beb7d",
+      "title": "coytx/gora",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 11043,
+      "excerpt": "Gora A whole AI team. In one app, on your server. Made in Armenia and Russia Gora is a desktop app (macOS, Windows, Linux), a headless server, a web client and an Android app for working with AI agents the way you work with a team. You give tasks to agents from several providers, they work in parallel in isolated copies of your projects, ask you questions when they need a decision, and hand back finished, reviewable work. The server runs on your own machine, so your code, files and credentials stay with you. ![Gora desktop, light theme: the home screen](docs/assets/screenshot-hub-light.png) S…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只介绍了一个项目，没有实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（只介绍了一个项目，没有实践性内容。）"
+      ]
+    },
+    {
+      "slug": "4ed1ddf3b0ea",
+      "title": "做了個dsh自動檢查+格式化插件, 歡迎支持",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1343,
+      "excerpt": "先說結論 我做了一個 DSH 插件 dsh-format-gate ：模型每次 write ／ edit 之前，先檢查內容，語法錯、隱藏字元、行尾空白都當場攔下。 全程在程序內執行， 0 個子程序 ；格式化用 Prettier，覆蓋 6 類格式。 它不取代 lint，只負責「別把壞檔案寫進去」。 它到底攔什麼？ 解析錯誤 ： js-parse 、 yaml-parse 、 sh-parse 、 ps-parse 等，語法不過就不讓寫/跑。 隱藏字元 ：BOM、零寬、雙向控制符、不換行空格。 格式類 ：行尾空白、CRLF、缺結尾換行、標題層級跳級、未閉合程式碼圍欄。 行內內嵌來源 ： run_code 的 TypeScript、 pwsh 的 PowerShell、 bash ，執行前先解析。 觸發後卡片會直接把問題行貼出來，並只高亮出問題的那一個字元或那段空白： 為何不用 shell 跑 prettier？ 一開始我也是用 npx prettier --check 。後來發現三件事很煩： 每次都要起程序，Agent 一輪下來幾十次，慢且容易逾時； 輸出是給人看的，模型讀到一堆 code frame，反而更容易誤判； Windows 上路徑轉義一出錯，報錯比原檔案還難懂。 現在全部走 node:fs 加 Prettier API，規則自己寫， 沒有 shell 。這在 DSH 裏也…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "介绍了一个dsh自动检查+格式化插件，包括其功能和实现细节。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "74ddf50e58c9",
+      "title": "双路 X99 ＋ 3080 20g抄作业成功｜Qwen4-35B-A3B + DFlash2，decode 170上下稳定、峰值 260",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 2742,
+      "excerpt": "双 E5-2666 v3 / 62G DDR3 / RTX 3080 20G：Prefill ≈5.0–5.6K，512K 上下文可用，双路问题通过换框架成功解决 双路平台此前抄 Strata 的多套部署帖，0.1.64 / 0.1.73 都跑不出可用速度（实测 1–58 tok/s），一直卡在双路的专家调度与内存通道上。这次换 Seppia v0.5.0 + DFlash2 + Seal2 ，同一台机器一次复现，decode 稳定 100+。双路跑 35B 这档，这套是第一个让我觉得“能干活”的。 一、硬件与环境 项目 配置 CPU 2 × Xeon E5-2666 v3（20C/40T） 内存 64 GB DDR3-1866 ECC（双路各 32G，两个 NUMA 节点都有内存） GPU RTX 3080 20 GB（GA102，19.4 GiB 占用） 平台 PCIe 3.0 ×16 系统 Ubuntu 22.04，驱动 595.112，CUDA 13.2 模型 Qwen4-35B-A3B abliterated UD-IQ4_XS（20.5 + 11.5 GB 两分片） 草稿 DFlash2（int8，5 层，754 MB） 二、复刻关键：双路为什么之前跑不动 两天里把 Strata 0.1.54 / 0.1.64 / 0.1.73 在双路上挨个试：pin 单核 8 to…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实测数据和步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "ddbf4be1cbc4",
+      "title": "双 RTX 2080 Ti 22GB 在 Strata + Qwen4-35B-A3B 上调优实测：Prefill +54%（4219 tok/s）、262K Decode 145 tok/s、512K 上下文 + 2 并发",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "hardware"
+      ],
+      "bodyChars": 13204,
+      "excerpt": "让Gemini4 Neon帮我调优了一下Strata 并将测试结果总结到了下方文档 一句话总结 ：在 X99（E5-2686 v4）+ 64GB DDR4 + 双魔改 RTX 2080 Ti 22GB（210W 限功耗） 上，通过将 Strata 从官方 0.1.74 升级至最新源码 0.1.75.0 、 手写补丁为 Turing（ sm_75 ）打通 Qwen4 全部 40 层融合 Tensor-Core 专家核 、补齐 nv_defaults.cpp 遗漏的 sm_75 无损融合栈，并配合 nsys 逐 Kernel 剖析与 6 轮 A/B 消融，在不降量化（坚持高精度 UD-Q4_K_XL ）、保留 2 并发 与 512K 上下文 的前提下： Prefill 暴涨 +50%～+54% ：4K 2609 tok/s 、16K 4005 tok/s 、32K 4219 tok/s 、 262K 超长上下文 4163 tok/s （63.0s，比优化前快 25 秒） ； Decode 稳步突破物理瓶颈 ：短上下文 146～150 tok/s （+9%）， 16K/75K/262K 中长上下文 145～148.5 tok/s （+15%～+25%） ； VRAM 常驻 KV 窗口扩大 3 倍（32K → 96K） ，96K 内零 PCIe KV 拷贝， Math 与 262K 三针…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实测数据和步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "9302fab196d5",
+      "title": "双 V100 实测：Strata v0.2.28 跑 Qwen4-35B-A3B UD-IQ4_XS @ 1M 上下文，decode 186 tok/s",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "hardware",
+        "tutorial"
+      ],
+      "bodyChars": 4947,
+      "excerpt": "双 V100 实测：Strata v0.2.28 跑 Qwen4-35B-A3B UD-IQ4_XS @ 1M 上下文，decode 186 tok/s 一句话总结 ：在 2× Tesla V100-SXM2 16GB（共 32GB 显存）+ 128GB 内存 的服务器上，用 Strata v0.2.28 （引擎 strata-q4-lite 0.1.75.1 ，CUDA 12） 运行 Qwen4-35B-A3B UD-IQ4_XS ，配置 1M 上下文 + KV int8 + MTP spec 3 ： 代码生成纯 decode 182～186 tok/s （端到端 167～181 tok/s） 中文思考纯 decode 182.5 tok/s （reasoning_effort=low） MTP 投机解码草稿接受率 76%～85% ，KV 显存命中率 95%～99.9% ，专家缓存 10240/10240 全驻留 Prefill 吞吐：4.5K tokens 时 2,295 tok/s ，23.7K tokens 时 4,057 tok/s ，315K tokens 时 4,685 tok/s 已为实例补上 --rope-scaling yarn --rope-scale 4 并重启复测：315K tokens 长上下文 needle 测试精确命中，1M 上下文风险消除 一、测…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实测数据和步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "73d5ee840660",
+      "title": "【实测】RTX PRO 6000 96G 運行 Qwen4-35B-A3B NVFP4 ＋ MTP：SGLang 1.0.0 高併發實測——單流 270 t/s、c=8 3,270 t/s、GSM8K 98.5%",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 3278,
+      "excerpt": "TL;DR 機器 ：.14 — NVIDIA RTX PRO 6000 Blackwell Max-Q 96GB、Ryzen 9 5900X、121GB RAM 引擎 ：SGLang 1.0.0 ＋ Qwen4-35B-A3B NVFP4 ＋ MTP（NEXTN，draft 4） 關鍵數字 ：單流約 270 t/s 、c=8 總吞吐約 3,270 t/s 、GSM8K-200 98.5% 、KV pool 428K–690K tokens 同機並行 ComfyUI 生產出圖 ——mf=0.62 共存方案為實測調校結果 一、機器列表 項目 規格 GPU NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition， 97,887 MiB （2026-09-28 由 RTX 5090 32G 升級） CPU AMD Ryzen 9 5900X（12C/24T） 記憶體 121GB OS Ubuntu 24.04，kernel 7.0.0-44-generic 驅動／CUDA 595.112.07／CUDA 13.3（ /usr/local/cuda-13.3 ） 同機服務 ComfyUI 0.37.0（:8188，生產出圖）、SGLang（:8000）、thinking-guard（:8020） 二、引擎與模型版本 項目 版本／數值…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实测数据和步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "cad014acea5a",
+      "title": "单卡 RX 7900 XTX 跑 Qwen4-35B-A3B UD-Q4_K_XL：Strata + Qwen4 DFlash2 优化实测-DSH 150tok/s",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "money",
+        "hardware"
+      ],
+      "bodyChars": 1727,
+      "excerpt": "一、最终结果 在单张 AMD Radeon RX 7900 XTX、128 GiB 主机内存上，使用 Qwen4-35B-A3B UD-Q4_K_XL、Qwen4 专用 DFlash2、Strata q4_lite/HIP 自编译引擎： 测试 实际输入 Prefill Decode DFlash2 接受率 长上下文、无缓存复用 74,356 tokens 6,319.4 tok/s 128.5 tok/s 541 / 685 = 79.0% 中长上下文、无缓存复用 16,953 tokens 5,416.8 tok/s 125.6 tok/s 126 / 169 = 74.6% 长输出实测 99,773 tokens 2,235.1 tok/s 65.3 tok/s 2,037 / 2,513 = 81.1% 74K 测试的客户端统计： TTFT：11.85 秒 输出：1,000 tokens 请求总耗时：19.62 秒 temperature：0 thinking：关闭 conversation cache：该次请求未复用旧 prompt 与参考帖子的 64K 数据（Prefill 约 6,014 tok/s、Decode 约 91.9 tok/s）相比，本机这次 74K 测试的 Prefill 约高 5%，Decode 约高 40%。两边测试次数和输出长度不同，不能当成严格同…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实测数据和步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "4746fa1e099e",
+      "title": "我用Antigravity Swarm做了一个硬件检测的教程,小白三分钟就能学会",
+      "category": "hardware",
+      "subcategory": "build",
+      "tags": [
+        "benchmark",
+        "tutorial",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 233,
+      "excerpt": "相信论坛的兄弟们,买了硬件,需要检测,这里我不用360 鲁大师, 我用antigravity 直接使用,然后小白三分钟就能学会 Swarm 会化身 蜂王, 会自动召唤 6只工蜂, cpu,硬盘,内存,显卡. 希望这个教程对大家有帮助. 文章链接: https://laodeng.me/posts/antigravity-swarm-windows-system-audit/ 视频链接: 在 YouTube 打开视频 以下是视频的实测截图:",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为教程转述，缺乏实测数据和步骤"
+      },
+      "blocked": [
+        "模型复核不通过（内容为教程转述，缺乏实测数据和步骤）"
+      ]
+    },
+    {
+      "slug": "21a0a2ce84ed",
+      "title": "llama.cpp b13030 发布",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 7848,
+      "excerpt": "metal : add native F8_E4M3 support (#33533) metal : add native F8_E4M3 support Add F8_E4M3 dequantization and kernels for MUL_MAT, MUL_MAT_ID, GET_ROWS, CPY, ADD and FLASH_ATTN_EXT. F8 MUL_MAT with unaligned k falls back to the mat-vec path. FLASH_ATTN_EXT covers the F16 FA head-size list for 32-aligned K/V. This makes the Qwen3.8-27B-NVFP4 model run fully on Metal: graph splits drop from 290 to 2, prompt processing goes from 4.5 t/s to ~340 t/s and generation from ~3 t/s to ~25 t/s. Validation: test-backend-ops F8_E4M3: 556/556 passed test-backend-ops MUL_MAT: 2952/2952 passed test-backend-o…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "370914b58413",
+      "title": "RTX 3080 20G Qwen4-35B-A3B-Heretic-Q4_K_M.gguf mtp-Qwen4-35B-A3B-Heretic-Q4_K_M.gguf mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf llama.cpp",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "tutorial",
+        "hardware"
+      ],
+      "bodyChars": 619,
+      "excerpt": "笔记本外接雷电4的显卡坞 Intel(R) Core(TM) Ultra 7 255U (2.00 GHz) DDR5 5600 32G 参数设置 @ echo off chcp 65001 >nul title Qwen4-35B-A3B 越狱版 - Q4_K_M cd /d \"%~dp0\" llama-server.exe ^ -m \"models\\Qwen4-35B-A3B-Heretic-Q4_K_M.gguf\" ^ -md models\\mtp-Qwen4-35B-A3B-Heretic-Q4_K_M.gguf ^ --mmproj \"models\\mmproj-Qwen4-35B-A3B-Heretic-BF16.gguf\" ^ -c 131072 ^ -n 16384 ^ -np 1 ^ -fa on ^ --cache-type-k q8_0 ^ --cache-type-v q8_0 ^ --cont-batching ^ --spec-type draft-mtp ^ --spec-draft-n-max 2 ^ --reasoning on ^ --reasoning-preserve ^ --image-min-tokens 1024 ^ --load-mode none pause 那位老大还能再给点建议，优化一下（除了不用显卡坞以外）",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a43ae17f8890",
+      "title": "X99-TF主板+2个牌子的DDR3内存混插测试",
+      "category": "hardware",
+      "subcategory": "build",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 2583,
+      "excerpt": "前言 上次发了个帖子： https://lcz.me/topic/3478/ ，发现 X99-TF 主板，加 E5 2686 V4 CPU，混插 4 条不同品牌的 DDR3 1866 内存时，在 1866 mHZ 下无法启动，只能跑在 1600 mHZ 下，当时觉得可能是混插不同品牌内存的原因，勉强接受了现状降频使用，正好 QWEN4-35B-A3B 模型发布，就想跑跑试试。 结果装好 Strata，一启动马上电脑就重启了，反复几次都是，和 AI 一起分析，还是怀疑是内存的问题，只能先把跑模型放一放，先解决稳定性问题，对内存混插情况做个彻底的测试。 测试软件 配电脑前，AI 以及大多数帖子都推荐用 MemTest86 来测试二手服务器内存条，我对所有 4 条内存都跑过完整的 4 轮 MemTest86 测试，全都 PASS 无错误，这次就不用这个软件了。 在和 AI 分析跑 Strata 为什么重启时，AI 说 MemTest86 的目的是测试内存有没有错误，但测试时对内存的流量压力较小，从我的测试截图也能侧面印证，虽然看不到测试时的内存温度，但能看到 CPU 温度只有30多度，应该压力比较小。 AI 推荐用 OCCT 和 TestMem5 对内存做压力测试，我试用了下，默认设置，2个软件都在测试时复现了电脑重启的问题。从 Windows 的任务管理器看，OCCT 在测试时的内存…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b5ec4ad8cbcf",
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware"
+      ],
+      "bodyChars": 8427,
+      "excerpt": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口 程浅 2026-12-06 12:01:42 来源： 量子位 皮衣换成了夹克，没变的是面临的危机。 程浅 发自 凹非寺 量子位 | 公众号QbitAI 老黄回了英伟达。 有变化的是穿搭：皮衣换成了夹克。没变的是面临的危机。 12月3日黄仁勋出席直播的听证会后，英伟达股价大跌7.8%，盘后又跌了3.5%。 预测市场Polymarket上，黄仁勋在2027年底前再次失去CEO之位的概率 又飙到了50% 。 不是没可能。抛开眼下的危机不谈，老黄在英伟达的「根基」一直以来都太过脆弱了。 以至于就算在他最如日中天的时候，预测市场上都有人在赌他何时会失去CEO之位。 原因很简单，英伟达这样一个4万亿美元市值的帝国， 黄仁勋只有3.58%的股权 。 还是同股、同权。 手握3%股权的创始人 黄仁勋的股权一开始没这么少。 仔细看一下会发现，他手里所剩不多的股份在最近10年里变化很小，一直在3.5%-4%间浮动，大的降幅主要出现在这之前。 △ 黄仁勋股份变化折线图｜AI制图 1993年2月17日，黄仁勋在自己30岁的生日当天和另外两位工程师开启创业，担任CEO。据他回忆，他们三人各掏出了200美元，每人大约拿到了20%的股份。 随后很快，硅谷顶级VC红杉资本和Sutter Hill Ventures各投了100万美元，各拿到了16.7%的股权。这个比例…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ed3493c64316",
+      "title": "RTX 5060 Ti 16GB 單卡在 Windows 原生環境順跑 Qwen4-35B-A3B：256K 上下文實測 89.1 t/s（散文）／ 176.8 t/s（coding）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 3399,
+      "excerpt": "Qwen4-35B-A3B 出來之後，大家都在試 16GB 甜點卡怎麼在長上下文底下跑得又快又穩。這篇記錄一下我在 原生 Windows 11 環境下，用單張 RTX 5060 Ti 16GB 掛載無審查版 Qwen4-35B-A3B，如何一步步從一開始 GGUF 的 71.6 tok/s，透過切換 Basalt v0.7.0、開啟 NVFP4 + DFlash 2 + ple-io: ram + int8 彈性 KV，把 256K 上下文下的速度一路推進到 散文 89.1 tok/s、寫程式 176.8 tok/s（且全程保留 Vision 圖像辨識 能力）。 軟硬體環境 項目 規格 CPU Intel Core i5-12600KF（無 AVX-512，Basalt 專家核心走 AVX-2） RAM 64 GB 系統記憶體 GPU NVIDIA GeForce RTX 5060 Ti 16GB（ sm_120 ，16,311 MiB，PCIe Gen5 x8） 顯示卡驅動 610.88（CUDA 13.3） OS Windows 11 Pro for Workstations 10.0.26200（無 WSL，純原生 Windows） Python 3.13.14（僅作為 Basalt API Server 外殼） 推論引擎與模型規格 項目 內容 推論引擎 Basalt v0…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8e563270fbe3",
+      "title": "【实测】RX 7900 XT 20G 小顯存也跑 1M 上下文：Strata × Qwen4-35B-A3B UD-Q4_K_XL ＋ MTP 實測——decode 100 t/s、583K 深度測試與坑全記錄",
+      "category": "local",
+      "subcategory": "quantize",
+      "tags": [
+        "local",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 4399,
+      "excerpt": "TL;DR 機器 ：.19 — RX 7900 XT（ 20GB 顯存）＋ Ryzen 9 5900XT ＋ 121GB RAM 引擎 ：Strata 0.2.28（build 0.1.75.0／engine 0.1.74.1）× Qwen4-35B-A3B UD-Q4_K_XL ＋ MTP 關鍵數字 ：1M ctx；淺 prompt decode 92–100 t/s；286K–583K 深度 decode 64–68 t/s（MTP 接受率 72–76%）；prefill 2,400–3,800 t/s 關鍵 ：20GB 顯存＋121GB RAM 的 tiering（expert cache＋KV streaming）——小顯存卡上，引擎 tiering 能力比量化档本身更重要 一、機器列表 項目 規格 GPU AMD RX 7900 XT（RDNA3， 20GB 顯存） CPU AMD Ryzen 9 5900XT（Zen 3，16C/32T） 記憶體 121GB OS Ubuntu 24.04 ROCm 10.0（ /opt/rocm ） 二、引擎與模型版本 階段 引擎 模型 備註 階段一（探路） llama.cpp b13004（官方 ROCm 預編譯） UD-Q4_K_XL（35GB，2 shards） partial offload 探測 階段二（生產，2026-1…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "04c3eb5ce6c5",
+      "title": "AMD RX 9070 Qwen4-35B-A3B MXFP4：自製魔改 Strata MXFP4-RDNA",
+      "category": "local",
+      "subcategory": "quantize",
+      "tags": [
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 3748,
+      "excerpt": "自製魔改 Strata MXFP4-RDNA（Qwen4-35B-A3B 版 兩周前完成 Flash Next的MXFP4魔改項目 給RDNA3/4通用 剛好Qwen4 35B架構雷同，又剛好釋出MXFP4的量化gguf，所以我剛好就來調整更新了 專案倉庫 ： https://github.com/dardeaw/strata-mxfp4-rdna （分支： qwen4-35b-a3b ） 上游基底 ： Niko1221/Strata ( 0.1.75.1 engine / 0.1.75.2 control， SHAPE=q4_lite ) 一、專案定位與適用硬體 這版是專門針對 Qwen4-35B-A3B ( MXFP4_MOE ) 與 AMD Radeon 顯示卡（RDNA3 / RDNA4） 深度特化的本地推論引擎分支。 核心目標是在單張 16GB 消費級 AMD 顯卡（搭配系統記憶體與 --kv q4_0 ）上，流暢跑滿 131K 上下文，同時把 Prefill 吞吐 與 DFlash2 猜測解碼 壓榨到極限。 支援顯卡與架構 引擎會在啟動與編譯期針對目標架構調度對應的硬體矩陣指令： AMD RDNA4（ gfx12xx ：RX 9070 / 9070 XT 等） ： MoE 專家預填（Prefill）走 RDNA4 原生 Int8 WMMA native_w11_ker…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "6c1cd29d16b9",
+      "title": "HKUDS/Game-Anything",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 34299,
+      "excerpt": "English · [简体中文](README_zh.md) Game-Anything: Play Games. Learn Anything Turn anything you want to learn into an interactive game—with AI. \"寓教于乐，玩中学，学中玩\" AGX: Agent-native Gaming Platform for Learning ![Node.js 20.10 or later ][node-requirement] ![Python 3.10 or later ][python-requirement] ![CI workflow ][ci-workflow] ![MIT License ][project-license] ![Play on GameHub ][gamehub] ![Make your own ](#make-your-own-game) [Learn by Playing](#learn-by-playing) · [Build Your Own Game](#make-your-own-game) · [Explore GameHub](#gamehub-build-a-game-submit-a-pr-share-it-with-everyone) · [Quick Start](#…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "47bc93ca94db",
+      "title": "QwenAudio/Qwen-Audio-Jev",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local",
+        "free"
+      ],
+      "bodyChars": 16458,
+      "excerpt": "Qwen-Audio-Jev ![Technical Report ](docs/technical_report.pdf) ![Hugging Face Jev ](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev) ![Hugging Face Jev-Tiny ](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny) ![ModelScope Jev ](https://modelscope.cn/models/FunAudioLLM/Qwen-Audio-3.1-Jev) ![ModelScope Jev-Tiny ](https://modelscope.cn/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny) ![Community ZeroGPU demo by hugging-apps ](https://huggingface.co/spaces/hugging-apps/qwen-audio-jev) ![Demo ](https://qwenaudio.github.io/qwen-audio-jev/) [English](README.md) | [简体中文](README.zh-CN.md) Q…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "339d0a796789",
+      "title": "nazribenla/jastxmarket",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 28618,
+      "excerpt": "![CI ](https://github.com/nazribenla/jastxmarket/actions/workflows/ci.yml) ![Release ](https://github.com/nazribenla/jastxmarket/releases/latest) ![License: MIT ](LICENSE) ![NautilusTrader ](https://github.com/nautechsystems/nautilus_trader) ![ArcticDB ](https://github.com/man-group/ArcticDB) ![Project Homepage ](https://jastx.com) ![Trading Portal ](https://www.jastxmarket.com/) --- JASTX Market Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading. We are the JASTX Automated Quantitative Research Group—an elite engineering and quant team rooted directly…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9cefc2aeb4a4",
+      "title": "中国科技宏大叙事，芯片AI高速发展，但普通人感受到的是经济下行，消费降级，发展高科技还有意义吗？",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "generate",
+        "free"
+      ],
+      "bodyChars": 6819,
+      "excerpt": "在过去的几期视频中，我是明确表达了我对于中国在中美科技战中胜出持这个乐观的态度。就是总体上，我认为短期内可能是谨慎乐观，那么长期我是认为前途是光明的啊。尽管道路是曲折的，但是中国一定会在中美科技战中胜出。啊，起码说我认为这个可能性超过90%。就是说中国输掉中美科技战的可能性是比较小的，甚至可以说是微乎其微的。 那么我对于中国开源 AI 企业，我也是非常的认同，就对于他们这种奉献精神是吧，坚定开源的路线，包括DeepSeek，包括 Qwen，我都是给予了高度的评价。那么就有很多人在评论区下方留言，就酸我嗯，说什么国家宏大叙事跟你个人前途有什么关系？是吧，国家赚那么多钱是吧，大企业赚那么多钱，那中国的经济还是下行，还是不好是吧？老百姓吃糠咽菜是吧，喝西北风。这个宏大叙事跟你个人前途有什么关系呢？ 那么本期视频我就正面回应一下这样的问题。就首先我们假设他说的都是真的，就是中国现在处于老百姓吃糠咽菜，然后这些科技巨头疯狂圈钱的这么一种状态是吧？老百姓都活不下去了，包括我现在我对着这个镜头录视频是吧？我这个电啊，是我儿子在旁边手摇发电，然后我对着镜头是吧，然后我房间这个灯啊，实际上点的是蜡烛。是吧，就假设你们的说法是正确的，中国就已经到了这种吃不上饭的地步了，搞不好录完这个视频，我就得休息两个小时，因为我已经5天没吃饭了是吧？你们说的都是真的。 那中国要不要搞这个高科技产业呢？你要知道，中…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 AI 危机与机遇",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e9c2f8ecd03c",
+      "title": "【实测】个人工作室方案：Ubuntu 服务器 3080 双卡 ComfyUI 方案测试报告摘要",
+      "category": "bench",
+      "subcategory": "selection",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 5955,
+      "excerpt": "Ubuntu 服务器 3080 双卡 ComfyUI 方案测试报告摘要 说明 自己构想方案并测试，花了周末将近3天时间，总算有了测试结果，供大家参考。 方案适合个人工作室（兼职非全职），白天仅运行Strata，晚上切换成ComfyUI可以双路跑。 一、六档方案速览 六档一览（拆成两表：A–C / D–F，避免 7 列在 Word 里挤成竖排）： 项 A 出片主力 B 画质档 C 双卡长片 一句话 8 步 Turbo 快出片 20 步稠密，质量优先 两卡模型并行冲 15 s+ 用哪些卡 GPU1 GPU1 GPU0 + GPU1 Strata 不动 不动 停 → 等释放 → 起 时间窗 随时 随时 夜间（进窗默认） 权重 w6a8 15.98 GB （int8 仅作对照，见 §3.2） w6a8 ref2va（15.98 GB） 同 B，两卡各一份 采样 euler/simple，8 步，cfg 1.0 euler/beta，20 步 euler/beta，20 步 5 s 预期 5–7 min【推算·待校准】 13–16 min 不适用 12 s 预期 48–52 min【推算】 2 h 25–2 h 50 min【推算】 1.8–2.1 h【待验】 收益类型 单条延迟 画质 单条延迟（长片） 内存门槛 ≥64 GB ≥32 GB ≥64 GB 风险 中 低 高 -- 项 D 共…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c61b36b1f0d7",
+      "title": "R9700 单卡 32G：1080p 原生 vs 二采，短段能省一半，长片直接接不上（ComfyUI、H3）",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "generate",
+        "lowspec"
+      ],
+      "bodyChars": 5589,
+      "excerpt": "R9700 单卡 32G：1080p 原生 vs 二采，短段能省一半，长片直接接不上（ComfyUI、H3） 硬件口径：单卡 R9700 32 GiB（gfx1201），ComfyUI + H3，1920×1088 / 24fps / 8 步 / 无 LoRA / fp16 VAE。 二采口径：864×480 一采 8 步 → 学习型 latent 放大 2×（再对齐到 1920×1088）→ 二采 3 步，总 11 步。 同提示词、同锚图、同 seed，只改放大路径。所有数字回服务端日志核对。 片子先放在这 （两版，上为 1080p、下为 4K）： 1080p 版 —— 原生成片直出，没做二次处理，判断结论看这个： 在 YouTube 打开视频 4K 版 —— 两条都过一遍 RelayVSR 2× 超分后合并，看发丝和针织纹理看这个： 在 YouTube 打开视频 前半段原生 1080p，后半段二采，同一提示词、同一 seed、同一段内容，各 28.5 秒，可以直接对比着看。内容是一段中文演唱，用来验口型和音频链路，跟下面的结论无关，纯当看点。 画面上已经标好：左上角常驻\"原生 1080p ／ 8 步\"和\"二采 480→1080p ／ 3 步\"；后半段第 4 秒起标出胸前发丝 bug 的位置，第 15.1 秒标出二采段间接缝的位置。 免责 ：这篇东西全部是 AI 代理自己摸索出…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
