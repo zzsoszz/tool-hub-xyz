@@ -1,6 +1,6 @@
 {
   "day": "2026-12-06",
-  "reviewedAt": "2026-12-05T18:54:26.891Z",
+  "reviewedAt": "2026-12-06T03:27:43.363Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
   "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
@@ -15,13 +15,14 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 20,
+  "total": 24,
   "blocked": [
     "1810a4a1212c",
     "9419ed22e9bf",
-    "f7bdffcb17bc"
+    "78c9d60c21dd",
+    "ce19147335af"
   ],
-  "survivors": 17,
+  "survivors": 20,
   "items": [
     {
       "slug": "1810a4a1212c",
@@ -43,10 +44,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "内容与标题不符，没有实践性内容。"
+        "reason": "内容与标签不符，没有实践性内容。"
       },
       "blocked": [
-        "模型复核不通过（内容与标题不符，没有实践性内容。）"
+        "模型复核不通过（内容与标签不符，没有实践性内容。）"
       ]
     },
     {
@@ -70,7 +71,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容实践性强，有具体的工具和方法介绍。"
+        "reason": "描述了工具的使用方法和特点。"
       },
       "blocked": []
     },
@@ -95,7 +96,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "内容实践性强，有具体的工作流程和实测数据。"
+        "reason": "提供了详细的工作流程和实测数据。"
       },
       "blocked": []
     },
@@ -120,7 +121,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "内容实践性强，有具体的工作流程和实测数据。"
+        "reason": "提供了详细的工作流程和实测数据。"
       },
       "blocked": []
     },
@@ -151,6 +152,55 @@
       ]
     },
     {
+      "slug": "fbff6c807a34",
+      "title": "方法笨。但、或許能幫到你。『低顯存，又無法連續生成視頻的解方之一！』",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 404,
+      "excerpt": "各位 吉祥 部分同學們，有10~15秒的生成限制的困擾。這雖不是最佳解方！對於入門/初學者、或多或少都有幫助。 在、1080P/10~15秒，直出的極限下。可讓視頻在後製，得以銜接。當然、這並不適合商業使用，因為「太慢了！」 說明如下： 1.在工作流增設：取樣影片格式，影格數量：22以上（建議）+ 儲存影片 2.在參考生視頻的節點部分： 2-1.增設載入影片 + 取得影片元件（影像/音頻）。 2-2.將影像/音頻接入參考視頻得接點。 3.生成的視頻，利用色差程序碼確認色差。 4.利用自己的AI工具，分析視頻的色差/飽和度/明亮差異。 5.利用剪輯軟體修正差異，再執行拼接。 視頻一 在 YouTube 打开视频 視頻二 在 YouTube 打开视频 合併後 在 YouTube 打开视频 以上 螢幕擷取畫面 2026-12-05 232607.png",
+      "quality": 12,
+      "practical": 2,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了详细的工作流程和实测数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "78c9d60c21dd",
+      "title": "datasette-llm 0.2a0",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 610,
+      "excerpt": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai ,…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容与标签不符，没有实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（内容与标签不符，没有实践性内容。）"
+      ]
+    },
+    {
       "slug": "b958e3ab460b",
       "title": "【作业归档】【3090单卡】部署strata qwen4 35B过程记录及性能实测",
       "category": "hardware",
@@ -171,7 +221,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "内容实践性强，有具体的部署方案和实测性能基线。"
+        "reason": "文章提供了实测数据和部署过程。"
       },
       "blocked": []
     },
@@ -196,7 +246,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "内容实践性强，有具体的部署方案和实测数据。"
+        "reason": "文章提供了实测数据和部署过程。"
       },
       "blocked": []
     },
@@ -221,7 +271,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "实测数据"
+        "reason": "文章提供了实测数据和部署过程。"
       },
       "blocked": []
     },
@@ -246,7 +296,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "实测数据"
+        "reason": "文章提供了实测数据和部署过程。"
       },
       "blocked": []
     },
@@ -271,9 +321,35 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "实测数据"
+        "reason": "文章提供了实测数据和部署过程。"
       },
       "blocked": []
+    },
+    {
+      "slug": "ce19147335af",
+      "title": "显卡无端端\"重启？别急着送修——NVIDIA 空闲崩溃四道防线全记录",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 2918,
+      "excerpt": "这是我的不花钱、不动硬件的四个设置，我使用ai分析，他是说显卡故障，但是我新买的拿来做cctv ai 加速器的rtx3050 6gb 长期运行，一样出现类似的nvlddmkm** 错误连发，我怀疑这是本来就会发生的事情，如果我把原本没有问题的专业卡送修，他原价返回，我就亏大了。。。 先说我的环境，我是连接三个荧幕的， 专业卡rtxpro 4500 psu cooler master 850w 主机板已经是最新bios, asus b660m ddr4, pcie5.0 x16 nvidia studio driver 不玩游戏，只是拿来做unreal engine rea 试过72小时运行反编译没有卡顿也没有重新开机 GPU_idle_fix_kit.bat 正文 一、症状画像：如果你也中了这几条 先对号入座，症状越像，这篇文章对你越有用： 电脑 在低负载/空闲时 随机重启或蓝屏——挂机、看网页、甚至深夜待机时发作， 跑游戏跑满载反而没事 崩溃前 屏幕先闪一下 （黑一瞬又亮），几秒到十几秒后整机重启 事件查看器里反复出现这几位常客： Kernel-Power 41 （意外断电重启） WER 1001 ，蓝屏代码 0x00000116 VIDEO_TDR_FAILURE ，参数含 0xC000009A nvlddmkm 错误连发（Id 153 ×4 + Id 14 ×2 的组合是标…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章主要是关于解决显卡问题的教程，没有实测数据或部署过程。"
+      },
+      "blocked": [
+        "模型复核不通过（文章主要是关于解决显卡问题的教程，没有实测数据或部署过程。）"
+      ]
     },
     {
       "slug": "f7bdffcb17bc",
@@ -292,13 +368,8 @@
       "domain": "qbitai.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "只有新闻转述，没有实测数据"
-      },
-      "blocked": [
-        "模型复核不通过（只有新闻转述，没有实测数据）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "8286e7657ab2",
@@ -319,10 +390,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "实测数据"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -344,10 +412,29 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "实测数据"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "845d65868a8a",
+      "title": "llama.cpp b13023 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 2198,
+      "excerpt": "hexagon: optimized Gated Delta Net and improved fusion (#33831) hexagon : optimize chunked HMX GATED_DELTA_NET prefill Eliminate vscatter/vextract, add 2-group HMX/HVX ping-pong, odd-stride VTCM bank padding, Wave 4 HVX micro-kernels, deep HMX GEMMs, dual_hvx, and ddr_spad_base staging. Assisted-by: Gemini hexagon: cleanup gated-delta kparams and solver hexagon: fix missed ssm_conv fusion cases hexagon: another pass at fusion refactoring hexagon: optimize RMS_NORM F16 hexagon: optimize RMS_NORM + MUL hexagon: support for fusing rms_norm_mul with GLU ops hexagon: further improve/generalize GLU…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
