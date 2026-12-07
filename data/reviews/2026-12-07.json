@@ -1,8 +1,8 @@
 {
   "day": "2026-12-07",
-  "reviewedAt": "2026-12-06T18:52:11.420Z",
+  "reviewedAt": "2026-12-07T03:48:28.404Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct → @cf/meta/llama-3.1-8b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,14 +15,15 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 26,
+  "total": 41,
   "blocked": [
     "39d1e36f9c18",
     "8feaca0258bf",
-    "aa9a7a7beb7d",
-    "4746fa1e099e"
+    "a8104d0c711b",
+    "32a18ebf54c8",
+    "50c5596adfdf"
   ],
-  "survivors": 22,
+  "survivors": 36,
   "items": [
     {
       "slug": "39d1e36f9c18",
@@ -69,10 +70,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "只转述新闻，没有实践性内容。"
+        "reason": "内容为新闻报道，没有实践性内容。"
       },
       "blocked": [
-        "模型复核不通过（只转述新闻，没有实践性内容。）"
+        "模型复核不通过（内容为新闻报道，没有实践性内容。）"
       ]
     },
     {
@@ -95,9 +96,58 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "提供了抖音官方CLI的功能测试和对比。"
+        "reason": "文章提供了抖音官方 CLI 的功能测试和实测数据。"
       },
       "blocked": []
+    },
+    {
+      "slug": "a8104d0c711b",
+      "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 124,
+      "excerpt": "Article URL: https://rootbar.app/ Comments URL: https://news.ycombinator.com/item?id=50784033 Points: 31 # Comments: 20",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "rootbar.app",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为简单的新闻报道，没有实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为简单的新闻报道，没有实践性内容。）"
+      ]
+    },
+    {
+      "slug": "32a18ebf54c8",
+      "title": "📡 AI日报 12/7 | NSA 拟限制 AI 密码学研究、苹果或建 AI Agent 应用商店、50 万部 AI 微短剧被下架",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 797,
+      "excerpt": "AI 日报 12/7 本期 4 条，均为 2026-12-07（北京时间）发布的新闻。 1. NSA 要求 AI 密码学研究者持安全许可，三家大厂已暂停敏感研究 据财联社报道，知情人士称美国国家安全局（NSA）要求利用 AI 从事敏感密码学研究的科研人员必须持有美国安全许可；在 NSA 压力下，Anthropic、OpenAI 和谷歌已暂停相关敏感研究。NSA 还在考虑对 AI 行业涉密码学工作实施更广泛的限制。 来源： 新浪财经 （2026-12-07 04:31 CST） 2. 苹果或为 AI Agent 打造应用商店 彭博社 Mark Gurman 称，苹果可能在 App Store 内为 AI Agent 开辟专门区域，甚至把自带 AI Agent 的应用打包，让 Siri 接入第三方服务。Gurman 认为这仍是“传统软件思路”，未必足以帮苹果在 AI 时代追平对手。 来源： The Verge （2026-12-07 03:11 CST） 3. Pangram CEO：AI 检测器并非“绝对可靠” Pangram CEO Max Spero 公开表示，不应把该公司的 AI 文本检测工具当成“绝对可靠”：纯人工文本会稳定判为 100% human，但“人机混合文本”仍有很大改进空间，误判可能发生。此番表态源于程序员 Eric S. Raymond 指责 Pangram…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为新闻报道，没有实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为新闻报道，没有实践性内容。）"
+      ]
     },
     {
       "slug": "76016600b8bf",
@@ -120,7 +170,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "介绍了MSRA全新开源Agent框架，包括其功能和性能测试。"
+        "reason": "文章介绍了 MSRA 的开源 Agent 框架 Freehand，并提供了评测数据和实测结果。"
       },
       "blocked": []
     },
@@ -144,7 +194,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "提供了单卡 7900 XTX 跑 Qwen4-35B-A3B 非审查版的完整部署实录、避坑指南与实测数据。"
+        "reason": "文章提供了单卡 7900 XTX 跑 Qwen4-35B-A3B 非审查版的完整部署实录、避坑指南与实测数据。"
       },
       "blocked": []
     },
@@ -167,12 +217,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "只介绍了一个项目，没有实践性内容。"
+        "verdict": "pass",
+        "reason": "内容完整，实践性。"
       },
-      "blocked": [
-        "模型复核不通过（只介绍了一个项目，没有实践性内容。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "4ed1ddf3b0ea",
@@ -192,7 +240,104 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "介绍了一个dsh自动检查+格式化插件，包括其功能和实现细节。"
+        "reason": "内容完整，实践性。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "50c5596adfdf",
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "category": "tools",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 125,
+      "excerpt": "Article URL: https://studybolt.ai/ Comments URL: https://news.ycombinator.com/item?id=50787683 Points: 102 # Comments: 0",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "studybolt.ai",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
+      ]
+    },
+    {
+      "slug": "97a0947b1bd1",
+      "title": "RednoteMT:Technical Report",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1465,
+      "excerpt": "Social media translation requires preserving cultural meaning, emotional tone, and communicative intent under incomplete context and continually evolving language, making both translation and its evaluation challenging.We present RednoteMT, a model family and development framework that uses cultural effectiveness as a shared objective for evaluation, data construction, post-training, and inference.The framework combines Agent Judger, a domain-specific evaluator augmented with adaptive cultural knowledge retrieval, and Agent Translation, a pluggable workflow in which models decide whether to r…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容完整，实践性。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "622ab688451b",
+      "title": "LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 1837,
+      "excerpt": "LLM-assisted Bayesian optimization (BO) has shown promise for accelerating expensive black-box optimization by leveraging semantic and contextual knowledge that standard BO often ignores. Existing methods typically use LLMs to propose candidates, initialize the search, or provide preferences, but rarely validate or calibrate hypotheses against observations, potentially leaving hallucinated knowledge to undermine optimization performance and surrogate reliability. To address these challenges, we propose LIMBO, a BO framework that couples efficient search with optimization-oriented interpretabi…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容完整，实践性。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "cfbfbe7e1c22",
+      "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+      "category": "tools",
+      "subcategory": null,
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1555,
+      "excerpt": "Agents are judged by one task success rate (TSR) under one harness, the scaffold that sits around a model in an agent. Harnesses differ across deployments, and some choices decide whether answers rest on observed data and whether failed calls are retried. We propose the Harness Sensitivity Audit (HSA), a reusable protocol that changes one harness setting at a time (19 changes in seven categories) and reads the TSR alongside four behaviours: the tools the agent calls (route), whether its values come from data it saw (grounding), whether it re-checks failures (verification) and whether it gets…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容完整，实践性。"
       },
       "blocked": []
     },
@@ -215,10 +360,50 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "包含实测数据和步骤"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ab996296bc6e",
+      "title": "Tela引擎助力Minimax H3视频生成加速4倍，Nvidia显卡用户再次迎来生态红利！5070TI/4090D 48G实测总结！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "generate",
+        "local"
+      ],
+      "bodyChars": 4108,
+      "excerpt": "在论坛充满了 Qwen 35B A3B 模型测试帖子的这个情况下，有一位叫做 @ hidde-hidde 的兄弟啊，他发了一个帖子说，Tela 版主赶紧跟上吧。哎，我说这个 Tela 是什么东西啊？他给了个 GitHub 地址，我打开看了一下，哦，原来是个 MiniMax H3 的引擎。它这个是用 C++ 写的，我们可以把它理解为什么呢？理解为 llama.cpp 啊，绕过了 PyTorch，它就不需要加载那么多的资源，那就可以非常省显存。据说是 8G 显存都能玩的比较嗨了啊。那么尤其对于这个 Blackwell 架构的卡，它支持是比较好的。当然了，这个 30 系列、40 系列都是支持的，提升幅度都是非常大的。 就既然有朋友发这个需求，咱就响应一下，是吧？顺手给这哥们加个优秀。就这个消息讲实话，3 分不过分吧？实际上应该给 6 分的，但是他发得太短了，不能给加精啊。这个可以，但是不能随便设。怎么安排？打开我在视频中啊，最近一直给大家安利的 Antigravity，里面接入了什么？Gemini 4 Hydrogen medium，就是思考模式开到中等啊。它这个模型，大家可以看一下我的这个使用，一周使用额度消耗了 3%，5 小时额度消耗了 10%。我跟你讲啊，我一直是在用它工作的，就是我最近讲实话，所有的脏活，帖子积分结算都是它来搞的，就我每天用的还是非常多的。它的工作能力基本上跟…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "99ef7eebfced",
+      "title": "7900 XTX 的可能性探索｜双卡篇（二）： Qwen4-35B-A3B 峰值 Prefill 8800+ t/s, Decode 200+ t/s 与 1M 上下文",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "tutorial"
+      ],
+      "bodyChars": 6710,
+      "excerpt": "千呼万唤始出来！被大家“千问”了无数次的“Qwhen“4-35B-A3B 终于发布了！ 花了几天时间，给自己的双 7900 XTX 调参适配Qwen4-35B，从来没有看到过这张卡上跑出这么惊艳的prefill。鉴于论坛目前似乎还没有 Qwen4 在双 7900 XTX 上的完整实测分享，特把目前的配置、参数和实测成绩分享给各位同好，有相同硬件的朋友可以直接抄作业，也算是回馈社区。 一、测试环境 项目 配置 GPU AMD RX 7900 XTX 24GB × 2 CPU AMD Ryzen 5 9600X RAM 64GB DDR5-6000 主板 GIGABYTE B850 AI TOP OS Ubuntu 24.04 ROCm 7.2.3 Engine Strata v0.2.28（f60fcb3，noFP8 build） Model Qwen4-35B-A3B UD-Q4_K_XL（Unsloth） Draft Model DFlash2 Q8 KV Cache INT8 Layer Split 20/20 二、性能实测 2.1 单用户完整速度曲线：4K—1M 测试采用单用户、单请求、冷缓存方式，每档测试三次取中位数，共45次正式测试，全部成功完成。 输入使用 mkprompt.py 生成英文散文测试语料，采用 Qwen4 对应的 Tokenizer，而非随机 Token…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -239,10 +424,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "包含实测数据和步骤"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -264,10 +446,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "包含实测数据和步骤"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -289,10 +468,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "包含实测数据和步骤"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -314,10 +490,27 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "包含实测数据和步骤"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "18a118e25d3b",
+      "title": "【全站实测汇总】Qwen4-35B-A3B 各硬件能力横向对比 & 同卡/同级推理框架 PK（附全部原帖链接）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec"
+      ],
+      "bodyChars": 8116,
+      "excerpt": "整理了近期（2026-12-04 ～ 12-06）论坛内 38+ 篇 Qwen4-35B-A3B 实测贴，按硬件梯队汇总 模型权重、Prefill / Decode 速度、并发、TTFT、上下文长度 ，并针对 同卡不同框架 及 **48G 显存档（PRO 5000 vs 4090D 48G）**做了横向对比。 一、各硬件平台实测能力汇总 1. 工作站 / 旗舰级 NVIDIA GPU（32GB ～ 96GB） 表 1A：模型权重与推理速度 硬件平台 引擎 & 权重 Prefill (tok/s) Decode 单流 (tok/s) RTX PRO 6000 96G Basalt 0.7.0 · NVFP4 (34.4G) + DFlash2 — 1,090 （列表）/ 338 （散文） RTX PRO 6000 96G SGLang 1.0.0 · NVFP4 (~47G) + MTP — ~270 RTX PRO 6000D 96G Basalt · NVFP4 + MTP 15,774 （32K 冷，无 MTP） 无 MTP 264.6 ；开 MTP 499.8 （2K）/ 404.4 （512K） RTX 5090 32G NInfer · NVFP4 (34.2G) + DFlash2 — 610 ～ 619.6 （128K） RTX 4090D 48G SGLang ·…",
+      "quality": 11,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -339,13 +532,8 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "内容为教程转述，缺乏实测数据和步骤"
-      },
-      "blocked": [
-        "模型复核不通过（内容为教程转述，缺乏实测数据和步骤）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "21a0a2ce84ed",
@@ -475,6 +663,28 @@
       "blocked": []
     },
     {
+      "slug": "69b6b585d1e3",
+      "title": "Armur-Ai/Pentest-Swarm-AI",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "free",
+        "local"
+      ],
+      "bodyChars": 51953,
+      "excerpt": "❤️ Loved by bug-bounty hunters, security researchers, pentesters, CTF players, and enterprise teams. XBOW Open Source Alternative It doesn't just scan. It exploits — and proves it. Every other tool hands you a list of maybes . Pentest Swarm sends a swarm of AI agents to actually exploit the weaknesses they find, build a working proof-of-concept , and hand it to you — confirmed, reproducible findings instead of scanner noise. 🏴‍☠️ Now shipping in BlackArch Linux — the pentester's distro. Get the whole swarm with pacman -S pentestswarm . 🛡️ Safe for real engagements. Hard guardrails — fail-cl…",
+      "quality": 10,
+      "practical": 7,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "04c3eb5ce6c5",
       "title": "AMD RX 9070 Qwen4-35B-A3B MXFP4：自製魔改 Strata MXFP4-RDNA",
       "category": "local",
@@ -559,6 +769,27 @@
       "blocked": []
     },
     {
+      "slug": "f67a9e3371d5",
+      "title": "Rethinking Parameter Portability in Heterogeneous Model Transfer",
+      "category": "local",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1260,
+      "excerpt": "Heterogeneous transfer can improve a recipient even when source parameters are not themselves portable: activations, teacher behavior, target replay, or recipient-side optimization may reconstruct the task. We formalize this ambiguity as carrier-conditional heterogeneous transferability. For source parameters $S$, route information $Z_r$, and required recipient behavior $B_t$, our theory distinguishes recovery from $S$, $Z_r$, and their combination. A linear specialization quantifies the source's value beyond route information. For activation-based routes, fixed-count correspondence analysis…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "9cefc2aeb4a4",
       "title": "中国科技宏大叙事，芯片AI高速发展，但普通人感受到的是经济下行，消费降级，发展高科技还有意义吗？",
       "category": "local",
@@ -618,6 +849,91 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "93b16ba4f413",
+      "title": "Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1619,
+      "excerpt": "Recent LLM-based Text2SQL frameworks have achieved remarkable performance, yet their high inference latency and token costs pose significant barriers to practical deployment. Small open-source models offer a more cost-effective alternative, while they frequently suffer from inadequate schema grounding, leading to incorrect column-table associations and hallucinated schema elements. Existing approaches attempt to mitigate these issues through large-scale supervision, which however incurs expensive data construction and training overhead. Nevertheless, we argue that effective schema grounding a…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "59c04715598a",
+      "title": "How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1902,
+      "excerpt": "Autonomous research agents built on large language models (LLMs) now generate the code behind scientific results, and such code often runs yet is scientifically wrong. To mitigate this, in software engineering, iterative code refinement, which later evolved into self-adaptive agents, is known to improve results on unit-test benchmarks. However, little has been measured on scientific code. In addition, while frontier models lead across benchmarks, open-weight models that run locally have grown capable of narrowing the gap, and they can be used where the data of an ongoing study must stay in-ho…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "3f0b75e2293e",
+      "title": "Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 1544,
+      "excerpt": "Retrieval-augmented generation (RAG) has become the standard recipe for knowledge-intensive question answering, and its hardest setting is multi-hop QA, where evidence must be chained across passages. However, the reranker that selects which retrieved passages reach the reader often fails in this setting: standard cross-encoders and listwise LLM rerankers are unstable or even harmful on multi-hop queries. We trace this failure to the query-invisible bridge: a later-hop gold passage is relevant to an intermediate bridge entity rather than to the query surface, so relevance-based rerankers demo…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "4edd7fd7347f",
+      "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1720,
+      "excerpt": "Reliable action execution is increasingly important for task-oriented agents. Therefore, action-conditioned world models (AWMs) have been proposed to predict action outcomes for planning. Unfortunately, the environment dynamics in practical applications are usually changed, which makes it difficult for the agent to achieve adaptation during the employment time. Existing methods address this issue by continually recalibrating transition predictions from the observation under historical actions. However, indiscriminately applying an executed action would not attribute the accurate effect of env…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
       "agent": null,
       "blocked": []
     }
