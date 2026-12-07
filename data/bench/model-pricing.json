@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2026-12-06T18:51:34.213Z",
+  "collectedAt": "2026-12-07T03:47:54.074Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -39,16 +39,6 @@
           "completionPerMillion": 0,
           "free": true,
           "created": 1774907255
-        },
-        {
-          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-          "id": "baidu/ernie-5.5-flash-preview:free",
-          "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
-          "context": 1024000,
-          "promptPerMillion": 0,
-          "completionPerMillion": 0,
-          "free": true,
-          "created": 1794333533
         },
         {
           "name": "ScaleDown: Toolcall (free)",
@@ -409,20 +399,30 @@
           "completionPerMillion": 0.15,
           "free": false,
           "created": 1788206780
+        },
+        {
+          "name": "Z.ai: GLM 4.7 Flash",
+          "id": "z-ai/glm-4.7-flash",
+          "url": "https://openrouter.ai/z-ai/glm-4.7-flash",
+          "context": 131072,
+          "promptPerMillion": 0.060500000000000005,
+          "completionPerMillion": 0.39999999999999997,
+          "free": false,
+          "created": 1768833913
         }
       ]
     }
   },
   "stats": {
     "models": 40,
-    "free": 10
+    "free": 9
   },
   "files": [
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "000fdc3d81b4963b36c215594d3e1eaa29ea47c3a18ba0aecf3d6700282ca59f",
-      "bytes": 917283
+      "sha256": "17f470807265329302c48fa4e108d9378539e27e3c1ddd046c7196d0d277f480",
+      "bytes": 917263
     }
   ]
 }
