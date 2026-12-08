@@ -1,0 +1,681 @@
+{
+  "day": "2026-12-09",
+  "reviewedAt": "2026-12-08T22:03:17.110Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 29,
+  "blocked": [
+    "6bb2beb5cd16",
+    "d14df857c393",
+    "73043713ab47",
+    "fee882c1e9b3"
+  ],
+  "survivors": 25,
+  "items": [
+    {
+      "slug": "6bb2beb5cd16",
+      "title": "Local LLM development is here?",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 5879,
+      "excerpt": "Mikael AI 7th Dec 2026 8th Dec 2026 4 Minutes A wet dream for every developer right now is to cast away the Claudes and the Copilots and run the AI (Large Language Model) on your own local machine. Why is this so important? Privacy : The stuff we are coding is mostly propriety and do you trust Sam Altman with your intellectual property? Cost : Tokens are heavily subsidized and the prize is destined to blow up in everyone’s faces Billionaires are evil : There I said it, go read a book and educate yourself On Friday december 4th 2026 the newest version of Qwen came out, a popular model among us…",
+      "quality": 11,
+      "practical": 2,
+      "sourceName": "HN 检索（本地推理生态）",
+      "domain": "blog.klabbet.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "这是一篇博客文章，讨论了在本地运行大型语言模型的好处和挑战，没有提供任何实测数据或复现步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（这是一篇博客文章，讨论了在本地运行大型语言模型的好处和挑战，没有提供任何实测数据或复现步骤。）"
+      ]
+    },
+    {
+      "slug": "d14df857c393",
+      "title": "FFmpeg 漏洞让远程攻击具象化：点一下语音，运行了计算器｜已修复",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "money",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 1044,
+      "excerpt": "在 Telegram 里点了一下播放音频，Mac 的计算器运行了。 这是安全研究人员 Kirill Firsov 在 12 月 7 日放出的一段演示： 在 B 站观看 视频里，他打开 Telegram 的「已保存的消息」，点了一条音频的播放按钮。几秒后，左下角蹦出一个计算器。 弹个计算器有什么大不了？ 问题在于， 点的是播放，电脑却运行了别的程序。 按 Telegram 创始人杜罗夫的说法，漏洞出在 FFmpeg： 杜罗夫 说：这个漏洞已在 FFmpeg 8.1.2 修复，Telegram 的 iOS 和 Android 客户端几个月前就用上了修复版本。用 FFmpeg 的软件可太多了，其他应用受不受影响，还得看它用的是哪个版本、用到了哪些功能。平时用 Telegram 的同学，可以先检查一下客户端更新。 使用 FFmpeg 的项目太多了 FFmpeg 可以算作开源届的明星项目，基于 FFmpeg 的软件实在是太多了。 甚至可以这样说：每个人的电脑上，总有几个 FFmpeg。播放器可以带一份，视频剪辑软件可以带一份，聊天软件也可以带一份 所以，就很尴尬，要不要升级每一个 FFmpeg？ 不过比较安心的是，攻击者除了需要找到这份未升级的 FFmpeg，还需要让某个应用去使用这份 FFmpeg 处理内容才行。目前为止，还没有公开报道确认这个漏洞被用于实际攻击。 原文：https://…",
+      "quality": 8,
+      "practical": 6,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "这是一篇新闻报道，讨论了FFmpeg漏洞的修复，内容与分类/子类不符，分类应该是安全/漏洞。"
+      },
+      "blocked": [
+        "模型复核不通过（这是一篇新闻报道，讨论了FFmpeg漏洞的修复，内容与分类/子类不符，分类应该是安全/漏洞。）"
+      ]
+    },
+    {
+      "slug": "2a7f31895ed5",
+      "title": "DominikScholz/walzer",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 9310,
+      "excerpt": "Songs in a few lines of JavaScript, small enough to ship in any app, with sampled instruments and studio effects instead of a plain MIDI synth. Open the browser editor ![The Walzer editor](docs/images/screenshot.png) > [!NOTE] > Walzer is at an early stage and we are still figuring things out. The whole language (its functions, their parameters and the notation inside the strings) and many design decisions of the project may still change. Why Walzer Walzer aims to be the three.js of audio. It has two parts: An interactive editor in the browser, where you (or an agent) write a song and hear ev…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这是一篇介绍Walzer项目的文章，提供了项目的信息和使用说明，具有实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "e9caf6004515",
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1313,
+      "excerpt": "I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them. It's free and open source. How I use it: 1. All my Gmail accounts sit in one inbox 2. From time to time I ask Claude or Codex to read, draft or send something over MCP 3. Claude CLI does summaries, tags, drafts and auto-spam 4. Unsubscribe from promotions and marketing email in one click, snooze things, view mail as plain text and keep images off, so senders don't know I opene…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "Hacker News (AI)",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这是一篇介绍Minimail项目的文章，提供了项目的信息和使用说明，具有实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "73043713ab47",
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark",
+        "generate",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 8458,
+      "excerpt": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版 杰西卡 2026-12-08 23:31:18 来源： 量子位 站到人与AI第一次交换意图的入口 杰西卡 发自 凹非寺 量子位 | 公众号 QbitAI “Agent的执行速度很快，但人的输入有点跟不上。” 开发者WquGuru就有这样的体会。如今，他在和AI协作写代码时，大概 一半的输入 都通过语音完成，日常文字交流中，这个比例更是占到了八成。 最近，他作为一名用户，甚至 亲自参与了一款AI语音输入法的产品设计，还拿到了5万元奖金 。 事情源于 网易有道 前段时间发起的一项 用户荣誉联创计划 。他们拿出10万元全网悬赏，让用户当“总裁”，为自家的AI语音输入法 叭哥说 提改进建议、设计新功能。 这款今年9月刚发布的输入法，内置了有道自家的语音识别和语言模型，支持移动端和PC端，数据不上云，并且终身免费使用。 据说叭哥说最后收到了上千条产品建议，而WquGuru结合自己的日常使用体验，设计了功能原型，并提交了一份长达8页的产品分析报告。 让他没想到的是，这些深度使用后的建议，竟然让他拿下了 头奖 。 在AI原生产品普遍还在摸索形态的阶段，相比先定义好功能再单向推送更新的传统路径，这种面向千人千面的习惯、直接把一线用户拉进产品定义的方式着实新鲜。 效果可想而知，像输入法这样与个人习惯高度相关的工具，自然是 越贴近真实用…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "这是一篇新闻报道，讨论了网易AI输入神器的产品设计和用户参与，内容与分类/子类不符，分类应该是新闻/产品。"
+      },
+      "blocked": [
+        "模型复核不通过（这是一篇新闻报道，讨论了网易AI输入神器的产品设计和用户参与，内容与分类/子类不符，分类应该是新闻/产品。）"
+      ]
+    },
+    {
+      "slug": "5d06f08d304d",
+      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark"
+      ],
+      "bodyChars": 1473,
+      "excerpt": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node, thereby limiting the adaptability and stealthiness of the generated triggers. Our empirical analysis shows that these limitations lead to substantial degradation in attack performance under multi-target and defense-aware scenarios. In this paper, we propose BadGNN, a unified…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这是一篇介绍BadGNN项目的文章，提供了项目的信息和使用说明，具有实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "fee882c1e9b3",
+      "title": "📡 AI日报 12/9 | Nano Banana 3 发布、Canva 推出 Cora、Anthropic 禁用 Claude 破译加密",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent",
+        "benchmark",
+        "generate",
+        "privacy"
+      ],
+      "bodyChars": 1280,
+      "excerpt": "AI日报 12/9 1. 谷歌发布 Nano Banana 3 图像模型 谷歌推出第三代 Nano Banana，支持图层拆分、点击/圈选精修、透明背景与更强的角色/多轮一致性，原生 1K/2K 可放大至 4K/8K，并将陆续接入 Gemini、谷歌搜索以及 Adobe、Figma Weave、Comfy、Unreal Engine 等平台。 来源：新浪财经（转财联社），2026-12-09 02:32 CST https://finance.sina.com.cn/stock/t/2026-12-09/doc-inkcnfra5858934.shtml 2. Canva 推出 AI 设计 Agent「Cora」 Cora 接替 Canva 此前的 AI 助手，可跨演示、文档、表格、网站、社媒与视频工具执行多步指令，并按品牌规范调整输出；Canva 称上一轮 AI 2.0 曾因成本与服务器压力暂停铺开，这次改为单一 Agent 统一调度。 来源：The Verge，2026-12-08T18:00Z（= 12-09 02:00 CST） https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch 3. Anthropic 禁止用 Claude 研究加密漏洞 新护栏已在 Mythos 5.2、Opus 5.5、F…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只是新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只是新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "eabd35e17111",
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1298,
+      "excerpt": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a targeted…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提出了 MedNav 模型，并描述了其工作原理和应用场景。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "bb3e29ac93b7",
+      "title": "tela 时代之前，A 卡长什么样：MiniMax-H3 音画同生出片全档单卡实测（AMD 7900XTX 24G / R9700 32G，ROCm + ComfyUI",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "generate",
+        "money"
+      ],
+      "bodyChars": 6383,
+      "excerpt": "tela 时代之前，A 卡长什么样：MiniMax-H3 音画同生出片全档单卡实测（AMD 7900XTX 24G / R9700 32G，ROCm + ComfyUI） tela 时代之前，A 卡跑 MiniMax-H3 长什么样 ——这是一张记录在 tela 尚未覆盖 AMD 时、MiniMax-H3 音画同生模型在 A 卡上的单卡出片全档时间基准。口径先说死： 单卡 实测（两台机器各一张卡，无多卡并行）、生产环境真跑、墙钟含模型初始化（132 帧档光初始化就要 2–4 分钟），跑不了的格子留着不删。画质线也说死：按\"产片能交付客户\"的标准做数据——毛孔、发丝、音画同步过及格线才算一个档位\"能跑\"，主口径是 干净 8 步、无 LoRA ，是\"能交付的形状\"的正常耗时；4 步、LoRA 加速这些省时间的路子，画质没验证到交付线之前不算产能。表里每个数字背后都是一条我自己过目、画质可以接受的片子。 发这张表的由头是 tela ：针对本模型的专用加速引擎，C++/CUDA 实现、零 Python 栈，目前 只支持 NVIDIA RTX 30/40/50 系 ，N 卡用户同机对照测出了 2.8–4.3 倍的加速，热度一路飙升。但它 没有 ROCm/HIP 分支 ，移植工作量等于重写内核层——A 卡用户现在一个字节都用不上，A 卡侧什么时候有类似优化、效果如何，目前没有任何公开数据。…",
+      "quality": 12,
+      "practical": 1,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了 MiniMax-H3 模型在 AMD 7900XTX 24G 和 R9700 32G 上的单卡实测结果，包括出片全档时间基准和画质线。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "12cc16cb0513",
+      "title": "蓝宝石 7900 XTX 满载必掉卡 device lost from bus，换内存、锁 Gen3、关电源管理都试过了，求大佬帮诊断",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "hardware",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 2222,
+      "excerpt": "一、硬件配置 CPU：i5-12400F 主板：MSI PRO B760M-A DDR4 II 内存：单条 32G DDR4 2400（金士顿 KF3200C16D4/32GX，插 DIMMB2） 显卡：蓝宝石 RX 7900 XTX 24GB（Navi 31，PCI ID 1002:744C / 1DA2:471E） 电源：1200W，双 8pin 独立供电 系统盘：三星 990 PRO 1TB 系统：Ubuntu 24.04.4，内核 6.17.0-35，ROCm 7.2.0 二、问题现象 跑本地大模型推理（Qwen3.5-35B-A3B MoE，IQ4_XS 量化，常驻显存约 21-23G）时， GPU 持续满载几分钟到几十分钟，必然崩溃： 显卡风扇瞬间拉到满速狂转 画面卡死，SSH 中 8080 端口直接 refused 只能强关电源 断电冷启动后能恢复正常，但只要再跑满载任务就必定复现 空闲状态完全正常：GPU 9W，边缘温度 30°C，跑一整天不崩。 崩溃只发生在\"满载 GPU + 大块显存读写\"的场景下。 三、关键日志（dmesg，按时间顺序） amdgpu 0000:03:00.0: amdgpu: SMU: response:0xFFFFFFFF for index:18 param:0x00000005 message:TransferTableSmu2Dra…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "描述了蓝宝石 7900 XTX 满载必掉卡的问题，并提供了硬件配置、问题现象和关键日志。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "78a802afdb20",
+      "title": "Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "tutorial",
+        "local"
+      ],
+      "bodyChars": 2635,
+      "excerpt": "青小蛙一直在追踪的可以在普通电脑上运行，跑本地大模型的工具 Strata 更新了。@Appinn 前几天， Strata 0.2.26 加入了 Qwen4-35B-A3B ，按开发者给出的配置， 6 GB 显存的电脑就能启动 。今天发布的 0.2.29 又给 Qwen4 提了一次速，还把三个原先只能在命令行里选的量化版放进了图形界面。 新模型： Qwen4-35B-A3B Qwen4-35B-A3B 是阿里千问新一代开放权重大模型，可以聊天、看图、写代码，也能调用工具。名字里的 35B 指主模型有约 350 亿参数， A3B 指每生成一个 token，大约只调用其中 30 亿参数。 对普通用户来说，最直观的变化是 一次能处理的内容更多了 。相比较上一代 Qwen3.6-35B-A3B， Qwen4-35B-A3B 的原生上下文扩大到 4 倍，达到了 105 万 tokens 。可以一次丢进去更多文档、代码或聊天记录。 跑分 喜闻乐见的跑分环节， Qwen4-35B-A3B 整体比 Inkling 2 Mini 强一些，差距主要在改代码和操作终端。 Artificial Analysis 的综合评测里，Qwen4 在最高推理档拿了 25 分 ，Inkling 2 Mini 是 20 分 。但单看科学推理，两款模型在千问公布的 GPQA 测试上打平。 测试 Qwen4-35B-A3B…",
+      "quality": 8,
+      "practical": 6,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "介绍了 Strata 0.2.29 的更新，包括 Qwen4-35B-A3B 模型的支持和性能提升。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "32295ac35a0d",
+      "title": "【交作業】單張 Intel Arc Pro B70 32G（TB3 eGPU）Strata SYCL 實測 Qwen4-35B-A3B：256K int8 KV、老三樣 114 t/s、4K–250K 階梯與 llama.cpp 對照",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 5903,
+      "excerpt": "參考 topic/3553 的測試方式，補上單張 Intel Arc Pro B70 32 GB （Thunderbolt 3 eGPU， PCIe 3.0 x4 ）使用 Strata 0.1.74 SYCL 執行 Qwen4-35B-A3B ( UD-Q4_K_M ) 的實測數據，並附上同機 llama.cpp b13026 對照與部署重點。 一、核心數據摘要 項目 實測結果（ Strata 0.1.74 SYCL ，256K int8 KV，MTP spec 4 ） 老三樣（300 tok，3 次中位） Decode 114.0 t/s （ essay 97.9 / code 126.5 / translate 114.0 ，對比原文 llama.cpp 66.9 t/s 為 +70.4% ） 4K → 250K 冷讀階梯 預填 1,350.5 → 2,137.5 (64K 峰) → 1,979.2 t/s (250K) ； 解碼 135.4 → 140.1 → 119.0 → 112.3 → 102.2 → 110.6 t/s （6 階開頭 UUID 回溯 6/6 一致） 145K / 193K 純非重複冷讀 145K：PP 2,072.9 t/s / TG 86.2 t/s （240 tok）； 193K：PP ~2,020 t/s / TG 89.3 t/s （256…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了 Intel Arc Pro B70 32G（TB3 eGPU）使用 Strata 0.1.74 SYCL 执行 Qwen4-35B-A3B 的实测数据和对照结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "487ac2470ea9",
+      "title": "请各位大神给点建议，先谢了！",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "lowspec"
+      ],
+      "bodyChars": 165,
+      "excerpt": "我下了 256gb mac studio ultra 5 80core的订单。 现在看论坛上这么多能直接n卡就能跑满血大模型的，我考虑是不是要取消订单，还是有继续等的必要？ 因为每个月要自己做一次账，数据不想透露给api，阉割版的 llm 幻觉和出错特别多，所以我希望能运行个满血版的llm。 能请各位大神给点建议吗？谢谢",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "875297976837",
+      "title": "版本更新 Strata0.2.29 添加了 Qwen4-35B GSQ-RCO by ISTA-DASLab 量化",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 907,
+      "excerpt": "Strata0.2.29 添加了 GSQ-RCO by ISTA-DASLab 量化數據- Qwen 更新了 MTP + DFlash2 代碼草稿器 本站相關帖 : QWEN4 35B A3B GSQ RCQ出来了 IQ3_XXS 版本官方測試評比最優, 圖片中居然沒出現 Strata 0.2.29 最新動態 來自 Qwen 的全新草稿層（MTP）。Qwen 於 2026 年 12 月 7 日更新了 Qwen4-35B-A3B 的 MTP 檔案。Unsloth GGUF 版本（UD-Q4_K_XL 至 UD-Q8_K_XL）、GSQ-RCO 版本，以及 Compact、Balanced 和 Ultra 版本（需下載一次新的 MTP 檔案）現已採用此更新；模型輸出的結果保持不變（詳見下表）。當您下次啟動現有模型時，系統會自動下載並套用新的草稿層；對於 GSQ-RCO 版本，則僅需重新下載檔案的末段部分。若下載過程發生錯誤，系統將保留並繼續使用舊版草稿層，確保功能不受影響。 新增 DFlash2 草稿機制（選用功能，適用於 NVIDIA RTX 20 系列及更新型號）。您可在應用程式內（於「模型」頁面或「設定」中）選擇「Drafting: DFlash2」，或在終端機（Terminal）中設定 \"drafting\": \"dflash2\" 。系統預設仍為 MTP。若您未選擇 DFlas…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2a113cf3b678",
+      "title": "SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [],
+      "bodyChars": 1568,
+      "excerpt": "LLM inference is deterministic when the same model checkpoint, prompt, and seed always yield bit-identical tokens and log-probabilities across runs. This property underpins stable on-policy reinforcement learning, reproducible evaluation, and verifiable serving. In practice, however, non-determinism arises across every layer of the serving stack: scheduling, speculative decoding, and parallelism in the runtime; kernels and compilers; and the instruction sets and tensor cores of the hardware. As a result, existing determinism easily breaks whenever runtime features, model families, GPU generat…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b134323f9c9a",
+      "title": "Show HN: A fake LLM to prank your friends",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [],
+      "bodyChars": 3764,
+      "excerpt": "Try beta About How it works This is a hidden page for Neural Tarot. A (fake) machine-learning clairvoyant illusion to play on people in the same room as you from a desktop computer. Neural Tarot takes inspiration from the website “Peter Answers” which had a similar mechanic. 1 Type question in front of the person you want to prank What colour is my shirt? 2 You will then need to type a “ritual phrase” consisting of random words lumen fatum ripa oraculum semper vigilia 3 Secretly type the answer between dots while typing the phrase lum .blue. um ripa oraculum semper vigilia What you type. The…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hacker News Search",
+      "domain": "neuraltarot.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cbc655760122",
+      "title": "自己魔改映射层 两张 2080 Ti 跑 MiniMax-H3：换掉 ComfyUI，单卡快 4 倍",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "generate",
+        "lowspec",
+        "free",
+        "hardware"
+      ],
+      "bodyChars": 7338,
+      "excerpt": "这是同一台双 RTX 2080 Ti 22G 工作站（Turing SM75，NVLink NV2）的第二次记录。 上一篇写的是 ComfyUI + Raylight 的双卡方案：864×480、124 帧、4 步，单卡 291.7 秒，双卡 104.9 秒，2.78 倍。那套跑得很稳，但它有个天花板—— PyTorch 运行时的固定成本太高 。 这篇讲换引擎之后发生的事：一个裸 C++/CUDA 的推理引擎 tela，单张卡 73.5 秒就跑完了同一段视频，比 ComfyUI 双卡还快 1.4 倍。然后我们给它补上了 token 级双卡并行，压到 50.0 秒。 代码全部开源在这里， 可以直接 clone 下来用 ： https://github.com/superalp1985/tela-rtx20xx-sm75-multigpu 一、tela 是什么 tela 是 MiniMax-H3 的专用推理引擎，C++20 写成，绕开 PyTorch，直接调 CUDA kernel，权重按需流式加载。官方宣称比 ComfyUI 快 1.8 倍左右，显存只要 3 GB 起。 它的问题是不支持 Turing：官方只做 sm_80 以上。社区有 sm_75 的 fork（ tela-rtx20xx-sm75 ），用 dit=w4a8 ——INT4 权重配 INT8 激活——让 2080 T…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a634ba72ca13",
+      "title": "ollama v0.40.22-rc1 发布",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 560,
+      "excerpt": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127 mlxrunner: persist inactive conversation caches by @dhiltgen in https://github.com/ollama/ollama/pull/19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in https://github.com/ollama/ollama/pull/20157 Full Changelog : https://github.com/ollama/ollama/compare/v0.40.21...v0.40.22-rc0",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cb9b25897a77",
+      "title": "A data center trade group set new standards for companies",
+      "category": "local",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 687,
+      "excerpt": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now committed to limiting the impact their data centers have on energy and water systems, in part by being more transparent about their operations. \"It's in recognition of hearing from not just lawmakers at every level of government, but local communities…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ac9668dfaf10",
+      "title": "chengqing198-lang/paper-ai-detector",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [],
+      "bodyChars": 15492,
+      "excerpt": "HoloCadence-1D · Paper AI Detector v2.2.0 / 科研论文词盲一维结构 AI 检测与多峰小波段落定位工具（原生支持中英文与双语混排） Repository Cover ( Vector PDF ): (Left) 126-year first-order stylistic derivative dψ₁/dt across 1,065,777 papers ( 1900–2026 , 29,444 journal × genre × modality fixed-effect cells) revealing 122 years of ±2σ pre-LLM stationarity shattered by the +0.050 SD/yr ( z = 6.3, p = 3e−10 ) post-2023 velocity jump; (Right) HoloCadence-1D content-lexicon-blind symbolic-spectral & multi-peak Haar wavelet hybrid localizer ( Architecture Vector PDF · High-Res PNG ). ![Release ](https://github.com/chengqing198-lang/paper-a…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "51482b4f798f",
+      "title": "【超详实测＋经验分享】双卡 RX 7900 XTX 暴力超频怒跑 Qwen4-35B-A3B Q6_K（Strata 小改 TP=2 + DFlash2） 解码冲击383 t/s、96 题官方基准小胜35BQ8（文末附三卡 QFN UD-Q4_K_XL 智力甜点）",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 19891,
+      "excerpt": "新人新贴，注意注意本文完全由 30 块钱每月 Antigravity Neo 老哥全程计划、操作、排版写小作文，请大家和自己的 AI 老弟一起探讨！ 本帖聚焦 双卡 RX 7900 XTX（48 GB 显存）部署高精 Qwen4-35B-A3B Q6_K 的实战经验：直接讲清引擎选型逻辑、干练的部署步骤、硬件压榨实测、避坑清单、 1K–1M（1,048,846 tokens）阶梯实跑与四针检索命中率 ，以及 96 题五大官方基准横评 。 说明：我机箱插了 3 张 7900 XTX，但跑 Qwen4-35B 时只启用 2 张纯计算卡（ GPU 0, 2 ），桌面显示卡（ GPU 1 ）100% 空置。正文所有结论与参数，双卡玩家均可直接对标复现；文末第七节附三卡（72 GB）跑 Qwen3.8-Flash-Next UD-Q4_K_XL + Q8_0 N-gram 的甜点对照。 一、先看结论：双卡 7900 XTX 为什么首选 Qwen4-35B-A3B Q6_K 全篇统一评测口径： 采样参数：严格官方思考采样 temp=1.0, top_p=0.95, top_k=20, min_p=0.0, presence_penalty=0.0, seed=42 上下文与精度：原生 262K （最高实测至 1M ）、 int8 KV、N-gram PLE 全程走 NVMe SSD 直读（…",
+      "quality": 10,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7bd63127ddaf",
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "local",
+        "benchmark",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 7163,
+      "excerpt": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜 杰西卡 2026-12-08 23:42:49 来源： 量子位 把中国智算实战经验带向全球 杰西卡 发自 凹非寺 量子位 | 公众号 QbitAI 自AI后端网络市场兴起，短短三年， AI加速服务器之间的通信 ，就催生了比传统数据中心前端网络还大的交换机市场。 据市场研究机构Dell’Oro Group今年9月统计，今年二季度，负责AI加速服务器互联的 后端网络交换机 销售额，已首次超过支撑日常互联网业务的 传统前端网络 销售额。 该机构11月报告进一步显示，三季度AI后端网络中， 1.6Tb/s以太网交换机端口 ，在首个规模出货季度便突破100万——当前最顶尖的超高速以太网，几乎没有经历漫长爬坡期，刚一量产便被市场迅速消化。 △ 图片由AI生成 不过，带宽升级只是表象，更深层的原因在于，大模型计算方式的演进重塑了网络诉求。标普全球（S&P Global）10月报告就指出，AI网络的竞争已超越带宽本身，延伸至开放性与效率。 在实际建设中，以往企业建数据中心，采购主要看端口、速率和价格；如今建AI集群，还要看投产速度、实际能效与长期稳定性。企业客户开始寻求能将 交换机、网卡、网络软件与交付服务 整合成稳定高效集群的整体方案。 正因如此，今年8月，思科（Cisco）升级了与英伟达合作的AI工厂方…",
+      "quality": 11,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "336fd1576451",
+      "title": "【补充】B70 32G 跑 Qwen4-35B-A3B：把 Strata（strata-q4-lite 0.1.74 SYCL）也跑通了 —— 解码 99.3～100.2 t/s",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "lowspec",
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 5687,
+      "excerpt": "【补充】B70 32G 跑 Qwen4-35B-A3B：把 Strata（strata-q4-lite 0.1.74 SYCL）也跑通了 —— 解码 99.3～100.2 t/s 接上一贴（llama.cpp SYCL 66.9 t/s），这一贴补完当时「未测」的 Strata 那条线。 一句话结论：同一张卡、同一个 Unsloth UD-Q4_K_M，换成 Strata 的 SYCL 引擎后，解码从 66.9 提到 99.3～100.2 t/s（+50%），预填也从 2,171 提到最高 202.9～211 t/s 的单条读数（长文另看），显存只多占约 1.5 GiB。 一、同卡、同模型、同任务：llama.cpp vs Strata 项目 llama.cpp b12994 SYCL Strata 0.1.74 SYCL 差异 解码（老三样中位） 66.9 t/s 100.2 t/s（4 轮：89.1 / 93.6 / 100.2 / 99.3） +50% 预填（短 prompt 单条） 2,171 t/s（llama-bench pp512） 43～211 t/s（服务端读数，见下注） 不可直接比 KV 精度 q8_0 int8（无损档） — 上下文 131,072（q8_0 KV） 65,536（int8 KV，先保守） — 显存占用 29～31 GiB 27.4 / 31…",
+      "quality": 7,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c7291d4b435a",
+      "title": "倒计时1天！明天一起MEET2027！",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1641,
+      "excerpt": "倒计时1天！明天一起MEET2027！ 量子位的朋友们 2026-12-08 18:33:26 来源： 量子位 就在明天，不见不散！ 家人们，明天量子位MEET2027智能未来大会喊你来参会啦！ 记好时间和地点，与1500+科技从业者一起共话AI新篇 大会时间 ：2026年12月9日（周三） 08:30签到 / 09:15正式开场 大会地址 ：北京金茂万丽酒店 现在观众报名通道还可以报名！期待 明天 与你线下见面啦~ 观众电子手册也奉上，带你快速了解大会完整信息，也欢迎加入现场群，互换资源、组队面基，即刻开飙 MEET系列大会作为业界最具代表性的年度智能商业峰会之一，每年获数千万媒体曝光，千余位线下观众与超350万名在线观众与我们一同提前看见未来行业发展趋势，数十位行业领袖在这里带领我们预见未来。 来MEET2027，在这里既总结这一年，又预见下一年，量子位与你一起带着对AI的新认知跨年！ 明天见！ 最新阵容与完整议程请查收！ 版权所有，未经授权不得以任何形式转载及使用，违者必究。 MEET2027 量子位的朋友们 当算力狂奔，谁来调度数据中心的”算电热冷”？ 2026-12-08 OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座 2026-12-08 比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局 2026-12…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "4851fbcf94f4",
+      "title": "Anthropic CEO提议中美两国暂缓前沿AI大模型研发，DeepSeek出台公告后续先进模型需安全审批后才开源，中美两国携手应对AI安全危机？",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "tutorial",
+        "generate",
+        "free",
+        "money"
+      ],
+      "bodyChars": 6943,
+      "excerpt": "说这个 DeepSeek 官网好像发布了一个公告，以后这个前沿大模型如果跟世界领先水平比较接近，或者说已经达到世界领先水平，那么可能要进行风险评估，不会第一时间开放权重，只有评估完成了才会开放给大家下载。然后如果评估不通过，可能就要进行这个阉割，因为怕这个权重放出之后，大家利用这个模型来作恶，或者说下游的企业没有办法像 DeepSeek 官方一样去给它设置安全护栏。 那么这一个说法也是呼应了 Anthropic 跟 OpenAI 两家 CEO 最近不断提出的、要放缓前沿大模型研究的呼吁。啊，看起来好像是一唱一和，就是美国人想要搞什么啊，中国这边终于跟进了。就是这个达里奥·阿莫代伊在接受采访的时候说，如果中国企业愿意加入，那么他们美国企业也愿意放缓 AI 的研究，尤其是前沿大模型的开发工作。他不断地鼓吹说，这个 Anthropic 已经把前沿大模型的训练工作至少推迟了 6 个星期。那么本期视频呢，我就谈一谈我对这件事情的看法。 啊，首先呢，就是达里奥·阿莫代伊这个人，他说的每一句话，你就把他当做屁一样，你不能相信他的每一个屁。就这个人是毫无道德可言，毫无诚信可言。你翻一翻他过往的记录，是吧？他跟山姆·奥特曼从去年年底到今年年初，26 年年初，他们就开始一直在呼吁要放缓头部大模型的研发推进工作。结果是谁不断地加快大模型的发布？不就是这两家企业吗？不断地推出新的版本，想要一骑绝尘，想要…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "86b3d1246c6e",
+      "title": "Action Decision Models for Computer Use",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [],
+      "bodyChars": 949,
+      "excerpt": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\\%$ with local browsers and $7.2%\\%$ under stealth browsers, including about $10%\\%$ on WebVoyager. Qwen3.5-9B S…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ed9eb5ff9d75",
+      "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1019,
+      "excerpt": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for this is well explored, the interaction design of deploying such pipelines to users remains under-examined. Based on analysis of 10 deployed systems and contextual interviews with 6 practitioners, we constructed an interaction design space of 6 layers and 16 dimensions. To make the space concrete, relatable, and actionable, we designed a self-grounded runnable probe that automatically generates a web…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "71012cb1617c",
+      "title": "MYCELIUM: Communication-Aware Rollout for GPS-Denied Drone Search Under the Canopy",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [],
+      "bodyChars": 1215,
+      "excerpt": "Drones that fly under dense canopy to see a lost person lose satellite navigation, and foliage absorbs their radio, so searching and communicating become one decision. MYCELIUM (Mobile-relaYed Coordination of Explorers for Lost-person search In Under-canopy Missions) makes it for a team of GPS-denied searchers among the trunks and relays above the canopy, minimising the time until the person is reliably located and responders know. Until the first detection, the team learns only from misses, so a team plan's expected cost has a closed form. This makes rollout over roles, which weighs each rol…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0ed8a709d89d",
+      "title": "What Learned KV-Cache Compensation Actually Repairs",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1519,
+      "excerpt": "Methods that compress the key-value (KV) cache of a pretrained Transformer keep some past tokens and discard the rest, and many add a compact compensation for the discarded tokens, such as their mean key and value. Training-free compensations help little, and the learned ones we designed help only if all compressed layers are calibrated together against the full model's predictions; fitted layer by layer, they give no gain. We ask what such a calibration repairs. Our compensation, CalKV, corrects the discarded tokens' mean key and value with two small networks. Given another document's statis…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
