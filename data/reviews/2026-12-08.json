@@ -1,0 +1,623 @@
+{
+  "day": "2026-12-08",
+  "reviewedAt": "2026-12-08T00:01:27.775Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定 · 1-6 第 1 次（@cf/meta/llama-3.1-70b-instruct）调用失败：审查模型返回 HTTP 408 {\"errors\":[{\"message\":\"AiError: AiError: Request timeout (c153f94b-ea6e-4c44-bfdc-56447193429e)\",\"code\":3046}],\"success\":false,\"result\":{},\"messages\":[]}",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 25,
+  "blocked": [
+    "f7f5dee3ead5",
+    "cab434a6372b",
+    "3ee01407c893",
+    "5946d28c3a01",
+    "06b34b3c19e0",
+    "21811669dfc5",
+    "716c0e350e79"
+  ],
+  "survivors": 18,
+  "items": [
+    {
+      "slug": "89d9c0b59c67",
+      "title": "【实测】ComfyUI‑Mie‑Tela(Tela v0.5.1)跑 MiniMax H3:短片场景下没有比原生快",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "benchmark",
+        "agent",
+        "generate",
+        "tutorial"
+      ],
+      "bodyChars": 1305,
+      "excerpt": "看到有人说 Tela 采样器能大幅提速,我在自己的机器上装了测一下,结果和预期不太一样,供大家参考。 环境 RTX 5090、64 GB 内存、Windows ComfyUI 0.45.2,torch 2.12.1+cu130 插件 ComfyUI‑Mie‑Tela 0.7.0,内置 Tela v0.5.1 模型:minimax_h3_fl2va_pruned_int8_convrot + FL2V turbo 8step LoRA 文本编码器:qwen3vl_32b_h3_ultra_uncensored_heretic_int8_convrot 1024×576,124 帧(约 5.2 秒)文生视频,单次出 1 条,同一提示词 安装注意 通过 Git 地址安装,运行 install.py 会自动下载并校验 Tela 运行库(约 600 MB)。 Tela 的 empty latent 模式只认 INT8 视频 VAE。我原来只有 fp16,报错 expected I8。需要下载 minimax_h3_video_vae_int8_convrot.safetensors(2.8 GB),官方仓库是 Comfy-Org/MiniMax-H3。 文本编码器放在哪个盘影响极大(见下)。 结果 场景 耗时 Tela,编码器在机械硬盘 约 306 秒(其中文本编码 250 秒) Tela…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "f7f5dee3ead5",
+      "title": "liebridunin1973/meshmuse",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 14793,
+      "excerpt": "Meshmuse An AI assistant and MCP bridge that lives inside Blender. Describe what you want in plain words, and a local or cloud model builds the objects, materials and lights for you, step by step, with a checkpoint before every change. Install · What it does · Features · Screenshots · First scene · External clients · Settings · FAQ · How it works --- Install and create Download meshmuse.zip from [Releases](../../releases/latest). Keep it as a ZIP, there is no need to unzip it. In Blender, open Edit → Preferences → Get Extensions → menu (˅) → Install from Disk . Select the ZIP, enable Meshmuse…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤）"
+      ]
+    },
+    {
+      "slug": "cab434a6372b",
+      "title": "【煌めく瞬間に捕われて】从一条真人MV的制作谈谈Skill的能力上限——无人值守√ 显卡拉满√ 自我迭代√",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "agent",
+        "generate",
+        "free",
+        "money"
+      ],
+      "bodyChars": 1797,
+      "excerpt": "![( 在 YouTube 打开视频 ) 因为用过大香焦、MJ，SD2.5，所以知道收费工作流跟Comfyui免费的工作流的差距。 收费的工作流能够极其高效精准把用户极其苍白的描述转化为华丽的视听语言交付，让付费用户有种错觉：啊对对对这就是我要的效果！劳资竟如此牛逼！某种程度上像不像你的那个P都不懂只会要求“高、大、上”的甲方或领导？ 模型能力是有天花板的，在能力不足的情况下提示词写得天花乱坠真也救不回来。但也是得亏当时潜心研究过这个，我刚刚开始有了些能驾驽模型的感觉，MJ和SD2.5出来了，结果就是开源模型上三百字的提示词不如收费的CLIP BOARD上写：来个牛逼特效。天都塌了。 直到H3的出现，才觉得当年心血没荒费。通过SKILL技能输出成体系的提示词，客观讲，努力够一够，还真能摸到顶级模型的下限。 这套SKILL是纯古法手搓，目前可以做到 无人值守 这个MV我丢给他一首MV，让他参考生成。在人物资产交付阶断，我给它把了关。之后主要由导演AGENT和编剧AGENT，编剧AGENT会根据我交待的概况生成剧情，导演AGENT则会通过常识和逻辑推导，推翻部分矛盾的地方。然后所有的环节由这个主导AGENT盯交付，协调宿主机资源，直到成品交付。 显卡拉满 群里大佬们常常军备竞赛看同规格的视频竞速，着实是眼馋的。清华北大是我不想上吗？6000计算卡是我不想要吗？但人要认清现实，除非这个…",
+      "quality": 9,
+      "practical": 6,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤）"
+      ]
+    },
+    {
+      "slug": "3ee01407c893",
+      "title": "又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free",
+        "benchmark",
+        "generate"
+      ],
+      "bodyChars": 2092,
+      "excerpt": "2026 年 12 月 22 日，Arc 浏览器将正式关闭 。 这款被用户冠以营销浏览器，但又有许多用户舍不得其功能的争议产品，又迎来了新替代品。 感谢 @yfzhe 的推荐。 Dew 浏览器 由前 SigmaOS 联合创始人开发的全新浏览器 Dew ，赶在 Arc 关闭之前发布了。它拥有类似 Arc 的界面和网页管理方式，同时内置 WebKit 和 Chromium 双浏览器引擎，还能让 Claude Code、Codex 等 AI 工具直接操作浏览器。 为什么那么多人喜欢 Arc？ Arc 可能是过去十多年里，最有想法，但也是争议最大的浏览器之一。 在大家都忙着给浏览器增加新功能的时候，Arc 重新设计了浏览器的使用方式： 垂直标签页 ：将标签页放在侧边栏，打开几十个网页也能看清标题。 工作空间（Spaces） ：将工作、学习、娱乐分开，随时切换。 固定标签页 ：将常用网页当作应用一样使用，弱化传统书签的概念。 自动归档 ：自动清理长时间不使用的临时标签页。 分屏浏览 ：在同一个窗口内同时打开多个网页。 极简界面 ：隐藏不必要的工具栏，将更多屏幕空间留给网页本身。 对于每天需要与大量网页打交道的用户来说，Arc 甚至改变了他们使用电脑的习惯。一旦习惯了这套操作逻辑，就很难再回到传统浏览器。 而争议之处在于，其最早采用了邀请制，故意制造稀缺性，引起了不少用户反感。另外，其宣传视…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤）"
+      ]
+    },
+    {
+      "slug": "5946d28c3a01",
+      "title": "onuncapca1973/patchmind-free-api-for-blender",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 15943,
+      "excerpt": "Patchmind Free AI for Blender that edits only what you select. Draw a rectangle, pick a few faces or click one object, describe the change, and Patchmind rewrites just that part: new texture, new material, sculpted detail or a swapped piece of clothing. Everything outside your selection stays exactly as it was. No API key, no account, no setup. Install · What it does · Selection modes · Features · Screenshots · First edit · Studio window · Settings · FAQ · How it works --- Install and create Download patchmind-free-api-for-blender.zip from [Releases](../../releases/latest). Keep it as a ZIP,…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤）"
+      ]
+    },
+    {
+      "slug": "06b34b3c19e0",
+      "title": "sai2fast/zword",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 14091,
+      "excerpt": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds. Every answer is backed by the original bytes. Quick start · Agents · Terminal · Formats · Benchmarks · Docs --- Zword reads executables, libraries, firmware and app packages. It finds their functions, follows every reference and decompiles machine code to clean, typed C. Point your agent at a binary and ask what it does. You get the function, its callers, its pseudocode and the evidence behind each answer, all in one call. It ships as two binaries with no runtime to install: zword for the terminal and scr…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤）"
+      ]
+    },
+    {
+      "slug": "21811669dfc5",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1202,
+      "excerpt": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers wh…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容是关于LLM UI的设计缺陷，没有实测数据或复现步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容是关于LLM UI的设计缺陷，没有实测数据或复现步骤。）"
+      ]
+    },
+    {
+      "slug": "716c0e350e79",
+      "title": "📡 AI日报 12/8 | MiniMax 开源 MFlashKV、EDA 产业整合潮、AI Agent 互操作倡议",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent",
+        "lowspec",
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 955,
+      "excerpt": "AI 日报 12/8 本期 4 条，均为 2026-12-08（北京时间）发布的新闻。 1. MiniMax 开源 MFlashKV：用国产 SSD 把 KV Cache 成本降约 99% MiniMax 开源了 MiniMax M4 依赖的高性能加速组件 MFlashKV，可在 PD 分离架构下由加速器直接异步读写远端 NVMe SSD 中的 KVBlock。官方称在全国产 SSD 方案下成本降低约 99.4%，MiniMax M4 实验中每输出 token 耗时与全显存方案一致，并已适配华为昇腾 950DT。 来源： IT之家 （2026-12-08 00:28 CST） 2. AI 算力需求爆发，EDA 产业整合潮再起 AI 算力需求爆发、摩尔定律放缓，EDA 竞争正从单颗芯片转向系统级协同。西门子 EDA 近期接连收购 Breker、Lauterbach，国内华大九天与大湾区基金推动思尔芯、亚科鸿禹合并为“新禹思”；业内预计系统级 EDA 市场规模将达 110 亿美元，AI Agent 与 EDA 的融合成为新变量。 来源： 新浪财经 （2026-12-08 02:55 CST） 3. OpenAI、英伟达、微软等共建 AI Agent 互操作标准 OpenAI、英伟达、微软和 Notion 等公司共同发起“Interoperable Context”倡议，承诺采用并扩展…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容是新闻转述，没有实测数据或复现步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容是新闻转述，没有实测数据或复现步骤。）"
+      ]
+    },
+    {
+      "slug": "fdf67d51fb20",
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1023,
+      "excerpt": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容是关于一个开源库的介绍，有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "40bcf391c440",
+      "title": "Harness Adapters for All, Now!",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 33945,
+      "excerpt": "Back to Articles Harness Adapters for All, Now! Published December 7, 2026 Update on GitHub Upvote 28 ben burtenshaw burtenshaw Younes B ybelkada Nathan Habib SaylorTwift Lysandre lysandre The community is training harness adapters to make open-weight models work better in the tools people already use. We’ll show what we learned from training Inkling 2 Mini adapters for six harnesses, how we chose tasks and evaluated the results, and how to use the same recipe to train an adapter for your own model and harness. Harness adapters are small sets of weights that you add to a language model to hel…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容是关于训练模型的教程，有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "86c2cc4137ba",
+      "title": "本地 MOSS-Image 插图配图方案分享",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "generate",
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 2378,
+      "excerpt": "一句话结论 ：使用本地comfyui模型: moss-image 来生成技术文章配图。 机械革命极光X笔记本 i7-12800HX（16 核 / 24 线程） RTX 4070 Laptop 8 GiB 48GB DDR5 5600 1. 本机方案 本地方案一直和线上模型有很大差距 尤其在图文混排方面 直到有了 moss-image 大家有本地模型更好的选择吗？ 2. 本地硬件与运行时 表 1：本机实测环境 项 配置 在本方案中的角色 CPU i7-12800HX，16 核 / 24 线程 提示词编译、草稿坐标计算、图片后处理 GPU RTX 4070 Laptop，8 GiB VRAM，驱动 620.73.04 MOSS-Image 25 步采样 内存 46 GiB，采样时空余约 22 GiB ComfyUI 常驻 + 宿主机并行任务 系统 Arch Linux，内核 7.3.6-arch1-1 本地服务与 CLI 工具链 生图后端 ComfyUI 0.43.1 / PyTorch 2.14.0+cu130 / Python 3.12.16 接收工作流、下载 PNG 磁盘 NVMe SSD 1.9 TB（十进制容量） 模型权重与中间图 表注：内存与显存用 GiB，磁盘容量用十进制 TB，两者不是同一计量口径。 图 1：本机配图流水线——五段链路全部在同一台机器上闭环，没有云端环…",
+      "quality": 11,
+      "practical": 10,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容是关于本地模型的方案分享，有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "ec1e84aa91a7",
+      "title": "【实测/个人开源】单卡 RTX PRO 6000 跑 Qwen4-35B-A3B & Qwen3.8-Next-Flash：手搓 SM120 栈 Quasar v0.19.1，单流 641-940 tok/s + 16路聚合 2,646 tok/s，800万 NVFP4 KV + 0.9s NVMe 冷恢复",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "benchmark",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 12446,
+      "excerpt": "2026-12-07 实测 ｜ 单卡 RTX PRO 6000 Blackwell（96 GB，锁 350W 功耗墙）｜ Quasar v0.19.1（个人开发，Apache-2.0 开源，基于上游 SGLang 3f85a4d3 + FlashInfer 0.7.6.post1 ）｜ OpenAI & Anthropic /v1/messages 双协议实测 一句话总结 ：为了在单张 96GB 卡上同时伺候我自己的 “1 个 500K-1M 长上下文主 Agent + 15 个高并发短 Subagent” ，我把之前外挂在第三方下游镜像上的 38 个热修脚本彻底推倒，一个人直接基于上游 SGLang 主干写了一套独立的 SM12x（ sm_120a / sm_121a ）推理发行版 Quasar ，刚刚推到了 v0.19.1 （自带 GHCR 免构建镜像、裸机一行脚本、以及 Google Colab G4 零显卡一键部署）。单卡 350W 实测： Qwen4-35B-A3B-NVFP4 （原生 1M） ：把 DFlash2 草稿 KV 改造成固定环形池（ trtllm_mha ）后，草稿 KV 占用从 38.2 GB 暴降 ~200 倍 到 0.18 GB ！单张 96GB 卡 同时开满 800 万（8.0M）GPU NVFP4 KV + Adaptive DFlash2 (…",
+      "quality": 9,
+      "practical": 7,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容是关于实测结果的分享，有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "199a59028adf",
+      "title": "Tela 引擎在 RTX PRO 5000 Blackwell 上跑 MiniMax H3：实测 1.62×，以及为什么吃不到 4×",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "generate",
+        "tutorial",
+        "hardware"
+      ],
+      "bodyChars": 4124,
+      "excerpt": "Tela 引擎在 RTX PRO 5000 Blackwell 上跑 MiniMax H3：实测 1.62×，以及为什么吃不到 4× 接 tid=3626。楼主在 5070Ti / 4090D 上报了 2.8–4.3×，我在 Blackwell 专业卡上复现了一遍，结论是： 能提速，但按 1.2–1.6× 规划，别按 4× 规划 。原因在下面的口径对比里。 一句话结论 同一张卡、同一套权重、同一个模型，ComfyUI 50.1 秒，Tela 31.0 秒， 1.62 倍 。画质代价：仅毛发边缘轻微软化（PSNR 28.4dB / SSIM 0.832）。 测试环境 项 值 GPU NVIDIA RTX PRO 5000 Blackwell，48935 MiB，sm_120 驱动 595.112.07 CPU / 内存 i5-12400F / 45 GB 引擎 sfumato tela v0.5.1 (abi v4) 模型 MiniMax-H3，INT8 convrot 主模型 + NVFP4-AWQ 文本编码器 + LightX2V 8步 Turbo LoRA 对照 我方 ComfyUI 8189 产线（已开 SageAttention） 安装过程 下载 tela-linux-x86_64.tar.gz （608 MB），解压。没有 pip、没有 nvcc 编译、没有 libto…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5cffc559d138",
+      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "free",
+        "privacy",
+        "hardware"
+      ],
+      "bodyChars": 2431,
+      "excerpt": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机 量子位的朋友们 2026-12-07 17:22:45 来源： 量子位 蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM AI大模型对现有密码体系安全性的潜在挑战，正引发全行业广泛关注。 近期，Anthropic公布了一项借助Claude模型发现的量子算法研究成果，引发行业对现代互联网密码安全基础的担忧。由于RSA、椭圆曲线等主流密码算法均依赖特定代数结构的计算复杂性，一旦这些难题被有效攻破，现有互联网安全体系将面临根本性挑战。 在这一背景下，不依赖特定代数结构的纯哈希密码学技术路线受到关注。纯哈希密码学主要依赖哈希函数的抗碰撞等安全性质，即使量子计算取得突破，对哈希算法的攻击效率提升也相对有限，还可以通过增加哈希值长度等方式进一步提升安全强度。 12月6日，蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM，为后量子时代安全方向提供了新的工程化实践路径。零知识证明虚拟机是一种可以在保护数据隐私的前提下，保障计算可信、结果可验证的计算系统，可用于区块链交易记账、数字身份验证等场景。 蚂蚁数科zkDTVM基于纯哈希算法构建，与依赖椭圆曲线等代数结构的传统密码方案不同，具备安全假设更少、无代数结构，易于审计等优势，在应对AI和量子计算带来的新型安全挑战方面，具备更强的安全韧性。 值得一提的是，通常…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7e7fdfb3e3a8",
+      "title": "【3080生视频实测】狐狸 5s 用时90秒、靶场 15s 用时7分钟｜双路主板 3080 20G 跑 tela + MiniMax-H3",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "benchmark",
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 8721,
+      "excerpt": "1344×768 / 124 帧 / 4 步 = 99.6 秒；362 帧 15 秒 720p = 7 分 50 秒；单步耗时 480p 28.4s → 640p 65.8s → 720p 98.4s。这台机器是一张 20GB 的 3080，双路 X99 老平台。 前言：tela 0.5.1 在本机 13 组渲染全量摊开，包括掉链子的那一组（3 步）和拿不到收益的那几个 flag。想抄配置的直接看表，想看坑的直接跳到第六节。 一、平台与引擎 项目 配置 主板 / CPU 双路 精粤 X99 8D3 内存 DDR3 ECC 16GB × 4（系统可见 62.7 GB） GPU RTX 3080 20G（GA102 魔改 20GB，sm_86，320W 功耗墙） 系统 Ubuntu 22.04.5 / 内核 6.8.0-149 驱动 / 工具链 595.112.07 / CUDA 13.2 引擎 tela 0.5.1（abi v4） ，官方 Linux fatbin，自带 CUDA 与 FFmpeg 运行库 模型 MiniMax-H3 FL2VA DiT INT4（W4A8）11.78 GB + Qwen3-VL 32B 文本编码器 INT4 14.73 GB + 视频 VAE int8 2.81 GB + 音频 VAE fp32 0.61 GB 加速 Turbo 蒸馏 LoRA：8…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8c9a032c097e",
+      "title": "桌边一块 4.2 寸反射屏，常显我的远程推理主机（ESP32-S3 + RLCD + 软路由中继）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 1884,
+      "excerpt": "为什么做这个 本机跑本地推理（2× R9700），以前总得开 ssh 挂 btop 看 GPU 占用和 decode 速度。想要一块桌边 常显 的屏，就选了微雪的反射式液晶：无背光、靠环境光反射、观感像纸，盯一天不累眼，断电画面还在。 这个屏原本是我以前做的一个雷达小玩意，也是从 YouTube 上看别人做的，然后让 AI 自己开发了一套，可以看到同事在身后走来走去。因为我工位后面是空的，总是没有安全感，所以才做了这个雷达（下图为雷达向前的探测） 硬件 屏： 微雪 ESP32-S3-RLCD-4.2 （4.2 寸 RLCD 全反射屏，400×300，1-bit 黑白，ST7305 驱动，ESP32-S3 主控，16MB Flash + 8MB PSRAM）。型号搜一下就能找到官方 wiki，这里不放链接了。 中继：NanoPi R5S 软路由（FriendlyWrt）—— 不是必需品 ，见文末「不必抄我的作业」。 数据源：我的推理主机，Linux，在远程 tailnet 里。 屏上有什么 双 GPU：利用率、功耗（当前/额定）、温度、结温、风扇转速、显存占用、每卡 60 秒利用率直方图 推理引擎：decode / prefill tok/s、投机解码接受率、KV 缓存占用与 token 数、前缀缓存命中率、请求队列、累计步数、60 秒 decode 的 min/max/avg 系…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "aff1d574272e",
+      "title": "单卡 RX 7900 XTX 跑 Qwen4-35B-A3B-UD-IQ4_XS：日常中文 200+ tok/s，1M 上下文可用",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "local",
+        "agent"
+      ],
+      "bodyChars": 3301,
+      "excerpt": "硬件 CPU：i7-11700K（8C16T，DDR4，16 MiB L3） 内存：62 GiB 显卡：2× RX 7900 XTX（24 GB，gfx1100）—— 推理只用 GPU0，GPU1 空闲 ROCm：10.2（/opt/rocm/core-10.2） 引擎与模型 引擎：Strata 0.1.75.0（Carnelian fork，commit 5c573dd，HIP backend） 模型：Qwen4-35B-A3B UD-IQ4_XS（trunk40 GGUF 19G + pack + PLE shard2） Drafter：DFlash2 Q8（515 MB） KV：int8，上下文 128K 启动参数 strata --serve \\ --pack pack-ud-iq4xs \\ --native qwen4-35b-a3b-ud-iq4xs-trunk40.gguf \\ --ple-gguf UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf \\ --expert-profile expert-profile-40x256.bin \\ --expert-cache auto \\ --prefill 4096 \\ --max-context 131072 \\ --kv int8 \\ --vram-rese…",
+      "quality": 7,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a1b4d80584b4",
+      "title": "llama.cpp b13056 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 2002,
+      "excerpt": "CUDA: use row strides in the CUB cumsum path, reject non-contiguous rows (#33576) The per-row cub::DeviceScan loop in cumsum_cuda advanced src/dst by i * ne00, so a row-strided view (e.g. ggml_view_2d with nb1 > ne0) read the stride gap and wrote outside the view. Compute the row offset from nb01..nb03 / nb1..nb3 instead. The fallback kernel ignores the inner strides s00/s0, so a transposed input was summed with stride 1. The CPU implementation asserts nb[0] == sizeof(float); do the same in supports_op and the op. Also restrict supports_op to F32, the only type implemented. Add non-contiguous…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d29b2b19894b",
+      "title": "llama.cpp b13054 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1834,
+      "excerpt": "vulkan: add IQ4_NL scalar MMQ (integer dot) matmul (#31764) vulkan: add IQ4_NL scalar MMQ (integer dot) matmul Assisted-by: Claude Opus 5.5 vulkan: handle MMQ_SUDOT in IQ4_NL MMQ Assisted-by: Claude Opus 5.5 vulkan: count IQ4_NL kvalues in MMQ shmem check Assisted-by: Claude Opus 5.5 vulkan: count IQ4_XS, MXFP4 and NVFP4 LUTs in MMQ shmem check These types also copy lookup tables into shared memory in init_iq_shmem (types.glsl). NVFP4 adds the 256-entry ue4m3 float LUT. Assisted-by: Claude Opus 5.5 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kleid…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5cfab3083e0f",
+      "title": "双 22G 2080 Ti 跑 Qwen4-35B-A3B：512K 上下文、102 tok/s 的本地 MoE 实测",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "benchmark",
+        "lowspec",
+        "generate"
+      ],
+      "bodyChars": 5764,
+      "excerpt": "一、为什么是 Qwen4-35B-A3B Qwen4-35B-A3B 是阿里 Qwen 团队 2026-12-04 发布的首个开放权重 Qwen4 模型，Apache-2.0。它不是简单的“又一个 MoE”： 35B 总参数，约 3.8B 激活 ，外加 20.5B 的 Per-Layer N-gram Embedding（PLE） 和 2B 的 MTP 模块，存储量约 56B； 40 层 = 10 ×（3 × Gated DeltaNet → MoE，1 × Qwen Sparse Attention → MoE） ，三层线性注意力 + 一层稀疏注意力循环； MoE 每层 256 个路由专家，激活 8 个 + 1 个共享专家 ，专家中间维 512； 原生 1,048,576 token 上下文； 原生支持文本、图像、视频输入（本文只用文本）。 这套混合注意力的关键收益在 KV cache：40 层里只有 10 层 QSA 需要保留 KV，三层 GDN 用固定大小的状态递推。官方给出的数字是 1M 上下文在 BF16 下约 20 GiB KV；QSA 的 indexer 以 4 token 为一组、每组取 512 组，最多回看 2048 个 token，注意力成本近似常数。 对只有 44GB 显存的机器来说，这比“40 层全注意力”的 35B 模型友好得多—— 长上下文不是靠堆显存…",
+      "quality": 12,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a465ea7fa9e6",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1696,
+      "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "14b9eae7c94d",
+      "title": "评测，正在成为端侧AI的“最后一公里”",
+      "category": "local",
+      "subcategory": "quantize",
+      "tags": [
+        "hardware",
+        "local",
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 5661,
+      "excerpt": "评测，正在成为端侧AI的“最后一公里” 量子位的朋友们 2026-12-07 16:03:39 来源： 量子位 评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能 2025年，中国AI手机、AI电脑等智能终端的年出货量首次突破1亿台；国家发展改革委在2026年7月进一步预测，这两类AI产品的销量将首次超过对应的非AI产品。同期，我国大模型日均调用量已达到“数百万亿次”量级。按Counterpoint的统计口径，2025年全球具备生成式AI能力的手机占比约36%，2026年将升至45%。 一端是Token产量的指数级膨胀，一端是Token消费场景的全面铺开。产业的注意力大多还停在“每Token成本能不能再降一个数量级”，但一条更靠前的瓶颈正在浮出水面： Token要在端侧真正变成可交付的AI能力，必须先过“评测”这一关。 一个被反复验证的事实是：端侧AI的竞争，早已不是“模型能不能塞进去”的问题。3B–7B轻量模型配合INT4量化、结构化剪枝与知识蒸馏，已经让6TOPS级NPU、8GB内存的主流设备跑起本地深度推理，断网也能完成长文档总结、多模态创作等复杂任务；而在同一颗芯片上同时叠加检测、分类、追踪、手势、语音等多类算法业务，也已成为端侧产品的常态。真正稀缺的，是 把这些能力在每一代设备、每一个版本上快速验证一遍的产能 。 中兴通讯给出的判断是： 评测已经从研发流…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "64ae02701b7b",
+      "title": "7900 XTX 跑 Radiance 引擎调优记录：6 494 tok/s 编码、179 tok/s 解码，Qwen4-35B IQ4R-V4",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "lowspec"
+      ],
+      "bodyChars": 6429,
+      "excerpt": "先把结果放上来。同一张 RX 7900 XTX（24 GB，gfx1100），同一个 Qwen4-35B-A3B，同一个 320K 上下文： 指标 原来（Strata） 现在（Radiance + 自写内核） 提升 300K 预填 3 573 tok/s 4 429 tok/s +24% 300K 预填耗时 ~86 s 68 s −21% 300K 解码 104 tok/s 97–106 tok/s ≈持平 4K 解码 104–136 tok/s 179 tok/s +32~72% 52K 预填 3 946 tok/s 6 494 tok/s +65% 显存占用 24 GiB 20.0 GiB −17%（省 4 GiB） 预填最多快了 65% ，短上下文解码快了 32~72% ，显存省了 17% ，而 300K 解码基本打平。 而这一切的起点，是官方文档里一句\"这个组合由 RDNA4 内核目录提供\"—— 我的卡不是 RDNA4 。 这台机器原来跑的是 Strata，而且它并不差 最初上线的是 Strata Terminal 配它的 q4_lite 引擎（0.1.75.1），权重是 Qwen4-35B-A3B 的 UD-IQ4_XS，MTP 投机开着，KV 用 q4_0，词表走 SSD，专家常驻显存。实测下来： 上下文 预填 解码 37K 3 902 136 90K 3 817 1…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d7c7f612fa68",
+      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+      "category": "bench",
+      "subcategory": "selection",
+      "tags": [
+        "local",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 7513,
+      "excerpt": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？ 思邈 2026-12-07 18:21:18 来源： 量子位 20万用户验证、覆盖29省招录库 允中 发自 凹非寺 量子位 | 公众号QbitAI 高考志愿填报中，家长真正头疼的，往往不是找不到大学信息，而是 如何把零散的数据和家庭意愿，最终变成一张可以直接使用的志愿表 。 如今，家长已经习惯向AI咨询：孩子这个分数能上什么大学？某个专业到底学什么？毕业后有哪些就业方向？ AI确实能够给出大量建议，但到了真正填报时，查招生计划、对照历年录取位次、筛选专业组、调整志愿顺序，再到制作Excel表格、检查滑档和退档风险，这些最繁琐的工作依然得家长自己上手。 近日，高考纸鸢团队发布的第三代产品—— 纸鸢AI志愿填报助理 ，正在试图补齐这「最后一公里」。 这一次，纸鸢AI不再只是一个回答升学问题的对话工具。用户可以通过持续对话完成 兴趣探索、院校专业筛选、志愿表制作与修改、风险审核 ，最终直接拿到 Excel格式的志愿表和PDF格式的志愿审核报告， 甚至还能顺手把 大学四年规划和就业方向 一并理清楚。 这种产品形态的变化，背后呼应的正是当下AI应用的一次关键转向： 随着新一代AI Agent具备自主拆解任务、调用工具和操作文件的能力，AI的价值正在从聊天框里的「回答得更好」，走向 真正交付成果的「把事情做完」 。 从需求到交付…",
+      "quality": 11,
+      "practical": 4,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "436e7c9d5e64",
+      "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 1354,
+      "excerpt": "What does a factory look like when the entire production run is for one person? We went to Multiply Labs to see the robots with cofounder and CEO Fred Parietti . Fred gives us a useful comparison. Make five million tablets in one batch and you can spread the cost of a technician’s time across all five million. Make a cell therapy for one patient and that patient bears the whole cost of the work. Watch the factory tour on YouTube if you can. It’s much easier to follow Fred’s argument about which parts of a human body a robot needs when you can see the machines it has to reach. Why give a robot…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
