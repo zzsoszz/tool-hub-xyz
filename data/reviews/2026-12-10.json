@@ -1,0 +1,636 @@
+{
+  "day": "2026-12-10",
+  "reviewedAt": "2026-12-10T01:04:53.288Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 26,
+  "blocked": [
+    "c74358cfc5f3",
+    "10cc50477d28",
+    "87511388ce71",
+    "cfb1af5876a6",
+    "b0a127a3a668",
+    "c2e6175fa5f4",
+    "f53fd1678a52"
+  ],
+  "survivors": 19,
+  "items": [
+    {
+      "slug": "c74358cfc5f3",
+      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "local",
+        "lowspec",
+        "privacy"
+      ],
+      "bodyChars": 5574,
+      "excerpt": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027 henry 2026-12-09 18:24:25 来源： 量子位 技术闭环始终取决于核心业务场景。 henry 发自 凹非寺 量子位 | 公众号 QbitAI 当AI4S成为科学研发的新范式，超算与智算的融合，又该如何为它的落地提供更强劲的算力底座？ 过去，传统超算（HPC，高性能计算）擅长通过严格的数学建模与求解器进行可被证明、可信的科学计算，但受限于物理定律与通信瓶颈，大规模并行计算的效率已经接近上限。 AI计算虽然能实现快速求解与大规模加速，却面临「黑箱」，难以反向证明、计算与显存带宽差距拉大等难题。 在本次量子位MEET2027智能未来大会上，浙江太初集成电路股份有限公司首席产品官兼高级副总裁洪源给出了破局思路： 新范式下的超智融合，绝不是把超算机柜和智算机柜简单做物理拼凑，是要从芯片层、架构层到系统层，打造一个统一的算力底座。 围绕这一判断，洪源在演讲中系统拆解了太初元碁从芯片、系统到应用的全栈路径： 在 芯片层 ，太初元碁采用片上异构众核架构，在单Die（裸片，晶圆切割后未封装的芯片核心）上，将承担FP64向量计算的CPU单元与承担AI张量/矩阵计算的XPU（专用加速处理器）单元进行封装融合，并实现统一寻址与统一编程，让开发者对底层异构相对无感。 在 系统层 ，发布基于自研芯片的新一代超节点产品，…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容不符合实践性内容的要求，没有实测数据或有复现步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容不符合实践性内容的要求，没有实测数据或有复现步骤。）"
+      ]
+    },
+    {
+      "slug": "10cc50477d28",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 4030,
+      "excerpt": "How do you make faceless (and, occasionally, invasive) software more palatable to the average consumer? Give it a face, of course, make it a cute one. The cute-ification of AI started with Meta’s launch of its Muse avatars this summer and was followed only weeks later by OpenAI’s similarly colorful and amorphous Dots . Now Google has jumped on the bandwagon with its own breed of cute AI assistant, known as “Minis.” The search giant on Wednesday detailed a significant revamp of its enterprise Gemini offerings, including the launch of a new variant of subagents that are designed to work in tand…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容不符合实践性内容的要求，没有实测数据或有复现步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容不符合实践性内容的要求，没有实测数据或有复现步骤。）"
+      ]
+    },
+    {
+      "slug": "a692ae81b640",
+      "title": "ComfyUI v0.48.0 发布",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 8811,
+      "excerpt": "Highlights Ideogram 4.6 Spark attention on both Nvidia and AMD: use the \"Model Sparse Attention\" node. Fast PAN2 38 layers yue 2 finetune Direct3D-V3 Many frontend node graph UX improvements. What's Changed background_removal: match BiRefNet's training normalization and resolution by @maromri in https://github.com/Comfy-Org/ComfyUI/pull/16605 [Partner Nodes] feat(Viggle): add Video Remix nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/18096 [Partner Nodes] chore(Tripo): update price badges by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/18098 [Partner Nodes] feat(Bri…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实践性，涉及ComfyUI v0.48.0的更新和特性介绍。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "117679e4d112",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 704,
+      "excerpt": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have bee…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实践性，涉及在Datasette中运行本地LLMs来分析数据和构建自定义应用。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "87511388ce71",
+      "title": "Creative coding from algoraves to quantum computing",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 6904,
+      "excerpt": "In this era of AI, people are creating more than ever, which is awesome. The catch is that so much of it starts to feel the same, with the same patterns and \"AI tells\" we can all spot from a mile away. That is why I felt refreshed when I recently entered a space that oozed authentic creativity: an algorave. It was one of the most inspiring live events I've ever been to. At an algorave, artists write code live to make music and visuals, projecting their screens so you can watch every change happen in real time. Most of the time, we think of code as a way to ship a product or build an app. Watc…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "GitHub Blog",
+      "domain": "blog.github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容不符合实践性内容的要求，没有实测数据或有复现步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容不符合实践性内容的要求，没有实测数据或有复现步骤。）"
+      ]
+    },
+    {
+      "slug": "cfb1af5876a6",
+      "title": "密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 2569,
+      "excerpt": "2026 年 12 月 2 日，OpenAI、Anthropic、Google、微软、苹果等八家科技公司 联合发表声明 ，呼吁加速向后量子密码学迁移。 而最近，开发者们发现了一件有意思的事情： 早在这份安全警告公开发布的 11 天前，Google 就已经紧急修改了 Chrome 的一项重要签名机制，引入后量子签名算法，并设计了一套机制，让 Chrome 不再信任原来的签名密钥。 整个过程非常快，甚至连通常只接收针对性安全修复的 ChromeOS 长期支持版本，也在短短几个小时内合入了相关代码。 Google 为 Chrome 更换了什么？ Chrome 有一套名为 Variations（也叫 Finch）的远程配置系统。 通过这套系统，Google 无需发布新版 Chrome，就可以远程开启或关闭某项功能、进行灰度测试，甚至在发现问题后撤回某项功能。 比如，同一个版本的 Chrome，有些用户已经拥有了新功能，有些用户却还没有，就可能与这套系统有关。 由于这份配置可以改变 Chrome 的运行行为，因此浏览器必须确认它确实来自 Google。 此前，Google 使用的是 ECDSA P-256 数字签名算法。 但在 11 月 21 日，Google 修改了这套机制，引入了混合签名： ECDSA P-256：原有的数字签名算法。 ML-DSA-44：新的后量子数字签名算法。 在新…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容不符合实践性内容的要求，没有实测数据或有复现步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容不符合实践性内容的要求，没有实测数据或有复现步骤。）"
+      ]
+    },
+    {
+      "slug": "4fd2cc89ad01",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 22889,
+      "excerpt": "Back to Articles What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) Team Article Published December 9, 2026 Upvote 9 Bruno Duarte brunoduarte01 Dharma-AI Gabriel Pimenta de Freitas Cardoso GabrielPimenta99 Dharma-AI Paulo Henrique de Medeiros Araujo Paulo-DharmaAI Dharma-AI Lucas Bryan Treuke lucas-treuke Dharma-AI Eduardo Rodrigues de Farias Eduardo-RDF Dharma-AI Dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once and let two of them keep learning o…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章介绍了使用Lenovo ThinkStation PGX和NVIDIA GB10构建小型语言模型的体验，包括训练、量化和部署模型的过程。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "b0a127a3a668",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [],
+      "bodyChars": 3860,
+      "excerpt": "Anthropic is releasing a new Claude Explore page today that lets users discover artifacts made by their colleagues and adapt them to their own work. Artifacts are the documents, dashboards, small apps, and other creations people make by describing what they want to Claude. Anthropic introduced the feature in 2024. The company is also releasing a public page anyone can browse different kinds of work created with Claude by people at Anthropic and other creators. The idea is to help people across different teams avoid duplicating work by reusing artifacts their colleagues have already made. Acco…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章主要是新闻转述，介绍了Anthropic公司的新功能，但没有提供任何实践性内容或可复现的步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（文章主要是新闻转述，介绍了Anthropic公司的新功能，但没有提供任何实践性内容或可复现的步骤。）"
+      ]
+    },
+    {
+      "slug": "c2e6175fa5f4",
+      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "tutorial",
+        "agent",
+        "money",
+        "hardware"
+      ],
+      "bodyChars": 6922,
+      "excerpt": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！ 田, 晏林 2026-12-09 23:49:30 来源： 量子位 高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。 晏林 发自 凹非寺 量子位|公众号QbitAI 成立不到半年的国产灵巧手公司，已经跑到迪拜抢生意了！ 刚刚，在迪拜举办的全球科技盛会GITEX Global 2026上，中国科学院背景的灵巧手出海品牌Hyperhands （中科慧思） ，迎来海外首秀。 △ Hyperhands展台 这次，Hyperhands正式发布了旗舰产品F1，一款在仿生上追求极致的腱绳驱动灵巧手。 37个自由度，手部重量不到300克，而且，整只手的仿生关节没有一个销轴！ 销轴是啥？家里的门合页，中间那根让门能够转动的金属轴，就是它。 过去，机械手大量采用类似的关节设计。Hyperhands这次却把思路拉回到了人类自己的双手，从关节结构开始，让机器手更像人手。 △ 极致仿生手，在实现更精细、柔顺的操作上，前景广阔 这边新品刚亮相，那边合作也安排上了。 Hyperhands不仅与多家中东地区头部客户达成合作，还与国内机器人厂商鹿明机器人、泰国企业Zense More签署了战略合作协议，将灵巧手应用场景从机器人本体研发延伸到了海外职业教育。 Hyperhands董事长张正涛坦言，当…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章主要是新闻转述，介绍了国产灵巧手公司Hyperhands的产品和成就，但没有提供任何实践性内容或可复现的步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（文章主要是新闻转述，介绍了国产灵巧手公司Hyperhands的产品和成就，但没有提供任何实践性内容或可复现的步骤。）"
+      ]
+    },
+    {
+      "slug": "d4b52ea563c0",
+      "title": "Misakago/langcore-live2d-studio",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 7817,
+      "excerpt": "English · 简体中文 · 日本語 · 한국어 LangCore Live2D Studio 1 Character Sheet → 47-Part Live2D Rig with Nano Banana 3 · Zero-SDK WebGL2 · Local ARKit 52 Face Tracking A zero-SDK, browser-native WebGL2 Live2D Studio featuring LangCore (语核酱) — decomposed from a single character sheet into 47 pixel-aligned RGBA layers with Nano Banana 3 , driven by custom 4×4 Cubic Bézier FFD, WebGL2 Hardware Stencil masking, Physics3 coupled pendulums, and 100% local MediaPipe ARKit 52 face tracking. Live Demo (Desktop & Mobile) : https://langcore-live2d-studio.togetherconsider.workers.dev Showcase on X (Twitter) : https…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章介绍了一个开源项目LangCore Live2D Studio，提供了详细的技术实现和示例代码，读者可以根据文章内容进行复现。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "26005cd2c688",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "benchmark"
+      ],
+      "bodyChars": 10715,
+      "excerpt": "Back to Articles Can Your Agent's Memory Find the Answer? Introducing recall-eval Published December 9, 2026 Update on GitHub Upvote 5 David Corvoysier dacorvo Coding agents are goldfish, and memory tools keep them consistent between sessions. To improve our own, funes , we needed a benchmark. LongMemEval was not a good fit: it is built from chat histories, while a coding agent's sessions are mostly tool calls and tool results. So we built huggingface/recall-eval , a dataset for measuring how well memory tools find answers in real coding-agent transcripts. The dataset includes standard sessio…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章介绍了一个benchmark工具recall-eval，用于评估编码代理的记忆能力，提供了详细的技术实现和使用方法，读者可以根据文章内容进行复现。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "f53fd1678a52",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 313,
+      "excerpt": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章主要是新闻转述，介绍了Reflection Robotics公司的新模型和融资情况，但没有提供任何实践性内容或可复现的步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（文章主要是新闻转述，介绍了Reflection Robotics公司的新模型和融资情况，但没有提供任何实践性内容或可复现的步骤。）"
+      ]
+    },
+    {
+      "slug": "3387d4b96472",
+      "title": "# 7900 XTX 的可能性探索｜双卡篇（二）续：Strata-rdna3 发威，Qwen4-35B-A3B给力，峰值 Prefill 13000+ t/s、Decode 550+ t/s、1M 上下文与 768K 全专家驻留",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "benchmark",
+        "hardware",
+        "lowspec"
+      ],
+      "bodyChars": 4950,
+      "excerpt": "7900 XTX 的可能性探索｜双卡篇（二）续：Strata-rdna3 发威，Qwen4-35B-A3B给力， 峰值 Prefill 13000+ t/s、Decode 550+ t/s、1M 上下文与 768K 全专家驻留 前言 继上一篇双卡 Qwen4-35B-A3B 性能探索之后，继续折腾 7900 XTX。 上周末开始折腾Qwen4，前两天发了个水贴（ https://lcz.me/topic/3630 7900 XTX 的可能性探索｜双卡篇（二）： Qwen4-35B-A3B 峰值 Prefill 13000+ t/s, Decode 200+ t/s 与 1M 上下文 ），当时其实我觉得很遗憾，prefill很惊艳，decode与理论值相差甚远，奈何水平有限，折腾好久，decode速度在130-200 t/s之间徘徊就是死活优化不上去。 12月8日也就是昨天，Strata-rdna3 发布了针对 Qwen4-35B-A3B 的新一轮专项优化。 项目地址： https://github.com/nicejunjie/Strata-rdna3 本次测试版本： 5e057d5dc 这版框架的底层实现有些不一样，需要自己适配环境和配置。相比之前依赖 hipBLASLt 调优表的方案，新版更多地采用自定义 WMMA Kernels，并在双卡并行、MoE 专家驻留、Prefil…",
+      "quality": 11,
+      "practical": 8,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "35cb7abb1386",
+      "title": "【5090D 实测 & Tela 补丁】ComfyUI 的 Tela 集大成节点，长视频+潜空间放大二采，一镜到底的 32 秒和 76 秒长镜头对照",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "generate",
+        "tutorial",
+        "hardware",
+        "benchmark"
+      ],
+      "bodyChars": 12662,
+      "excerpt": "【5090D 实测】用 ComfyUI 调 Tela 跑 H3，32 秒和 76 秒长镜头对照，附潜空间放大二采 最近看坛里聊 Tela，我也纠结过同一个问题。想用 Tela 跑 MiniMax H3，可我在 ComfyUI 里选参考图、接 LoRA、做潜空间放大和二采，已经用得挺顺手了。为了换个推理引擎，前面这套操作也得跟着换吗？ 后来我干脆把两边接起来了，项目叫 ComfyUI-Tela-Bridge 。日常还是打开 ComfyUI，选模型、排分段、勾素材、点运行。Tela 在后台常驻，负责首采和精修。 这套工作流里，我花心思最多的是 03 分段时间轴 。它是一个高度集成的 ComfyUI 节点，把分镜排期、提示词、参考选通、首尾帧和提示词增强放在同一个面板里。比如我想在中间补一个转头动作，就在时间轴里复制相邻段、换参考、改动作，再看成片增加了几秒。画布上不用跟着多接一套加载器和采样器。 我拿《流浪地球 2》的两条长镜头做了实验。 32 秒的玻璃镜头，看看人消失再回来，模型还认不认得这张脸。76 秒的医院跟拍，看看人群里能不能只改主角，保住原来的字幕和运镜。 两条片都在同一个时间轴节点里编排，换参考素材不用增加生成节点。 潜空间放大二采另外跑了一个 8 秒用例。放大用的是 LBH-123-AI 的 MiniMax H3 Latent Upscaler 。两次首采、两次二采，四…",
+      "quality": 9,
+      "practical": 6,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cf294fc7247e",
+      "title": "【实测对比】Basalt 0.7.1 → 0.7.2 堪称史诗级鸡血！单卡 5060 Ti 16GB 跑 Qwen4-35B：kv-resident 暴涨 6.7×、NVFP4 KV 飙升 87% 反超 INT8、64K 四并发逆袭 +170%！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "tutorial",
+        "hardware"
+      ],
+      "bodyChars": 5252,
+      "excerpt": "2026-12-10 同机定量对比｜单张 RTX 5060 Ti 16GB（PCIe 3.0 x8，6.8 GB/s）＋ Xeon E5-2686 v4 ＋ 112GB DDR3-1333｜Qwen4-35B-A3B NVFP4｜Basalt v0.7.1 vs v0.7.2 前一天刚在这台“洋垃圾 X99 + 16GB 甜品 RTX 5060 Ti”上跑完 Basalt v0.7.1 全量基准 详见帖子 ，结果 Basalt v0.7.2 紧接着就发布了，更新日志里几乎每一条都在精准点名 16GB 单卡 + 专家在 RAM + 长上下文 + 并发 的痛点。 于是第一时间原地无痛升级到 v0.7.2 ，严格沿用与 v0.7.1 完全相同的硬件、模型包（ Qwen4-35B-A3B-NVFP4.basalt ）、真实中英文自然语言语料、 seed=42 和统计口径，专门针对 0.7.2 的新特性做了一轮 A/B 定量复测 。 结论就一句话： 如果你用 16GB/24GB RTX 50 系（Blackwell）显卡跑 Qwen4-35B-A3B，Basalt v0.7.2 绝对是必升的“史诗级鸡血版本”——甚至直接改写了 16GB 单卡长上下文的配置最优解！ 一句话速览（4 个颠覆性涨幅） --kv-resident 32768 从“半残”直接满血复活 ：v0.7.2 修复了单槽误走…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e0002a6b9097",
+      "title": "【实测】Basalt 0.7 跑腾讯 Hy4-flash NVFP4：单卡 RTX PRO 6000 装下 158.7 GB 包，kv fp16，prefill 峰值 4200 tok/s, decode 默认 ~100+tok/s 贪心峰值 240tok/s，含视觉百万上下文",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 3650,
+      "excerpt": "刚在这台单卡 RTX PRO 6000 上跑了一轮 Basalt + 腾讯 Hy4-flash，百万上下文配置，decode、prefill、并发、图片识别都过了一遍， 158.7 GB 的 NVFP4 包 16.4 秒进单卡，512 个路由专家全部驻留显存；prefill 峰值 4219 tok/s，decode 默认采样 ~100、贪心峰值 249 tok/s；图片识别全对，同时混元默认fp16 kv和fp8 kv峰值只差7G，暂时没有量化kv。 一、环境 项 本次实测 GPU RTX PRO 6000 Blackwell Workstation Edition 96 GB（97,887 MiB） 系统 / 引擎 Windows 11 / Basalt v0.7.0 / CUDA 13.4 / 内存约 96 GB 模型 腾讯 Hy4-flash（tencent/Hy4-flash）：42 层 MoE，第 1–41 层每层 512 个路由专家取 top-16 加一个共享专家；MLA 注意力，12 个稀疏层带 indexer，30 个滑窗层；Engram 表挂在第 1/11/21/31 层 模型包 jesdga/Hy4-flash-Basalt 的 Hy4-flash-NVFP4.basalt，158,746,168,309 字节（147.8 GiB），由官方 BF16 转换：路…",
+      "quality": 11,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cf1861ab4d63",
+      "title": "【折腾记录】RX 7900 XTX 单卡 24G 跑 Qwen4-35B-A3B 破限版：Radiance 移植、视觉、双路、功耗墙全套实测",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "lowspec",
+        "generate"
+      ],
+      "bodyChars": 11014,
+      "excerpt": "【折腾记录】RX 7900 XTX 单卡 24G 跑 Qwen4-35B-A3B 破限版：Radiance 移植、视觉、双路、功耗墙全套实测 一句话结论 ：7900 XTX（gfx1100）用 syhu-cell/radiance 的 gfx1100-port 分支，单卡把 Qwen4-35B-A3B 破限 IQ4R（40 GB 的 .rad 包）跑成 OpenAI 兼容 API：32K 上下文 decode 169 tok/s、上下文可拉到 200K（显存常驻 64K token + 主机页池）、双路并发合计 221 tok/s、能看图。踩了四个坑——C++ 编不过、编过了每个请求被拒、能聊天不能看图、测速数字全是假的——外加一个功耗墙的意外。先说数字，再按时间顺序交代。 0. 结果速览 项目 实测值 测法 模型占用 18.19 GiB 权重 / 22.9 GB 显存总量（含 KV） 加载日志 + rocm-smi --showmeminfo 加载耗时 67.2–68.6 s（纯文本）/ 71.6 s（带视觉塔） 日志行 loaded on card(s) 0 in X s 最大上下文 327,680 token（显存常驻 64K，其余走主机页池） yaml max-model-len decode @31.3K 169.4 tok/s（另一口径 163–172） 两发相减 +…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "87b75108d60b",
+      "title": "3060 12G 跑 Qwen4-35B-A3B：只换一份量化，Seppia 从 48 到 88，九组实验把变量拆开",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 17220,
+      "excerpt": "一句话结论 ：同一张 RTX 3060 12GB、同一份 Qwen4-35B-A3B UD-Q4_K_XL 、同一段 token id，三个引擎跑出 Strata 91.1 / Basalt 71.6 / Seppia 48.3 tok/s 。差距的绝大部分不是「谁的内核写得好」，而是两个可以单独测的变量： 每轮接受几个 token（accept） 、 有几层专家被挤出显存（零拷贝层数） 。按住这两个变量，代码场景 Strata 与 Basalt 只差 6%（Seppia 的 code 是 65.9，§四）；放开它，同一台机器上同一个引擎换配置就能差 5.4 倍（§四）。 但 48.3 不是 Seppia 的上限。 同一套参数、只把权重换成 UD-IQ4_XS （其余一律不动），Seppia 从 48.3 / 50.4 涨到 81.0 / 88.0 （+74% / +98%，accept 不变）——反超 Basalt 13%，与 Strata 只差 1.12 倍。这条线索来自 @ikum 的一个质疑，四组背靠背实测在 §四 之二。 2026-12-08 → 12-10 · Linux / CUDA 13 · 三套引擎全部在本机跑完 · 文中所有数字都来自日志，没有估算值 一、测试配置 项目 值 显卡 RTX 3060 12 GB（GA106，sm_86，170 W 上限） CPU…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "526a33f6b77f",
+      "title": "Qwen4 35B MoE 在Paiton上面彻底起飞了PP10000/TG800，我tm服了AMD！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1340,
+      "excerpt": "首先请看个速度测试的帖子把，这个我复现了大概85%，因为硬件和CPU没有那么好。 然后就引出了一个问题，这个玩意儿为什么这么快？抱着刨根问底的心态问了一下Claude, 他把源码反汇编以后拿出来看了一下，下面是结论。心里只有一个想法，amd这么大个公司，为啥这点事情自己做不了？！ 为什么这么快 能回答了。快不是靠某一个神奇算子,而是五件事叠在一起。用你熟悉的话说,这张卡的瓶颈是\"把权重从显存搬到计算单元\",所以他全部围绕\"少搬、搬一次多干活、别空转\": 模型本身就省。 35B 参数,每个 token 只用到约 3B(MoE,256 个专家里只激活 8 个)。 权重压得很狠。 专家权重压到约 3-bit,搬运量只有 16-bit 的约五分之一。 压缩不拖后腿。 汇编里看到,解压是两条指令:用 v_and 取出 3-bit 码,再用 v_perm_b32 当查表指令一次查 4 个,结果直接喂给 fp8 矩阵单元。其中 查表指令把解压几乎变成免费 。这样省下的带宽才是真省。 一整层只用几个内核。 路由、两次专家乘法、共享专家、收尾合并成很少几次启动,没有一个内核寄存器溢出。GPU 几乎不空转。 一次读权重,猜好几个 token。 自带的小草稿模型一次猜 4–5 个 token,大模型一次验证。基准里每类任务的速度几乎正比于\"每步被接受的 token 数\":json 4.55 个对 58…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "972fe3d764ae",
+      "title": "fiendpelicanmarch/OllamaDesktop",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 11128,
+      "excerpt": "OllamaDesktop ! OllamaDesktop ! Windows ! License Clean desktop interface for running local large language models with Ollama --- About OllamaDesktop is a native Windows application that gives Ollama a modern graphical interface. Instead of relying on the command line, you can browse models, download them with a single click, and chat through a comfortable desktop window. All inference stays on your machine; nothing is sent to external servers once a model has been downloaded. The application is intentionally lightweight. It focuses on the core tasks of model management and conversation while…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "87d344ee433f",
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "category": "money",
+      "subcategory": "product",
+      "tags": [
+        "money",
+        "local",
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 3566,
+      "excerpt": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒 Jay 2026-12-09 23:22:15 来源： 量子位 白菜价满血MiniMax H3 不er，原来现在做AI视频已经这么便宜了吗？？ 今天下午闲来无事，搞了个整活视频——让Sam Altman穿上6套首尔先锋高定，拍一支13个快切镜头的K-pop回归概念预告片： 你猜猜，生成这样一条带全套动态平面排版的15秒2K视频，需要花多少钱？ 10块？50块？全都不对。 答案是—— 2毛。 就在刚刚，秘塔自主部署的MiniMax H3视频生成服务迎来了一轮史诗级降价：大客户生成768p视频 每秒低至0.01元 ，480p甚至直接干到了1分钱以下 （0.007元/秒） 。 什么概念？ 这么说吧，今年年初在别家生成一条30秒视频的预算，放到现在的秘塔H3这里，足够你一口气生成 整整1个小时 的视频素材。 依稀记得上次秘塔把H3的价格打到0.09元/秒时，我当时在工位上就已经觉得够离谱了，谁能想到直接成一分钱了。。。 不管你平时有没有高频做视频的刚需，面对这个近乎白送的价格，我都只有一个建议—— 赶紧去薅羊毛啊家人们😭！ 一手实测 但老实讲，看到「一分钱一秒」这种定价，作为一个早已惨遭各家订阅坑蒙拐骗的小白，我的第一反应不是兴奋，而是警惕。 便宜没好货的亏咱们吃得太多了。市面上有些第三方渠道打着低价的幌子，背地里要么偷…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "67ee2d0cd5d1",
+      "title": "Claude无视指令约束、偷改文稿，Anthropic收钱还想当爹，注意避坑！Antigravity性价比拉满，但GPT额度缩水，DeepSeek似乎又行了！",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "agent",
+        "generate",
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 3978,
+      "excerpt": "本来已经比较困了啊，想要睡觉。然后呢，我想在睡觉之前放一个视频，让这个agent跑。就是现在这个Antigravity正在用Gemini Hydrogen开中度思考模式，来生产我的这个第四个视频。我的这个小特开了一个频道啊，就是这里面的主要工作都是由这个AI来完成。我们看一看吧。 就如果说有朋友呃想要做这个什么视频，然后自己想要在论坛有个什么关注啊，只要你的视频的质量还可以，是吧，或者说你在论坛有这个积分，积分比较高，你怎么说也得100积分以上吧，你可以向我申请在这个论坛给你开个专区。就，我不仅仅是自己在上面去发帖发视频，是吧，那么有技术比我厉害的，是吧，频道比我好的，你们在上面发，我也是愿意给你们开这个专区的，因为我以后是想主要把这个论坛做起来，希望这个论坛以后能够养活我。当然了，如果他不赚钱也就算了，因为他为我提供的价值啊，数据价值就足以支撑我做频道能赚到钱。 那么小特这个频道呢，就是让AI总结论坛的数据，按照我要求的格式写出这个文稿，生成音频和视频，然后由我来审核。就是做得不好的地方打回去重做。那么这个底层技术也是由我搭建的，就是由这个什么大模型加上，就是包括云端的啊，像这个Antigravity，它接的这个Gemini 4，或者说是GPT接的Codex，是吧，额度经常都被我干没了，这两天。哼，还有这个梁子的DeepSeek Harness，加上DeepSeek V4.1…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7ba156961b54",
+      "title": "【实测】单卡 R9700 + Brilliance 0.4.1 跑 Qwen4-35B-A3B：136K prefill 8.5K t/s，4 路并发 484 t/s",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 3976,
+      "excerpt": "今天把 Hermes 的推理引擎从 llama.cpp 换成了 Brilliance 0.4.1（Radiance 2.6.0 的 Windows 原生移植），同一张外接 R9700、同一个 4-bit 无审查模型，速度直接翻了 2–4 倍，精度没掉，绕圈测试 15/15 通过。这篇把测试数据和踩坑记录都贴出来，欢迎同配置的朋友复现。 测试日期：2026-12-09 平台：Windows 11 Pro 26H2、Ryzen 7 9700X、96GB DDR5、外接 AMD Radeon AI PRO R9700 32GB（OCuLink PCIe 4.0 x4，Adrenalin 26.11.2）；内接 RTX 5070 Ti 未动 一句话结论：同为 4-bit 无审查、同张外接 R9700，Brilliance 精度与 llama.cpp 持平，速度是 2.2–4.1 倍，已正式切换，llama.cpp 留作冷备援。 测试对象 Brilliance v0.4.1 ：Radiance 2.6.0 的 Windows 原生移植（adamczhang/Brilliance），不用 WSL、不用 Linux、不用 Docker，专为 R9700（gfx1201）做。 模型 ： davetha/Qwen4-35B-A3B-Uncensored-Radiance-IQ4R-V4-DFlas…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5708a4477f9c",
+      "title": "Minimax M4采用M-FlashKV架构创新，在华为昇腾950DT上推理效率达到英伟达GB300 3倍？特定推理场景对比而已！训练突破还得看DeepSeek + 华为！",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 7003,
+      "excerpt": "其实最近有一个比较重要的新闻是被我们忽视了，就是MiniMax它的M4，也就是它最新的这个旗舰大模型，2.7万亿参数规模，跟这个Kimi K3.1 Pro是同等规模的这个大模型。然后它是使用的叫什么M-Flash KV这个技术，就是把这个KV缓存从这个HBM中迁移到了SSD上。这个其实就是模仿DeepSeek之前的这个三级缓存系统，就是把这个KV缓存从这个昂贵的HBM中迁移到呃这个内存或者SSD上。那么这样子它的这个成本就会大大降低，这个也会大大减少对于昂贵的HBM的这个依赖。那么根据MiniMax它官方公布的这个数据对比，它在950DT上的解码速度能够达到1,500多tokens每秒。然后这个什么，作为对比，呃Kimi K3.1 Pro它跑在英伟达的这个GB300上面，它的解码速度只有500多tokens每秒。 那也就是说，950DT它虽然它的算力只有GB200的这个1/3左右，甚至说可能1/4左右，是吧？根据最近的对比，大家可能说总结的数据是，呃在推理上大概是相当于1/3吧。啊我们就按照这个来算，但是这个MiniMax它的这个推理速度反而是这个同等级的Kimi Pro它在这个GB300上速度的三倍。那这个就有点意思了。就是说不仅仅是DeepSeek，其他的中国呃大模型企业也在这个打磨技术，啊把这个推理效率呃给它提升，把这个推理成本给它降下来。 然后这个MiniMax内部好像对…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "aad54f53af7d",
+      "title": "话多的小孩与稳重的大人 ——qwen4-35b-a3b 与 qwen3.8-flash-next-512k 在我这台电脑上轮流坐庄的那几天",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "local",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 2141,
+      "excerpt": "话多的小孩与稳重的大人 ——qwen4-35b-a3b 与 qwen3.8-flash-next-512k 在我这台电脑上轮流坐庄的那几天 我这台 89 号机，AMD Strix Halo，128G 统一内存，跑着本地大模型。主力模型的位置，大半年来一直坐着一位老朋友：qwen3.8-flash-next-512k。12 月 7 日，新来的 qwen4-35b-a3b 搬进了屋。我本来满心欢喜想让它接班，结果三天下来，客客气气地把老朋友又请了回来。这里讲讲为什么。 新员工报到，简历漂亮得晃眼 qwen4-35b-a3b 的简历是真的好看。35B 参数、MoE 架构、百万上下文、还带视觉。装好当天它给自己跑了个速度测试，decode 速度短上下文一百出头，长上下文直接飙到 184–205 t/s，有时候能窜上 200。什么概念？老朋友 qwen3.8-flash-next-512k 日常只有 60 t/s 上下的速度，油门踩到底也就 100。 单看这张成绩单，qwen4-35b-a3b 快了两三倍，就像新来的小伙子嗓门大、腿脚快、嘴皮子利索，干啥看着都麻利。我当场拍板：12 月 8 日早上，开机默认模型切成 qwen4-35b-a3b，连磁盘缓存预算都给它腾了地方——qwen3.8-flash-next-512k 从 800G 降到 100G，qwen4-35b-a3b 从 100…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a59b456bed54",
+      "title": "📡 AI日报 12/10 | 苹果 FastFrames、Meta 遭英国反垄断调查、Rivian 车载 AI、摩根大通 AI 实验室",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "benchmark",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 823,
+      "excerpt": "AI 日报 · 2026-12-10 1. 苹果公布 FastFrames：交互式 AI 视频可边生成边响应 Apple 研究团队发布 FastFrames 系列模型（14B 的 L 版与 1.3B 的 S 版），目标把生成视频的响应延迟压到 50ms 以内；单张 NVIDIA B200 上 S 版实测 36ms、L 版 158ms，8 卡时 L 版可达 45ms。目前仅支持 480p，暂不支持 Apple Silicon。 来源： AppleMagazine （2026-12-10 05:30 CST） 2. 英国 CMA 对 Meta 展开反垄断调查：涉限制第三方 AI Agent 接入 WhatsApp CMA 认为 Meta 在把自家 AI Agent「Muse」引入 WhatsApp 的同时，阻止竞品 Agent 接入，可能滥用市场支配地位，并考虑先采取临时措施要求开放访问。 来源： Engadget （2026-12-10 05:08 CST） 3. Rivian 把 Claude、OpenAI Voice 与路线定时点单带进车内 Rivian 在 AI 与自动驾驶日活动上展示新一代车机：接入 Anthropic Claude 与 OpenAI Voice，并可按路线时间提前下单咖啡；同时公布自研 RAP1 芯片进展。 来源： The Verge （2026-12-1…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
