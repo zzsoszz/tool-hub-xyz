@@ -1,8 +1,8 @@
 {
   "day": "2026-12-10",
-  "reviewedAt": "2026-12-10T01:04:53.288Z",
+  "reviewedAt": "2026-12-10T10:45:50.951Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,17 +15,16 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 26,
+  "total": 46,
   "blocked": [
     "c74358cfc5f3",
-    "10cc50477d28",
-    "87511388ce71",
+    "da39a3ee5e6b",
+    "cc4b22d8089d",
     "cfb1af5876a6",
     "b0a127a3a668",
-    "c2e6175fa5f4",
-    "f53fd1678a52"
+    "ca7122e1d1df"
   ],
-  "survivors": 19,
+  "survivors": 40,
   "items": [
     {
       "slug": "c74358cfc5f3",
@@ -47,10 +46,37 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "内容不符合实践性内容的要求，没有实测数据或有复现步骤。"
+        "reason": "只有新闻转述，没有数据或步骤"
       },
       "blocked": [
-        "模型复核不通过（内容不符合实践性内容的要求，没有实测数据或有复现步骤。）"
+        "模型复核不通过（只有新闻转述，没有数据或步骤）"
+      ]
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "agent",
+        "money",
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 3169,
+      "excerpt": "周四 10 派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等 08:15 5 分钟阅读 早报速览 OpenAI 为 Dots 智能体推出专属邮箱 5 Meta 发布 Muse Ember 1.1 模型 0 字节扣子将更名为 TRAE 轻量版 5 昆仑万维发布全音频一体化模型 SkyAudio 0 西部数据推出 TrackFlex 技术 0 乐凯推出全新全色黑白胶卷 MONO400 0 狼蛛 HERO75 Air 键盘正式发售 4 OpenAI 为 Dots 智能体推出专属邮箱 12 月 8 日，OpenAI 公司宣布，其 Dots AI 智能体加入了专属的电子邮箱地址。用户可以直接通过邮件向它们派发任务、转发消息，或者将它们添加到邮件会话中。 Dots 是 OpenAI 对标 Meta Muse 的产品，它们能够在自己的云端电脑上主动完成任务。用户可以通过网页端或桌面应用中的 Dots 个人主页，要求智能体设置或添加邮箱地址。 Dots 将拥有一个 @dotmail.com 格式的邮箱地址，即使用户尚未将个人邮箱连接到 ChatGPT，该邮箱功能同样可以正常使用。OpenAI 建议用户利用该功能来标记邮件合同中的变更、寻找合适的会议时间，或者将转发的收据自动整理成报销单。 来源 外网有一个评论说：谁想出来给AI交代人物用邮件的方式的…这功能真是… plus…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据或步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据或步骤）"
       ]
     },
     {
@@ -72,12 +98,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "内容不符合实践性内容的要求，没有实测数据或有复现步骤。"
+        "verdict": "pass",
+        "reason": "实践性内容，有复现步骤"
       },
-      "blocked": [
-        "模型复核不通过（内容不符合实践性内容的要求，没有实测数据或有复现步骤。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "a692ae81b640",
@@ -100,7 +124,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容有实践性，涉及ComfyUI v0.48.0的更新和特性介绍。"
+        "reason": "实践性内容，有复现步骤"
       },
       "blocked": []
     },
@@ -125,9 +149,35 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容有实践性，涉及在Datasette中运行本地LLMs来分析数据和构建自定义应用。"
+        "reason": "实践性内容，有复现步骤"
       },
       "blocked": []
+    },
+    {
+      "slug": "cc4b22d8089d",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 54058,
+      "excerpt": "Of the four personal agents we think are pulling ahead — Muse, Grok Bot, Instinct and ChatGPT Dots — Meta’s Muse has the strongest public numbers. Deedy Das puts the Muse app at 26M monthly active users , citing Sensor Tower. The more interesting number is how many people come back on day 14 (aka D14 retention). Muse went from 22.5% to 32% in two months, ahead of X at 29.6% and ChatGPT at 26.9% . Not bad, for the company that sported 65% retention for their early product , and authored the Personal Superintelligence manifesto. View post on X ↗ View post on X ↗ Obviously SensorTower only track…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据或步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据或步骤）"
+      ]
     },
     {
       "slug": "87511388ce71",
@@ -147,12 +197,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "内容不符合实践性内容的要求，没有实测数据或有复现步骤。"
+        "verdict": "pass",
+        "reason": "文中提到algorave艺术家编写代码来创作音乐和视觉效果，并展示了这种创作方式的独特之处。"
       },
-      "blocked": [
-        "模型复核不通过（内容不符合实践性内容的要求，没有实测数据或有复现步骤。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "cfb1af5876a6",
@@ -172,10 +220,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "内容不符合实践性内容的要求，没有实测数据或有复现步骤。"
+        "reason": "新闻转述，没有提供相关的实践性内容或步骤。"
       },
       "blocked": [
-        "模型复核不通过（内容不符合实践性内容的要求，没有实测数据或有复现步骤。）"
+        "模型复核不通过（新闻转述，没有提供相关的实践性内容或步骤。）"
       ]
     },
     {
@@ -197,7 +245,33 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "文章介绍了使用Lenovo ThinkStation PGX和NVIDIA GB10构建小型语言模型的体验，包括训练、量化和部署模型的过程。"
+        "reason": "文中描述了使用小型语言模型在Lenovo ThinkStation PGX（NVIDIA GB10）上构建项目的过程和结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "3db18b265686",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "local",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 651,
+      "excerpt": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with datasette-agent \\ datasette --root --internal internal.db Running that command on a Mac should bring up a Datasette server that runs the bundled llama-server binary and provides a UI for installing and running…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文中介绍了datasette-llama-server-mac插件，提供了使用示例和命令。"
       },
       "blocked": []
     },
@@ -220,11 +294,58 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "文章主要是新闻转述，介绍了Anthropic公司的新功能，但没有提供任何实践性内容或可复现的步骤。"
+        "reason": "新闻转述，没有提供相关的实践性内容或步骤。"
       },
       "blocked": [
-        "模型复核不通过（文章主要是新闻转述，介绍了Anthropic公司的新功能，但没有提供任何实践性内容或可复现的步骤。）"
+        "模型复核不通过（新闻转述，没有提供相关的实践性内容或步骤。）"
       ]
+    },
+    {
+      "slug": "ca7122e1d1df",
+      "title": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [],
+      "bodyChars": 1482,
+      "excerpt": "Few-step distillation of diffusion models is widely performed with distribution matching distillation (DMD), which achieves high visual quality at the cost of sample diversity. Recently, $π$-Flow has emerged as a promising alternative that preserves diversity by training a velocity policy to imitate the teacher along student-generated trajectories, yet it still lags behind DMD in visual quality, especially at 2 NFE. In this work, we show that this gap stems from state-dependent teacher reliability: while $π$-Flow queries the teacher at student-generated states, a diffusion teacher is reliable…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文中提到的内容不属于apps/life分类，应该归类为apps/creation或其他更合适的分类。"
+      },
+      "blocked": [
+        "模型复核不通过（文中提到的内容不属于apps/life分类，应该归类为apps/creation或其他更合适的分类。）"
+      ]
+    },
+    {
+      "slug": "e629a5124843",
+      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1395,
+      "excerpt": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpre…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "c2e6175fa5f4",
@@ -245,13 +366,8 @@
       "domain": "qbitai.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "文章主要是新闻转述，介绍了国产灵巧手公司Hyperhands的产品和成就，但没有提供任何实践性内容或可复现的步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（文章主要是新闻转述，介绍了国产灵巧手公司Hyperhands的产品和成就，但没有提供任何实践性内容或可复现的步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "d4b52ea563c0",
@@ -271,10 +387,29 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章介绍了一个开源项目LangCore Live2D Studio，提供了详细的技术实现和示例代码，读者可以根据文章内容进行复现。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "627eb9fa0bf1",
+      "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1599,
+      "excerpt": "Multi-turn AI agent loops repeatedly send large static system instructions, tool schemas, and conversation prefixes across turns. Minor serialization changes -- such as jsonb key reordering, per-request timestamps or UUIDs at byte zero, shifting sliding windows, lone content-block array flips, or omitted Anthropic cache_control breakpoints -- silently drop prompt-cache hit rates from 75-90% to 0% without raising errors. We present KVBytePack (v0.5.0), a zero-dependency Python SDK, CLI, local dev proxy, and CI action that pinpoints the exact byte offset where multi-turn prompts diverge and app…",
+      "quality": 6,
+      "practical": 4,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -296,10 +431,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章介绍了一个benchmark工具recall-eval，用于评估编码代理的记忆能力，提供了详细的技术实现和使用方法，读者可以根据文章内容进行复现。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -320,13 +452,115 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "文章主要是新闻转述，介绍了Reflection Robotics公司的新模型和融资情况，但没有提供任何实践性内容或可复现的步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（文章主要是新闻转述，介绍了Reflection Robotics公司的新模型和融资情况，但没有提供任何实践性内容或可复现的步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b915ac44cb0a",
+      "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1422,
+      "excerpt": "Recent works accelerate vision-language generation via speculative decoding with lightweight feature-level drafters. However, we find that directly applying existing drafters to long-horizon multimodal agents suffers from steady speedup erosion as interaction turns accumulate. We further analyze the causes of this degradation through controlled experiments, tracing it to unpruned drafter caches with rotary position gaps and past-image shifts in target hidden features. Based on these findings, we introduce VistaSpec, a lossless, retraining-free framework that manages agent history along two di…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "fee018a3a3c0",
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 2728,
+      "excerpt": "Hi HN, My name is John, and I made a new geometry kernel specifically for architectural designers. I built it on my own over the last year, with a lot of help from coding agents. It is 100% TypeScript and runs fully in the browser (or Node). No native code, no wasm. I'm releasing it open source under Apache 2.0. There is a base kernel, an interoperability add-on for STEP import and export, and an MCP server to give LLMs direct access to the kernel. I've been working on 3D modeling tools for architects for over 25 years, including some modelers you've probably heard of. I've learned that, in t…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "commonplace-technologies.github.io",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b7e1f8929d63",
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 1643,
+      "excerpt": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to make progress. In AI research, even obtaining sufficient reliable, not noisy feedback is quite expensive. We introduce PESTO, or \"Paper-Extracted Surrogate Task Optimization\", an approach for improvi…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "6bcfa445d682",
+      "title": "The agentic native operating system, veda can now run with local LLMs",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 11005,
+      "excerpt": "Veda The Agentic-Native Operating System An operating system written in Rust, with an agent built into the system: use it as a desktop, or hand it the screen. Two modes · Screenshots · Quick start · Make an app agentic · Architecture · Documentation Desktop Mode You work in windows; the agent assists from its corner. Agentic Mode You say or type what you want; the agent has the screen. Say \"Hey Veda, switch my wallpaper to the dunes\" and it is done. The agent works in every application through the same code as your keyboard and mouse, and asks you before anything that is hard to undo. Everyth…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Hacker News Search",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2b01f23ff350",
+      "title": "On the science of autonomous research and discovery I",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1613,
+      "excerpt": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on detail…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "3387d4b96472",
@@ -366,6 +600,28 @@
       "quality": 9,
       "practical": 6,
       "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "57cc1d808cec",
+      "title": "单路 7400F + RTX 3080 20G 实战成功｜Qwen4-35B-A3B + Strata + DFlash2，512K 上下文均速 213 tok/s、峰值 322",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 4516,
+      "excerpt": "AMD Ryzen 5 7400F / 30 GB 内存 / RTX 3080 20G（PCIe 4.0 ×16）：10,240 个 MoE 专家 100% 全量常驻显存，512K INT8 KV 上下文总显存仅占 18.9 / 20 GB；实测短 Prompt 峰值 322 tok/s，接入 DeepSeek Harness（dsh）连跑 11 轮（峰值 129.8K 输入、单轮连续输出 51,966 tokens），均速稳在 213.2 tok/s。 看到隔壁老哥双路 X99 + 3080 20G 抄作业的帖子（ lcz.me/topic/3604 ），也把我自己这台单路 7400F + 3080 20G 的实战数据整理出来交份作业。 一、硬件与环境 项目 配置 CPU AMD Ryzen 5 7400F（6C/6T，AVX2 / AVX-512） 内存 30 GiB（31 GB 系统可用内存，页缓存常驻 N-gram 表） GPU RTX 3080 20 GB（SM86，TDP 320W，显存占用 18.7–18.9 / 20 GB） 平台 PCIe 4.0 ×16 系统 Ubuntu 26.04.1 LTS（Kernel 7.0.0），驱动 595.112.07 框架 Niko1221/Strata v0.2.29 （Terminal 0.1.77 + Qwen4 CUD…",
+      "quality": 10,
+      "practical": 6,
+      "sourceName": "抡锤者 AI硬件",
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
@@ -439,6 +695,28 @@
       "blocked": []
     },
     {
+      "slug": "e93014442262",
+      "title": "2023年老电脑，想升级到有一定生产力的配置，在7900xtx 和 5070ti之间犹豫，作何选择，高人指点！👍👍👍",
+      "category": "hardware",
+      "subcategory": "build",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1857,
+      "excerpt": "【机器背景】 2023 年 11 月照着图吧配置单装的一套 3000元档整机，白色 MINI 海景房，一直稳定用到现在。 现在 RX 5700 XT 8G 有点顶不住了（想试试本地跑大模型 / AI 出图）， 准备升级显卡，在 RX 7900 XTX 24G 和 RTX 5070 Ti 16G 之间纠结好几天，求老哥们拍砖。 【现有配置】（图 2 硬件检测 + 图 3 当年装机单） CPU：Intel i5-12400F 六核 ￥822 主板：铭瑄 MS-H610M 666 WIFI6（自带 Intel Wi-Fi 6 AX101）￥450 内存：32GB DDR4-3200，16G×2，老实人定制马甲条 ￥145/条（检测软件识别成\"精粤\"） 显卡：怒瑞玛初见 RX 5700 XT 三风扇 8G，质保三年 ￥899 硬盘：威刚 XPG 翼龙 GAMMIX S20 1TB NVMe ￥299 散热：乔思伯 CR1400 EVO 白色彩光 ￥75 电源：先马俞辉 550W 雪妖 ￥155 机箱：图吧定制 MINI 白色海景房 ￥99（+ 白色白光风扇 ￥10） 显示器：三星 SAM7106，31.5 英寸 系统：Windows 10 专业版 64 位 22H2，Linux 也能装 整机：2023/11 落地，三千档，检测综合得分约 125 万 图 1 是机箱实拍：塔式风冷 + 侧面…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "87b75108d60b",
       "title": "3060 12G 跑 Qwen4-35B-A3B：只换一份量化，Seppia 从 48 到 88，九组实验把变量拆开",
       "category": "hardware",
@@ -483,6 +761,69 @@
       "blocked": []
     },
     {
+      "slug": "2a964702e794",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 12107,
+      "excerpt": "Back to Articles QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU Team Article Published December 10, 2026 Upvote 10 Tianchi Liu liu-tianchi qvac Nicholas Moratelli NicholasMoratelli qvac Khurram Azeem Hashmi Khashmi qvac Rishabh Jain rishabhja qvac Changdae Park cdpark qvac Louis Louis1239 qvac pengfei pfwei qvac Amril Nurman Nurman qvac Today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B , which covers 25 European languages and is more accurate than…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "dd14b36f3716",
+      "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1701,
+      "excerpt": "Standard LLM inference drifts when batch size, KV-cache layout, kernel selection, or hardware changes because IEEE-754 floating-point addition is non-associative. Even batch-invariant floating-point kernels pin reduction schedules within one GPU family rather than guaranteeing identical outputs across different GPUs and CPUs. We present BitExact LLM, an execution and verification engine that makes cross-hardware reproducibility an explicit contract. BitExact decomposes unmodified BFloat16 (BF16) weights bit-for-bit into three signed 8-bit integer limbs plus a sparse residual, executes linear…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1aa655b0ac5b",
+      "title": "HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1084,
+      "excerpt": "Speculative decoding drafters have moved to sliding-window attention to bound their KV memory and drafting time at long context, but a window cannot read distant context, and acceptance length falls by up to 43% at 256K tokens. We present HiDraft, a training-free, lossless method that gives a sliding-window drafter distant context at the memory and drafting time of its window. In every verification pass, the target's attention selects the pages of distant context that the drafter reads, and a hierarchical drafter KV keeps unselected pages in host DRAM and fetches selected ones while verificat…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "972fe3d764ae",
       "title": "fiendpelicanmarch/OllamaDesktop",
       "category": "local",
@@ -496,6 +837,28 @@
       "practical": 3,
       "sourceName": "GitHub 新晋 AI 项目",
       "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "799ed3b92b4c",
+      "title": "datasette-llama-server 0.1a0",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 754,
+      "excerpt": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin. Install datasette-llama-server and Datasette gains a new page for managing a llama-server subprocess, including selecting which models are loading and even installing new ones from Hugging Face: T…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
       "hard": [],
       "warnings": [
         "标题未翻译"
@@ -520,6 +883,27 @@
       "practical": 3,
       "sourceName": "量子位",
       "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "249b2323553b",
+      "title": "迟来的作业：单卡7900xtx 跑 Radiance 2.8.0 + qwen4-uncensored-iq4r-df2，调试小结，重点是提升了模型加载速度",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "local",
+        "hardware"
+      ],
+      "bodyChars": 2752,
+      "excerpt": "这几天去看航展了，看到论坛里各位大神在7900xtx上跑radiance，真是羡慕无比，却只能手动给各位大神点个赞。其实关注Radiance很长时间了，但人家主要是给rdna4的双卡用的，rdan3的单卡一直跑不起来，现在有了通路，肯定要尝试一下。昨天回家后，开始折腾之路。 一、 模型选择的踩坑 首先让hermes参考： 胡世杨 大神 的 https://lcz.me/topic/3654/ xiongjie gao 陛下的 https://lcz.me/topic/3677 koala 老兄的 https://lcz.me/topic/3716 asd2667 老兄的 https://lcz.me/topic/3736 进行本地安装。 当时radiance还是2.7.0版本，hermes一顿综合分析后，选择了2.6.0+934分支进行的编译。 而此刻脑子里残存的还是Strata下Qwen4模型的印象，即Dflash2版的decode速度比mtp版的要快，所以首先下载了davetha/Qwen4-35B-A3B-Uncensored-Radiance-IQ4R-V4-DFlash2 这个模型，后来证明这是一个大坑。 排除一堆问题最终调通后，测速的数据（/v1/completions，greedy，temperature 0， spec=7）看起来好像还不错： Radiance 上…",
+      "quality": 12,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
       "hard": [],
       "warnings": [],
       "agent": null,
@@ -561,6 +945,27 @@
       "excerpt": "今天把 Hermes 的推理引擎从 llama.cpp 换成了 Brilliance 0.4.1（Radiance 2.6.0 的 Windows 原生移植），同一张外接 R9700、同一个 4-bit 无审查模型，速度直接翻了 2–4 倍，精度没掉，绕圈测试 15/15 通过。这篇把测试数据和踩坑记录都贴出来，欢迎同配置的朋友复现。 测试日期：2026-12-09 平台：Windows 11 Pro 26H2、Ryzen 7 9700X、96GB DDR5、外接 AMD Radeon AI PRO R9700 32GB（OCuLink PCIe 4.0 x4，Adrenalin 26.11.2）；内接 RTX 5070 Ti 未动 一句话结论：同为 4-bit 无审查、同张外接 R9700，Brilliance 精度与 llama.cpp 持平，速度是 2.2–4.1 倍，已正式切换，llama.cpp 留作冷备援。 测试对象 Brilliance v0.4.1 ：Radiance 2.6.0 的 Windows 原生移植（adamczhang/Brilliance），不用 WSL、不用 Linux、不用 Docker，专为 R9700（gfx1201）做。 模型 ： davetha/Qwen4-35B-A3B-Uncensored-Radiance-IQ4R-V4-DFlas…",
       "quality": 9,
       "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "df42b1a32d1c",
+      "title": "精粤 x99 8d3 插入 32G 内存失败，双路板实在是过于幽默了",
+      "category": "bench",
+      "subcategory": "selection",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "hardware"
+      ],
+      "bodyChars": 698,
+      "excerpt": "近日心血来潮，省吃俭用存了几百块准备加装 64g 内存组 128g 想让 strata 跑的更舒服些，于是下单了两根 32g 的马甲条，到货后插入： 实测： 16x4 插红槽 +双 32 黑槽 显示 b0 报错 16x2 插红槽 +双 32 红槽 显示 b0 报错 双 32 平行插红槽显示 b7 报错 双 32 左上加右下显示 b6 报错 16 + 32 显示 b0 报错 单32g插cpu1上侧红条点亮（两根都是） 这就是个很奇葩的点了，按照朴素的逻辑单根应该先插CPU0吧结果点不亮得移动到CPU1上 我也是没招了好吧，你说你16 32混插报错就算了，你单插双32报错也是真的太幽默了吧，你一个真8路的板子 连双32都会报错？？ 带着满身的恶心联系了jingyue的客服 回答也是过于幽默， 额，我买个8路的板子你告诉我推荐上单路16g，那你告诉我我买着东西干嘛嘛，后面又说是因为cpu的问题，我也是搞不懂了两颗e5 2666v3带不动双32g的都来了，后面又说是内存问题，不是我刚买的内存还能有什么问题？单根分别插也都是能点亮的，然后又是建议我用2r，不是哪里来的2r x4的32g啊，这也太离谱了，最终还是解决不了问题，说我寄过去测试，那我能干的啊我不干活了是吧，所以还是不了了之了反正就是无法帮我解决问题 我也给客服发了别人插入成功的证据贴，有双32的也有8 32的，单那边还是无法给我…",
+      "quality": 9,
+      "practical": 1,
       "sourceName": "抡锤者 AI硬件",
       "domain": "lcz.me",
       "hard": [],
@@ -629,6 +1034,26 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cf95c5322ad0",
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "category": "bench",
+      "subcategory": "selection",
+      "tags": [],
+      "bodyChars": 1594,
+      "excerpt": "Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A lightweight edge-based draft LLM generates candidate tokens, which a powerful cloud-based target LLM batch-verifies to preserve cloud LLM-level output quality. However, naively deploying speculativ…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
       "agent": null,
       "blocked": []
     }
