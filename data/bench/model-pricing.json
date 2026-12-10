@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2026-12-10T01:04:12.760Z",
+  "collectedAt": "2026-12-10T10:45:15.873Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -10,16 +10,6 @@
   "tables": {
     "pricing": {
       "rows": [
-        {
-          "name": "Particle AI: Particle-1 (free)",
-          "id": "particle-ai/particle-1:free",
-          "url": "https://openrouter.ai/particle-ai/particle-1:free",
-          "context": 1048576,
-          "promptPerMillion": 0,
-          "completionPerMillion": 0,
-          "free": true,
-          "created": 1793207893
-        },
         {
           "name": "Google: Lyria 3 Pro Preview",
           "id": "google/lyria-3-pro-preview",
@@ -409,20 +399,30 @@
           "completionPerMillion": 1.4,
           "free": false,
           "created": 1787086655
+        },
+        {
+          "name": "Tencent: Hy4 flash",
+          "id": "tencent/hy4-flash",
+          "url": "https://openrouter.ai/tencent/hy4-flash",
+          "context": 1048576,
+          "promptPerMillion": 0.07,
+          "completionPerMillion": 0.28099999999999997,
+          "free": false,
+          "created": 1794838706
         }
       ]
     }
   },
   "stats": {
     "models": 40,
-    "free": 9
+    "free": 8
   },
   "files": [
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "99ab448f06eaea6decde3cd3b66b1d076b39992da10829e64be7fbf89f343861",
-      "bytes": 942124
+      "sha256": "475d72154f42de2c222f9aa5852daef218a32b5abcef080b4ec251e3c5824484",
+      "bytes": 940544
     }
   ]
 }
