@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2026-12-11T03:44:51.401Z",
+  "collectedAt": "2026-12-11T11:47:00.581Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -141,6 +141,16 @@
           "created": 1795227585
         },
         {
+          "name": "NVIDIA: Nemotron 3.5 Lightning",
+          "id": "nvidia/nemotron-3.5-lightning",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+          "context": 1048576,
+          "promptPerMillion": 0.024999999999999998,
+          "completionPerMillion": 0.09999999999999999,
+          "free": false,
+          "created": 1786452751
+        },
+        {
           "name": "DeepSeek: DeepSeek Flash Latest",
           "id": "~deepseek/deepseek-flash-latest",
           "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
@@ -251,16 +261,6 @@
           "created": 1785478908
         },
         {
-          "name": "DeepSeek: DeepSeek V4.1 Flash",
-          "id": "deepseek/deepseek-v4.1-flash",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
-          "context": 1048576,
-          "promptPerMillion": 0.049800000000000004,
-          "completionPerMillion": 0.19920000000000002,
-          "free": false,
-          "created": 1789021285
-        },
-        {
           "name": "DeepSeek: DeepSeek V4.1 Flash (batch)",
           "id": "deepseek/deepseek-v4.1-flash:batch",
           "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash:batch",
@@ -269,16 +269,6 @@
           "completionPerMillion": 0.15,
           "free": false,
           "created": 1789021285
-        },
-        {
-          "name": "NVIDIA: Nemotron 3.5 Lightning",
-          "id": "nvidia/nemotron-3.5-lightning",
-          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-          "context": 1048576,
-          "promptPerMillion": 0.049999999999999996,
-          "completionPerMillion": 0.16,
-          "free": false,
-          "created": 1786452751
         },
         {
           "name": "Google: Gemma 3 4B",
@@ -409,6 +399,16 @@
           "completionPerMillion": 1.4,
           "free": false,
           "created": 1787086655
+        },
+        {
+          "name": "Tencent: Hy4 flash",
+          "id": "tencent/hy4-flash",
+          "url": "https://openrouter.ai/tencent/hy4-flash",
+          "context": 1048576,
+          "promptPerMillion": 0.07,
+          "completionPerMillion": 0.28099999999999997,
+          "free": false,
+          "created": 1794838706
         }
       ]
     }
@@ -421,8 +421,8 @@
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "7ab54e6612ccad0c7c43bac34c3616edfbf3cb45f421999d4765f215c43eb020",
-      "bytes": 941266
+      "sha256": "baec741566878e54054c0715edcd1ab14f7d6e54260b8560d9cdc9bf2de9f531",
+      "bytes": 938692
     }
   ]
 }
