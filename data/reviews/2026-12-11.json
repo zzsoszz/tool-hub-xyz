@@ -1,6 +1,6 @@
 {
   "day": "2026-12-11",
-  "reviewedAt": "2026-12-11T03:45:27.756Z",
+  "reviewedAt": "2026-12-11T11:47:40.632Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
   "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
@@ -15,16 +15,65 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 33,
+  "total": 46,
   "blocked": [
-    "1d5347e76d90",
+    "da39a3ee5e6b",
     "7c6d32a0bc72",
     "9fab200c5f26",
-    "d4ccd5cd45de",
-    "fc8650f6a0fc"
+    "16b6e9056453"
   ],
-  "survivors": 28,
+  "survivors": 42,
   "items": [
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "AI 时代，孩子还需要培养阅读能力吗？",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 6467,
+      "excerpt": "Matrix精选 2026年11月04日 12 分钟阅读 人类孩子的阅读：时间不多了 主作者 朱近野 少数派作者 1⃣️史学博士2⃣️私塾先生3⃣️博物馆员 朱近野 朱近野 少数派作者 1⃣️史学博士2⃣️私塾先生3⃣️博物馆员 联合作者 朱近野 少数派作者 1⃣️史学博士2⃣️私塾先生3⃣️博物馆员 朱近野 朱近野 少数派作者 1⃣️史学博士2⃣️私塾先生3⃣️博物馆员 1⃣️史学博士2⃣️私塾先生3⃣️博物馆员 12 分钟阅读 微信扫码分享 点击下方按钮可复制链接 Matrix 首页推荐 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。 文章代表作者个人观点，少数派仅对标题和排版略作修改。 时间不多了 人类遇到了一个大问题。 既然 AI 发展一日千里，即将吞噬一切智力劳动，为何我们还需要辛苦阅读？ 这次，我要介绍一些人类对「阅读科学」的关键研究脉络，并用「游牧教室」的实践来印证。至于我们最新遇到的那个大问题，能否由此获得一个暂时的回答，那主要还是看你自己。 阅读科学研究者和家长关心的问题其实差不多 家长常问： 这孩子字都认得，书也读了不少，怎么我一问起来还是没读懂？ 研究阅读科学的人也这样问。法国认知神经科学家斯坦尼斯拉斯·迪昂在 2009 年出版了《脑与阅读…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "fd752a65135a",
+      "title": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "lowspec",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 2799,
+      "excerpt": "Hi HN, We are Muneeb and Daniyaal, founders of Merrai. Merrai is intelligence that lives on your desktop and on the web. It is a voice-first system, where you can build personalised software, control all your agents from one interface, with an assistant that works across the system - on screen, on device and on the web. All with interoperable context that can be used across your tools. We wanted to reimagine how we interact with AI in our lives. This is our first step towards building that future, one where intelligence personalises around you across the surfaces you use today, and the ones w…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Show HN (AI)",
+      "domain": "merrai.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容介绍了一个新项目，包含具体的功能和特点。"
+      },
+      "blocked": []
+    },
     {
       "slug": "1d5347e76d90",
       "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
@@ -45,12 +94,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "内容是推广自家产品，没有实测数据或步骤。"
+        "verdict": "pass",
+        "reason": "内容介绍了一个benchmarking工具，包含具体的评估标准和结果。"
       },
-      "blocked": [
-        "模型复核不通过（内容是推广自家产品，没有实测数据或步骤。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "1bfd07aab824",
@@ -71,7 +118,31 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容有实测数据或步骤。"
+        "reason": "内容介绍了两个新模型，包含具体的技术细节和应用场景。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "567a627b139c",
+      "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "benchmark"
+      ],
+      "bodyChars": 1744,
+      "excerpt": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit multi-turn concurrency. Existing remedies either share KV without accelerating prefill or rely on two-stage causal encoder-decoder rewrites rather than the standard Prelude-Core-Coda structure of looped models. We introduce LoopExit, which cuts prefill compute and persistent KV nearly in half without rewriting the three-stage backbone or adding parameters, exi…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容介绍了一个新方法，包含具体的技术细节和实验结果。"
       },
       "blocked": []
     },
@@ -94,10 +165,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "内容是新闻转述，没有实测数据或步骤。"
+        "reason": "内容为新闻转述，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（内容是新闻转述，没有实测数据或步骤。）"
+        "模型复核不通过（内容为新闻转述，没有实测数据或步骤。）"
       ]
     },
     {
@@ -120,10 +191,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "内容是新闻转述，没有实测数据或步骤。"
+        "reason": "新闻转述，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（内容是新闻转述，没有实测数据或步骤。）"
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
       ]
     },
     {
@@ -145,7 +216,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容有实测数据或步骤。"
+        "reason": "有具体的技术讨论和模型介绍。"
       },
       "blocked": []
     },
@@ -169,7 +240,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容有实测数据或步骤。"
+        "reason": "有具体的技术讨论和模型介绍。"
       },
       "blocked": []
     },
@@ -191,11 +262,36 @@
         "标题未翻译"
       ],
       "agent": {
+        "verdict": "pass",
+        "reason": "有具体的技术讨论和模型介绍。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "16b6e9056453",
+      "title": "26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent",
+        "generate",
+        "tutorial",
+        "local"
+      ],
+      "bodyChars": 2760,
+      "excerpt": "又到了一年一度的圣诞福利季。如果你还在为”软件正版太贵”发愁，那这次 VideoProc 的圣诞 Advent Calendar 活动值得蹲一蹲。今年 VideoProc 团队又带来了圣诞三重惊喜—— 26款软件免费送 + 圣诞限免 + 完整版大升级 ，错过再等一年！ 惊喜 1 ：年度软件狂欢： 26 款实用工具免费送，可以全领！ 老朋友 VideoProc 联合多家软件厂商，推出了今年的圣诞 Advent Calendar 活动。 26 款热门软件限时免费领取，可任选也可全领 ，全部是正版授权，而非试用版。 活动地址： 点击0元抢26款优质软件> 规则很简单： 从 12 月 1 日起陆续开放，点”立即领取”、填个有效邮箱，下载链接和注册码就发到邮箱。全球用户都能参加，数量有限先到先得，限量款（1000 份、1500 份那些）建议手快。 清单覆盖面很广，系统工具、数据恢复、隐私保护、图片处理、影音办公都有，比如 Ashampoo WinOptimizer 28（$55.90）、Flash Drive Recovery（$69.99）、Picture Doctor（$149）、DearMob iPhone Manager（$79.95）、TTSFree AI（$59.7），还有 VideoProc 自家的 Vlogger 剪辑软件终身授权。反正不要钱，先把想要的领了再说。 惊喜2：…",
+      "quality": 8,
+      "practical": 8,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
         "verdict": "fail",
-        "reason": "这篇文章主要是个人观点，没有提供实测数据或步骤。"
+        "reason": "只有新闻转述，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（这篇文章主要是个人观点，没有提供实测数据或步骤。）"
+        "模型复核不通过（只有新闻转述，没有实测数据或步骤。）"
       ]
     },
     {
@@ -219,8 +315,30 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "这篇文章提供了一个 GitHub 项目的链接，并且有详细的描述和截图，说明了项目的功能和使用方法。"
+        "reason": "有具体的工具和模型介绍。"
       },
+      "blocked": []
+    },
+    {
+      "slug": "04bdf7415afa",
+      "title": "Romacs – 用 Rust 重写 Emacs：提速 180 倍，还内置了浏览器和 AI Agent",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free",
+        "hardware",
+        "benchmark"
+      ],
+      "bodyChars": 2635,
+      "excerpt": "Emacs 是一款拥有几十年历史的经典文本编辑器。由于拥有极高的可扩展性，很多开发者甚至将它当作操作系统来使用。 Emacs 是什么？ 结尾部分补充 Emacs 的趣闻。 Emacs 是一款诞生于 1976 年的文本编辑器，至今已有 50 年历史，是目前仍在活跃开发的最古老的软件之一。现在最常见的版本是由理查德·斯托曼发起的 GNU Emacs，免费、开源，支持 Windows、macOS 和 Linux。 经过几十年的发展，Emacs 已经远远超出了文本编辑器的范畴，可以用来： 编写代码、编辑文档 管理笔记、待办事项和日程 收发电子邮件、阅读 RSS 管理文件、操作 Git 运行终端、远程管理服务器 玩游戏、使用 AI 工具 近日，开发者 Thanos Apollo 发布了一个名为 Romacs 的开源项目，使用 Rust 重新实现了 Emacs，引入多线程、GPU 加速，还内置了浏览器、PDF 阅读器、终端、邮件客户端以及 AI Agent。 （目前仅支持 Linux） 为什么要重写 Emacs？ 传统 Emacs 有一个长期存在的问题：卡顿。 由于大量操作都在主线程中执行，当你打开一个大型文件、进行复杂的搜索，或者运行某些插件时，整个编辑器都有可能失去响应。 Romacs 将渲染、搜索、语法分析等任务拆分出去，减少这些操作对用户界面的影响。 根据开发者公布的性能测试： 在…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -242,10 +360,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "这篇文章介绍了一个 GitHub 项目，提供了详细的描述、截图和代码片段，说明了项目的功能和使用方法。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -266,13 +381,8 @@
       "domain": "qbitai.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "这篇文章主要是新闻报道，没有提供实测数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（这篇文章主要是新闻报道，没有提供实测数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "f8b0ba9dac00",
@@ -293,10 +403,28 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "这篇文章提供了一个具体的例子，说明了如何使用多个 Agent 协同工作，包括使用文件夹同步和 DeepSeek Harness 等工具。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b37669070a4d",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 167,
+      "excerpt": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 161 # Comments: 76",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "mopan.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -316,10 +444,7 @@
         "没有命中任何标签",
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "这篇文章提供了一个研究论文的摘要，介绍了一个新的框架 DL-MIA，用于预训练语言模型的成员推断。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -411,6 +536,72 @@
       "blocked": []
     },
     {
+      "slug": "53ced1ca67fd",
+      "title": "传英伟达复产3070Ti，新显卡遥遥无期，本地部署AI到底要不要下手？其实早买早享受，掉价之前把钱挣回来就行！",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "lowspec",
+        "local",
+        "hardware",
+        "generate"
+      ],
+      "bodyChars": 4529,
+      "excerpt": "网络上盛传英伟达要复产 3070 Ti。如果这个消息属实，那么可能 50 系列传闻中的 5080 24G、5070 Ti 20G 这些卡应该就不会面市了，因为 3070 Ti 用的是三星 8 纳米工艺，跟 3090 一样。复产就表示三星可能在这一块的产能比较充足，还有一些余力。像更先进的 5 纳米、4 纳米，或者台积电的 3 纳米制程，可能都非常紧缺，基本不够用，都用来生产比较专业、比较高端的卡，以及手机芯片、服务器芯片。如果 50 系列这些传说中的过渡卡没有，那么 60 系列就更是遥遥无期了。如果大家想更新显卡，可能就不用等那么长时间了。 但是市场上也有一些不同的声音。最近消费级存储的价格确实在往下走，无论是 SSD 还是内存。SSD 据说一周跌了 20%，内存也跌了 5% 左右。不知道是因为没人购买、整体市场购买力下降，还是供货量上来了，这个不好分析。我个人觉得，与其把心思花在分析上，不如根据自己的需求来。你并不是每时每刻都能买到价格合适的产品。我给大家举一举我的例子：今年年初想做事的时候，马上要过春节了，我就想把手里的显卡升级一下。我当时手里是 4060 Ti 16G，在 Windows 上用 WSL2 虚拟机跑 VoxCPM。它在 Windows 底下原生跑，效率太糟糕了，当时 AI 生态也很不好；在 WSL2 这个 Linux 子系统底下跑，效率其实已经比较不错了，但是…",
+      "quality": 7,
+      "practical": 5,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c3b3c9e24f7f",
+      "title": "求助，选择5090 32G还是 PRO5000 72G",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 195,
+      "excerpt": "请教各位大神，小弟想学习本地模型玩玩AI Agent和comfyui，目前的电脑配置 处理器 AMD Ryzen 9 9900X 显卡 AMD Radeon RX 7800 XT 内存 32GB*2 目前考虑2个方案 方案1：升级显卡到5090 32G，内存升级到128G 方案2：升级显卡PRO5000 72G ，内存不动 太纠结这两个方案了，求大神给点建议，感谢！！！",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "102579de4974",
+      "title": "llama.cpp b13170 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1871,
+      "excerpt": "rpc : do not run custom ops on the server (#34302) The op params of a custom op are client pointers: a function and its userdata, or the id string of an internal op. The server called the backend supports_op on them, and the CPU backend read the id string of ggml_internal_top_k_rows (qwen4exp) at a client address: the server crashed in test-llama-archs --rpc. The server now reports custom ops as unsupported and refuses them in GRAPH_COMPUTE; the client reports them as unsupported without a request, and the scheduler runs them on another backend. Website: Attestations: macOS/iOS: macOS Apple S…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "187113944217",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "category": "hardware",
@@ -467,6 +658,27 @@
       "hard": [],
       "warnings": [
         "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ffe274242406",
+      "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1852,
+      "excerpt": "A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields (SGF), a training-free replacement for the KV cache of an unmodified model. SGF keeps a fixed-size field that represents the whole history the model has read, not a window of recent tokens. Beside the field it writes the exact details it may need later to an orbital memory on disk, and brings them back into the model's context when a later turn needs them (orbital recall). On…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
         "标题未翻译"
       ],
       "agent": null,
@@ -568,6 +780,50 @@
       "excerpt": "Back to Articles The Open Data Behind Nemotron Models Enterprise + Article Published December 10, 2026 Upvote 9 Will Jennings WillJenningsDC nvidia Michael Boone RestingCodeFace nvidia Timo Roman timoroman nvidia Reka Kovacs Rekak99 nvidia Jane Polak Scowcroft jscowcroft nvidia Vikranth Jeyakumar vjeyakumar nvidia Apoorv Chaudhary apchau94 nvidia Explore the released training data behind Nemotron 3 and 3.5 models, how it was built, and where to find it on Hugging Face. TL;DR Nemotron is among the industry’s most open model families, with Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each…",
       "quality": 6,
       "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d81f160406d6",
+      "title": "Is your son an open source AI hacker?",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 157,
+      "excerpt": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 529 # Comments: 110",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "trustmebrocertificateauthority.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "347d71f1c41d",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "lowspec",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 21435,
+      "excerpt": "Back to Articles Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets Published December 11, 2026 Update on GitHub Upvote 3 Mathieu Morlon glutamatt huggingface Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket . You can start it from a terminal or from a web page. The copy itself runs on HF Jobs , billed by the minute. Many jobs share the work, so the data moves fast from cloud to cloud, and none of it goes through your laptop or your network. hf-s3ream is built for large datasets: many terabytes, and hundreds of th…",
+      "quality": 6,
+      "practical": 2,
       "sourceName": "Hugging Face Blog",
       "domain": "huggingface.co",
       "hard": [],
@@ -699,6 +955,27 @@
       "practical": 1,
       "sourceName": "arXiv cs.AI/CL/LG",
       "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c07a9e273eb5",
+      "title": "Tensordyne is making AI more efficient using logarithms",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 9031,
+      "excerpt": "Tensordyne is making AI more efficient using logarithms. But is compute efficiency the thing that matters? zach Jun 17, 2026 Most AI chip companies are focusing on speeding up generative AI workloads by changing the memory hierarchy. Groq achieved ultra-low-latency at a high cost by using super-fast but expensive SRAM memory, rather than the slower but more cost-effective high-bandwidth memory (HBM) that Nvidia relies on. Cerebras is using wafer-scale processing to take that idea even further, with each wafer providing 44GB of SRAM. d-Matrix is leveraging processing-in-memory to improve perfo…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "HN 检索（本地推理生态）",
+      "domain": "zach.be",
       "hard": [],
       "warnings": [
         "标题未翻译"
