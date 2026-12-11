@@ -1,0 +1,771 @@
+{
+  "day": "2026-12-11",
+  "reviewedAt": "2026-12-11T03:45:27.756Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 33,
+  "blocked": [
+    "1d5347e76d90",
+    "7c6d32a0bc72",
+    "9fab200c5f26",
+    "d4ccd5cd45de",
+    "fc8650f6a0fc"
+  ],
+  "survivors": 28,
+  "items": [
+    {
+      "slug": "1d5347e76d90",
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 3960,
+      "excerpt": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question. So we released benchmarks - https://benchmarks.cekura.ai for voice AI. Today we are launching the most exciting addition to that - an Emotional Intelligence benchmark (CK-EQ). When trying to categorise what people really care about from their voice AI systems it can be safely concluded to: * Task Completion - Does the voice agent complete the task it's…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容是推广自家产品，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容是推广自家产品，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "1bfd07aab824",
+      "title": "Accurate, robust transcription for real-world audio",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 8533,
+      "excerpt": "Accurate, robust transcription for real-world audio Dec 10, 2026 | x.com Facebook LinkedIn Mail Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agents, long-form audio, and everyday Google products. Parisa Haghani Principal Software Engineer Anton Beckerman Research Product Manager Share x.com Facebook LinkedIn Mail We're launching Gemini Transcribe Live 1 and Gemini Transcribe 1, our latest speech-to-text models built for real-time streaming and long-form batch audio. Both models deliver higher accuracy across dozens of languages, hand…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Google DeepMind",
+      "domain": "deepmind.google",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据或步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "7c6d32a0bc72",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 691,
+      "excerpt": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says . The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new Transcribe models: Gemini Transcribe Live 1 : Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics. Gemini Transcribe 1 : Built for batch transcription on…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容是新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容是新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "9fab200c5f26",
+      "title": "阿里巴巴跳动发布HappyWan挑战字节跳动Seedance霸权，腾讯AI落后全公司动员，中国AI内斗更有利于产业健康，内战内行，外战才能不外行！",
+      "category": "apps",
+      "subcategory": "video",
+      "tags": [
+        "generate",
+        "free",
+        "money"
+      ],
+      "bodyChars": 5609,
+      "excerpt": "阿里巴巴这几天发布了一个新的重磅视频模型，叫做 HappyWan。就是以前的通义万相 Wan 这个大模型跟 HappyHorse，这两支路线好像是合并了，现在对外推出了一个新的版本，叫做 HappyWan。据说能够支持 70 组视频素材输入，然后是 50 组图片、10 组音频、10 组视频，生产成本也是比较低，非常夸张。然后这个模型是向字节跳动发起挑战，希望把 Seedance 2.5 的霸主地位给打破。那么字节跳动也不是吃素的，据说圈子里面流传，字节跳动要求客户二选一，下游厂商二选一：你要选了 HappyWan，那么你就拿不到好的 Seedance 2.5 折扣，并且 Seedance 3.0 首发权你也拿不到。当然了，这些都是网络上的传闻。也有人反驳说，字节跳动的 Seedance 官网，包括即梦这些都能够接入 HappyWan，你怎么能说要求厂商二选一呢？不过这些商战、口水战我们不去关注，我们关注一下技术层面的事情。 我在之前的视频中，其实很久了，在 OpenAI 的 Sora 大模型还如日中天的时候，我那时候做视频是怎么说的？我说 OpenAI 的 Sora 吹牛逼，干不过中国的视频模型。以后美国的视频模型，包括 OpenAI 的 Sora、谷歌的 VEO，在成本效率上没有办法跟中国企业竞争，他们会逐渐淡出市场。当时有多少人嘲讽我？那么现在看来，是不是外部市场已经没有了挑…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容是新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容是新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "d8d0f6cca8e6",
+      "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 1215,
+      "excerpt": "Speculative decoding accelerates autoregressive image generation by verifying several proposed tokens in a single forward pass. At the first rejection, standard speculative decoding commits a replacement and ends the pass because predictions for later positions were computed using the rejected token. We introduce Relaxed Resampling Speculative Decoding (RRSD), which uses visual token similarity to decide when verification can continue. RRSD draws replacement candidates from the target distribution and commits the first one sufficiently similar to the rejected token in the visual codebook. It…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据或步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "6b393b830fa1",
+      "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1070,
+      "excerpt": "Video question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but training it typically relies on temporal annotations that are expensive, noisy, and hard to scale. We propose Video-CER (Video understanding with Counterfactual Evidence Rewards), a reinforcement learning framework that learns grounding from question-answer labels alone. During Group Relative Policy Optimization (GRPO) training, the policy cites temporal segments alongside its answer, and a frozen…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据或步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "d4ccd5cd45de",
+      "title": "Rebuild What, Exactly?",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 9596,
+      "excerpt": "Mark Gurman spent this past weekend advocating for Apple to fundamentally rearchitect iOS for the AI era. John Gruber wrote a good response to it , which quoted a particularly… irritated tweet of mine . I want to elaborate on that tweet because there is an honestly interesting discussion to be had here, and I worry that some of the more interesting details are getting lost by chucking fortune cookie sized quips past each other. When somebody says Apple needs to rebuild iOS, I would like to know at what level of abstraction they are proposing this happen. Are we replacing XNU? Is there somethi…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Lobsters AI",
+      "domain": "samhenri.gold",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "这篇文章主要是个人观点，没有提供实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（这篇文章主要是个人观点，没有提供实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "03ae54e58801",
+      "title": "RitOnchain/awesome-free-ai-apis",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 30117,
+      "excerpt": "![Awesome ](https://github.com/RitOnchain/awesome-free-ai-apis) ![Stars ](https://github.com/RitOnchain/awesome-free-ai-apis/stargazers) ![Providers ](providers/README.md) ![Models ](models/README.md) ![No card ](providers/no-card.md) ![Verified ](changelog/free-tier-changes.md) ![Checks ](https://github.com/RitOnchain/awesome-free-ai-apis/actions/workflows/checks.yml) ![License ](LICENSE) ![Follow @RitOnchain ](https://x.com/intent/follow?screen_name=RitOnchain) ![Learn the maths ](https://hft.md) ![Claude Code tools ](https://quants.md) [🔑 Providers](providers/README.md) · [🧠 Models](mode…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这篇文章提供了一个 GitHub 项目的链接，并且有详细的描述和截图，说明了项目的功能和使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "ce7a96b76c43",
+      "title": "maobao-ai/banana3-25d-parallax",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 2597,
+      "excerpt": "banana3-25d-parallax 简体中文 | [English](README_en.md) > 一张静态平面图 → 并行原生 RGBA 拆层 → 60fps 真实 3D 视差短视频（零 AI 变形） > Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition. > 🔥 Part 2 商业海报新技能 ：想把商品图 / 人像照做成带 AI 卖点分析 & 3D 空间文字穿插的 60fps 杂志/电商动态海报？请看姊妹仓库 banana3-3d-poster ![2.5D 宣传效果预览](assets/showcase_promo.png) ![5层原生RGBA拆图与回叠校验](assets/showcase_layers.png) --- 核心功能 智能动态分层（3~6 层） ：先分析画面的物理景深与避坑点（外边框、水印、地面倒影、静态雨丝、前景缺口顺序），按画面结构动态决定最优层数，不硬凑层数。 分批并发直出原生真透明 PNG（最多 3 路防风控） ：按 最多 3 路并发 分批调用 Antigravity 内置 Nano Banana 3 （ image-generator ），前批完成后再启下一批，避免高并发触发限流风…",
+      "quality": 11,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这篇文章介绍了一个 GitHub 项目，提供了详细的描述、截图和代码片段，说明了项目的功能和使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "fc8650f6a0fc",
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "benchmark",
+        "hardware"
+      ],
+      "bodyChars": 12719,
+      "excerpt": "21位AI一线大牛在北京分享的年度认知，已被300万人围观 Jay 2026-12-10 18:39:10 来源： 量子位 激辩Agent时代 组委会 发自 凹非寺 量子位|公众号QbitAI 一句话生成鹈鹕自行车，已经很难让人惊讶了。 Agent正迅速深入千行百业的业务深水区——开发者把整个代码仓库交给AI，机器人被带进工厂，大模型甚至已经开始参与科学研究，协助攻破像「黎曼猜想」这样的世纪难题。 12月9日，量子位MEET2027智能未来大会在北京举行。以「智行合一·驭见未来」为主题，21位来自科研和产业一线的嘉宾，讨论了Agent时代的方方面面。 AI如何帮助科学家开展研究？ 机器人到了陌生环境，如何能继续干活？ 个人用AI省下来的时间，又怎么变成整个组织的效率？ 当Agent越来越能干，人的判断力为什么反而更值钱？ 台上是深耕AI赛道的一线操盘手与学术权威，输出真实的行业洞察与技术研判；台下是紧跟产业风口的参与者与探索者，奔赴这场思想碰撞。 来，一起看看这场「智行合一·驭见未来」的高能大会，都给出了哪些关键信号👀。 MEET2027智能未来大会是由量子位主办的智能产业峰会，21位产业代表与会讨论。线下参会观众近1200人，线上直播观看300万+，获得了主流媒体的广泛关注与报道。 王金桥：AI要走进科研全流程，从提出问题到自主实验 大会上， 中国科学院自动化研究所副总工程师…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "这篇文章主要是新闻报道，没有提供实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（这篇文章主要是新闻报道，没有提供实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "f8b0ba9dac00",
+      "title": "多Agent如何协同工作？Codex + DeepSeek Harness + Antigravity协同维护网站，做Youtube频道，开发安卓/iOS APP!",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "hardware",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 3426,
+      "excerpt": "iOS 升级到了最新的版本，我感觉这个图标比以前精致了不少，然后显示的效果也比较舒服。虽然显示样式没有发生大的改变，但总体上看起来确实舒服了很多。我们看一下论坛有个帖子，说这个登录已经一个月有一个 bug，登不上。我一开始以为是国行手机的问题，后来我去查了一下，发现是服务器端的设置被改了。其实不是我查了，我让 DeepSeek Harness 去查了。然后我就疯狂地辱骂它，结果它就很委屈，说不是它干的，而且它把幕后的黑手给找出来了，说是 Codex 干的。唉，算了，我也懒得再骂了。我就直接把这个复制给了它，然后它已经记下来了，以后应该不会再犯了。 不少人问多个 agent 怎么同步。之前我不是说了吗？最土的方法，你就用文件夹同步。你把该做的任务放到某一个文件夹中，用一个文件来记录，然后给这个文件上锁。你不需要懂什么技术上锁，你就是让 agent 自己有这个锁的概念就行了。它操作的时候，其他人就操作不了这个文件，然后你一个一个去完成。但是这是最土的方法。有的时候，我这个服务器跟我本地之间的一些任务，比如说我在服务器上放了一个 DeepSeek Harness，它不需要跟我本地的 Hermes 实时沟通，因为它们都是由 DeepSeek 驱动的嘛。它们只需要做什么？就是每天有什么情况，它自己拿捏不准，但是又不是很紧急的，就不要在我的电报上给我发消息了，把这个问题放到某个文件夹中，放到…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这篇文章提供了一个具体的例子，说明了如何使用多个 Agent 协同工作，包括使用文件夹同步和 DeepSeek Harness 等工具。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "c4c18726805b",
+      "title": "Towards Membership Inference on the Pretraining Data of Diffusion Language Models",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [],
+      "bodyChars": 1306,
+      "excerpt": "Diffusion language models (DLMs) generate text through iterative masked-token denoising and have emerged as a promising alternative to autoregressive language models (ARLMs). Like ARLMs, DLMs may memorize sensitive or copyrighted training data, creating an urgent need for practical auditing methods. However, to the best of our knowledge, no prior work has investigated pretraining membership inference for DLMs. To address this gap, we present DL-MIA, the first systematic framework for pretraining membership inference in DLMs. Our key insight is that DLM pretraining jointly shapes token prefere…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这篇文章提供了一个研究论文的摘要，介绍了一个新的框架 DL-MIA，用于预训练语言模型的成员推断。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "64dd570942d2",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [],
+      "bodyChars": 530,
+      "excerpt": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation . Tags: schema-migrations , sqlite , sqlite-utils",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "49db077f2c0e",
+      "title": "新手交作业：M1 Max 64GB vs RTX 4080 32GB（魔改）跑 Qwen4-35B-A3B（Strata 0.2.28）实测，附 Mac 上 MTP 反而变慢的发现",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "hardware",
+        "money"
+      ],
+      "bodyChars": 4596,
+      "excerpt": "新手第一次发帖，看了论坛里双 7900 XTX、双 V100、4070 Ti SUPER、5060 Ti 几位大佬的帖子学到很多，手上刚好有一台 Mac 和一台 4080，就照着大家的测试口径跑了一轮，交一份作业。Mac 跑 Qwen4 的数据论坛里好像还没人发，希望对用 Apple Silicon 的朋友有点参考。 （数据整理和测试脚本由 AI 协助完成，数字均为实测。） 一句话总结 RTX 4080 32GB（魔改） ：UD-Q4_K_XL 全部 10,240 专家常驻显存，代码纯 decode 254～267 tok/s ，中文思考 267 tok/s ，Prefill 6,000～7,000 tok/s ，128K 下 decode 仍有 182 tok/s。 MacBook Pro M1 Max 64GB ：同一个模型，decode 稳定在 约 48 tok/s （4K 到 70K 几乎不掉），Prefill 约 450～540 tok/s 。能用，但长 prompt 首字要等很久（70K 要 2 分 22 秒）。 Mac 上开 MTP 反而慢了约 8% （草稿接受率只有 38%～78%），而 4080 上 MTP 接受率高达 85%～88%。 一、测试环境 项目 Mac PC 硬件 MacBook Pro 16\" M1 Max（32 核 GPU），64GB 统一内存，…",
+      "quality": 14,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "aa28d867fc22",
+      "title": "51bodila/all-uncensored-ai",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 20134,
+      "excerpt": "Your own uncensored AI on your computer or your phone. Free, offline and private: no account, no limits, no refusals. One command checks your device, picks the best of hundreds of ranked models (uncensored builds next to the makers' originals), installs and tunes it. On a phone you get the exact file and 4 steps, and every model is on 0xcodila.com/uncensored-ai . Cloud AIs refuse or hedge on plenty of harmless questions, and every chat goes to their servers. Choosing a local uncensored model yourself means comparing over 100 models and their quants against your VRAM, and then Ollama's 4K defa…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5bf982673243",
+      "title": "本地AI装机踩坑，精粤X99 8D3主板无法插多根32G内存条？主板选单路还是双路CPU，内存不兼容该怎么处理？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec",
+        "generate"
+      ],
+      "bodyChars": 5122,
+      "excerpt": "好，本期视频我们谈一谈论坛的一个话题。偶尔我们也跳一跳论坛用户的一些遭遇，来跟大家分享一下。谈一谈这个精粤 X99 8D3 插入 32G 内存失败，双路主板实在是过于幽默了。这个帖子是我们论坛的 ikum 用户发的。ikum 有这个等级，所以说评论区有些杠精会说：“我到底的论坛去发帖子，说什么华南金牌的板子不好，然后你就把我封号了；或者说京东某某店家的显卡不好，你就把我给封号了。怎么人家发这个精粤的就能发呀？”那这些问题我也给大家统一解答一下。 首先，ikum 不是专门为了发这个帖子注册的号，人家在论坛有等级、有积分、有其他的帖子，你打开他的账号就能看到有大量的交流。他不是一个注册了一天两天，或者注册了几个小时，就过来喷某某品牌的主板、显卡有问题，或者说某个平台有问题的账号。第二，你看看人家贴上了自己买的这个型号的实拍图，然后贴上了跟官方售后人员之间的交流。你看看，这应该是拼多多的官方旗舰店，有实际的沟通。就不管是你对还是你错，你遇到问题，消费者不懂，向官方交涉，官方客服给他回答，消费者不满意，满意或者不满意都可以发。这里就不是为了去黑某个商家，这是一个正常的抱怨。说商家不好，这很正常嘛，是不是？但是有些人进来就说：“华南金牌是垃圾，这个什么京东什么显卡是垃圾。”那你有购买记录吗？你有跟京东官方、跟华南金牌官方沟通的记录吗？你什么都不发，那我只能把你当成智障。我的平台是不允许任何…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "187113944217",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 4904,
+      "excerpt": "In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security. In his opening statement for a closed-door briefing with the House Intelligence Committee, Huang said that the company will adopt an “end-to-end compliance business model when delivering Nvidia AI infrastructure.” This means that the company will supply complete computer systems, rather than individual parts, to its cloud providers. Nvidia will retain ownership of these computer systems throughout their use and require clo…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "TechCrunch AI",
+      "domain": "techcrunch.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c1e5775dba32",
+      "title": "Why Nvidia's Business Interests Align with Open-Source AI (Eric S. Raymond)",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 158,
+      "excerpt": "Article URL: https://twitter.com/esrtweet/status/2130063069682290955 Comments URL: https://news.ycombinator.com/item?id=50834079 Points: 20 # Comments: 8",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "twitter.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "4125da109f9d",
+      "title": "APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [],
+      "bodyChars": 1618,
+      "excerpt": "When the expert weights of a mixture-of-experts (MoE) model exceed the combined capacity of CPU and GPU memory, uniformly lowering their precision can degrade model quality, while loading whole experts from SSD on demand can stall inference. The latter problem is particularly pronounced during prefill and concurrent decoding, when a single forward pass may activate more experts than memory can hold. We present APRO-MoE, an adaptive precision offloading system for local MoE inference. Its nested weight representation keeps an executable low-precision base for every expert in memory, so only pr…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a4d0c85f4bb4",
+      "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [],
+      "bodyChars": 1255,
+      "excerpt": "Agentic LLM workloads reuse long, growing contexts across many turns. Serving systems therefore cache KV tensors in a storage hierarchy of HBM, DRAM, and SSD, and overlap KV loading with prefill computation layer by layer. To decide which tier holds each KV, existing systems rely on reuse probability, keeping the KV most likely to be reused in the fastest tiers. We observe that under layerwise overlap, this criterion misses what causes GPU stalls: a lower-tier hit stalls the GPU only when loading falls behind computation, so the KV reused soonest may not need to reside in the fastest tier. We…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "462b575b722e",
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "benchmark",
+        "local",
+        "free"
+      ],
+      "bodyChars": 5712,
+      "excerpt": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2 思邈 2026-12-10 16:54:39 来源： 量子位 触觉训练数据暴涨近10倍 允中 发自 凹非寺 量子位 | 公众号QbitAI 大语言模型靠着互联网数据一路高歌猛进，但机器人的灵巧操作却迟迟难以抛出平滑的Scaling曲线。 今年以来，尽管机器人数据激增，但对于不同的硬件和本体来说，新增数据中的经验，未必能够被模型尽数吸收。 在数据量快速增长的另一面，一个更底层的命题浮出水面：通过优化跨硬件的数据对齐、质量审计与模态完整性， 模型是否能够从已有数据中榨取出更多可复用的物理经验，从而抬高Scaling曲线的斜率，让每一小时的数据带来更大的能力跃升？ 今日，破晓智能（PHANES AI）与哈尔滨工业大学（深圳）杨朔教授团队，正式联合发布并 全栈开源触觉灵巧操作模型TouchWAM 。 从官方放出的真机演示来看，这双灵巧手的手感已经相当细腻：给蛋糕挤奶油裱花并点缀草莓、把数据线精准插进移动电源接口、用锡纸将汉堡完整包裹后装进纸袋。 当灵巧手正夹着一片易碎的薯片，旁边有人突然伸手将其捏碎，指尖在受力突变的瞬间立刻微调力度，重新把残片稳稳攥住，没有掉落。 TouchWAM凭借精准预测与实时反应能力，基于8,048小时跨本体统一数据预训练，并在仿真与真机评测中全面登顶： 四项主流仿真基准全…",
+      "quality": 11,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "96e5b0067ed8",
+      "title": "中国城市制霸：点亮你去过的中国城市",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "generate",
+        "local",
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 680,
+      "excerpt": "还记得 中国制霸 么？ 这是一个开源的在线小游戏，你可以在简化的中国地图上用不同颜色标记居住、游玩、去过的地方，然后生成一张图片。 风格是这样的： 前几天，开发者 @ IdealistYu 同学在 发现频道 推荐了自己的作品，灵感来自中国制霸，但走写实路线，使用了真实的地图。 中国城市制霸 效果是这样的： 青小蛙简单录制了一段视频，标记起来非常顺手，可以直接通过触控板放大缩小地图范围。 整个过程，标记起来也简单，点击省份，放大地图，选择下一级单位，然后标记：居住、游玩、出差就好了。 一共有 370 座城市。 并且有彩蛋，当你点亮某一个省的全部地图时，会盖上「全制霸」印章： 是的，可以单独生成某一个省的分享图。 或者，你可以把链接分享给朋友，让对方直接在地图中查看： 还有 33 个成就卡牌可以解锁。 哎呀，青小蛙觉得，这样一个小地图游戏，还弄了这么多成就，真的非常完整啊。 开发者你说，你是不是让ai写的。 数据保存在本地，不会上传： 以及，开源项目，你可以自己搭建一个，但青小蛙觉得好像没有必要。 可能断网的地方，或者学校使用时需要吧，使用 MIT 授权，随便用。 最后，直接玩： 官网 GitHub 想要反馈的同学可以前往 发现频道 或者 GitHub。 原文：https://www.appinn.com/china-ex-city/ [ 点击前往获取链接 ] © 2026 青小蛙…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a634ba72ca13",
+      "title": "ollama v0.40.22-rc2 发布",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 560,
+      "excerpt": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127 mlxrunner: persist inactive conversation caches by @dhiltgen in https://github.com/ollama/ollama/pull/19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in https://github.com/ollama/ollama/pull/20157 Full Changelog : https://github.com/ollama/ollama/compare/v0.40.21...v0.40.22-rc0",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d144f5d457de",
+      "title": "The Open Data Behind Nemotron Models",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 8927,
+      "excerpt": "Back to Articles The Open Data Behind Nemotron Models Enterprise + Article Published December 10, 2026 Upvote 9 Will Jennings WillJenningsDC nvidia Michael Boone RestingCodeFace nvidia Timo Roman timoroman nvidia Reka Kovacs Rekak99 nvidia Jane Polak Scowcroft jscowcroft nvidia Vikranth Jeyakumar vjeyakumar nvidia Apoorv Chaudhary apchau94 nvidia Explore the released training data behind Nemotron 3 and 3.5 models, how it was built, and where to find it on Hugging Face. TL;DR Nemotron is among the industry’s most open model families, with Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d7c7c35bfa30",
+      "title": "Qwen4-35B-A3B 无审查版在 RTX 3060 12G 上的完整测试报告（Strata GGUF 路线，2026-12-10）",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 4113,
+      "excerpt": "平台：RTX 3060 12GB（360 GB/s）+ 125 GB 内存 + Ubuntu；引擎 Strata control 0.1.78 / q4_lite engine 0.1.77。 模型： SC117/Qwen4-35B-A3B-abliterated-UD-GGUF （UD-Q4_K_XL，37.14 GB，三文件 SHA256 全过）。 本报告全部数据为当日实测，含三档量化路线对比、思考档位、采样惩罚参数、预读/解码速度四组实验。 一、结论先行 指标 Compact (.strata) Balanced (.strata) UD-Q4_K_XL (GGUF) 短生成 decode 62.2 t/s 16.7 t/s 88~105 t/s 10K 上下文 decode — 8~17 t/s 40.6 t/s 10K prefill 127 t/s 127 t/s 1705~2000 t/s 读图 — 20.1 s 4.8 s 上下文 128K 128K 256K 核心发现：同样 12G 卡，原生 .strata 档位（Balanced/Compact）远不如 GGUF 分层路线 ，因为后者启用了三层分层机制（见第三节），而 .strata 路线没有。论坛 TID 3619 的 7900 XTX 24G 也只到 68 t/s，本配置在 12G 卡上反超。 二、为什么快…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7916776c6ad1",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "benchmark",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 10667,
+      "excerpt": "Agents that can take action need a bouncer: something to verify that each tool call is genuinely requested, not a line slipped in. Usually this is an LLM judge or a prompt-injection classifier that only scans the input. LLM calls are getting pricey, and one way to minmax is to hand over some work to decision models , with latency perks, as they quickly pump out probability-based yes/no decisions. Cloudflare lists agent guardrails as a Clef use case , TypeSafe publishes a Jev tool-call safety gate , and Gemini is wired into a set of codelab guardrails . So far, it’s unclear how they compare in…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cf110853a2fa",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 8024,
+      "excerpt": "Back to Articles Training the next Olmo with Google Cloud TPUs Enterprise Article Published December 10, 2026 Upvote 9 Kyle Wiggers Ai2Comms allenai In collaboration with Google Cloud, we’re exploring how advances in model architecture, training methodology, and large-scale AI infrastructure can enable more capable and efficient open models. Since the first Olmo in February 2024, every Olmo release has included its weights, training data, and code. That openness has enabled an entire ecosystem of AI researchers to find and fix problems that would otherwise stay hidden in closed models. As we…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "723797c9c593",
+      "title": "Claude likes to silently change your contracts",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 5650,
+      "excerpt": "ai and ml Claude likes to silently change your contracts When asked to write legalese, Anthropic's models are more likely to treat a spec as a mere starting point Thomas Claburn Thomas Claburn AI AND SOFTWARE REPORTER Published mon 7 Dec 2026 // 23:52 UTC Make us preferred on Google READ MORE Pour one out for TensorFlow as Google stops working on its groundbreaking ML library 2 hours ago Frontier AI agents keep mum about past indiscretions 9 hours ago Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity 17 hours ago Most workers say babysi…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "HN 检索（本地推理生态）",
+      "domain": "theregister.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ec6423acf975",
+      "title": "两张3090 48g，还是两张4080s 32g？都是魔改水冷",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "lowspec",
+        "local"
+      ],
+      "bodyChars": 215,
+      "excerpt": "之前到货的两张r9700 32g退了，涡轮卡声音实在太大了，受不了， 打算买两张水冷的，找了一个三年质保的商家，大神们能帮忙看一下，是两张4080s 32g，成本33000，还是两张3090 48g魔改，成本45000 3090的优势是显存大，而且可以用nvlink但是是矿卡体质，4080算力比较小，但是比较新，而且原生支持fp8 我这两张卡主要是用来跑本地大模型的，主要就是蔚来的千问4 flash，非常感谢各位大神",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c0fec8438a1c",
+      "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1282,
+      "excerpt": "Language agents are expected to adapt to local procedures by reusing recorded experience instead of being retrained. When such an agent errs, end-to-end scores cannot tell whether it lacked the right experience or failed to use it. We study the second case: given relevant experience, does a model take the action it implies? Experience often records cases rather than rules, so the model must infer the rule and judge whether it applies. ExperienceReaderBench (ERB) contains 384 pairs of situations from 128 fictional teams that differ in one detail, such as who sent a request, and need different…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ba505a4e132f",
+      "title": "Teaching Masked Diffusion Language Models to Say Nothing",
+      "category": "bench",
+      "subcategory": "selection",
+      "tags": [],
+      "bodyChars": 1061,
+      "excerpt": "Masked diffusion language models (MDLMs) must fill every supplied mask position, even when the target text does not require every position to be filled. Without the ability to abstain from filling unnecessary positions, MDLMs fail almost completely at structured template infilling. Recent work addresses variable-length generation via special and tokens to resize the sequence, but dynamic resizing requires sequential edits and struggles when many sparse slots must be filled simultaneously. To address this, we keep the template fixed and introduce Token Abstention Training (TAT), which teaches…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cb22ae03c276",
+      "title": "What Is a Domain Theory Worth? Data Efficiency of Rule-Compiled Networks Trained by Abductive Local Credit",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 1873,
+      "excerpt": "Many problems come with expert rules but few labelled examples. We ask what such rules are worth to a neural network, measured in data, parameters and computation. Rules written as AND/OR/m-of-n theories are compiled into a network whose units carry a learned certainty and a possibly non-monotone verdict. The network is trained by abductive local credit: the repair logic of symbolic theory revision assigns targets to its rule units, example by example, and each unit learns toward its target with a local delta rule. No gradient is propagated during training; the feedback weights are initialise…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9dac62b45b81",
+      "title": "Nearly Optimal Regret for Decentralized Online Riemannian Optimization",
+      "category": "bench",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1515,
+      "excerpt": "Decentralized online Riemannian optimization on Hadamard manifolds arises in decentralized learning problems with intrinsically non-Euclidean decision spaces. Existing first-order methods typically yield curvature-dependent regret bounds of order $\\mathcal{O}(N^{5/4}ρ^{-1/2}\\sqrt{ζT})$ for geodesically convex losses, where $N$ is the number of agents, $ρ$ denotes the spectral gap of the communication matrix, $T$ is the time horizon, and $ζ$ is a curvature-dependent factor. To overcome this limitation, we propose Decentralized Manifold Implicit Online Gradient Descent (DMI-OGD), a fully decent…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
