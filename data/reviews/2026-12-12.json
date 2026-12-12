@@ -1,0 +1,482 @@
+{
+  "day": "2026-12-12",
+  "reviewedAt": "2026-12-12T03:39:24.473Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定 · 1-6 第 1 次（@cf/meta/llama-3.1-70b-instruct）调用失败：审查模型返回 HTTP 408 {\"errors\":[{\"message\":\"AiError: AiError: Request timeout (58315bfc-245c-4fb9-b32f-3433ce165f6b)\",\"code\":3046}],\"success\":false,\"result\":{},\"messages\":[]}",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 19,
+  "blocked": [
+    "f4c83f2fb26f",
+    "cdb713280ca9",
+    "0381ca620eda",
+    "b35b31c9f2de",
+    "72484775e759"
+  ],
+  "survivors": 14,
+  "items": [
+    {
+      "slug": "036a2fb2aacd",
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "category": "apps",
+      "subcategory": "video",
+      "tags": [
+        "generate",
+        "local",
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 7330,
+      "excerpt": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜 十三 2026-12-11 21:53:48 来源： 量子位 SenseNova Realita 金磊 发自 凹非寺 量子位 | 公众号 QbitAI AI生成视频 这事儿，现在都已经可以 边播边改 了！ 就比如下面这段视频，坐在咖啡厅里的小姐姐，从开口说话到做各种肢体动作，都是AI实时生成的。 而我们一开始交给AI的，也就只有一张照片。 视频地址： https://mp.weixin.qq.com/s/vKaHYWAEEVmQquNjZESFgA 更有意思的是，在她说话的过程中，我们还能随时给AI发去新的动作指令—— 让她打个招呼，她就抬起手挥一挥；让她比个心，她也能在镜头前做出相应的动作。 整个过程不需要停下来重新生成视频，画面可以接着往下播，颇有种在屏幕另一端跟人视频聊天的感觉。 而这背后的AI，便是商汤正式开源的实时交互数字人生成模型——SenseNova Realita，与之同步上线的还有实时视频交互SenseNova Realita API。 据了解，这次的新模型可以做到 24fps 实时视频生成，动作指令最快每 0.7秒 更新一次。 而且，在商汤的长时生成测试中，仅在开场进行一次初始化，模型就能连续稳定生成 超过24小时 ，人物的长相、穿着以及背景环境仍能保持高度一致。 甚至，画面中的主角也不局限于…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "f4c83f2fb26f",
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "benchmark",
+        "free",
+        "local"
+      ],
+      "bodyChars": 4367,
+      "excerpt": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的 henry 2026-12-11 22:12:47 来源： 量子位 两款语音模型，一并放送 henry 发自 凹非寺 量子位 | 公众号 QbitAI 我们美国「豆包」，有他自己的节奏！ 就在今天，眼瞅着OpenAI和Anthropic谣传已久的新旗舰双双开鸽，谷歌也是直接大胆放心开更，一口气端出来三样新东西： 两款语音模型 Gemini Transcribe 1 和 Gemini Transcribe Live 1 （分别负责录音文件转写和实时语音转录） ，以及DeepMind的新分子生物学模型 AlphaFold Kinome 。 先说一个我个人最关心的，也是最直观的升级： YouTube最恶心的自动字幕，从今天起已经开始 （包括Shorts） 由新模型生成，大快人心！ 生产力方面，Gemini Transcribe 1单次最长支持8小时音频，播客、访谈、长会议记录都能直接丢进去，不用再切成一段段处理。 价格上，一小时录音转录也只消 0.19美元 （约合人民币1.4元） 。 不仅比上一代便宜了近 37% 、速度还快了 30% 。 主打实时语音和电话流的Live 1也直接站上了Voice Arena流式榜第1。 对于国内家人们，两款模型都原生支持 普通话和粤语 。据透露，普通话的识别准确率比英语要差一些，大…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
+      ]
+    },
+    {
+      "slug": "d003295f8fd7",
+      "title": "amitshekhariitbhu/llm-inference-engineering",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 27052,
+      "excerpt": "LLM Inference Engineering Learn LLM Inference Engineering step by step - from KV cache, PagedAttention, and continuous batching to vLLM, SGLang, and GPUs. --- Prepared and maintained by the Founder of Outcome School: Amit Shekhar --- Note: This series will continue to grow as I write more blogs and create more videos on new topics. Keep learning. --- Part 1: The Basics Everything in inference optimization builds on one fact: an LLM generates text one token at a time. Let's understand that generation loop and the two phases behind it first. --- Autoregressive Models In this blog, we will learn…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "cdb713280ca9",
+      "title": "GPT-6.3 Astra",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 2596,
+      "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notab…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有数据和步骤，标签为空。"
+      },
+      "blocked": [
+        "模型复核不通过（没有数据和步骤，标签为空。）"
+      ]
+    },
+    {
+      "slug": "7c86ae7523e8",
+      "title": "【第二期】《一根线画出一整天》HY4 VS Minimax M4",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "benchmark",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 363,
+      "excerpt": "HY4 VS Minimax M4 动画制作能力实测。感觉Minimax M4要吊打HY4了，不愧是 2.74 万亿参数开源第一。 提示词 请制作一支 30 秒、16:9 横版的纯 JavaScript 动画短片，主题是：《一根线画出一整天》。 核心创意：一根线不停地向前延伸，画出一个普通人的一天。镜头跟着线头移动，上一幕留下的线自然成为下一幕的结构。 画面有艺术感、故事感和电影感。请自行完成整个作品的创意，包括中文旁白脚本、视觉设计、画面素材、动画、转场、音效和配乐，让最终成片尽可能接近专业制作水准。 HY4 在 YouTube 打开视频 Minimax M4 在 YouTube 打开视频 【第一期】Qwen 4.0 Max preview VS DeepSeek 4.1 Flase 1017",
+      "quality": 11,
+      "practical": 4,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "dfd2e4423ea2",
+      "title": "Jonnyhlkw/muse-xkit",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "free",
+        "local",
+        "agent"
+      ],
+      "bodyChars": 10422,
+      "excerpt": "muse-xkit — free, login-free X toolkit for Muse & AI agents ! GitHub stars ! GitHub forks ! License ! Python 让你的 AI Agent 免费读 X：不用 X API 密钥、不用账号 cookie。读帖全文、看评论、扒账号时间线、关键词搜索，一条命令一个入口；每条能力背后是多通道回退链（FxEmbed、Nitter 公开实例、本地 SearXNG、Exa 语义索引、RSSHub、浏览器兜底），哪条通道死了自动落下一条，status 命令一键看全部通道死活。 English summary: xkit gives an AI agent free, read-only access to X (Twitter) without an X API key and without account cookies. Read posts, read comments, scrape timelines, search X, track X trending topics and keyword velocity, and pull Chinese-platform hot lists through one CLI; every capability sits on a fallba…",
+      "quality": 6,
+      "practical": 6,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "51f2b3cffcab",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "lowspec",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 18120,
+      "excerpt": "Back to Articles Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? Published December 11, 2026 Update on GitHub Upvote 15 ben burtenshaw burtenshaw Kashif Rasul kashif Part 2 of a blog series on how to build Agent Swarms from scratch. Read part 1 . In this series, we want to train agents to collaborate in multi-agent systems. We want to do it locally, and we want to do it cheaply, so that it can be fun! In Part 1, each of four small agents received one number, and training helped them share their numbers and return a sorted list. That shows a small model ca…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容为关于Agent Swarms的博客系列，提供了实践性内容和实验步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "0381ca620eda",
+      "title": "Why dim software factories are the way forward",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 5370,
+      "excerpt": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling across the seams of a car body without catching. The ad heralded a shift: Toyota wasn’t simply building in a better inspection at the end of the line. It had overhauled its entire factory system, moving from building for volume and fixing what broke to getting i…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "MIT Tech Review",
+      "domain": "technologyreview.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为转述汽车行业的历史和制造过程，没有提供实践性内容或实验步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为转述汽车行业的历史和制造过程，没有提供实践性内容或实验步骤。）"
+      ]
+    },
+    {
+      "slug": "b8529b220af8",
+      "title": "Show HN: I found a use for the Touch Bar – my Claude and Codex limits",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 11353,
+      "excerpt": "TouchBar Layers English · Русский Your ChatGPT Codex and Claude limits, live on your MacBook's Touch Bar. Finally a good use for the Touch Bar: see how much of your Codex and Claude subscription is left and when it resets, at a glance, without opening a single settings page. Hold Fn to flip to a few more handy layers: a status strip, an app dock, or the stock macOS controls. Free and open source. No paid tools, no Keychain access, no tokens touched. Why If you live in Codex and Claude Code, the question you ask most often is \"how much do I have left, and when does it reset?\" The answer is bur…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "Hacker News Search",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容为展示了一种使用Touch Bar的实用工具，提供了具体的使用步骤和代码。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "b35b31c9f2de",
+      "title": "Advice for new people in ML",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 12544,
+      "excerpt": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026. This workshop is designed for people attending their first ML conference in how to establish themselves in the research community, and to grow into successful contributors. I wanted to use this chance to write up the playbook I’ve told many people on getting noticed, which revolves around building in public. I’ve had this in my mind for a long time, but only shared pieces of it across disparate emails and Tweets. In preparing for this, I also crowdsourced advice from a set of people who I know spend a lot of effort on men…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "Interconnects",
+      "domain": "interconnects.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为给新人在ML领域的建议，没有提供实践性内容或实验步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为给新人在ML领域的建议，没有提供实践性内容或实验步骤。）"
+      ]
+    },
+    {
+      "slug": "86bce22a4d28",
+      "title": "本地 35B 模型也能做 3D：DSH + Qwen4-35B-A3B 纯对话生成玻璃沙漏倒计时页面（实测） 感觉比不少云端模型效果都要好",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 2378,
+      "excerpt": "所有配置与运行信息均于发帖前从本机实机查询（系统 API、DSH 配置文件、CDN 探测），非记忆复述；无法查证的项目已明确标注「未验证」。 TL;DR 用 DeepSeek Harness（DSH）接入本地模型 Qwen4-35B-A3B（NVFP4 量化，256K 上下文，本机 127.0.0.1 推理端点），两轮对话纯文本生成一个单文件 3D 玻璃沙漏倒计时页面：Three.js 真玻璃透射材质、体积守恒沙流模拟、精准 60 秒倒计时、点击翻转重置。机器是一张 16GB 显存的消费级显卡。 一、机器配置（实机查询） 项目 配置 CPU Intel Core i5-14400F（10 核 16 线程） GPU NVIDIA GeForce RTX 5060 Ti，16GB 显存（驱动 617.42） 内存 32GB（系统可用 31.8GB） 主板 七彩虹 B760M-G WHITE WIFI D5 系统 Windows 10 专业版（build 19045） Node.js v24.14.0 二、本地模型（来自 DSH 实际生效配置） 项目 值 会话默认模型 local_basalt_128 / qwen4-35b-basalt 模型全名 Qwen4-35B-A3B NVFP4 Basalt（MoE，A3B） 上下文窗口 262144（256K） 推理端点 http://12…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容为展示了一种使用本地模型和DSH生成3D玻璃沙漏倒计时页面的实践，提供了具体的配置和运行信息。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "a634ba72ca13",
+      "title": "ollama v0.40.22 发布",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "local",
+        "lowspec",
+        "free"
+      ],
+      "bodyChars": 1991,
+      "excerpt": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt. Paging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the filesystem, while Ollama keeps at least 5% of the disk free. To change the size, expiration, or location, or to turn paging off, see the FAQ . DeepSeek V4.1 Flash DeepSeek's deepseek-v4.1-flash is n…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容为发布了ollama v0.40.22的更新日志，提供了具体的新功能和配置信息。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "27854e15b10d",
+      "title": "本地模型实战：用 35B 本地大模型 + DSH 做了一个可交互的 3D「瓶中船」（很精致的瓶中船）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "generate",
+        "hardware",
+        "benchmark"
+      ],
+      "bodyChars": 1160,
+      "excerpt": "ship_in_bottle_3d.html 全程由本地模型驱动 DeepSeek Harness（DSH）完成的一个 3D 网页作品，发出来给大家看看本地 AI 的实战能力，也附机器配置和运行数据。 作品是什么 单个 HTML 文件（约 650KB，内嵌 Three.js r147 与全部几何数据），双击即玩，完全离线，不用装软件、不用开服务器。不是视频、不是图片序列——真实 WebGL 实时渲染，所有物体都是有真实三维几何的结构。 能做什么 左键拖拽 360° 旋转、滚轮缩放，手机触摸旋转/双指缩放 顶部、侧面、背面随便看，能凑近观察瓶内帆船细节 无操作时镜头缓慢自动环绕展示，一操作立即让位 持续动态（停下鼠标也在动） 瓶内海面持续自然波浪；帆船随浪浮沉、俯仰、横摇 帆布受风三维形变、船顶旗帜飘动；船周细微浪花、水面高光随波变化 玻璃反射随视角实时变化；空气中微尘漂浮 场景 横卧透明玻璃酒瓶（折射/高光/反射）、软木塞、古典三桅木质帆船（桅杆/帆布/缆绳/旗帜/栏杆/舵轮）、瓶内微缩海洋、深色实木底座 + 黄铜鞍座托架 + 黄铜铭牌、暖色展柜灯光。 机器配置 CPU：Intel Core i5-14400F GPU：NVIDIA GeForce RTX 5060 Ti（16GB） 内存：32GB 系统：Windows 10 专业版 模型情况（全本地，零云端） 模型：Qwen4…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d6462eee7fe2",
+      "title": "分享一个B站挺火的X99-TF 6.0定制BIOS",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec"
+      ],
+      "bodyChars": 1367,
+      "excerpt": "下载地址 https://github.com/snow930/SnowMod-X99BIOS/tree/main/Huananzhi-X99-TF-V6.0 华南金牌 X99-TF V6.0（定制版 BIOS） 适用主板：HUANANZHI X99-TF V6.0（Intel C612，16 MB SPI Flash，$FID = HN368001） 验证状态： ️ 暂未实机测试 快速入口： 下载 Release 刷写套件 (X99-TF-V60-flash-kit.zip) ｜ 固件库主板页 基于华南金牌 X99-TF V6.0 官方 BIOS TFV60.bin（2026-04-17，$FID = HN368001）深度定制。保留 V6.0 原厂全部硬件特性与原生 ReBAR，加入中英对照与批注菜单、动态 E5 v3 全核鸡血、IA/CLR/SA 三路负压（A134C001 v5）以及隐藏超频与内存菜单解锁。 刷完能带来什么？ E5 v3 全核动态鸡血 + E5 v4 直插兼容：精准清理 0x306F2 微码并保留 0x406F1（rev 0x0B00002E，Broadwell-EP E5 v4 正式版），开机自动解锁全核睿频（默认 0 自动满血，也可在菜单手动限频）并放宽功耗墙，插 E5 v4 自动跳过倍频解锁。 三路独立负压调节 + 隐藏菜单解锁：内置 A134C00…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d75451a7e7c9",
+      "title": "MANMAY01-bug/local-llm-chat-ui",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 9480,
+      "excerpt": "🪟 windows-local-llm-chat-ui A portable Windows .exe that turns any .gguf model into a browser chat — no install, no cloud, no API keys. ![Platform ](https://www.microsoft.com/windows) ![Portable ](#-quick-start) ![Offline ](#-privacy) ![GGUF ](#-picking-a-model) ![License: MIT ](LICENSE.txt) [Quick Start](#-quick-start) · [The files](#-the-files) · [How it works](#-how-it-works) · [Models](#-picking-a-model) · [Troubleshooting](#-troubleshooting) --- What this is A single portable Windows executable for running GGUF language models locally. You launch it, pick a .gguf file you already downlo…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "72484775e759",
+      "title": "TRACE Act 法案 : 做KYC真實身分驗證，要求在下載 open-source／open-weight AI 模型時",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 427,
+      "excerpt": "AI駭客和病毒太多了? TRACE Act 法案真的會實施嗎？ TRACE Act 美國跨黨派法案，2026-12-10 由眾議員 Gottheimer 與 Moolenaar 提出 內容：要求在下載 open-source／open-weight AI 模型時做真實身分驗證（real-name / KYC），目標平台正是 GitHub 與 Hugging Face。 TRACE提案針對模型託管平台 發起人列舉了 Hugging Face 和 GitHub 等平台作為案例，這些平台必須登記使用相關工具的使用者。他們的公告稱，此舉旨在建立一份記錄，供調查人員在網路攻擊中使用人工智慧工具時使用。該方案涵蓋上傳和下載兩個方面，將分發和使用都納入政策討論範圍。 此次進展涉及擬議立法的引入。它並未對大學下載模型或實驗室發布研究軟體設定TRACE註冊的截止日期。對研究機構而言，其直接影響在於研究團隊取得和分發這些資料的平台可能會改變。",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [
+        "内容过少（摘要 31 字，要求至少 40 字）"
+      ],
+      "warnings": [],
+      "agent": null,
+      "blocked": [
+        "内容过少（摘要 31 字，要求至少 40 字）"
+      ]
+    },
+    {
+      "slug": "7879e0a3d354",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "category": "local",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 126,
+      "excerpt": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 914 # Comments: 179",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "openface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f3238910b932",
+      "title": "所谓的品位无非是一种AI层面的霸凌",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "free",
+        "money"
+      ],
+      "bodyChars": 1454,
+      "excerpt": "在人工智能的全球竞赛中，最难逾越的壁垒往往不是单纯的芯片制程或算法公式，而是先发者凭借资源优势刻意构建的护城河。在中美 AI 分庭抗礼的当下，这种筑墙逻辑表现得尤为明显：美国凭借不受限的高端算力、充沛的华尔街资本以及成熟的高毛利企业级软件市场，在“冲顶路线”上积累了深厚的战略余裕。当纯粹的参数与算力比拼越来越容易被工程优化追平时，硅谷头部实验室开始转向一种更隐蔽、更体面的筑墙方式——将只有资本巨头才能负担的天价版权和解金、排他性的西方主流媒体与出版商数据买断，以及少数精英定义的“品位”与“AI 宪法”，包装成行业唯一的最高准则。这看似是对知识与安全的纯粹敬畏，实则是利用先发红利与外部芯片封锁的双重优势，在技术之外再竖起一道高昂的制度与审美围墙，把资源受限的后来者挡在核心生态之外。 一旦这种刻意构建的护城河被赋予了道德与审美的光环，它就不可避免地滑向一种隐蔽的霸凌。在商业规则上，这是典型的“抽梯子”：美国头部厂商在早期野蛮生长时期，同样无差别地抓取过全网语料与开源数据，吃尽了低门槛的原始红利；等到自己体量庞大、足以靠高昂的订阅费回血时，便迅速拉高“正版数据洁癖”与“合规安全门槛”，用重资产筑起后来者难以企及的准入壁垒。在文化与话语权上，这更是一种高高在上的规训：当中国 AI 团队在算力受限的条件下，务实地重仓数学、代码等具备“可验证性”的推理基座，并全力打磨工程落地时，这套体系在部…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 AI 危机与机遇",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "eac1983619ba",
+      "title": "Anthropic粉丝认为Claude代表了人类道德和品味高地，狂踩中国AI大模型，遭论坛网友群嘲！看看什么是物以类聚，人以群分！",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "generate"
+      ],
+      "bodyChars": 4855,
+      "excerpt": "我是没有想过有一天，我会对着这个摄像头 OBS 录屏，用做技术视频的方式，在老特说这个频道发表科技跟时政相关的话题。我们论坛有位大神叫做 @ 觀影說歷史 ，他在 AI 危机板块发布了一个 帖子 ，叫做《中国 AI 模型的困境才刚刚开始》。这个帖子发布几个小时，就在论坛引起了轩然大波，无数人在底下发帖嘲讽他、调戏他。然后我们论坛的超级版主 Tony Wang 在版主群里说，其他版主不要封他的号。因为一个人发表帖子，不管观点跟我们版主的喜好一致或者不一致，与论坛的总体价值是否一致，这都不重要，只要他不违反公序良俗、不违反法律——我们在中国要遵守中国的法律——那就应当是自由的。我认同这个观点，而且一直以来我也是这么管理论坛的。说中国的 AI 模型不好、困境才刚刚开始，我认为很正常。有人看衰中国 AI，有人看高中国 AI，这都要允许讨论。 就像很多人因为技术问题跟我不同调，跑到论坛发帖来打我的脸，但是很多做到的人都被我置顶、加精了；做不到的人，就继续被我在下一个视频中嘲讽。也有很多人纯粹就是因为装逼，我嘲讽他们买不起 3060，却在这里以 RTX Pro 6000 拥有者一样的姿态装逼。有人就直接到论坛发：“我四卡 RTX Pro 6000，就问能不能打你的脸？”“我 8 个 DGX Spark，就问能不能打你的脸？”发到装备秀板块，拍图还拍得不错，蛮有艺术品味的。那咱就给别人加精、置顶…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 AI 危机与机遇",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
