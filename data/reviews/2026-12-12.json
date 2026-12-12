@@ -1,8 +1,8 @@
 {
   "day": "2026-12-12",
-  "reviewedAt": "2026-12-12T03:39:24.473Z",
+  "reviewedAt": "2026-12-12T12:00:01.260Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定 · 1-6 第 1 次（@cf/meta/llama-3.1-70b-instruct）调用失败：审查模型返回 HTTP 408 {\"errors\":[{\"message\":\"AiError: AiError: Request timeout (58315bfc-245c-4fb9-b32f-3433ce165f6b)\",\"code\":3046}],\"success\":false,\"result\":{},\"messages\":[]}",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,15 +15,17 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 19,
+  "total": 32,
   "blocked": [
+    "036a2fb2aacd",
     "f4c83f2fb26f",
     "cdb713280ca9",
-    "0381ca620eda",
-    "b35b31c9f2de",
+    "530ccbe1b011",
+    "38653745bc2a",
+    "da39a3ee5e6b",
     "72484775e759"
   ],
-  "survivors": 14,
+  "survivors": 25,
   "items": [
     {
       "slug": "036a2fb2aacd",
@@ -45,10 +47,12 @@
       "hard": [],
       "warnings": [],
       "agent": {
-        "verdict": "pass",
-        "reason": "内容有实测数据和复现步骤。"
+        "verdict": "fail",
+        "reason": "内容为新闻转述，没有提供实测数据或步骤。"
       },
-      "blocked": []
+      "blocked": [
+        "模型复核不通过（内容为新闻转述，没有提供实测数据或步骤。）"
+      ]
     },
     {
       "slug": "f4c83f2fb26f",
@@ -71,10 +75,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "只有新闻转述，没有数据和步骤。"
+        "reason": "内容为新闻转述，没有提供实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
+        "模型复核不通过（内容为新闻转述，没有提供实测数据或步骤。）"
       ]
     },
     {
@@ -98,7 +102,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容有实测数据和复现步骤。"
+        "reason": "内容为技术教程，提供了实践步骤。"
       },
       "blocked": []
     },
@@ -121,10 +125,185 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "没有数据和步骤，标签为空。"
+        "reason": "内容为新闻转述，没有提供实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（没有数据和步骤，标签为空。）"
+        "模型复核不通过（内容为新闻转述，没有提供实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "530ccbe1b011",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 63185,
+      "excerpt": "Today’s model launch came a bit late, but the timing was perfect: With the very mixed reviews of GPT 6.2 last month , and Neon taking significant market share , OpenAI was due for a major correction, and by all accounts it has delivered: View post on X ↗ The full details are below — unlike some looksmaxxers , we would not go so far as to say that it has fully closed the gap with Gemini and Claude, but it has come a long long way, and even if the benchmarks are mostly just equalizing, the new features, from the 10x cost efficiency ( visualized here ): View post on X ↗ to the native audio: View…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为新闻转述，没有提供实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为新闻转述，没有提供实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "68efd11141a7",
+      "title": "Show HN: Danish public transport isochrones computed in the browser",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 494,
+      "excerpt": "After the Swiss version, thought it would be relevant to port for other countries, starting with the danish version. It's powered by an open-source in-browser transit routing lib that I wrote a few years ago. Essentially ships a compact representation of a day worth of timetable data and runs the Raptor algorithm locally, which enables more interesting viz that if you had to ping a server every time. Comments URL: https://news.ycombinator.com/item?id=50839235 Points: 60 # Comments: 9",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "isochrone.dk",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容为技术项目展示，提供了实践步骤和数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "57662672f3bd",
+      "title": "Show HN: My experiment in adapting HackerTube's model to other fields",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 3733,
+      "excerpt": "Personally, I find ‘commercial’ recommendation engines and content discovery apps really s̶u̶c̶k̶ frustrating. HackerTube ( https://news.ycombinator.com/item?id=50319510 ) showed the experience can be better. So why can't this approach work elsewhere? HackerTube works because it uses recommendations from one good source. But there’s no equivalent if I wanted to go deep on something like music production or audio engineering. In these fields the recommendations are spread out across pockets of sub communities. So I decided to experiment with an alternative approach. It uses YouTube’s public pl…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "producertube.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "条目描述一个实验，提供了具体的实施步骤和原理。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "53d9ddb67c36",
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 856,
+      "excerpt": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen. The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so it runs 24/7 on 1 GB RAM without reloading tabs). It's designed as a PWA so works full screen by \"Adding to home screen\" from Safari. Nothing too crazy but gave a 2nd life to my old iPad - I just plug it to power, mount it to the wall and open this PWA 24/7. A friend saw this and asked for a zero-setup version that connects natively to Apple Photos and…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "Show HN (AI)",
+      "domain": "hzqtc.github.io",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "条目描述了一个实用的项目，提供了具体的实施步骤和代码。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "38653745bc2a",
+      "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 140,
+      "excerpt": "Article URL: https://github-unwrapped.netlify.app Comments URL: https://news.ycombinator.com/item?id=50854266 Points: 57 # Comments: 34",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "github-unwrapped.netlify.app",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "条目内容过于简单，没有提供具体的实施步骤或原理。"
+      },
+      "blocked": [
+        "模型复核不通过（条目内容过于简单，没有提供具体的实施步骤或原理。）"
+      ]
+    },
+    {
+      "slug": "67db95864de2",
+      "title": "nyldn/claude-octopus",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "local",
+        "free"
+      ],
+      "bodyChars": 61131,
+      "excerpt": "🐙 Claude Octopus Every AI model has blind spots. Claude Octopus supports twelve external provider integrations — Codex, Antigravity CLI, Copilot, Qwen, Ollama, Perplexity, OpenRouter, OrcaRouter, OpenCode, Cursor CLI, Grok, and Kimi Code — alongside the built-in Claude Code host, with consensus gates that flag disagreements before you ship. Claude-native first, Octopus for escalation. Use Claude-native /init , /review , and /security-review when Claude is enough. Use Octopus when you want multiple model opinions, adversarial review, or stricter multi-LLM workflows. > Claude Octopus is an ind…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "条目描述了一个工具，提供了具体的功能和使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "2026 全球主流 AI 大模型实测盘点",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent",
+        "benchmark",
+        "free",
+        "money"
+      ],
+      "bodyChars": 15734,
+      "excerpt": "Matrix精选 2026年12月11日 25 分钟阅读 每月花几千块订阅全球 12 家 AI：2026 大模型年终实测盘点，附避坑攻略 主作者 潦草学者 少数派作者 个人公众号：@潦草学者；Newsletter：草稿拾遗；关注领域：效率工具 AI 个人成长 潦草学者 潦草学者 少数派作者 个人公众号：@潦草学者；Newsletter：草稿拾遗；关注领域：效率工具 AI 个人成长 联合作者 潦草学者 少数派作者 个人公众号：@潦草学者；Newsletter：草稿拾遗；关注领域：效率工具 AI 个人成长 潦草学者 潦草学者 少数派作者 个人公众号：@潦草学者；Newsletter：草稿拾遗；关注领域：效率工具 AI 个人成长 个人公众号：@潦草学者；Newsletter：草稿拾遗；关注领域：效率工具 AI 个人成长 25 分钟阅读 微信扫码分享 点击下方按钮可复制链接 利益相关声明：文中包含营销（如促销活动）和推广（如返利链接）信息 Matrix 首页推荐 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。 文章代表作者个人观点，少数派仅对标题和排版略作修改。 AI 辅助创作声明：本文封面图由 GPT 生成；正文写作过程中使用了 Gemini 4 Neon 辅助整理思…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "条目内容主要是新闻转述，没有提供具体的实施步骤或原理。"
+      },
+      "blocked": [
+        "模型复核不通过（条目内容主要是新闻转述，没有提供具体的实施步骤或原理。）"
       ]
     },
     {
@@ -147,7 +326,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "内容有实测数据和复现步骤。"
+        "reason": "条目描述了一个实验，提供了具体的实施步骤和结果。"
       },
       "blocked": []
     },
@@ -171,10 +350,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容有实测数据和复现步骤。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -197,10 +373,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容为关于Agent Swarms的博客系列，提供了实践性内容和实验步骤。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -221,13 +394,8 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "内容为转述汽车行业的历史和制造过程，没有提供实践性内容或实验步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（内容为转述汽车行业的历史和制造过程，没有提供实践性内容或实验步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "b8529b220af8",
@@ -248,10 +416,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容为展示了一种使用Touch Bar的实用工具，提供了具体的使用步骤和代码。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -272,13 +437,29 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "内容为给新人在ML领域的建议，没有提供实践性内容或实验步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（内容为给新人在ML领域的建议，没有提供实践性内容或实验步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9f70f7e4e378",
+      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 2156,
+      "excerpt": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world. It's not a heaps serious idea, but I think it could be really fun! I've contributed to GollyGang/Ready, a VTK/OpenCL app that runs RD simulations from .vti scene files. With Claude Code, I turned a…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Show HN (AI)",
+      "domain": "rdui.app",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "86bce22a4d28",
@@ -299,10 +480,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容为展示了一种使用本地模型和DSH生成3D玻璃沙漏倒计时页面的实践，提供了具体的配置和运行信息。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -325,10 +503,29 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容为发布了ollama v0.40.22的更新日志，提供了具体的新功能和配置信息。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c24af675e00a",
+      "title": "双12本地AI显卡简评：5060Ti 16G最有性价比，3080 20G也不错，W7800/4090 48G/4080S 32G/50670Ti/DGX SPark",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "hardware",
+        "generate",
+        "local"
+      ],
+      "bodyChars": 3406,
+      "excerpt": "今天是双 12，我们不是为了赶这个节日，因为已经过去了，就是赶在年底之前再发一期视频。年底的时候应该还会再发一期，这应该是倒数第二期，讲一讲最近的硬件。我们隔个十天半月就发一次，更新一下情况。 我最近看了一下，最有性价比的还是 5060 Ti 16G。这个 16G 的卡，带宽比 4060 高 50%，然后带 NVFP4。你要说它跑大模型、跑 ComfyUI 的效率，不比 3080 20G 这种洋垃圾差。它还是新卡，京东自营要 6,600，实际上在拼夕夕上 5,500 左右能买到新卡。不管一线、二线，5060 Ti 这种卡没有什么技术含量，你就去买二线品牌的，不用担心。它只要是新的，在拼夕夕上没人敢卖给你假货。拿到手之后看它的条码，是假的你立马退就行了。如果有二手的，我个人感觉 5,000 以下、4,500 左右能买到二手 5060 Ti，那就不错；如果再高一点，我建议直接买新的，拼夕夕 5,500 块钱能买到。 如果有的人特别希望买洋垃圾，不买心里难受，还真有这样的人，那你买什么？买 3080 20G，买这种风扇版本的。不一定要在京东买，你看拼夕夕上有没有。千万不要买涡轮卡，涡轮卡散热实际上做得不好。你不要看它风扇很吵、很能吹，它的成本一般不高。一般来讲，用 3080 这种比较入门的卡，不会给你上好的涡轮散热，肯定不如三风扇版本的散热器好，噪音也要大很多。3080 20G 可能在…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -374,6 +571,50 @@
       "blocked": []
     },
     {
+      "slug": "b4a86dba2f01",
+      "title": "腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起",
+      "category": "local",
+      "subcategory": "selfhost",
+      "tags": [
+        "local",
+        "tutorial",
+        "free",
+        "agent"
+      ],
+      "bodyChars": 846,
+      "excerpt": "腾讯云开启了 12.12 秒杀狂欢活动，价格给力， .xyz 域名免费、轻量应用服务器 58 元/年起 。部分产品需要蹲点抢购，大多数可以直接购买。 活动地址 腾讯云 12.12 秒杀狂欢 应该有返利，链接来自腾讯云后台生成 截止 2026年12月31日 23:59:59 .xyz 域名免费 .xyz 本身也不贵，更有 6～9 位纯数字域名，10年套餐只需要不到100元，不过想要自定义域名，还是得正价购买。 本次是首年免费，和前几天的《 1年免费 .cv 顶级域名 》同属于年抛，随意选择吧，毕竟不要钱。 轻量应用服务器 58 元/年起 一年 58 元，平均每个月不到 5 元，就能拥有一台属于自己的云服务器。 可以用来做什么呢？ 搭建个人博客、网站 部署 Docker 和各种轻量级开源应用 搭建 RSS 阅读器 运行定时任务、自动化脚本 学习 Linux、尝试服务器运维 内网穿透 是的，可以运行一个高性价比的完全自托管内网穿透节点，不过需要自己动手，也可以交给AI。 另外还有一台轻量应用服务器 4核8G12M 价格不错 298/年，值得抢购，但也不好抢。 其他还有对象存储等特价，按需购买吧。 续费说明 可以同价续费一次，也就是说能用两年： 使用时间 价格 第一年 58 元 第二年 58 元 第三年及以后 届时的续费价格 新购优惠：每个用户限 1 次，7 个活动配置只能任选其一。 同…",
+      "quality": 8,
+      "practical": 8,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9bb965e30ab7",
+      "title": "51bodila/awesome-chatgpt-trading",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free",
+        "agent"
+      ],
+      "bodyChars": 13832,
+      "excerpt": "Awesome ChatGPT Trading Two paths in one repo: learn quant trading from zero, or trade now with a team of trading agents and GPT-6.3 Astra as the brain. Works with ChatGPT and Codex. ![Follow @51bodila ](https://x.com/intent/follow?screen_name=51bodila) ![Star ](https://github.com/51bodila/awesome-chatgpt-trading/stargazers) ![License ](LICENSE) ![Strategies ](strategies/README.md) ![Backtests ](code/README.md) ![Prompts ](chatgpt/prompts.md) ![Learn the maths ](https://hft.md) [🗺️ Learning map](learning-map/README.md) · [📈 Strategies](strategies/README.md) · [🧪 Code](code/README.md) · [🤖…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "d75451a7e7c9",
       "title": "MANMAY01-bug/local-llm-chat-ui",
       "category": "local",
@@ -386,6 +627,30 @@
       "quality": 8,
       "practical": 2,
       "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5913918d56d5",
+      "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1874,
+      "excerpt": "Hi, Hacker News. This is Rahul Goel, a co-founder at Ampup. We have been thinking about how to make agents improve themselves, just like humans do. Skill files and Claude.md files are popular for this use case, but they're hard to maintain, and Agents/Claude often ignore them. Memory naturally ends up being the place to store user feedback for agents. So we built Ampup Memory, which not only stores facts, but learns from trajectories. After each user turn and at the end of sessions, the runs get judged via implicit or explicit signals, and what went well becomes short advice notes. When a sim…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "Show HN (AI)",
       "domain": "github.com",
       "hard": [],
       "warnings": [
@@ -431,6 +696,28 @@
       "practical": 1,
       "sourceName": "Hacker News (AI)",
       "domain": "openface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a0eb83d0ad86",
+      "title": "lmdk321321/AI-API-Gateway-Rankings",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 108443,
+      "excerpt": "AI API Gateway Rankings Compare AI API gateways worldwide by pricing and overall value. Prices in USD per 1M tokens keywords: AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay Overview · Tiers · Ranking rule · Data & disclosure ✨ Overview This ranking covers most of the best-known AI API relays worldwide. Compare pay-as-you-go prices for GPT 6.2 Sol , GPT 6.3 Astra , and Claude Opus 5.5 . Every site is graded on four things: official…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
       "hard": [],
       "warnings": [
         "标题未翻译"
