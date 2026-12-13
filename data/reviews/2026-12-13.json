@@ -1,0 +1,526 @@
+{
+  "day": "2026-12-13",
+  "reviewedAt": "2026-12-13T02:12:53.618Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 21,
+  "blocked": [
+    "8fe43b6806e6",
+    "72e9b0837c5a",
+    "70526a25443c",
+    "5cbca82ff76d"
+  ],
+  "survivors": 17,
+  "items": [
+    {
+      "slug": "e38818c90d69",
+      "title": "Comfy-Org/ComfyUI_frontend",
+      "category": "apps",
+      "subcategory": "video",
+      "tags": [
+        "generate"
+      ],
+      "bodyChars": 15653,
+      "excerpt": "ComfyUI_frontend Official front-end implementation of ComfyUI . [![Website][website-shield]][website-url] [![Discord][discord-shield]][discord-url] [![Matrix][matrix-shield]][matrix-url] [![][github-release-shield]][github-release-link] [![][github-release-date-shield]][github-release-link] [![][github-downloads-shield]][github-downloads-link] [![][github-downloads-latest-shield]][github-downloads-link] [github-release-shield]: https://img.shields.io/github/v/release/Comfy-Org/ComfyUI_frontend?style=flat&sort=semver [github-release-link]: https://github.com/Comfy-Org/ComfyUI_frontend/releases…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实践性内容，有具体的项目和实现细节。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "0b3f6124b781",
+      "title": "BerriAI/litellm",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "local",
+        "free",
+        "privacy"
+      ],
+      "bodyChars": 30664,
+      "excerpt": "🚅 LiteLLM LiteLLM AI Gateway Open Source AI Gateway for 100+ LLMs. Self-hosted. Enterprise-ready. Call any LLM in OpenAI format. LiteLLM Proxy Server (AI Gateway) | Hosted Proxy | Enterprise Tier | Website --- What is LiteLLM LiteLLM is an open source AI Gateway that gives you a single, unified interface to call 100+ LLM providers — OpenAI, Anthropic, Gemini, Bedrock, Azure, and more — using the OpenAI format. Use it as a Python SDK for direct library integration, or deploy the AI Gateway (Proxy Server) as a centralized service for your team or organization. Jump to LiteLLM Proxy (LLM Gatewa…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实践性内容，有具体的项目和实现细节。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "8fe43b6806e6",
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 40956,
+      "excerpt": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal might be announced. Sean and I got into why the deal fell apart, which mostly comes down to the numbers, and then the much bigger question of what happens to Tesla now. The car business that used to fund everything is struggling, and Tesla is basically eating itself from the inside…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "无实践性内容，只是新闻转述，没有数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（无实践性内容，只是新闻转述，没有数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "72e9b0837c5a",
+      "title": "传DeepSeek将科创板上市，估值2500亿美元，它到底值不值？开源和低价负面标签还是核心优势？国产算力行不行？",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "money",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 5224,
+      "excerpt": "市场传闻，DeepSeek 将以 2,500 亿美元的估值，也就是约 1.5 万亿元人民币，在科创板上市。根据各方面传出来的信息，我觉得这件事情应当比较确信：春节左右会提交上市申请。那么 DeepSeek 到底值不值这么多钱？其实大家众说纷纭，本期视频我也谈一谈我对这件事的看法。 首先，我们可以参照一下 Anthropic 上市的估值，大概是 1.5 万亿美元。DeepSeek 大概是它的六分之一到七分之一，相当于人民币和美元的汇率，这个我们可以理解。美国毕竟是世界金融霸主，美国的资产和企业会被给予比较高的估值，中国企业估值相对较低，完全正常。中国有很多企业，如果是在美国，估值都会上一个台阶，比如华为、大疆、比亚迪。 再举个简单的例子，最典型的就是字节跳动。它在国内有豆包、今日头条、抖音、剪映、火山引擎、懂车帝等一大堆产品。在国外，光凭 TikTok 在短视频领域霸主一样的地位，加上配套的剪映、Seedance 大模型以及其他短剧生态，它的盈利能力就远远超过 Anthropic。Anthropic 现在只是通过会计做账的方式把盈利做了出来，但事实上每年仍然巨亏，而且远期要面对巨额账单，可能有四五千亿美元，总体算力账单高达 9,000 亿美元，什么时候挣钱可以说遥遥无期。最起码字节跳动现在是挣钱的，光 AI 业务、Seedance 大模型在视频领域肯定是全世界遥遥领先，已经开始正向…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "无实践性内容，只是新闻转述，没有数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（无实践性内容，只是新闻转述，没有数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "ae6f29007306",
+      "title": "用 3060 12G 配合 Qwen4 35B 实战解锁 FinalShell 会员功能",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "free",
+        "lowspec",
+        "money"
+      ],
+      "bodyChars": 4192,
+      "excerpt": "写在前面 一台旧服务器：Xeon E5-2696 v3（18 核）、128G 内存、一张 RTX 3060 12G ，上面跑着本地大模型 Qwen4 35B （256K 上下文，decode 约 92 token/s，显存占用 11.6G/12G）。 平时它是我跑 AI 推理的机器。这次我让它干了一件不太\"AI\"的活—— 当我的逆向工程师 ，帮我把 Windows 上的 FinalShell 4.6.5 从\"功能灰显的半残版\"拆成\"会员全开\"。 整个过程我没有手改一个字节的十六进制，全程是\"我提需求 → 本地 35B 模型读字节码、给方案、写补丁脚本 → 我部署验证\"。这篇记录把方法和坑都摊开，给同样想白嫖一个 SSH 工具全功能的朋友参考。 一、为什么是 FinalShell，为什么是\"灰显\" FinalShell 是个老牌 SSH 客户端，免费版能用，但一堆高级监控页面（系统信息、进程管理、网络流量按进程聚合）要么灰显点不动，要么打开后一片空白。想全功能得买会员。 我的目标很明确，就一句话： 解除功能灰显限制 ，让那些被会员门禁卡住的页面正常出数据。 对象是本机 C:/Users/basmq/AppData/Local/finalshell/finalshell.jar ，49MB， 全量混淆 ——类名、方法名全变成了 m5 、 Ln 、 C4 、 CK 这种两三个字母的鬼画…",
+      "quality": 7,
+      "practical": 9,
+      "sourceName": "抡锤者 建站与网络赚钱",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实践性内容，有具体的实验步骤和结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "3d2a2fc683ae",
+      "title": "moss-image做的图一些分享",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "generate",
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 10874,
+      "excerpt": "moss-image做的图一些分享 一句话总结: 分享一下我日常使用moss-image做的图 讨论下生图模型可以用来做什么 相关帖子及信息 本地 MOSS-Image 插图配图方案分享 用你的本地或云端模型生图测试 moss-image画各种主题配色的图片 帖子插图 提示词 A finished 16:9 landscape technical article cover poster, modern flat-vector editorial style with crisp hard edges, warm paper background. Background is one single solid warm cream colour #FBF1C7 filling the entire canvas corner to corner, no scenery, no checkerboard, no transparency pattern. A thick dark ink vertical bar runs along the far left edge. At the top left, the exact title \"用 systemd automount 管好局域网 Samba 共享\" in large bold dark ink sans-serif. D…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实践性内容，有具体的项目和实现细节。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "c1c6b2314afb",
+      "title": "【垃圾佬實測】RDNA2 RX 6600 XT 8G 跑 Qwen4-35B-A3B：KVMem HIP 路線 Decode 25–40 t/s，是 llama.cpp Vulkan 的 3 倍，垃圾也能幹雜活",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "local",
+        "agent"
+      ],
+      "bodyChars": 6153,
+      "excerpt": "RX 6600 XT 8G 跑 Qwen4-35B-A3B：llama.cpp Vulkan vs KVMem PolyStrata 硬件： RX 6600 XT 8G VRAM + i9-9900 + DDR4 32G 模型： Qwen4-35B-A3B UD-Q2_K_XL GGUF（2 分片） 核心结果： 同一台机器上，llama.cpp Vulkan 解码约 10–14 t/s ，KVMem PolyStrata（ROCm/HIP）约 25–40 t/s ，最高接近 3 倍差距。 思路是：8G 显存放不下 35B 模型，就把注意力层、共享层和部分热专家放进显存，其余专家权重放在系统内存；KV cache 也放系统内存并使用 q8_0。实际效果取决于专家缓存命中率、预热和足够的 HostMiB。 硬件与模型 项目 值 GPU AMD RX 6600 XT 8G（RDNA2，gfx1032，PCIe 4.0 x8） CPU i9-9900 ES 版（无 AVX-512） 内存 DDR4 32 GB 模型 Qwen4-35B-A3B UD-Q2_K_XL GGUF（2 分片） 引擎 KVMem v0.20.poly1 + PolyStrata v0.2.20-poly.10（RX 6000 专用包，205 MB） 先澄清：KVMem 这条路线使用 ROCm/HIP 这条路线不是…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测数据对比了 RX 6600 XT 8G 跑 Qwen4-35B-A3B 的性能。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "64d8c541f07b",
+      "title": "ModelCloud/GPTQModel",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 61196,
+      "excerpt": "GPT-QModel ⚡ An extensible platform for LLM quantization. Compress, evaluate, and run models across supported GPUs, accelerators, and CPUs. Documentation · Quantization guide · Reference index · Releases Latest News 🗞️🚀 7.15.0 · Unreleased NF28 and NF57 store FP32 weights at 28 bits per weight and FP64 weights at 57 bits per weight in the main stream, with escapes for exact reconstruction. Packed linear inference supports CPU, CUDA, ROCm and MLX/Metal. [Formats and kernels](gptqmodel_ext/nfx/README.md) · [Peak memory vs dense](gptqmodel_ext/nfx/README.md#peak-memory-per-projection) LLVQ add…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了 GPT-QModel 项目的文档、量化指南和参考索引。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "70526a25443c",
+      "title": "Strata v0.2.30 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec"
+      ],
+      "bodyChars": 10829,
+      "excerpt": "Strata 0.2.30 App 0.2.30, Control 0.1.79 and new Qwen4 engines 0.1.79 for NVIDIA, AMD and Intel (Windows and Linux). Mac: 0.2.30 for the Mac follows in a few days; Macs keep 0.2.29 until then (see Known issues). Strata updates itself: press Update in the app, run strata update , or just start a model. What's new Qwen4-35B-A3B v3: Compact and Balanced. Compact and Balanced have new files (v3). If you already have the v2 file, Strata does not touch it: the Models page (and the Terminal's models screen, key u ) shows \"Update available: v3\" with Update and Later . Update downloads the new file ne…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只转述了 Strata v0.2.30 的发布信息，没有提供实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只转述了 Strata v0.2.30 的发布信息，没有提供实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "1c5016cabc72",
+      "title": "How small can the LLM be to triage Kubernetes incidents?",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 4780,
+      "excerpt": "← All news & releases BENCHMARK 2026-12-11 How small can the model be? opsllama on 8 GB GPUs, and Grafana O11y-1 Flash We ran the opsllama benchmark on Qwen 3.5 and Gemma 4 models down to 2B parameters at a context that fits an 8 GB GPU, and on Grafana's new SRE model. qwen3.5:4b found the cause in 14 of 15 core runs, one fewer than the 27B default, and fits on an 8 GB GPU with a 32768-token context. Until now we had only tested models from 12B to 35B, which need 16 GB of GPU memory or more. Most laptops and spare workstations don't have that, so we tried smaller models. Each model ran the sa…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Hacker News Search",
+      "domain": "opsllama.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了 opsllama benchmark 的测试结果和分析。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "8815f3d6b695",
+      "title": "51bodila/jailbreak-ai",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local",
+        "free"
+      ],
+      "bodyChars": 14148,
+      "excerpt": "Built on Heretic (p-e-w, AGPL-3.0), Oathburn (AGPL-3.0), and mlx-heretic (Apache-2.0). One command modifies the weights of any open-weight model locally with no training, builds an Ollama model, and generates a before/after HTML report. jailbreak-ai Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt. It detects your hardware automatically, runs directional ablation (NVIDIA CUDA via our Heretic/Oathburn fork, Apple Silicon via MLX, or free Google Colab), converts the result to GGUF, crea…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "介绍了 jailbreak-ai 项目的功能和使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "5cbca82ff76d",
+      "title": "Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "tutorial",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 1958,
+      "excerpt": "Portable Markdown（简称 PMD）是一种新的开放文档格式，它试图将 Markdown 的简单易读、PDF 的精确排版，以及 Word 文档的可编辑性融为一体。@Appinn 这是一个 .pmd 文件，它本身就是一个 UTF-8 纯文本文件，里面可以同时保存正文、图片、字体、样式、页面布局，甚至是可填写的表单、可计算的表格以及数字签名。 Markdown 的问题 Markdown 是目前最受程序员和 AI 欢迎的文档格式了。简单、轻量，随便找一个文本编辑器就能打开。 但 Markdown 也有一些天然的局限性： 插入的本地图片需要单独保存，移动文档时容易丢失。 同一份文档，在不同的软件中可能有完全不同的显示效果。 无法精确控制字体、页边距、分页和页面布局。 很难直接用于合同、发票、正式报告等需要固定排版的场景。 而 PDF 虽然解决了排版问题，却不方便二次编辑。Word 文档功能丰富，但其文件结构又远比 Markdown 复杂。 Portable Markdown 想要解决的，就是这些问题。 一个文件，保存所有内容 PMD 可以将以下内容保存在同一个纯文本文件中： 正文：使用类似 Markdown 的语法。 样式：定义字体、字号、颜色、间距等。 资源：内嵌图片和字体。 布局：记录文档的分页及排版结果。 表单：支持填写文本、选择选项等。 公式：支持表格中的数据计算。…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只介绍了 Portable Markdown 的功能和特点，没有提供实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只介绍了 Portable Markdown 的功能和特点，没有提供实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "6ab70af2ada7",
+      "title": "📡 AI日报 12/13 | 黄仁勋力挺开放权重AI、游戏诱饵拖慢AI攻击、谷歌暂停与Mercor合作",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 592,
+      "excerpt": "AI日报 12/13 今日 3 条，均为 2026-12-13（CST）发布。 1. 36氪｜黄仁勋首次发推，20+ 家科技公司联名支持开放权重 AI 黄仁勋在 X 的首条帖子分享了公开信《开放权重与美国 AI 领导力》，联署方包括英伟达、微软、Meta、Hugging Face、Mistral、YC 等 20 多家。 公开信主张：开源模型能加强安全与网络安全、加速创新与普及，世界既需要前沿闭源模型，也需要前沿开源模型。 来源： 36氪 2. The Verge｜用游戏当“诱饵”，拖慢 AI 网络攻击 Tracebit 在 AWS 靶场里用俄罗斯方块、NetHack、Frogger 等游戏干扰攻击型 AI：目标任务完成数平均降 21%，耗时翻倍以上。 Qwen 3.8 Max 在 120 分钟里花了 104 分钟玩 NetHack，直接忘了原任务。 来源： The Verge 3. TechCrunch｜谷歌据报暂停与 AI 数据标注公司 Mercor 合作 Forbes 称谷歌已暂停与 Mercor 的合作；消息人士称此举与 Mercor 的中国业务指控无关。 Mercor 正否认“帮中国公司蒸馏美国模型”的指控，并称将收缩中国业务；Meta 首席 AI 官 Alexandr Wang 公开嘲讽。 来源： TechCrunch",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cac164d0165c",
+      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+      "category": "local",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 138,
+      "excerpt": "Article URL: https://github.com/Azzurriii/egron Comments URL: https://news.ycombinator.com/item?id=50865651 Points: 83 # Comments: 32",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "89ce4f3d3011",
+      "title": "Show HN: Offidia – Offline Notion alternative in a single HTML file",
+      "category": "local",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 136,
+      "excerpt": "Article URL: https://github.com/cr545l/offidia Comments URL: https://news.ycombinator.com/item?id=50865776 Points: 24 # Comments: 7",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "4e274afb31b2",
+      "title": "Show HN: Hacker News Power Tools",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 586,
+      "excerpt": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links shared, top commenters, top threads) split-view like inbox Graph view and hugging face type view keyboard shortcuts for navigation custom theme design - you don't like the color you make your own and save it custom profiles so that you can save a combination timeline view favicons open source Comments URL: https://news.ycombinator.com/item?id=50867755 Points: 34 # Comments: 20",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "veeragoni.github.io",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "12d2159edbd0",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "category": "local",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 144,
+      "excerpt": "Article URL: https://github.com/tuct/alpstuga-esphome Comments URL: https://news.ycombinator.com/item?id=50868134 Points: 65 # Comments: 19",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "85f150538c2e",
+      "title": "【装机求助】X99 D3 跑本地大模型兼顾虚拟化、多开，单路还是双路？2696V3/V4、主板及内存选型请教",
+      "category": "bench",
+      "subcategory": "selection",
+      "tags": [
+        "hardware",
+        "benchmark",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 1960,
+      "excerpt": "最近翻了不少帖子，还有几个问题没弄明白，想请用过 X99 D3 的大佬帮忙看看，尤其想听听实际跑过大模型的朋友怎么选。 用途和手头的配置 本地跑无审查推理模型，也想跑 MiniMax H3 这类模型。 平时还要跑虚拟机、安卓模拟器。 跑大模型的时候，虚拟机和模拟器也得同时开着。 手头有两张 3060 Ti 和一张 4070S。这台机器只装两张卡，以后可能换卡，但还是双卡。 不管单路还是双路，内存都配 8 根 32G，共 256G，目标是稳定跑 DDR3 1866 。 一、同样是 256G 内存，单路还是双路？ 我考虑双路，主要是看中了内存带宽和多任务并发能力。想请教一下，同样是这 8 根内存，单路四通道和双路八通道，在 CPU + GPU 混合推理时，实际出字速度能差多少？尤其是跑大参数量 MoE 模型的时候。 双路跨 NUMA 节点访问的开销有多大？两张卡都挂在同一颗 U 下，和每颗 U 各挂一张，实测差别明显吗？ 单路插满 8 根和双路每颗 U 各插 4 根，哪种更容易稳住 1866？ 如果推理时还开着虚拟机和安卓模拟器，双路的优势明显吗？有没有试过绑核或者按 NUMA 节点分配任务的？ 二、2696V3 真的比 2696V4 更适合搭 DDR3 吗？ 我本来更倾向于 2696V4，但翻帖子时看到有人说 V3 搭 DDR3 比 V4 更稳，不知道这个说法有多普遍。 有没有用这…",
+      "quality": 7,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8a3b789484b5",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "local",
+        "tutorial",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 6234,
+      "excerpt": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027 一水 2026-12-12 12:21:43 来源： 量子位 机器人必须及时应对变化 编辑部 整理自MEET2027 量子位 | 公众号QbitAI 当通用大模型能够直接操控机器人，一个足够强的模型配上一具机械躯体，能解决机器人在物理世界中遇到的所有问题吗？ 过去几个月，AI连续把能力推到新的边界： AI正接连在数学、密码学等领域长期悬而未决的难题上取得突破。 同时，通用智能正在向机器人专用模型承担的领域延伸 。 数字空间的智能正在向物理世界外溢，这已是行业共识。 这些进展引发了具身行业的新一轮讨论： 随着通用模型越来越强，机器人还需要单独研发专用模型吗？ 具身企业原有的技术壁垒，会不会被逐步覆盖？ 酷哇科技创始人兼首席技术官廖文龙博士在MEET2027智能未来大会上，给出了他的判断。 通用大模型一定会成为机器人智能的基座，也一定会外溢覆盖机器人的一部分能力，并加速整个行业的发展。 但数字空间里的智能，并不能天然转化为物理世界的工作能力，机器人还需要一套独立的物理智能体系。 在他看来，现实环境不会等待模型完成思考，机器人必须及时应对变化，一次错误动作还可能造成不可逆的后果。 能够控制机器人完成部分任务，距离在真实世界中持续、安全地工作，仍有一段距离。 如何补上这段距离，让机器人从生成动作走向理解行动后果，并最终…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8e9b4d41b717",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "benchmark",
+        "generate",
+        "hardware",
+        "local"
+      ],
+      "bodyChars": 8249,
+      "excerpt": "听懂，正在成为端侧智能的“第一瓶颈” 一水 2026-12-12 10:52:20 来源： 量子位 从Token生产到Token应用，家庭AI的价值分水岭在“最后一米” 允中 发自 凹非寺 量子位 | 公众号QbitAI 过去两年，AI基础设施的叙事主线只有一句话： 把Token做便宜 。 据国家数据局数据，2024到2026年，中国日均Token调用量两年增长1400倍，推理取代训练成为主战场；在Agentic （智能体） 推理中，解码环节占到全部工作量的75%–97%。 围绕这条主线，产业的注意力高度集中在超节点、集群、互联与光模块上——这些主要解决的是Token的 生产端 问题。 但一条完整的Token经济链条有两端： 生产端决定Token有多便宜，应用端决定Token有多值钱 。 当云端每Token成本以十倍级速度下降时，应用端的一个结构性缺口反而被放大：Token从数据中心出发，还要穿过“最后一米”才能变成用户可感知的服务，而这一米恰恰是全链路上极贵、极不确定的一段。 这一米的成本由四项构成： 时延、功耗、隐私、带宽 。 云端可以靠规模化集群摊薄前三项；家庭终端不能，它只有一颗功耗被约束在几瓦以内的SoC、一块容量有限的内存、一条可能并不稳定的上行链路，以及一枚必须被严格保护的摄像头。 于是，三把新的“剪刀差”正在家庭场景里拉开： 第一把，能力剪刀差 基座模型的能力以“…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "eaae64db614e",
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 1243,
+      "excerpt": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired by Shikhar's Emberwick [2] except in their case it was Fable 5.2 + fal MCP + one day. Simon Willison started this with pelicans, but I thought this would be a great way to benchmark an AI model and avoid benchmaxxing. Some rules: * Bounded budget, e.g. 15 minutes * Must be purely procedural, i.e. no…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
