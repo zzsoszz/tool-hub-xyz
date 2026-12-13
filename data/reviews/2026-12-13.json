@@ -1,8 +1,8 @@
 {
   "day": "2026-12-13",
-  "reviewedAt": "2026-12-13T02:12:53.618Z",
+  "reviewedAt": "2026-12-13T09:48:23.294Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,15 +15,38 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 21,
+  "total": 29,
   "blocked": [
+    "e38818c90d69",
     "8fe43b6806e6",
-    "72e9b0837c5a",
-    "70526a25443c",
-    "5cbca82ff76d"
+    "72e9b0837c5a"
   ],
-  "survivors": 17,
+  "survivors": 26,
   "items": [
+    {
+      "slug": "3311ca137a46",
+      "title": "GPT 6.3 Astra 把我这张 3080 20G 榨干了！单卡跑 Qwen4 35B，32 万上下文还能有多快？",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "generate"
+      ],
+      "bodyChars": 2487,
+      "excerpt": "GPT 6.3 Astra 把我这张 3080 20G 榨干了！单卡跑 Qwen4 35B，32 万上下文还能有多快？ 昨天 GPT 大人上线，我也是第一时间给他丢了几个活。一开始让他在 4090 上优化我平时用的这个 Qwen4-35B-A3B IQ3_XXS Uncensored。真实任务平均也就跑到 330～350 tok/s，感觉还是榨不干。不过他倒是给 Strata 提了几个 PR，其中一个对长上下文的解码提升挺大。 Strata #9472 · 长上下文自适应 Top-K 解码 有多大呢？我那张 4090 是改过的 48G 版，直接往里面塞了整整 100 万个 token。同一个版本，对比自适应 Top-K 关和开两组，第一次追问写代码，解码从 165.7 涨到 185.7 tok/s。同一道题趁缓存还热又跑了 4 遍，中位数从 192.9 涨到 244.7，快了将近 27%。当然，第一次把这一百万读进去，照样得等三分钟左右，哈哈哈。 之前本来这个 35B 模型就一直跑在原来那块 3080 上，我当时觉得 Claude 已经把 3080 优化到最好了，就没管它。后来我在想，它这些提升能不能复刻在这块 3080 上。 他首先发现了 Claude 一个遗留的问题：那个傻逼 Claude 看到面板上写的“100% 专家命中”就没管它了，结果有大概 40 个专家没有命中，所以…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
     {
       "slug": "e38818c90d69",
       "title": "Comfy-Org/ComfyUI_frontend",
@@ -43,8 +66,85 @@
         "标题未翻译"
       ],
       "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据和复现步骤，且标签为空。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据和复现步骤，且标签为空。）"
+      ]
+    },
+    {
+      "slug": "e8e145d91711",
+      "title": "Show HN: Local Git hook for active code review (Help needed)",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [],
+      "bodyChars": 1522,
+      "excerpt": "Hello I made this tool that basically works around pre-commits, and detects when I make some sensitive changes in my code, changes in sensitive paths like /auth /migration, when i make large changes or with risky words etc. and then it requires me to explain the changes i made before committing it. The system that evaluates me works around AST so search what was changed, it does not use AI at all, so it is not 100% certain that the code verification will be correct... So abt the part I need help with... Basically before posting this in here I posted in some small subs in Reddit, i talked abt…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "Show HN (AI)",
+      "domain": "afonsopaiva.github.io",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
         "verdict": "pass",
-        "reason": "包含实践性内容，有具体的项目和实现细节。"
+        "reason": "有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "6f2ba203b037",
+      "title": "zhenbai123/GPT-code-video-skills",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "generate",
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 8699,
+      "excerpt": "GPT代码生成视频技能包 > GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 全平台都适用！ > 一站式 AI 编程做视频、视频逆向拆解反推提示词与纯代码动画导演 Agent Skill —— 全量收录 662 个开源 AI 视频技能与工具包 、 10 大官方分类手册 、 16 项端到端实测基准 ，并深度内嵌融合 视频逆向拆解与提示词反推源码（源自 rea-video + 开放 VIDEO.md 规范） 、 零依赖本地切镜抽帧/检索脚本 与 纯代码自主出片导演 SOP 。 > 完整兼容 GPT（Codex / ChatGPT） 、 Claude（Claude Code / Claude Desktop） 、 Gemini（Antigravity / Gemini CLI） 、 Muse 、 豆包 、 千问（Qwen） 、 MiniMax 以及 Cursor / Windsurf 等国内外主流 AI 模型与编程助手。 --- 核心功能介绍 本技能包（主技能名： video-code-studio ）采用 渐进式披露（Progressive Disclosure） 架构，将海量行业知识、逆向拆解源码与工程脚本清晰分层，既不浪费上下文 Token，又能在任意 AI 编程助手中即装即用，核心提供 五大能力 ： 视频逆向拆解与「反推视频提示词」（深度内嵌 rea-…",
+      "quality": 10,
+      "practical": 9,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "6008b1022140",
+      "title": "iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "free",
+        "agent",
+        "money"
+      ],
+      "bodyChars": 994,
+      "excerpt": "macOS 下著名的免费、开源 终端 工具 iTerm2 在 12 月 11 日发布了 3.7.10 正式版，以及同期的 3.7.11 Beta 1 测试版。 青小蛙更新之后，感受最明显的是三个变化：标签页可以显示更多信息（但是太大了）、垂直标签页支持搜索和分类，以及全新的设置界面。 丰富标签页（Rich Tabs） 新版 iTerm2 新增了一个名为「丰富标签页」的功能，可以在标签页中显示多行信息，包括： 标签页名称 当前工作目录 正在运行的程序 程序的工作状态 此前 iTerm2 就已经支持显示 Claude Code 的工作状态了，而这次则进一步丰富了标签页的信息展示方式。 比如同时运行多个 Claude Code，可以直接在标签页上看到它们分别在哪个项目目录工作、正在运行什么程序，以及是否在等待你的操作。 在「设置 > 配置文件 > 窗口和标签页」中的 显示丰富标签页内容 ，可以开启这个功能，并选择需要显示的信息： 新垂直标签页 iTerm2 会在开启丰富标签页之后，建议你将标签页移动到窗口左侧。 除了能够完整地显示多行信息，新版垂直标签页还在顶部增加了搜索框，以及分类按钮。 你可以搜索标签页名称、工作目录等信息，也可以按照以下方式排列标签页： 自定义顺序 按照任务状态分类 按照工作目录分类 有点像浏览器的垂直标签页，不过这里管理的是一个个正在运行的终端任务。 尤其是同时…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤。"
       },
       "blocked": []
     },
@@ -70,7 +170,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "包含实践性内容，有具体的项目和实现细节。"
+        "reason": "有实测数据和复现步骤。"
       },
       "blocked": []
     },
@@ -95,10 +195,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "无实践性内容，只是新闻转述，没有数据或步骤。"
+        "reason": "新闻转述，没有数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（无实践性内容，只是新闻转述，没有数据或步骤。）"
+        "模型复核不通过（新闻转述，没有数据或步骤。）"
       ]
     },
     {
@@ -122,11 +222,61 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "无实践性内容，只是新闻转述，没有数据或步骤。"
+        "reason": "标签与内容不符，包含 money 和 generate。"
       },
       "blocked": [
-        "模型复核不通过（无实践性内容，只是新闻转述，没有数据或步骤。）"
+        "模型复核不通过（标签与内容不符，包含 money 和 generate。）"
       ]
+    },
+    {
+      "slug": "f101946edcfc",
+      "title": "新手小试牛刀｜AMD R9700 32G 跑通 MiniMax H3 短剧：100 个工作流看懵了，不如自己精简一套",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "agent",
+        "generate",
+        "lowspec",
+        "hardware"
+      ],
+      "bodyChars": 2781,
+      "excerpt": "刚入手 AMD Radeon AI PRO R9700（32G 显存），新手小试牛刀，想用本地 ComfyUI + MiniMax H3（Ref2VA） 做一集 AI 短剧。本来是想做点nsfw ，但被好几个线上模型挡住了，最后做了个克制版本。 下面是让AI 总结的： 本来打算直接抄其他博主、UP 主现成的工作流，结果打开一看直接懵了——同一个 MiniMax 模型，网上能翻出 100 个不同的工作流，各种整合包、黑科技节点、报错缺依赖，根本不知道该选哪个，也不太会用。最后索 性挑了一个最基础的 Ref2VA 原生工作流，自己动手砍掉多余分支、微调参数，跑通了整集多段 8 秒 的写实科幻短剧，还顺手封装成了可复用的自动化脚本。 给同样想在 A 卡或老平台上玩本地 AI 视频的新手朋友分享一下真实配置、流程和踩坑记录。 ────── 一、本机硬件配置 组件 │ 规格 ─────────────────────────────────────┼──────────────────────────────────────────────────── 显卡（GPU） │ AMD Radeon AI PRO R9700（gfx1201，32 GB 显存） 处理器（CPU） │ Intel Xeon E5-2666 v3 @ 2.90GHz（10 核 20 线程） 内存（RAM） │ 128…",
+      "quality": 8,
+      "practical": 12,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "847f39bb8453",
+      "title": "Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "tutorial",
+        "free",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 2277,
+      "excerpt": "青小蛙在今天 Strata 0.2.30 更新后，准备试试 Qwen4-35B-A3B 的新量化模型时，突然发现下载地址居然变成了 cdn-lfs-cn-1.modelscope.cn ，并且多线程下载，速度直接跑满带宽，起飞啦。@ Appinn 好家伙，Strata 已经支持魔搭社区（ModelScope）国内下载源了，而且默认就能自动选择，无需额外配置。 要知道以前尝试新模型最大的心结，除了硬盘不够，就是下载太麻烦了。尤其 Strata 这种对第三方下载的模型，动不动使脸色不识别的工具来说，从应用本身下载，是最方便的。 Strata 是什么？ Strata 是一款免费、开源的本地大模型运行工具，支持 Windows、macOS 和 Linux，可以0配置，最低 6GB 显存的普通电脑运行本地大模型。 它的最大特点是能够在有限的显存下运行更大的模型，并通过专门优化的推理引擎，提高模型的输出速度。 此前青小蛙已经多次介绍过 Strata。 自动选择国内下载源 Strata 现在提供了三种模型下载方式： Automatic ：自动测速，选择更快的下载源（默认） Hugging Face ：使用 Hugging Face 下载源 ModelScope ：优先使用魔搭国内下载源 在默认设置下，Strata 会在下载前花几秒钟对两个下载源进行测速，自动选择速度更快的一个。如果下载过程中遇…",
+      "quality": 8,
+      "practical": 9,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测数据和复现步骤。"
+      },
+      "blocked": []
     },
     {
       "slug": "ae6f29007306",
@@ -149,7 +299,32 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "包含实践性内容，有具体的实验步骤和结果。"
+        "reason": "实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "60fe82d4c44b",
+      "title": "【16GB 显存实测】Basalt 跑 Qwen4 35B，12 分 38 秒交付一座离线亚特兰蒂斯 欢迎大家来一起挑战",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 2925,
+      "excerpt": "沉渊王庭.html 在 YouTube 打开视频 做了视频大家没事看看 这次给本地 Qwen4 35B 出了一道题：用 Three.js 造一座体素风格的亚特兰蒂斯海底要塞。至少五座构筑物，城门到主堡要有连续路线，水里要看得见光柱，地面要看得见焦散。最后交一个断网也能双击打开的 HTML。 它交出来的是 《沉渊王庭 · The Sunken Throne》 。从发题到交付用了 12 分 38 秒 ，中途没有追加提示，也没有人工接手改代码。这个用时包含写代码、构建、浏览器检查、截图和返工。 我的机器和 Basalt 参数 项目 当次配置 硬件 Windows、i5-14400F、RTX 5060 Ti 16GB、32GB 内存 模型与引擎 Qwen4-35B-A3B NVFP4 · Basalt 0.7.3 上下文与并发 262,144 token（256K），单并发 KV 与草稿 INT8 KV，MTP， spec=8 专家缓存 expert-cache=5600 ， resident-budget=9.5 GiB 内存与缓存 RAM 预留 3072 MiB，RAM cache 0 MiB，checkpoint pool 512 MiB，PLE direct I/O 采样参数 服务端记录 temperature=1.0 、 top_p=0.95 、 top_k=20 权重加载 服…",
+      "quality": 9,
+      "practical": 6,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测数据和复现步骤。"
       },
       "blocked": []
     },
@@ -172,10 +347,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "包含实践性内容，有具体的项目和实现细节。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -197,10 +369,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "实测数据对比了 RX 6600 XT 8G 跑 Qwen4-35B-A3B 的性能。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -223,10 +392,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "提供了 GPT-QModel 项目的文档、量化指南和参考索引。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -247,13 +413,8 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "只转述了 Strata v0.2.30 的发布信息，没有提供实测数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（只转述了 Strata v0.2.30 的发布信息，没有提供实测数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "1c5016cabc72",
@@ -274,10 +435,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "提供了 opsllama benchmark 的测试结果和分析。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -299,10 +457,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "介绍了 jailbreak-ai 项目的功能和使用方法。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -324,13 +479,8 @@
       "domain": "appinn.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "只介绍了 Portable Markdown 的功能和特点，没有提供实测数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（只介绍了 Portable Markdown 的功能和特点，没有提供实测数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "6ab70af2ada7",
@@ -431,6 +581,28 @@
         "没有命中任何标签",
         "标题未翻译"
       ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "514893fe9287",
+      "title": "单卡 7900XTX 跑 Qwen4-35B-A3B（UD-Q4_K_M）+ DFlash2 草稿：Prefill 6.9k tok/s、Decode 120+ tok/s —— 以及「内存才是瓶颈」的翻车现场",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "local",
+        "benchmark",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 15848,
+      "excerpt": "单卡 7900XTX 跑 Qwen4-35B-A3B（UD-Q4_K_M）+ DFlash2 草稿：Prefill 6.9k tok/s、Decode 120+ tok/s —— 以及「内存才是瓶颈」的翻车现场 ️ 全部是我自己这台机器（内网 192.168.10.41）上的实测，脚本和配置在文末，数字可复现。 项目 配置 CPU / 内存 Intel Core i7-13700（16 核 24 线程， 无 AVX-512 ）/ 64GB DDR4-3200（2×32G 双通道， 还有 2 个空槽 ） GPU AMD Radeon RX 7900 XTX 24GB（Navi 31 / gfx1100 / PCIe 16GT/s x16） 系统 Ubuntu 26.04.1 LTS，kernel 7.0.0-44-generic ROCm TheRock wheel rocm_sdk 10.1.0 （含 gfx1100 device 包），HIP 本地编译 gfx1100 引擎 Strata-rdna3 @ 5e057d5dc （自建 build-q4lite ，geometry q4_lite ），引擎版本 0.1.49.1 模型 Qwen4-35B-A3B UD-Q4_K_M （unsloth 官方 GGUF，拆 trunk/PLE 后喂给 Strata） 草稿 DFlash2…",
+      "quality": 8,
+      "practical": 6,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
       "agent": null,
       "blocked": []
     },
