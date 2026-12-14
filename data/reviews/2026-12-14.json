@@ -1,0 +1,429 @@
+{
+  "day": "2026-12-14",
+  "reviewedAt": "2026-12-14T02:09:30.650Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct → @cf/meta/llama-3.1-8b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 17,
+  "blocked": [
+    "7393058d4086",
+    "7e7eac965479",
+    "c018e046d4c1"
+  ],
+  "survivors": 14,
+  "items": [
+    {
+      "slug": "7393058d4086",
+      "title": "发现频道：9款大家发现的好评软件[2026年第50期]",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "free",
+        "money",
+        "hardware"
+      ],
+      "bodyChars": 1445,
+      "excerpt": "最近10日，来自 小众软件论坛 的 发现频道 的热门排行榜，由系统自动生成，直接列出来： 1️⃣ 月兔音乐（Lekis Music） Rust 内核驱动的开源无损音乐播放器：10 万首歌 0.3 秒冷启动，免搭服务端直连 NAS（SMB/WebDAV/NFS/SFTP），自带 WASAPI 独占、免 Key 歌词封面自动写回、跨源低音质去重与局域网跨设备接力。 适用平台：Windows、Android、macOS（Apple Silicon）、Linux 链接： https://meta.appinn.net/t/98254 2️⃣ Lilt 基于MyGo，安静克制的跨平台qq音乐客户端 适用平台：Windows、macOS、Linux 链接： https://meta.appinn.net/t/98142 3️⃣ Mousetroke Mousetroke 是免费开源的鼠标手势软件，支持 Windows 和 Mac。 适用平台：Windows、macOS 链接： https://meta.appinn.net/t/98149 4️⃣ TitanCore游戏助手 一款开源免费的高颜值 Windows 单机游戏库管理与 12.7 万游戏资料检索客户端，自带 4 套可切换视觉主题与 3 款轻量休闲小游戏。 适用平台：Windows 链接： https://meta.appinn.ne…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容是软件推荐列表，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容是软件推荐列表，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "9590b10dac7d",
+      "title": "MV路上第2歌",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "local",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 1656,
+      "excerpt": "MV路上第2歌: 在 YouTube 打开视频 技术栈: MV 全部镜头由 AI 生成：MiniMax H3 ref2va 本地裸金属引擎（tela 0.5.18，int4 checkpoint、w4a8 量化），单卡 RTX 4070 Ti Super，配 gpu-lock 独占锁调度。 成片 21 镜、每镜 10-14.5 秒、1920x1088 @ 24fps。这篇把流程、参数、和踩过的坑全摊开，供一致性党拍砖。 干活的AI是qwen4-35b-a3b-abliterated-q4_k_m-1m，工作用dsh交互。 一、角色一致性：五张卡 + 标签单职责 21 镜不换脸不换衣，靠的是资产卡体系而非 LoRA： facebase_ultra ：高清正面身份卡（五官/眼痣/高马尾/碎刘海），每镜作 锁脸； costume_solo ：服装单独卡（白钻束身衣/毛领/臂带/白靴），锁服装本体； card_coutworn ：穿好服装的定妆卡，锁「上身比例」（束身衣位置/毛领合度/靴高）； scene_plate ：正面定场场景板（圆台/雪脊/云海/鼓组几何），防舞台变「大白饼」； wings ：天使翅膀卡（层叠覆羽+长初级飞羽+连续翼缘），修翅膀梳齿化/放射刺变形。 二、镜头缝续接：尾 6 帧 pin + 0.25 s 前导音频 链式生成的核心纪律： 每镜渲染时，把**上一镜最后…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了使用 AI 生成 MV 的详细步骤和参数。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "7e7eac965479",
+      "title": "📡 AI日报 12/14 | Gartner：半导体收入冲1.6万亿美元、卡什卡利称AI非完全泡沫、UA上线AI插件生成",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 634,
+      "excerpt": "1. Gartner：2026 全球半导体收入预计 1.6 万亿美元，AI 基建与内存涨价是主因 Gartner 预测 2026 年全球半导体收入达 1.6 万亿美元，较 2025 年的 8090 亿美元增长 92%；2027 年预计 1.9 万亿美元。AI 数据中心占半导体收入比重将从 2026 年的 36.5% 升至 2030 年的 53% 以上；2026 年内存收入预计 8370 亿美元、占半导体总收入 54%，其中 DRAM 预计增长 246.6%、NAND 增长 371.9%。 来源： 新浪科技 （2026-12-14 02:08 CST） 2. 美联储卡什卡利：没看到 AI 是“完全泡沫”的迹象 明尼阿波利斯联储主席卡什卡利表示，目前没有看到 AI 行业是“完全泡沫”的迹象。他认为长期看 AI 会提振美国经济，但短期可能出现波折和错误投资。 来源： Reuters （2026-12-14 00:46 CST） 3. Universal Audio 上线 UA Universe：用提示词生成 LUNA 音频插件 Universal Audio 开放 UA Universe 测试版，核心的 LUNA Builder 可把自然语言提示变成可分享的自定义音频插件，并允许插件控制 LUNA DAW 与 UAD 插件，进一步降低 AI 辅助音乐制作的门槛。 来源： The Ver…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容是新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容是新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "ae819e39d3f5",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 8982,
+      "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了使用 GPT-6.3 Astra 进行视频创建和 3D 建模的实验结果和分析。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "59d55b11a6d0",
+      "title": "Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [],
+      "bodyChars": 1433,
+      "excerpt": "During long-horizon LLM text generation with growing key-value (KV) contexts, decoding dynamics often degrade into repetition. Inspired by Lenia, Semantic Lenia steers logits via closed-loop unimodal feedback combining target attraction with an upper repulsive ceiling. We study its dynamics in three stages. First, in single-prompt runs up to 800 tokens on Llama-3.1-8B (FP16) and Llama-3.1-70B (4-bit NF4), normalized terminal attention entropy declined in 70B while both models showed intermittent Fisher sensitivity drops (autoregressive senescence). Repulsive ceilings delayed long-window 4-gra…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了关于 Semantic Lenia 的研究和分析，包括实验结果和数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "87760b000b64",
+      "title": "xsser/agx",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 8398,
+      "excerpt": "agx · 2× Your Antigravity & Gemini Quota Bridge your independent Gemini Web Agent pool ( 4 Carbon · Deep Think ) into IDE/CLI /model selectors (OpenAI / Anthropic / Vertex), Antigravity Subagents, Tailscale HTTPS MCP & Terminal TUI. English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Français · Deutsch --- > [!TIP] > 1-Click AI Setup — Copy and paste this prompt into Antigravity, Claude Code, Cursor, or Codex to install, login, mount the MCP server, and set up Tailscale HTTPS automatically: Install and configure agx on my machine so I can 2x my Antigravity / Gemini quota. Pause only if macOS Keycha…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了使用 agx 工具的详细步骤和配置信息。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "1006b16a2190",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "agent",
+        "benchmark",
+        "local",
+        "money"
+      ],
+      "bodyChars": 5314,
+      "excerpt": "2026年度AI十大趋势发布｜量子位智库 鹭羽 2026-12-13 22:40:54 来源： 量子位 如何组织智能成为关键命题 组委会 发自 MEET2027 量子位 | 公众号 QbitAI 刚刚，《2026年度AI十大趋势报告》在量子位主办的MEET2027智能未来大会上正式发布。 报告由量子位智库打造，基于对全球AI技术发展、产业应用和社会影响的深度调研与分析，全面呈现了人工智能领域的最新现状与未来发展趋势。 报告认为，2026年，AI开始从单一模型的能力突破，走向技术与产业体系的协同进化。 AI产业的核心命题，正在从如何获得智能，延伸到如何组织智能、持续交付价值。 2026AI十大趋势 《2026年度AI十大趋势报告》从具体事件出发，综合技术进展、产品实践、企业行动与产业变化，提炼出十项已经成形的发展方向，并进一步研判它们将如何影响下一阶段的AI研发与应用落地，以期为企业管理者、投资机构和科技从业者提供一份战略参考。 国产算力规模化：AI成加速关键 AI自我进化：缩短研发试错周期 评测基准饱和：真实任务成为衡量AI进步的新标尺 世界模型：拓展AI训练边界 通用AI进军原创科研：新知识生产走向人机协作 物理AI走出实验室：跨场景适配成为扩大部署的关键 Harness开放：重塑Agent开发分工，持续运行成为智能体基础能力 Agent重塑软件入口：数据与工作流成为应用价值的…",
+      "quality": 10,
+      "practical": 6,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容明显是新闻转述，但有数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "fb3d53f34659",
+      "title": "Exploit-Garbage/Plumb",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 14539,
+      "excerpt": "Plumb ![License ](LICENSE) ![Python 3.13+ ](backend/pyproject.toml) ![Disclosures ](https://0day-rubbish.com/blog) ![CVEs ](https://0day-rubbish.com/blog) ![Telegram ](https://t.me/+x0dcHrpKVqYwY2U1) ![Discord ](https://discord.gg/r5wpaYuRA) English | [中文](README-CN.md) Plumb is an open-source multi-agent security research orchestration system built on top of Codex CLI. It targets authorized closed-source, privately deployed products , deploying the real target service inside an isolated lab environment and driving end-to-end vulnerability research through to verified unauthenticated remote c…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容明显是工具介绍，有数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "c018e046d4c1",
+      "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
+      "category": "tools",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1121,
+      "excerpt": "this has been happening to me for a long time now, but I'm curious if others are dealing with the sense of being out ran by your own work, and never being able to stay afloat. I've felt like I can do too much and then every two or so weeks I like... cognitively molt and need to reset by taking a beat and cataloging everything I've done, seeing if I left anything behind by accident, figuring out what I need to refocus on, etc. the work itself can be mentally exhausting, too, since all I'm doing is designing or reviewing new systems, making decisions and judgements, etc. all the easy shit is do…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
+      ]
+    },
+    {
+      "slug": "01e948f56401",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [],
+      "bodyChars": 551,
+      "excerpt": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容明显是工具介绍，有数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "843db353dca2",
+      "title": "4060TI 8GB老卡+X99+32G内存+QWEN 4 35B+视觉+256K上下文，速度110 tok/s（含所有失败与弯路，破除Strata迷信：两个Strata引擎原理截然不同）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "hardware",
+        "tutorial"
+      ],
+      "bodyChars": 9622,
+      "excerpt": "【实测长文·全过程复盘】8GB 老卡 + X99 洋垃圾跑 35B MoE：两套引擎、三档上下文、KV 格式、视觉识别的完整调优记录（含所有失败与弯路） 这是一篇把整个调优过程原样复盘的长帖。不只是结论，而是把 每一次测试的数据、怎么测的、哪里失败了、走了哪些弯路、怎么一步步排除、最后怎么敲定参数 全部写下来。数字都来自本机真实跑分。如果你也在小显存平台上折腾大模型，希望这些弯路能帮你少走一点。 ═══════════════════════════════════════════ 0. 先说结论（不想看长文的可以直接看这里） 项目 最终结论 平台 Xeon E5-2697 v4（18核36线程，二手 X99 洋垃圾）+ RTX 4060 Ti 8GB + 32GB DDR4 模型 Qwen4-35B-A3B-abliterated，UD-Q4_K_XL（专家总量约 21GB，远超 8GB 显存） 最终引擎 PolyStrata v0.2.20-poly.14 + DFlash2 drafter 最终上下文 262144（256K） 最终 KV nvfp4 + kv-resident 8192 生成速度 网页/代码类 ~90-110 tok/s，中文长文 ~50 tok/s 读取速度 87K token prompt 约 1336 tok/s 视觉识别 图片编码 ~1.1-1.5…",
+      "quality": 13,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容明显是实测报告，有数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "4c905a3a4a73",
+      "title": "【2026-12 Ubuntu 26.04 全栈终极横评】RTX 4070 Ti SUPER 16GB 跑 Qwen4-35B-A3B：5 大推理引擎 × 6 款量化/微调变体 × 16K→1M 实填长上下文 + 工作质量实测！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 7481,
+      "excerpt": "有一周多忙工作，没有折腾电脑了。 这一周全世界都很热闹，涌现出很多优化方案。今天就再让antigravity再评测一下，再新的ubuntu版本（不小心升级了）和推理框架以及模型文件下面，最优解是哪一个。 测试口径 ：全部统一 temperature = 0.0 、OpenAI /v1/chat/completions 流式/非流式实测；短文本速度固定 max_tokens = 512 ， code_lru 传 reasoning_effort=\"none\" ， cn_think 走默认深度思考档位；长上下文按 16K / 65K / 131K / 240K / 500K / 956K 真实非重复技术日志 实填（关闭前缀命中作弊），固定生成 256 tokens 。 一、测试平台硬件与软件环境 配置项 详细规格 主机 / 工作站 Dell Precision 7820 Tower CPU Intel Xeon Gold 6149 @ 3.10GHz （16 核 32 线程，22 MiB L3 缓存，支持 AVX-2 / AVX-512） 内存 96 GB DDR4（系统实际可用 91 GiB ） 显卡 NVIDIA GeForce RTX 4070 Ti SUPER （16,376 MiB GDDR6X， sm_89 Ada Lovelace，220W 功耗上限；PCIe Gen3…",
+      "quality": 11,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容明显是实测报告，有数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "9c990648bdc3",
+      "title": "RTX 3090 部署tela MiniMax-H3 测试3min视频",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "benchmark",
+        "generate",
+        "local"
+      ],
+      "bodyChars": 3605,
+      "excerpt": "一句话结论 ：一台 24 GiB 的 RTX 3090 足以把 tela MiniMax-H3 的 INT8 全栈跑成局域网常驻服务，三类常用工作流稳定出片，并用 12 镜分镜在约 31 分钟内产出 3 分钟连续短片；分辨率是主要成本，后段风格漂移必须靠显式角色/风格锚点修复。 先看成片： 在 YouTube 打开视频 1. 硬件与部署 表 1：测试机配置 部件 配置 CPU Intel Xeon E5-2666 v3 @ 2.90GHz，10 核 20 线程，单路 内存 125 GiB，DDR3-1866 ECC Registered 显卡 NVIDIA GeForce RTX 3090，24 GiB，驱动 615.78.08，CUDA 13.4 UMD，功耗限制 330 W 系统 Arch Linux 7.2.14 x86_64，NVMe 1.9 TB 引擎 tela v0.5.20 / abi v5，CUDA 12.8 构建 部署四步：官方 install.sh 安装 cu128 预编译包；ModelScope 直连下载 INT8 权重（实测约 40 MB/s）；停掉本机 ComfyUI 把 24 GiB 显存完整让给 tela，参考图改由局域网 192.168.1.8:8188 的 MOSS-Image 生成；systemd 用户单元启动 tela serve --lis…",
+      "quality": 8,
+      "practical": 6,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1bbd2ced564e",
+      "title": "一台 P620 + 一台 GB10，用 llama.cpp RPC 合跑 DeepSeek-V4.1-Flash Q4：过程、踩坑和实测数据",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark",
+        "hardware"
+      ],
+      "bodyChars": 4586,
+      "excerpt": "一台 P620 + 一台 GB10，用 llama.cpp RPC 合跑 DeepSeek-V4.1-Flash Q4：过程、踩坑和实测数据 折腾了大概一个礼拜，记一下。结论先放前面： 能跑，出字 12.5–13 t/s，能看图，但瓶颈卡在 P620 的内存带宽上，不在网络，也不在显卡。 机器 P620 GB10 系统 Ubuntu DGX OS（ARM，aarch64） CPU Threadripper PRO 12 核 GB10 内存 200G DDR4（8 条杂牌台式机条混插，跑 2133） 128G 统一内存 显卡 RTX 3090 24G + RTX 4080 16G 自带 GPU（sm121） 网卡 AQC107 10G 电口 RTL8127 10G 电口 模型：unsloth 的 DeepSeek-V4.1-Flash-1017 UD-Q4_K_XL ，一共 467 GiB。拆开看是专家 269G（40 层，每层 6.7G）+ engram/PLE 查表 183G + 其它约 8G。单靠哪一台都放不下。 之前 P620 单机跑的是 Q2_K_XL（312G），想换 Q4 提精度，所以才有这次合跑。 为什么用 llama.cpp RPC 最开始是看到 Strata-Tunnel 的视频，想照着做。去翻了一下，v0.5.0 只发了 Windows x64 包，worke…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f3a47993521d",
+      "title": "cayden970207/nb3-pixel-character-craft",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [],
+      "bodyChars": 12163,
+      "excerpt": "🎨 Nano Banana 3 Pixel Character Craft ( nb3-pixel-character-craft ) > **Pick a Studio-Grade Pixel Style Starter → Restyle into Your Character in Nano Banana 3 → Stamp onto 100% Clean-Room CC0 8-Dir / 4-Dir 2-Bone IK Mannequins → Extract & Auto-Assemble a Game-Ready Sprite Sheet. > 不用从零硬画像素！挑一个精品风格母版 → Nano Banana 3 一句话改成你的角色 → 套进 100% 原创 CC0 8向/4向 2-Bone IK 白模 → 一键无损提取并自动镜像合图，直接导入 Godot 4 / Unity / Phaser / RPG Maker。** --- 📦 What's Included in This Skill? / 你安装后会拿到什么？ Everything below is 100% clean-room original , bundled right inside this ~11 MB repository (procedural CC0 mannequins, zero…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "3d01c313c382",
+      "title": "tela-rocm0.5.19 今天测试情况",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "generate",
+        "lowspec",
+        "hardware"
+      ],
+      "bodyChars": 1604,
+      "excerpt": "今天花了点时间，对tela-rocm 做进一步调优，发现对 MiniMax-H3-Image 的支持是原生的，于是有了今天一天的活： 1、 7900XTX 发现MiniMaxH3-Image更多玩法： 玩法 tela 参数 耗时（DiT / 总计） 结果 H3-Image 三图参考 --ref x:0.46mp 11.3s / 15.1s 正常（上一轮已测） 局部重绘 --canvas 底图 --mask 蒙版 2.9s / 9.8s 很好：Elisa 换成白衣光头女尼，Tom、三叉戟、神殿一个像素都没动 静图 2× 超分（RelayVSR） -i x.png --upscaler relayvsr 2.9s 很好：出 2688×1536 ，巨像纹路比直接放大清楚得多 用 pika_flex 视频模型出静图 输出 .png 即出单帧 3.0s / 3.4s 画面干净、构图好 整图图生图 --canvas 底图 --denoise 0.6 2.0s / 8.5s 能用但变化偏弱：雪只是飘了些粒子，地面没积雪，Tom 的脸有点变 用 Singularity 视频模型出静图 --steps 4 2.0s / 6.8s 不可用：整张图满是网格纹 H3-Image W4A8 低显存版 --quant dit=w4a8 — 加载失败，见下 2、表现对比表： 实测对比（1344×768，同一个…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "743fd19cbb4d",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "benchmark",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 5512,
+      "excerpt": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027 梦晨 2026-12-13 14:52:53 来源： 量子位 大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。 组委会 发自 凹非寺 量子位 | 公众号QbitAI 大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。 随着多模态模型与Agent应用进入高频并发阶段，推理侧对Token吞吐量的渴求呈指数级爆发；与此同时，国际高端算力增量受限，各类国产万卡集群开始成建制走向一线。 算力基建的胜负手，正在从单纯的硬件囤积转向大规模工程化生产。 在量子位主办的MEET2027智能未来大会上，商汤科技大装置事业群副总裁、CTO宣善明分享了商汤在万卡级“Token工厂”上的实战经验与架构演进： Attention时代，真正稀缺的是稳定、低成本、高吞吐且能持续输出Token的工程能力。 海外高阶芯片供给增量有限，市场价格又高于指导价。商汤采用“混合异构PD分离”架构，按上下文长度调度不同代际的国产卡和高阶卡，以较少的高阶卡扩大Token产能。 宣善明还提到，商汤计划探索超节点架构，推进跨数据中心调度，并尝试让Prefill和Decode都用上国产卡。 一场围绕“每度电产出多少Token”的极限工程战已经打响。 为了完整体现宣善明的思考，在不改变原意的基础上，量子位对演讲内容进行了编辑整理，希…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
