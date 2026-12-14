@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2026-12-14T02:08:54.900Z",
+  "collectedAt": "2026-12-14T10:11:27.190Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -10,6 +10,26 @@
   "tables": {
     "pricing": {
       "rows": [
+        {
+          "name": "Z.ai: GLM Latest (free)",
+          "id": "~z-ai/glm-latest:free",
+          "url": "https://openrouter.ai/~z-ai/glm-latest:free",
+          "context": 1048576,
+          "promptPerMillion": 0,
+          "completionPerMillion": 0,
+          "free": true,
+          "created": 1787151053
+        },
+        {
+          "name": "Z.ai: GLM 5.3 (free)",
+          "id": "z-ai/glm-5.3:free",
+          "url": "https://openrouter.ai/z-ai/glm-5.3:free",
+          "context": 1048576,
+          "promptPerMillion": 0,
+          "completionPerMillion": 0,
+          "free": true,
+          "created": 1787086655
+        },
         {
           "name": "Google: Lyria 3 Pro Preview",
           "id": "google/lyria-3-pro-preview",
@@ -245,8 +265,8 @@
           "id": "deepseek/deepseek-v4.1-flash",
           "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
           "context": 1048576,
-          "promptPerMillion": 0.049800000000000004,
-          "completionPerMillion": 0.19920000000000002,
+          "promptPerMillion": 0.049999999999999996,
+          "completionPerMillion": 0.48,
           "free": false,
           "created": 1789021285
         },
@@ -389,40 +409,20 @@
           "completionPerMillion": 0.28099999999999997,
           "free": false,
           "created": 1794838706
-        },
-        {
-          "name": "Particle AI: Particle-1",
-          "id": "particle-ai/particle-1",
-          "url": "https://openrouter.ai/particle-ai/particle-1",
-          "context": 1048576,
-          "promptPerMillion": 0.07,
-          "completionPerMillion": 0.5,
-          "free": false,
-          "created": 1793207893
-        },
-        {
-          "name": "Thinking Machines: Inkling 2 Mini",
-          "id": "thinkingmachines/inkling-2-mini",
-          "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-          "context": 1048576,
-          "promptPerMillion": 0.075,
-          "completionPerMillion": 0.3,
-          "free": false,
-          "created": 1795227585
         }
       ]
     }
   },
   "stats": {
     "models": 40,
-    "free": 8
+    "free": 10
   },
   "files": [
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "93e710189b8ec33f55c3438c84a275510bebfb7e50754859f3c90a79abef9670",
-      "bytes": 929236
+      "sha256": "ef4aa47a67fca26768a5aea3252c0964039280e1a40af4ea1ba0d02a56904444",
+      "bytes": 933262
     }
   ]
 }

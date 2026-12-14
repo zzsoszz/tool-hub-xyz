@@ -1,6 +1,6 @@
 {
   "day": "2026-12-14",
-  "generatedAt": "2026-12-14T02:05:14.345Z",
+  "generatedAt": "2026-12-14T10:09:20.586Z",
   "timezone": "Asia/Shanghai",
   "windowHours": 48,
   "window": {
@@ -9,14 +9,14 @@
   },
   "counts": {
     "sources": 42,
-    "okSources": 38,
-    "fetched": 1084,
-    "duplicates": 833,
-    "carried": 0,
-    "added": 17,
+    "okSources": 39,
+    "fetched": 1127,
+    "duplicates": 842,
+    "carried": 17,
+    "added": 14,
     "fallback": 0,
-    "lowQuality": 116,
-    "published": 17
+    "lowQuality": 155,
+    "published": 31
   },
   "sources": [
     {
@@ -214,10 +214,10 @@
     {
       "id": "hn-show-ai",
       "name": "Show HN (AI)",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 20,
       "queries": 1,
-      "error": "HTTP 502"
+      "error": null
     },
     {
       "id": "ai-news-applied",
@@ -231,7 +231,7 @@
       "id": "juejin",
       "name": "掘金 AI",
       "ok": true,
-      "items": 0,
+      "items": 20,
       "queries": 1,
       "error": null
     },
@@ -335,7 +335,7 @@
       "id": "hn-ecosystem",
       "name": "HN 检索（本地推理生态）",
       "ok": true,
-      "items": 110,
+      "items": 103,
       "queries": 12,
       "error": null
     },
@@ -351,9 +351,9 @@
       "id": "arxiv-ecosystem",
       "name": "arXiv 检索（推理引擎与量化）",
       "ok": true,
-      "items": 40,
+      "items": 50,
       "queries": 5,
-      "error": "1/5 次检索失败"
+      "error": null
     }
   ],
   "categories": [
@@ -532,6 +532,46 @@
           "tags": []
         },
         {
+          "sourceId": "lcz-agent",
+          "sourceName": "抡锤者 Agent 工具",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "tools",
+          "categories": [],
+          "author": "David Chen",
+          "id": "3855",
+          "title": "DeepSeek 的超級代理原型系統",
+          "url": "https://lcz.me/topic/3855",
+          "published": "2026-12-14T04:04:27.587Z",
+          "summary": "DeepSeek 團隊開源了名為 dsh-superagent-prototype 的超級代理原型系統，直指 AI 能力暴漲後真正的瓶頸其實是「人類的注意力」。 https://github.com/deepseek-ai/dsh-superagent-prototype 簡單說就是AI幫忙當架構師，替代你管理多個AI小助手 另一個是 https://github.com/stablyai/orca 也是近期最熱門的工具",
+          "metrics": {
+            "points": 0,
+            "comments": 1,
+            "views": 109
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>DeepSeek 團隊開源了名為 dsh-superagent-prototype 的超級代理原型系統，直指 AI 能力暴漲後真正的瓶頸其實是「人類的注意力」。</p>\n<p><a href=\"https://github.com/deepseek-ai/dsh-superagent-prototype\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/deepseek-ai/dsh-superagent-prototype</a></p>\n<p>簡單說就是AI幫忙當架構師，替代你管理多個AI小助手<br><img src=\"https://upload.lcz.me/uploads/f518ef47-954a-47ba-bee4-9742991d2b9a.jpeg\" alt=\"image.jpeg\" loading=\"lazy\"></p>\n<p>另一個是<a href=\"https://github.com/stablyai/orca\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/stablyai/orca</a>也是近期最熱門的工具</p>\n<p><img src=\"https://upload.lcz.me/uploads/736afc38-ffef-41c1-9107-d76d9772fb5a.jpeg\" alt=\"image.jpeg\" loading=\"lazy\"></p>",
+            "text": "DeepSeek 團隊開源了名為 dsh-superagent-prototype 的超級代理原型系統，直指 AI 能力暴漲後真正的瓶頸其實是「人類的注意力」。\nhttps://github.com/deepseek-ai/dsh-superagent-prototype\n簡單說就是AI幫忙當架構師，替代你管理多個AI小助手\n另一個是 https://github.com/stablyai/orca 也是近期最熱門的工具",
+            "lead": "DeepSeek 團隊開源了名為 dsh-superagent-prototype 的超級代理原型系統，直指 AI 能力暴漲後真正的瓶頸其實是「人類的注意力」。\nhttps://github.com/deepseek-ai/dsh-superagent-prototype\n簡單說就是AI幫忙當架構師，替代你管理多個AI小助手\n另一個是 https://github.com/stablyai/orca 也是近期最熱門的工具",
+            "chars": 219,
+            "shown": 219,
+            "truncated": false
+          },
+          "quality": 7,
+          "score": 17.8,
+          "category": "apps",
+          "subcategory": null,
+          "practical": 2,
+          "slug": "798e35637e63",
+          "action": 2,
+          "rank": 10.2,
+          "tags": [
+            "free"
+          ]
+        },
+        {
           "sourceId": "arxiv-ecosystem",
           "sourceName": "arXiv 检索（推理引擎与量化）",
           "title": "Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems",
@@ -619,6 +659,49 @@
           ]
         },
         {
+          "sourceId": "appinn",
+          "sourceName": "小众软件",
+          "title": "TailRemote – 仅 500KB 的开源远程桌面工具，基于 Tailscale 网络，最高 120 帧",
+          "url": "https://www.appinn.com/tailremote/",
+          "id": "https://www.appinn.com/tailremote/",
+          "published": "2026-12-14T04:17:18.000Z",
+          "summary": "TailRemote 是一款基于 Tailscale 网络的免费、开源远程桌面工具，支持 Windows、macOS 和 Linux，安装包仅有 500KB 左右，支持最高 120 FPS 的硬件编码视频串流，可相互控制。并且还支持用浏览器远程控制电脑。@ Appinn 对于使用 Tailscale 的同学来说，又多了一种远程控制电脑的方式。 只有 500KB 现在的远程控制软件，安装包动辄几十上百 MB，而 TailRemote 的安装包大小是这样的： macOS：503 KB Windows：613 KB Linux：281 KB 为了实现如此小的体积，开发者用 C 语言重新实现了一套轻量级 WebRTC 引擎 TailRTC…",
+          "content": {
+            "html": "<p><strong>TailRemote</strong>是一款基于<a href=\"https://www.appinn.com/tag/tailscale/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Tailscale</a>网络的免费、开源远程桌面工具，支持 Windows、macOS 和 Linux，安装包仅有 500KB 左右，支持最高 120 FPS 的硬件编码视频串流，可相互控制。并且还支持用浏览器远程控制电脑。@<a href=\"https://www.appinn.com/tailremote/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Appinn</a></p>\n<p>对于使用 Tailscale 的同学来说，又多了一种远程控制电脑的方式。</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/TailRemote-500KBE8BF9CE7A88BE6A18CE99DA2E5B7A5E585B7.jpg\" alt=\"TailRemote – 仅 500KB 的开源远程桌面工具，基于 Tailscale 网络，最高 120 帧 1\" loading=\"lazy\"></figure>\n<h3>只有 500KB</h3>\n<p>现在的远程控制软件，安装包动辄几十上百 MB，而 TailRemote 的安装包大小是这样的：</p>\n<ul><li>macOS：503 KB</li><li>Windows：613 KB</li><li>Linux：281 KB</li></ul>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-14-at-12.08.10-PM402x.avif\" alt=\"TailRemote – 仅 500KB 的开源远程桌面工具，基于 Tailscale 网络，最高 120 帧 2\" loading=\"lazy\"></figure>\n<p>为了实现如此小的体积，开发者用 C 语言重新实现了一套轻量级 WebRTC 引擎 TailRTC，直接调用操作系统原生 API 和显卡硬件编码能力，没有使用 Electron、Qt、FFmpeg 等大型依赖。</p>\n<h3>打开浏览器就能远程控制</h3>\n<p>TailRemote 只需要在被控电脑上安装，之后就可以通过浏览器访问，也可以用手机扫描二维码连接。</p>\n<figure><img src=\"https://h2cdn.appinn.me/uploads/images/2026/12/hero-dark_064b75.svg\" alt=\"TailRemote – 仅 500KB 的开源远程桌面工具，基于 Tailscale 网络，最高 120 帧 3\" loading=\"lazy\"></figure>\n<p>支持：</p>\n<ul><li>最高 120 FPS</li><li>H.265、H.264 硬件编码</li><li>点对点连接，无需厂商云服务</li><li>虚拟显示器、无显示器主机</li><li>文件传输、剪贴板</li><li>远程解锁、Windows UAC 操作</li><li>手机和平板触屏操作</li></ul>\n<h3>默认使用 Tailscale 网络，但支持局域网直链</h3>\n<p>除了 Tailscale，TailRemote 还支持局域网，以及 Headscale、NetBird、ZeroTier、WireGuard 等虚拟组网工具。</p>\n<p>只需要切换到 LAN/VPN，然后选择对应的网卡即可：</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-14-at-12.09.56-PM402x.avif\" alt=\"TailRemote – 仅 500KB 的开源远程桌面工具，基于 Tailscale 网络，最高 120 帧 4\" loading=\"lazy\"></figure>\n<h3>和 Windows 自带的远程桌面有什么区别？</h3>\n<p>实际上，Tailscale 搭配 Windows 自带的远程桌面（RDP），就已经能够非常方便地实现跨互联网远程控制了。</p>\n<p>TailRemote 的不同之处在于，它通过捕获电脑屏幕，将画面以高帧率视频的形式传输到浏览器中。远程和本地用户可以看到同一个桌面，也更适合操作视频、动画以及依赖本地显示环境的软件。</p>\n<p>当然，传统 RDP 在文字清晰度、低带宽办公、系统集成等方面依旧有自己的优势。</p>\n<p>另外，TailRemote 还能作为 Windows 家庭版的远程桌面被控端。</p>\n<h3>与其他远程控制工具对比</h3>\n<p>这是 TailRemote 项目页面上的对比表格：</p>\n<p><a href=\"https://github.com/LewisOrton/tailremote/blob/main/docs/i18n/README.zh-CN.md#%E5%AF%B9%E6%AF%94\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"></a></p>\n<figure><table><thead><tr><th></th><th><strong>TailRemote</strong></th><th>TeamViewer / AnyDesk</th><th>RustDesk</th><th>Parsec</th><th>Moonlight + Sunshine</th></tr></thead><tbody><tr><td><strong>免装观看端（浏览器远控）</strong></td><td><strong>支持（任意浏览器）</strong></td><td>网页端（需账号 / 云端）</td><td>网页端（Pro / 预览）</td><td>不支持</td><td>不支持</td></tr><tr><td><strong>宿主端安装包体积</strong></td><td><strong>0.50 MB</strong>macOS /<strong>0.47 MB</strong>Win /<strong>~293 KB</strong>Omarchy</td><td>~100-200 MB+</td><td>~20-40 MB</td><td>~25-70 MB</td><td>~40-100+ MB</td></tr><tr><td><strong>无厂商中转、无付费墙</strong></td><td><strong>支持</strong>（AGPL-3.0，Tailscale / 局域网）</td><td>不支持（弹窗 / 付费）</td><td>自建或公共中转</td><td>需账号 / Warp 付费</td><td><strong>支持</strong>（局域网 / VPN）</td></tr><tr><td><strong>最高 120fps 硬件 HEVC</strong></td><td><strong>支持</strong></td><td>不支持（偏办公帧率）</td><td>部分支持</td><td><strong>支持</strong></td><td><strong>支持</strong></td></tr><tr><td><strong>虚拟显示器 + 匹配分辨率</strong></td><td><strong>支持</strong>（原生 / 一键 VDD）</td><td>受限 / 付费</td><td>需手动配置</td><td>付费（Warp）</td><td>需手动配置</td></tr><tr><td><strong>远程解锁（锁屏 / UAC）</strong></td><td><strong>支持</strong>（原生守护服务）</td><td><strong>支持</strong></td><td><strong>支持</strong></td><td>受限</td><td><strong>支持</strong></td></tr><tr><td><strong>Agent 友好 CLI +<code>SKILL.md</code></strong></td><td><strong>支持</strong></td><td>不支持</td><td>不支持</td><td>不支持</td><td>不支持</td></tr><tr><td><strong>零门槛协助非技术用户</strong></td><td>不支持（需 Tailscale 或局域网/VPN）</td><td><strong>支持</strong></td><td><strong>支持</strong></td><td>需账号</td><td>不支持（局域网 / VPN）</td></tr><tr><td><strong>Linux 宿主端</strong></td><td><strong>支持</strong>（Omarchy · Arch / Hyprland）</td><td><strong>支持</strong></td><td><strong>支持</strong></td><td>仅客户端</td><td><strong>支持</strong></td></tr><tr><td><strong>HDR / 4:4:4 / 手柄串流</strong></td><td>不支持（专注 4:2:0 SDR 桌面）</td><td>不支持</td><td>不支持</td><td><strong>支持</strong>（4:4:4 付费）</td><td><strong>支持</strong></td></tr></tbody></table></figure>\n<h3>CLI 与 AI Agent 自动化</h3>\n<p>macOS、Windows 和 Omarchy 均内置纯文本输出的 tailremote CLI，方便人与 AI Agent 直接读取（完整 Agent 指引见 SKILL.md）：</p>\n<pre><code>tailremote start # 静默启动宿主端并输出访问链接 (Omarchy: tailremote up)<br>tailremote status # 查询链接、显示器、权限、会话与在线节点<br>tailremote wake &lt;peer|mac&gt; # 通过局域网或 Tailnet 中继唤醒休眠节点 (macOS / Windows)<br>tailremote display add --width 1920 --height 1080 --hidpi # 创建 2x HiDPI 虚拟显示器 (macOS)<br>tailremote stop # 停止宿主端 (Omarchy: systemctl --user stop tailremote-host.service)</code></pre>\n<h3>能远程打游戏么？</h3>\n<p>理论上是可以的。120 FPS、硬件编码、低延迟传输，这些都是游戏串流所需要的技术。TailRemote 的工作方式也更接近 Parsec、Sunshine + Moonlight。</p>\n<p>不过，目前 TailRemote 不支持游戏手柄、HDR 和 4:4:4 色度采样，开发者也将其定位为远程桌面工具。</p>\n<h3>获取</h3>\n<ul><li><a href=\"https://tailremote.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">官网</a></li><li><a href=\"https://github.com/LewisOrton/tailremote/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub</a></li></ul>\n<p>注意，没有密码设置，当被控端运行之后，打开网页就能控制，打开控制端（同一个app）就能控制，无需任何授权，直接远程控制。</p>\n<p>青小蛙理解这样，因为 Tailscale 网络本身就是私密且可以控制权限的。</p>\n<hr><p>原文：<a href=\"https://www.appinn.com/tailremote/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://www.appinn.com/tailremote/</a></p>\n<p>目前支持 Windows 10/11、macOS 13 及以上版本（仅 Apple Silicon），以及基于 Arch Linux、Hyprland 的 Omarchy。</p>\n<p>TailRemote 采用 AGPL-3.0 开源协议，免费使用，没有功能付费墙。项目于 2026 年 12 月 2 日创建，不到两周就已经获得了超过 2000 个 GitHub Stars。</p>\n<p><a href=\"https://www.appinn.com/tailremote/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">[ 点击前往获取链接 ]</a></p>\n<hr><p><a href=\"https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">©</a>2026 青小蛙 for<a href=\"https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">小众软件</a>|<a href=\"https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">加入我们</a>|<a href=\"https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">投稿</a>|<a href=\"https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>订阅指南</span></a><br><a href=\"https://www.appinn.com/tailremote/#comments\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">点击这里留言、和原作者一起评论</a></p>",
+            "text": "TailRemote 是一款基于 Tailscale 网络的免费、开源远程桌面工具，支持 Windows、macOS 和 Linux，安装包仅有 500KB 左右，支持最高 120 FPS 的硬件编码视频串流，可相互控制。并且还支持用浏览器远程控制电脑。@ Appinn\n对于使用 Tailscale 的同学来说，又多了一种远程控制电脑的方式。\n只有 500KB\n现在的远程控制软件，安装包动辄几十上百 MB，而 TailRemote 的安装包大小是这样的：\nmacOS：503 KB\nWindows：613 KB\nLinux：281 KB\n为了实现如此小的体积，开发者用 C 语言重新实现了一套轻量级 WebRTC 引擎 TailRTC，直接调用操作系统原生 API 和显卡硬件编码能力，没有使用 Electron、Qt、FFmpeg 等大型依赖。\n打开浏览器就能远程控制\nTailRemote 只需要在被控电脑上安装，之后就可以通过浏览器访问，也可以用手机扫描二维码连接。\n支持：\n最高 120 FPS\nH.265、H.264 硬件编码\n点对点连接，无需厂商云服务\n虚拟显示器、无显示器主机\n文件传输、剪贴板\n远程解锁、Windows UAC 操作\n手机和平板触屏操作\n默认使用 Tailscale 网络，但支持局域网直链\n除了 Tailscale，TailRemote 还支持局域网，以及 Headscale、NetBird、ZeroTier、WireGuard 等虚拟组网工具。\n只需要切换到 LAN/VPN，然后选择对应的网卡即可：\n和 Windows 自带的远程桌面有什么区别？\n实际上，Tailscale 搭配 Windows 自带的远程桌面（RDP），就已经能够非常方便地实现跨互联网远程控制了。\nTailRemote 的不同之处在于，它通过捕获电脑屏幕，将画面以高帧率视频的形式传输到浏览器中。远程和本地用户可以看到同一个桌面，也更适合操作视频、动画以及依赖本地显示环境的软件。\n当然，传统 RDP 在文字清晰度、低带宽办公、系统集成等方面依旧有自己的优势。\n另外，TailRemote 还能作为 Windows 家庭版的远程桌面被控端。\n与其他远程控制工具对比\n这是 TailRemote 项目页面上的对比表格：\nTailRemote\nTeamViewer / AnyDesk\nRustDesk\nParsec\nMoonlight + Sunshine\n免装观看端（浏览器远控）\n支持（任意浏览器）\n网页端（需账号 / 云端）\n网页端（Pro / 预览）\n不支持\n不支持\n宿主端安装包体积\n0.50 MB macOS / 0.47 MB Win / ~293 KB Omarchy\n~100-200 MB+\n~20-40 MB\n~25-70 MB\n~40-100+ MB\n无厂商中转、无付费墙\n支持 （AGPL-3.0，Tailscale / 局域网）\n不支持（弹窗 / 付费）\n自建或公共中转\n需账号 / Warp 付费\n支持 （局域网 / VPN）\n最高 120fps 硬件 HEVC\n支持\n不支持（偏办公帧率）\n部分支持\n支持\n支持\n虚拟显示器 + 匹配分辨率\n支持 （原生 / 一键 VDD）\n受限 / 付费\n需手动配置\n付费（Warp）\n需手动配置\n远程解锁（锁屏 / UAC）\n支持 （原生守护服务）\n支持\n支持\n受限\n支持\nAgent 友好 CLI + SKILL.md\n支持\n不支持\n不支持\n不支持\n不支持\n零门槛协助非技术用户\n不支持（需 Tailscale 或局域网/VPN）\n支持\n支持\n需账号\n不支持（局域网 / VPN）\nLinux 宿主端\n支持 （Omarchy · Arch / Hyprland）\n支持\n支持\n仅客户端\n支持\nHDR / 4:4:4 / 手柄串流\n不支持（专注 4:2:0 SDR 桌面）\n不支持\n不支持\n支持 （4:4:4 付费）\n支持\nCLI 与 AI Agent 自动化\nmacOS、Windows 和 Omarchy 均内置纯文本输出的 tailremote CLI，方便人与 AI Agent 直接读取（完整 Agent 指引见 SKILL.md）：\ntailremote start # 静默启动宿主端并输出访问链接 (Omarchy: tailremote up)\ntailremote status # 查询链接、显示器、权限、会话与在线节点\ntailremote wake # 通过局域网或 Tailnet 中继唤醒休眠节点 (macOS / Windows)\ntailremote display add --width 1920 --height 1080 --hidpi # 创建 2x HiDPI 虚拟显示器 (macOS)\ntailremote stop # 停止宿主端 (Omarchy: systemctl --user stop tailremote-host.service)\n能远程打游戏么？\n理论上是可以的。120 FPS、硬件编码、低延迟传输，这些都是游戏串流所需要的技术。TailRemote 的工作方式也更接近 Parsec、Sunshine + Moonlight。\n不过，目前 TailRemote 不支持游戏手柄、HDR 和 4:4:4 色度采样，开发者也将其定位为远程桌面工具。\n获取\n官网\nGitHub\n注意，没有密码设置，当被控端运行之后，打开网页就能控制，打开控制端（同一个app）就能控制，无需任何授权，直接远程控制。\n青小蛙理解这样，因为 Tailscale 网络本身就是私密且可以控制权限的。\n原文： https://www.appinn.com/tailremote/\n目前支持 Windows 10/11、macOS 13 及以上版本（仅 Apple Silicon），以及基于 Arch Linux、Hyprland 的 Omarchy。\nTailRemote 采用 AGPL-3.0 开源协议，免费使用，没有功能付费墙。项目于 2026 年 12 月 2 日创建，不到两周就已经获得了超过 2000 个 GitHub Stars。\n[ 点击前往获取链接 ]\n© 2026 青小蛙 for 小众软件 | 加入我们 | 投稿 | 订阅指南\n点击这里留言、和原作者一起评论",
+            "lead": "TailRemote 是一款基于 Tailscale 网络的免费、开源远程桌面工具，支持 Windows、macOS 和 Linux，安装包仅有 500KB 左右，支持最高 120 FPS 的硬件编码视频串流，可相互控制。并且还支持用浏览器远程控制电脑。@ Appinn\n对于使用 Tailscale 的同学来说，又多了一种远程控制电脑的方式。\n只有 500KB\n现在的远程控制软件，安装包动辄几十上百 MB，而 TailRemote 的安装包大小是这样的：\nmacOS：503 KB\nWindows：613 KB\nLinux：281 KB\n为了实现如此小的体积，开发者用 C 语言重新实现了一套轻量级 WebRTC 引擎 TailRTC，直接调用操作系统原生 API 和显卡硬件编码能力，没有使用 Electron、Qt、FFmpeg 等大型依赖。\n打开浏览器就能远程控制\nTailRemote 只需要在被控电脑上安装，之后就可以通过浏览器访问，也可以用手机扫描二维码连接。",
+            "chars": 2805,
+            "shown": 2805,
+            "truncated": false
+          },
+          "categories": [
+            "Windows",
+            "linux",
+            "macOS",
+            "远程控制"
+          ],
+          "author": "青小蛙",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 8,
+          "score": 18.71,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 6,
+          "slug": "ab3552bc9961",
+          "action": 8,
+          "rank": 20.8,
+          "tags": [
+            "local",
+            "free",
+            "benchmark",
+            "tutorial"
+          ]
+        },
+        {
           "sourceId": "qbitai",
           "sourceName": "量子位",
           "title": "2026年度AI十大趋势发布｜量子位智库",
@@ -627,7 +710,7 @@
           "published": "2026-12-13T14:40:54.000Z",
           "summary": "2026年度AI十大趋势发布｜量子位智库 鹭羽 2026-12-13 22:40:54 来源： 量子位 如何组织智能成为关键命题 组委会 发自 MEET2027 量子位 | 公众号 QbitAI 刚刚，《2026年度AI十大趋势报告》在量子位主办的MEET2027智能未来大会上正式发布。 报告由量子位智库打造，基于对全球AI技术发展、产业应用和社会影响的深度调研与分析，全面呈现了人工智能领域的最新现状与未来发展趋势。 报告认为，2026年，AI开始从单一模型的能力突破，走向技术与产业体系的协同进化。 AI产业的核心命题，正在从如何获得智能，延伸到如何组织智能、持续交付价值。",
           "content": {
-            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>2026年度AI十大趋势发布｜量子位智库</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/luyu\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">鹭羽</a></em></span><span>2026-12-13</span><span>22:40:54</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<div><p>如何组织智能成为关键命题</p></div>\n<blockquote><p>组委会 发自 MEET2027</p><p>量子位 | 公众号 QbitAI</p></blockquote>\n<p>刚刚，《2026年度AI十大趋势报告》在量子位主办的MEET2027智能未来大会上正式发布。</p>\n<p>报告由量子位智库打造，基于对全球AI技术发展、产业应用和社会影响的深度调研与分析，全面呈现了人工智能领域的最新现状与未来发展趋势。</p>\n<p>报告认为，2026年，AI开始从单一模型的能力突破，走向技术与产业体系的协同进化。</p>\n<p>AI产业的核心命题，正在从如何获得智能，延伸到如何组织智能、持续交付价值。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/2db1e6a58ad5c854e7f8cedca6a451f5.jpeg\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>2026AI十大趋势</h3>\n<p>《2026年度AI十大趋势报告》从具体事件出发，综合技术进展、产品实践、企业行动与产业变化，提炼出十项已经成形的发展方向，并进一步研判它们将如何影响下一阶段的AI研发与应用落地，以期为企业管理者、投资机构和科技从业者提供一份战略参考。</p>\n<ul><li>国产算力规模化：AI成加速关键</li><li>AI自我进化：缩短研发试错周期</li><li>评测基准饱和：真实任务成为衡量AI进步的新标尺</li><li>世界模型：拓展AI训练边界</li><li>通用AI进军原创科研：新知识生产走向人机协作</li><li>物理AI走出实验室：跨场景适配成为扩大部署的关键</li><li>Harness开放：重塑Agent开发分工，持续运行成为智能体基础能力</li><li>Agent重塑软件入口：数据与工作流成为应用价值的核心</li><li>智能硬件All in Agent：软硬一体驱动终端走向持续服务</li><li>AI商业化重在协同：任务交付效果为王</li></ul>\n<h3>趋势一 国产算力规模化：AI成加速关键</h3>\n<p>国产芯片厂商，已经把AI引入算子开发、模型迁移和性能优化的工具链中，将过往的工程经验沉淀为可复用的自动化流程。同时，更多研究机构、初创公司和业务团队也在给出可量化的实践结果。</p>\n<p>量子位智库判断，软件适配效率，将进一步决定国产算力采用的速度与边界。而AI辅助工具可以把已有经验转化为可复用的流程，有望减少重复开发，让芯片供给更快转化为客户实际可用的能力。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/2fa5d35c94067b52a8218e6fc1a57fe2.jpeg\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>趋势二 AI自我进化：缩短研发试错周期</h3>\n<p>AI研发自动化已经从“写代码辅助”，延伸到了“连续研究”。</p>\n<p>在头部实验室的日常工作里，Anthropic内部测算显示，截至今年8月，Claude在人类监督下已经能主导<strong>26%</strong>的AI研发工作——今年2月这个比例还不到<strong>1%。</strong></p>\n<p>当AI研发的对象本身就是AI的算法、算力系统和研究工具时，研发自动化就具备了形成正反馈的可能：AI不仅能够加快本轮研发，还可能通过本轮成果增强下一轮研发能力。</p>\n<p>这正是递归自我改进（RSI）的核心图景：本轮研究的成果将持续增强下一轮研究能力。</p>\n<p>量子位智库判断，AI研发的竞争将越来越取决于能否建立高效、连续、可积累的实验反馈闭环。未来，决定研发进度的不仅是投入了多少算力和研究人员，还包括AI研发系统自身迭代的速度。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/bd53c68e3232b17657a4a710fb1ff9d0.jpeg\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>趋势三 评测基准饱和：真实任务成为衡量AI进步的新标尺</h3>\n<p>模型智能进化迅速，直接带来了一个紧迫的问题——考卷没有区分度了。</p>\n<p>今年3月，ARC Prize推出了ARC-AGI-3，重点考察AI在完全陌生的交互环境中自主探索、发现规则、理解目标和制定计划的能力。当时，前沿大模型的得分几乎为0。但到了11月17日，GPT-6.2 Astra已经能够借助特定Harness，在这项测试上拿到100%的成绩。</p>\n<p>同样的情况也出现在GPQA Diamond、FrontierMath v2等测试集上。</p>\n<p>更多的第三方和模型厂商，开始把目光放到真实工作场景上。实际验证显示，以真实工作成果衡量AI能力，天花板依然很高。</p>\n<p>评测体系的升级，将改变模型研发和用户选择的依据。未来，评测将覆盖更长的任务、更陌生的环境，以及时间、成本和人工参与度。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/2e608a3717bf6b399480a7385369daa2.jpeg\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>趋势四 世界模型：拓展AI训练边界</h3>\n<p>2026年，世界模型显露出从“生成内容”到“学习与行动”的转变。</p>\n<p>空间生成、视频预测和机器人策略这几条路线正在相互借鉴，世界模型的价值开始体现在“环境如何被使用”。</p>\n<p>技术层面，环境信息开始与行动及其后果深度耦合，新一代世界模型，正在推动感知、预测、决策与行动形成技术闭环。产品层面，下游应用开始使用新的场景来源。</p>\n<p>当现实世界的数据获取和试错成本成为AI能力进一步提升的制约因素，世界模型提供了一种新的可能：让AI在可生成、可交互、可反复试错的环境中获取经验。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/2490ef9323e14bc1175a06d8c28f81a5.jpeg\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>趋势五 通用AI进军原创科研：新知识生产走向人机协作</h3>\n<p>AI参与科研的范围，已经从帮科学家查文献、写代码，跨越到了<strong>探索尚无答案的开放问题。</strong></p>\n<p>最具标志性的节点，是在数学领域，被视为AGI里程碑节点的千禧年难题接连被攻克。</p>\n<p>而在数学之外，生命科学领域，AI开始从解析已知生命机制，走向发现人类尚未认识的生物系统；在物理学领域，AI开始深入理论物理开放问题……</p>\n<p>这些进展意味着，科研分工正在围绕“新知识的形成”重新安排：AI负责并行尝试海量思路，人类科学家开始更多地负责定义有价值的问题、判断原创性，并理解、解释、延展背后的原理。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/fd23887c1cc1aa6607f69bdadba0c70b.jpeg\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>趋势六 物理AI走出实验室：跨场景适配成为扩大部署的关键</h3>\n<p>2026年，当机器人开始进入真实工序，长程作业的能力以及环境变化下的稳定性，已经成为新的检验标准。</p>\n<p>四条前进脉络逐渐清晰：</p>\n<p>第一，技术研发从专用训练走向通用能力。</p>\n<p>第二，产品验证从演示场景走向真实产线。</p>\n<p>第三，客户需求开始倒推模型与部署方式共同调整。</p>\n<p>第四，产业竞争从单点突破走向规模化交付。</p>\n<p>这四条变化实际上指向了同一个问题：</p>\n<p>当机器人不再只服务于单一的演示场景，而是要进入大量不同的真实生产环境，能否低成本地完成跨场景适配，就成为决定部署规模的关键。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/40afc1cebeaa5e178fa127db74116e1c.jpeg\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>趋势七 Harness开放：重塑Agent开发分工，持续运行成为智能体基础能力</h3>\n<p>随着Harness的开源与服务化，Agent的开发分工正在被重塑，持续运行成为智能体的基础能力。</p>\n<p>过去，上下文管理、任务调度、进度保存、错误恢复等能力，往往需要应用开发者自行建设。而今年，这些围绕Agent运行的通用机制，正在通过开源框架、开发工具和托管服务被开放出来，成为可以直接复用的基础能力。</p>\n<p>这带来了三个层面的变化：</p>\n<p><strong>首先，是任务尺度的变化：</strong>Agent的工作周期逐渐摆脱单次会话和单个上下文窗口的限制，从分钟级交互走向小时级、天级乃至更长期的任务执行。</p>\n<p><strong>其次，是开发分工的变化：</strong>应用开发者不再需要重复建设Agent的通用运行机制，而是可以将更多精力投入行业知识、业务逻辑和结果验收。</p>\n<p><strong>最后，是产业竞争的变化：</strong>当持续运行逐渐成为标配，Agent之间的竞争将从能否执行复杂任务，进一步转向能否以更低成本、更高可靠性持续交付结果。</p>\n<p>量子位智库判断，持续运行逐渐从少数Agent产品的差异化能力，变成整个行业的基础能力。衡量一个Agent，不仅要看它能解决多难的问题，还要看它能在多长的时间跨度内，持续、可靠地为用户完成工作。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/74d5773edde8e67d094ad10d15fe394c.jpeg\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>趋势八 Agent重塑软件入口：数据与工作流成为应用价值的核心</h3>\n<p>随着Agent接管日常软件，AI时代的流量入口，也正在被重塑。</p>\n<p>软件被使用的方式正在发生根本转变：从人们手动逐个打开App，转向以人的意愿为核心，让Agent自动调动多种能力。</p>\n<p>在这个过程之中，如何让Agent理解具体环境、复用经验，将成为应用长期价值的重要来源。</p>\n<p>更进一步，当Agent能够在这些数据与工作流上持续执行任务，任务过程中积累的经验也将成为新的资产。如何保存、复用和更新这些经验，将成为Agent产品形成长期竞争力的关键。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/ffdc36a4aa5791d717214d68e82a0bf9.jpeg\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>趋势九 智能硬件All in Agent：软硬一体驱动终端走向持续服务</h3>\n<p>软件入口在变，硬件形态和上游芯片也在同步重构。</p>\n<p>Agent要从被动响应用户指令，走向持续提供服务，就需要在适当授权下，更及时地获取用户所处环境的信息，理解任务进展，并在合适的时机采取行动。</p>\n<p>手机、眼镜、可穿戴设备等智能硬件不再只是承载AI应用的终端，也开始成为Agent感知环境、连接用户和执行任务的载体。</p>\n<p>这也对上游芯片平台提出了更高的要求：加强端侧计算、情感感知和低功耗连接。</p>\n<p>智能硬件纷纷All in Agent，软硬一体正在驱动终端走向持续服务。</p>\n<p>可以预见的是，接下来，终端将围绕连续任务形成更明确的分工，端侧和云侧也将根据响应速度、功耗和任务复杂度协同运行。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/6ca48229269725b77564720d6388c8ae.jpeg\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>趋势十 AI商业化重在协同：任务交付效果为王</h3>\n<p>任务交付效果，依然是AI落地应用和商业化最核心的指标。</p>\n<p>过去两年，行业经常围绕“Token”打价格战。而到了2026年，模型效率、运行稳定性、业务适配加上人工补做的成本，共同决定着企业用户的选择。</p>\n<p>Token单价只是其中一部分，真正决定客户愿不愿意长期买单的，是能不能稳定交付合格的业务结果。</p>\n<p>而想要打通“从模型能力到业务结果”的最后一公里，离不开产业链各环节的深度协同。</p>\n<p>无论由哪家企业组合供给，最终考核的都是四个硬指标：<strong>任务成功率、完成时间、人工接管率和总投入</strong>。</p>\n<p>只有靠高价值的稳定使用赢得收入，再靠持续交付积累经验、反哺迭代，AI商业化才能跑通正向循环。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/26c8982d61e2368d129d98a3967ab9cf.jpeg\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>结语</h3>\n<p>回顾2026年，我们看到的已经不只是AI模型能力的一次次突破，更是围绕智能展开的一场系统性变革。</p>\n<p></p>",
+            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>2026年度AI十大趋势发布｜量子位智库</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/luyu\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">鹭羽</a></em></span><span>2026-12-13</span><span>22:40:54</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<div><p>如何组织智能成为关键命题</p></div>\n<blockquote><p>组委会 发自 MEET2027</p><p>量子位 | 公众号 QbitAI</p></blockquote>\n<p>刚刚，《2026年度AI十大趋势报告》在量子位主办的MEET2027智能未来大会上正式发布。</p>\n<p>报告由量子位智库打造，基于对全球AI技术发展、产业应用和社会影响的深度调研与分析，全面呈现了人工智能领域的最新现状与未来发展趋势。</p>\n<p>报告认为，2026年，AI开始从单一模型的能力突破，走向技术与产业体系的协同进化。</p>\n<p>AI产业的核心命题，正在从如何获得智能，延伸到如何组织智能、持续交付价值。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/2db1e6a58ad5c854e7f8cedca6a451f5.jpeg\" alt=\"\" loading=\"lazy\"></div>\n<h3>2026AI十大趋势</h3>\n<p>《2026年度AI十大趋势报告》从具体事件出发，综合技术进展、产品实践、企业行动与产业变化，提炼出十项已经成形的发展方向，并进一步研判它们将如何影响下一阶段的AI研发与应用落地，以期为企业管理者、投资机构和科技从业者提供一份战略参考。</p>\n<ul><li>国产算力规模化：AI成加速关键</li><li>AI自我进化：缩短研发试错周期</li><li>评测基准饱和：真实任务成为衡量AI进步的新标尺</li><li>世界模型：拓展AI训练边界</li><li>通用AI进军原创科研：新知识生产走向人机协作</li><li>物理AI走出实验室：跨场景适配成为扩大部署的关键</li><li>Harness开放：重塑Agent开发分工，持续运行成为智能体基础能力</li><li>Agent重塑软件入口：数据与工作流成为应用价值的核心</li><li>智能硬件All in Agent：软硬一体驱动终端走向持续服务</li><li>AI商业化重在协同：任务交付效果为王</li></ul>\n<h3>趋势一 国产算力规模化：AI成加速关键</h3>\n<p>国产芯片厂商，已经把AI引入算子开发、模型迁移和性能优化的工具链中，将过往的工程经验沉淀为可复用的自动化流程。同时，更多研究机构、初创公司和业务团队也在给出可量化的实践结果。</p>\n<p>量子位智库判断，软件适配效率，将进一步决定国产算力采用的速度与边界。而AI辅助工具可以把已有经验转化为可复用的流程，有望减少重复开发，让芯片供给更快转化为客户实际可用的能力。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/2fa5d35c94067b52a8218e6fc1a57fe2.jpeg\" alt=\"\" loading=\"lazy\"></div>\n<h3>趋势二 AI自我进化：缩短研发试错周期</h3>\n<p>AI研发自动化已经从“写代码辅助”，延伸到了“连续研究”。</p>\n<p>在头部实验室的日常工作里，Anthropic内部测算显示，截至今年8月，Claude在人类监督下已经能主导<strong>26%</strong>的AI研发工作——今年2月这个比例还不到<strong>1%。</strong></p>\n<p>当AI研发的对象本身就是AI的算法、算力系统和研究工具时，研发自动化就具备了形成正反馈的可能：AI不仅能够加快本轮研发，还可能通过本轮成果增强下一轮研发能力。</p>\n<p>这正是递归自我改进（RSI）的核心图景：本轮研究的成果将持续增强下一轮研究能力。</p>\n<p>量子位智库判断，AI研发的竞争将越来越取决于能否建立高效、连续、可积累的实验反馈闭环。未来，决定研发进度的不仅是投入了多少算力和研究人员，还包括AI研发系统自身迭代的速度。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/bd53c68e3232b17657a4a710fb1ff9d0.jpeg\" alt=\"\" loading=\"lazy\"></div>\n<h3>趋势三 评测基准饱和：真实任务成为衡量AI进步的新标尺</h3>\n<p>模型智能进化迅速，直接带来了一个紧迫的问题——考卷没有区分度了。</p>\n<p>今年3月，ARC Prize推出了ARC-AGI-3，重点考察AI在完全陌生的交互环境中自主探索、发现规则、理解目标和制定计划的能力。当时，前沿大模型的得分几乎为0。但到了11月17日，GPT-6.2 Astra已经能够借助特定Harness，在这项测试上拿到100%的成绩。</p>\n<p>同样的情况也出现在GPQA Diamond、FrontierMath v2等测试集上。</p>\n<p>更多的第三方和模型厂商，开始把目光放到真实工作场景上。实际验证显示，以真实工作成果衡量AI能力，天花板依然很高。</p>\n<p>评测体系的升级，将改变模型研发和用户选择的依据。未来，评测将覆盖更长的任务、更陌生的环境，以及时间、成本和人工参与度。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/2e608a3717bf6b399480a7385369daa2.jpeg\" alt=\"\" loading=\"lazy\"></div>\n<h3>趋势四 世界模型：拓展AI训练边界</h3>\n<p>2026年，世界模型显露出从“生成内容”到“学习与行动”的转变。</p>\n<p>空间生成、视频预测和机器人策略这几条路线正在相互借鉴，世界模型的价值开始体现在“环境如何被使用”。</p>\n<p>技术层面，环境信息开始与行动及其后果深度耦合，新一代世界模型，正在推动感知、预测、决策与行动形成技术闭环。产品层面，下游应用开始使用新的场景来源。</p>\n<p>当现实世界的数据获取和试错成本成为AI能力进一步提升的制约因素，世界模型提供了一种新的可能：让AI在可生成、可交互、可反复试错的环境中获取经验。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/2490ef9323e14bc1175a06d8c28f81a5.jpeg\" alt=\"\" loading=\"lazy\"></div>\n<h3>趋势五 通用AI进军原创科研：新知识生产走向人机协作</h3>\n<p>AI参与科研的范围，已经从帮科学家查文献、写代码，跨越到了<strong>探索尚无答案的开放问题。</strong></p>\n<p>最具标志性的节点，是在数学领域，被视为AGI里程碑节点的千禧年难题接连被攻克。</p>\n<p>而在数学之外，生命科学领域，AI开始从解析已知生命机制，走向发现人类尚未认识的生物系统；在物理学领域，AI开始深入理论物理开放问题……</p>\n<p>这些进展意味着，科研分工正在围绕“新知识的形成”重新安排：AI负责并行尝试海量思路，人类科学家开始更多地负责定义有价值的问题、判断原创性，并理解、解释、延展背后的原理。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/fd23887c1cc1aa6607f69bdadba0c70b.jpeg\" alt=\"\" loading=\"lazy\"></div>\n<h3>趋势六 物理AI走出实验室：跨场景适配成为扩大部署的关键</h3>\n<p>2026年，当机器人开始进入真实工序，长程作业的能力以及环境变化下的稳定性，已经成为新的检验标准。</p>\n<p>四条前进脉络逐渐清晰：</p>\n<p>第一，技术研发从专用训练走向通用能力。</p>\n<p>第二，产品验证从演示场景走向真实产线。</p>\n<p>第三，客户需求开始倒推模型与部署方式共同调整。</p>\n<p>第四，产业竞争从单点突破走向规模化交付。</p>\n<p>这四条变化实际上指向了同一个问题：</p>\n<p>当机器人不再只服务于单一的演示场景，而是要进入大量不同的真实生产环境，能否低成本地完成跨场景适配，就成为决定部署规模的关键。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/40afc1cebeaa5e178fa127db74116e1c.jpeg\" alt=\"\" loading=\"lazy\"></div>\n<h3>趋势七 Harness开放：重塑Agent开发分工，持续运行成为智能体基础能力</h3>\n<p>随着Harness的开源与服务化，Agent的开发分工正在被重塑，持续运行成为智能体的基础能力。</p>\n<p>过去，上下文管理、任务调度、进度保存、错误恢复等能力，往往需要应用开发者自行建设。而今年，这些围绕Agent运行的通用机制，正在通过开源框架、开发工具和托管服务被开放出来，成为可以直接复用的基础能力。</p>\n<p>这带来了三个层面的变化：</p>\n<p><strong>首先，是任务尺度的变化：</strong>Agent的工作周期逐渐摆脱单次会话和单个上下文窗口的限制，从分钟级交互走向小时级、天级乃至更长期的任务执行。</p>\n<p><strong>其次，是开发分工的变化：</strong>应用开发者不再需要重复建设Agent的通用运行机制，而是可以将更多精力投入行业知识、业务逻辑和结果验收。</p>\n<p><strong>最后，是产业竞争的变化：</strong>当持续运行逐渐成为标配，Agent之间的竞争将从能否执行复杂任务，进一步转向能否以更低成本、更高可靠性持续交付结果。</p>\n<p>量子位智库判断，持续运行逐渐从少数Agent产品的差异化能力，变成整个行业的基础能力。衡量一个Agent，不仅要看它能解决多难的问题，还要看它能在多长的时间跨度内，持续、可靠地为用户完成工作。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/74d5773edde8e67d094ad10d15fe394c.jpeg\" alt=\"\" loading=\"lazy\"></div>\n<h3>趋势八 Agent重塑软件入口：数据与工作流成为应用价值的核心</h3>\n<p>随着Agent接管日常软件，AI时代的流量入口，也正在被重塑。</p>\n<p>软件被使用的方式正在发生根本转变：从人们手动逐个打开App，转向以人的意愿为核心，让Agent自动调动多种能力。</p>\n<p>在这个过程之中，如何让Agent理解具体环境、复用经验，将成为应用长期价值的重要来源。</p>\n<p>更进一步，当Agent能够在这些数据与工作流上持续执行任务，任务过程中积累的经验也将成为新的资产。如何保存、复用和更新这些经验，将成为Agent产品形成长期竞争力的关键。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/ffdc36a4aa5791d717214d68e82a0bf9.jpeg\" alt=\"\" loading=\"lazy\"></div>\n<h3>趋势九 智能硬件All in Agent：软硬一体驱动终端走向持续服务</h3>\n<p>软件入口在变，硬件形态和上游芯片也在同步重构。</p>\n<p>Agent要从被动响应用户指令，走向持续提供服务，就需要在适当授权下，更及时地获取用户所处环境的信息，理解任务进展，并在合适的时机采取行动。</p>\n<p>手机、眼镜、可穿戴设备等智能硬件不再只是承载AI应用的终端，也开始成为Agent感知环境、连接用户和执行任务的载体。</p>\n<p>这也对上游芯片平台提出了更高的要求：加强端侧计算、情感感知和低功耗连接。</p>\n<p>智能硬件纷纷All in Agent，软硬一体正在驱动终端走向持续服务。</p>\n<p>可以预见的是，接下来，终端将围绕连续任务形成更明确的分工，端侧和云侧也将根据响应速度、功耗和任务复杂度协同运行。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/6ca48229269725b77564720d6388c8ae.jpeg\" alt=\"\" loading=\"lazy\"></div>\n<h3>趋势十 AI商业化重在协同：任务交付效果为王</h3>\n<p>任务交付效果，依然是AI落地应用和商业化最核心的指标。</p>\n<p>过去两年，行业经常围绕“Token”打价格战。而到了2026年，模型效率、运行稳定性、业务适配加上人工补做的成本，共同决定着企业用户的选择。</p>\n<p>Token单价只是其中一部分，真正决定客户愿不愿意长期买单的，是能不能稳定交付合格的业务结果。</p>\n<p>而想要打通“从模型能力到业务结果”的最后一公里，离不开产业链各环节的深度协同。</p>\n<p>无论由哪家企业组合供给，最终考核的都是四个硬指标：<strong>任务成功率、完成时间、人工接管率和总投入</strong>。</p>\n<p>只有靠高价值的稳定使用赢得收入，再靠持续交付积累经验、反哺迭代，AI商业化才能跑通正向循环。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/26c8982d61e2368d129d98a3967ab9cf.jpeg\" alt=\"\" loading=\"lazy\"></div>\n<h3>结语</h3>\n<p>回顾2026年，我们看到的已经不只是AI模型能力的一次次突破，更是围绕智能展开的一场系统性变革。</p>",
             "text": "2026年度AI十大趋势发布｜量子位智库\n鹭羽 2026-12-13 22:40:54 来源： 量子位\n如何组织智能成为关键命题\n组委会 发自 MEET2027\n量子位 | 公众号 QbitAI\n刚刚，《2026年度AI十大趋势报告》在量子位主办的MEET2027智能未来大会上正式发布。\n报告由量子位智库打造，基于对全球AI技术发展、产业应用和社会影响的深度调研与分析，全面呈现了人工智能领域的最新现状与未来发展趋势。\n报告认为，2026年，AI开始从单一模型的能力突破，走向技术与产业体系的协同进化。\nAI产业的核心命题，正在从如何获得智能，延伸到如何组织智能、持续交付价值。\n2026AI十大趋势\n《2026年度AI十大趋势报告》从具体事件出发，综合技术进展、产品实践、企业行动与产业变化，提炼出十项已经成形的发展方向，并进一步研判它们将如何影响下一阶段的AI研发与应用落地，以期为企业管理者、投资机构和科技从业者提供一份战略参考。\n国产算力规模化：AI成加速关键\nAI自我进化：缩短研发试错周期\n评测基准饱和：真实任务成为衡量AI进步的新标尺\n世界模型：拓展AI训练边界\n通用AI进军原创科研：新知识生产走向人机协作\n物理AI走出实验室：跨场景适配成为扩大部署的关键\nHarness开放：重塑Agent开发分工，持续运行成为智能体基础能力\nAgent重塑软件入口：数据与工作流成为应用价值的核心\n智能硬件All in Agent：软硬一体驱动终端走向持续服务\nAI商业化重在协同：任务交付效果为王\n趋势一 国产算力规模化：AI成加速关键\n国产芯片厂商，已经把AI引入算子开发、模型迁移和性能优化的工具链中，将过往的工程经验沉淀为可复用的自动化流程。同时，更多研究机构、初创公司和业务团队也在给出可量化的实践结果。\n量子位智库判断，软件适配效率，将进一步决定国产算力采用的速度与边界。而AI辅助工具可以把已有经验转化为可复用的流程，有望减少重复开发，让芯片供给更快转化为客户实际可用的能力。\n趋势二 AI自我进化：缩短研发试错周期\nAI研发自动化已经从“写代码辅助”，延伸到了“连续研究”。\n在头部实验室的日常工作里，Anthropic内部测算显示，截至今年8月，Claude在人类监督下已经能主导 26% 的AI研发工作——今年2月这个比例还不到 1%。\n当AI研发的对象本身就是AI的算法、算力系统和研究工具时，研发自动化就具备了形成正反馈的可能：AI不仅能够加快本轮研发，还可能通过本轮成果增强下一轮研发能力。\n这正是递归自我改进（RSI）的核心图景：本轮研究的成果将持续增强下一轮研究能力。\n量子位智库判断，AI研发的竞争将越来越取决于能否建立高效、连续、可积累的实验反馈闭环。未来，决定研发进度的不仅是投入了多少算力和研究人员，还包括AI研发系统自身迭代的速度。\n趋势三 评测基准饱和：真实任务成为衡量AI进步的新标尺\n模型智能进化迅速，直接带来了一个紧迫的问题——考卷没有区分度了。\n今年3月，ARC Prize推出了ARC-AGI-3，重点考察AI在完全陌生的交互环境中自主探索、发现规则、理解目标和制定计划的能力。当时，前沿大模型的得分几乎为0。但到了11月17日，GPT-6.2 Astra已经能够借助特定Harness，在这项测试上拿到100%的成绩。\n同样的情况也出现在GPQA Diamond、FrontierMath v2等测试集上。\n更多的第三方和模型厂商，开始把目光放到真实工作场景上。实际验证显示，以真实工作成果衡量AI能力，天花板依然很高。\n评测体系的升级，将改变模型研发和用户选择的依据。未来，评测将覆盖更长的任务、更陌生的环境，以及时间、成本和人工参与度。\n趋势四 世界模型：拓展AI训练边界\n2026年，世界模型显露出从“生成内容”到“学习与行动”的转变。\n空间生成、视频预测和机器人策略这几条路线正在相互借鉴，世界模型的价值开始体现在“环境如何被使用”。\n技术层面，环境信息开始与行动及其后果深度耦合，新一代世界模型，正在推动感知、预测、决策与行动形成技术闭环。产品层面，下游应用开始使用新的场景来源。\n当现实世界的数据获取和试错成本成为AI能力进一步提升的制约因素，世界模型提供了一种新的可能：让AI在可生成、可交互、可反复试错的环境中获取经验。\n趋势五 通用AI进军原创科研：新知识生产走向人机协作\nAI参与科研的范围，已经从帮科学家查文献、写代码，跨越到了 探索尚无答案的开放问题。\n最具标志性的节点，是在数学领域，被视为AGI里程碑节点的千禧年难题接连被攻克。\n而在数学之外，生命科学领域，AI开始从解析已知生命机制，走向发现人类尚未认识的生物系统；在物理学领域，AI开始深入理论物理开放问题……\n这些进展意味着，科研分工正在围绕“新知识的形成”重新安排：AI负责并行尝试海量思路，人类科学家开始更多地负责定义有价值的问题、判断原创性，并理解、解释、延展背后的原理。\n趋势六 物理AI走出实验室：跨场景适配成为扩大部署的关键\n2026年，当机器人开始进入真实工序，长程作业的能力以及环境变化下的稳定性，已经成为新的检验标准。\n四条前进脉络逐渐清晰：\n第一，技术研发从专用训练走向通用能力。\n第二，产品验证从演示场景走向真实产线。\n第三，客户需求开始倒推模型与部署方式共同调整。\n第四，产业竞争从单点突破走向规模化交付。\n这四条变化实际上指向了同一个问题：\n当机器人不再只服务于单一的演示场景，而是要进入大量不同的真实生产环境，能否低成本地完成跨场景适配，就成为决定部署规模的关键。\n趋势七 Harness开放：重塑Agent开发分工，持续运行成为智能体基础能力\n随着Harness的开源与服务化，Agent的开发分工正在被重塑，持续运行成为智能体的基础能力。\n过去，上下文管理、任务调度、进度保存、错误恢复等能力，往往需要应用开发者自行建设。而今年，这些围绕Agent运行的通用机制，正在通过开源框架、开发工具和托管服务被开放出来，成为可以直接复用的基础能力。\n这带来了三个层面的变化：\n首先，是任务尺度的变化： Agent的工作周期逐渐摆脱单次会话和单个上下文窗口的限制，从分钟级交互走向小时级、天级乃至更长期的任务执行。\n其次，是开发分工的变化： 应用开发者不再需要重复建设Agent的通用运行机制，而是可以将更多精力投入行业知识、业务逻辑和结果验收。\n最后，是产业竞争的变化： 当持续运行逐渐成为标配，Agent之间的竞争将从能否执行复杂任务，进一步转向能否以更低成本、更高可靠性持续交付结果。\n量子位智库判断，持续运行逐渐从少数Agent产品的差异化能力，变成整个行业的基础能力。衡量一个Agent，不仅要看它能解决多难的问题，还要看它能在多长的时间跨度内，持续、可靠地为用户完成工作。\n趋势八 Agent重塑软件入口：数据与工作流成为应用价值的核心\n随着Agent接管日常软件，AI时代的流量入口，也正在被重塑。\n软件被使用的方式正在发生根本转变：从人们手动逐个打开App，转向以人的意愿为核心，让Agent自动调动多种能力。\n在这个过程之中，如何让Agent理解具体环境、复用经验，将成为应用长期价值的重要来源。\n更进一步，当Agent能够在这些数据与工作流上持续执行任务，任务过程中积累的经验也将成为新的资产。如何保存、复用和更新这些经验，将成为Agent产品形成长期竞争力的关键。\n趋势九 智能硬件All in Agent：软硬一体驱动终端走向持续服务\n软件入口在变，硬件形态和上游芯片也在同步重构。\nAgent要从被动响应用户指令，走向持续提供服务，就需要在适当授权下，更及时地获取用户所处环境的信息，理解任务进展，并在合适的时机采取行动。\n手机、眼镜、可穿戴设备等智能硬件不再只是承载AI应用的终端，也开始成为Agent感知环境、连接用户和执行任务的载体。\n这也对上游芯片平台提出了更高的要求：加强端侧计算、情感感知和低功耗连接。\n智能硬件纷纷All in Agent，软硬一体正在驱动终端走向持续服务。\n可以预见的是，接下来，终端将围绕连续任务形成更明确的分工，端侧和云侧也将根据响应速度、功耗和任务复杂度协同运行。\n趋势十 AI商业化重在协同：任务交付效果为王\n任务交付效果，依然是AI落地应用和商业化最核心的指标。\n过去两年，行业经常围绕“Token”打价格战。而到了2026年，模型效率、运行稳定性、业务适配加上人工补做的成本，共同决定着企业用户的选择。\nToken单价只是其中一部分，真正决定客户愿不愿意长期买单的，是能不能稳定交付合格的业务结果。\n而想要打通“从模型能力到业务结果”的最后一公里，离不开产业链各环节的深度协同。\n无论由哪家企业组合供给，最终考核的都是四个硬指标： 任务成功率、完成时间、人工接管率和总投入 。\n只有靠高价值的稳定使用赢得收入，再靠持续交付积累经验、反哺迭代，AI商业化才能跑通正向循环。\n结语\n回顾2026年，我们看到的已经不只是AI模型能力的一次次突破，更是围绕智能展开的一场系统性变革。",
             "lead": "2026年度AI十大趋势发布｜量子位智库\n鹭羽 2026-12-13 22:40:54 来源： 量子位\n如何组织智能成为关键命题\n组委会 发自 MEET2027\n量子位 | 公众号 QbitAI\n刚刚，《2026年度AI十大趋势报告》在量子位主办的MEET2027智能未来大会上正式发布。\n报告由量子位智库打造，基于对全球AI技术发展、产业应用和社会影响的深度调研与分析，全面呈现了人工智能领域的最新现状与未来发展趋势。\n报告认为，2026年，AI开始从单一模型的能力突破，走向技术与产业体系的协同进化。\nAI产业的核心命题，正在从如何获得智能，延伸到如何组织智能、持续交付价值。",
             "chars": 5314,
@@ -703,6 +786,46 @@
           "tags": [
             "agent",
             "free"
+          ]
+        },
+        {
+          "sourceId": "appinn",
+          "sourceName": "小众软件",
+          "title": "新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器",
+          "url": "https://www.appinn.com/ubuntu-debian-automatic-security-updates/",
+          "id": "https://www.appinn.com/ubuntu-debian-automatic-security-updates/",
+          "published": "2026-12-14T02:58:01.000Z",
+          "summary": "青小蛙真的是今天才知道，原来 Ubuntu、Debian 早就有了官方的自动更新工具。 那我每天登录服务器，然后 apt update / apt upgrade 都是为了个啥啊 😭 实在不好意思，我真的是今天才知道这两条命令的。 两条命令，开启自动更新 先看当前 APT 配置有没有启用自动安装更新：",
+          "content": {
+            "html": "<p>青小蛙真的是今天才知道，原来 Ubuntu、Debian 早就有了官方的自动更新工具。</p>\n<p>那我每天登录服务器，然后 apt update / apt upgrade 都是为了个啥啊 😭</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/Ubuntu-E887AAE58AA8E69BB4E696B0E68C87E58D97.jpg\" alt=\"新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器 20\" loading=\"lazy\"></figure>\n<p>实在不好意思，我真的是今天才知道这两条命令的。</p>\n<h3>两条命令，开启自动更新</h3>\n<p>先看当前 APT 配置有没有启用自动安装更新：</p>\n<div><pre>apt-config dump | grep -E '^APT::Periodic::(Enable|Unattended-Upgrade|Update-Package-Lists)[[:space:]]'</pre></div>\n<p>重点看<code>APT::Periodic::Unattended-Upgrade</code>：<code>1</code>表示每天运行，<code>0</code>表示关闭，其他正整数表示间隔天数。<code>Update-Package-Lists</code>只负责刷新软件包列表，不会安装更新。如果<code>APT::Periodic::Enable</code>显式设为<code>0</code>，APT 的周期任务也不会执行。下图是配置输出示例。</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-14-at-10.21.17-AM402x.avif\" alt=\"新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器 21\" loading=\"lazy\"></figure>\n<p>如果没看到<code>Unattended-Upgrade</code>的非零值，或者周期任务被关闭了，可以继续配置：</p>\n<p><strong>在终端中依次运行：</strong></p>\n<div><pre>sudo apt install unattended-upgrades apt-listchanges\nsudo dpkg-reconfigure --priority=low unattended-upgrades</pre></div>\n<p>在弹出的配置界面中选择 Yes，即可开启自动更新。</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-14-at-10.16.40-AM402x.avif\" alt=\"新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器 22\" loading=\"lazy\"></figure>\n<p>其中，unattended-upgrades 是 Debian、Ubuntu 提供的无人值守更新工具，apt-listchanges 则用来获取软件包的重要变更信息。</p>\n<p>不需要额外编写脚本，也不需要自己设置定时任务。</p>\n<h3>会自动更新哪些东西？</h3>\n<p>默认配置比较保守：</p>\n<ul><li>自动下载、安装系统安全更新</li><li>自动安装符合条件的内核安全更新</li><li>通常不会自动更新第三方软件源中的软件</li><li>不会自动升级操作系统大版本</li><li>默认不会自动重启服务器</li></ul>\n<p>当然，更新过程中部分系统服务可能会自动重启。</p>\n<p>如果有其他需求，还可以通过配置文件<code>/etc/apt/apt.conf.d/50unattended-upgrades</code>自定义更新范围。</p>\n<p>这一部分工作可以交给AI。</p>\n<h3>如何确认它真的在工作？</h3>\n<p>运行下面这条命令，模拟一次自动更新，不会实际安装软件包。它只能检查这次模拟会做什么，不能证明定时任务已经运行：</p>\n<div><pre>sudo unattended-upgrade --dry-run --debug</pre></div>\n<p>使用 systemd 的机器可以先用<code>systemctl list-timers --all apt-daily-upgrade.timer</code>查看定时器，再用下面的命令核对自动更新的实际运行记录：</p>\n<div><pre>sudo cat /var/log/unattended-upgrades/unattended-upgrades.log</pre></div>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-14-at-10.25.16-AM402x.avif\" alt=\"新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器 23\" loading=\"lazy\"></figure>\n<p>青小蛙的一台服务器默认带了自动更新，一直在正常工作。但其他服务器都没有自动打开 😭</p>\n<p>这样，以后就不用每天登录服务器检查有没有安全补丁了。</p>\n<hr><p>原文：https://www.appinn.com/ubuntu-debian-automatic-security-updates/</p>\n<p>官方文档：</p>\n<ul><li>Debian：<a href=\"https://wiki.debian.org/PeriodicUpdates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://wiki.debian.org/PeriodicUpdates</a></li><li>Ubuntu：<a href=\"https://documentation.ubuntu.com/security/security-updates/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://documentation.ubuntu.com/security/security-updates/</a></li></ul>\n<p>其他发行版本也有类似自动更新，请咨询你的 AI。</p>\n<p><a href=\"https://www.appinn.com/ubuntu-debian-automatic-security-updates/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">[ 点击前往获取链接 ]</a></p>\n<hr><p><a href=\"https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">©</a>2026 青小蛙 for<a href=\"https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">小众软件</a>|<a href=\"https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">加入我们</a>|<a href=\"https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">投稿</a>|<a href=\"https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>订阅指南</span></a><br><a href=\"https://www.appinn.com/ubuntu-debian-automatic-security-updates/#comments\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">点击这里留言、和原作者一起评论</a></p>",
+            "text": "青小蛙真的是今天才知道，原来 Ubuntu、Debian 早就有了官方的自动更新工具。\n那我每天登录服务器，然后 apt update / apt upgrade 都是为了个啥啊 😭\n实在不好意思，我真的是今天才知道这两条命令的。\n两条命令，开启自动更新\n先看当前 APT 配置有没有启用自动安装更新：\napt-config dump | grep -E '^APT::Periodic::(Enable|Unattended-Upgrade|Update-Package-Lists)[[:space:]]'\n重点看 APT::Periodic::Unattended-Upgrade ： 1 表示每天运行， 0 表示关闭，其他正整数表示间隔天数。 Update-Package-Lists 只负责刷新软件包列表，不会安装更新。如果 APT::Periodic::Enable 显式设为 0 ，APT 的周期任务也不会执行。下图是配置输出示例。\n如果没看到 Unattended-Upgrade 的非零值，或者周期任务被关闭了，可以继续配置：\n在终端中依次运行：\nsudo apt install unattended-upgrades apt-listchanges\nsudo dpkg-reconfigure --priority=low unattended-upgrades\n在弹出的配置界面中选择 Yes，即可开启自动更新。\n其中，unattended-upgrades 是 Debian、Ubuntu 提供的无人值守更新工具，apt-listchanges 则用来获取软件包的重要变更信息。\n不需要额外编写脚本，也不需要自己设置定时任务。\n会自动更新哪些东西？\n默认配置比较保守：\n自动下载、安装系统安全更新\n自动安装符合条件的内核安全更新\n通常不会自动更新第三方软件源中的软件\n不会自动升级操作系统大版本\n默认不会自动重启服务器\n当然，更新过程中部分系统服务可能会自动重启。\n如果有其他需求，还可以通过配置文件 /etc/apt/apt.conf.d/50unattended-upgrades 自定义更新范围。\n这一部分工作可以交给AI。\n如何确认它真的在工作？\n运行下面这条命令，模拟一次自动更新，不会实际安装软件包。它只能检查这次模拟会做什么，不能证明定时任务已经运行：\nsudo unattended-upgrade --dry-run --debug\n使用 systemd 的机器可以先用 systemctl list-timers --all apt-daily-upgrade.timer 查看定时器，再用下面的命令核对自动更新的实际运行记录：\nsudo cat /var/log/unattended-upgrades/unattended-upgrades.log\n青小蛙的一台服务器默认带了自动更新，一直在正常工作。但其他服务器都没有自动打开 😭\n这样，以后就不用每天登录服务器检查有没有安全补丁了。\n原文：https://www.appinn.com/ubuntu-debian-automatic-security-updates/\n官方文档：\nDebian： https://wiki.debian.org/PeriodicUpdates\nUbuntu： https://documentation.ubuntu.com/security/security-updates/\n其他发行版本也有类似自动更新，请咨询你的 AI。\n[ 点击前往获取链接 ]\n© 2026 青小蛙 for 小众软件 | 加入我们 | 投稿 | 订阅指南\n点击这里留言、和原作者一起评论",
+            "lead": "青小蛙真的是今天才知道，原来 Ubuntu、Debian 早就有了官方的自动更新工具。\n那我每天登录服务器，然后 apt update / apt upgrade 都是为了个啥啊 😭\n实在不好意思，我真的是今天才知道这两条命令的。\n两条命令，开启自动更新\n先看当前 APT 配置有没有启用自动安装更新：",
+            "chars": 1604,
+            "shown": 1604,
+            "truncated": false
+          },
+          "categories": [
+            "linux",
+            "新服务器入门指南",
+            "自动更新"
+          ],
+          "author": "青小蛙",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 9,
+          "score": 16.6,
+          "category": "tools",
+          "subcategory": "hands-on",
+          "practical": 5,
+          "slug": "54215282011e",
+          "action": 4,
+          "rank": 15.4,
+          "tags": [
+            "tutorial",
+            "hardware"
           ]
         },
         {
@@ -969,6 +1092,124 @@
             "benchmark",
             "hardware"
           ]
+        },
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Trams Enilno",
+          "id": "3858",
+          "title": "【装机求助】DDR4和X99",
+          "url": "https://lcz.me/topic/3858",
+          "published": "2026-12-14T06:22:52.917Z",
+          "summary": "手上有一台二手的 HP DL380 G9 和 16根DDR4 16GB (ECC)的条子（没有金属散热片），没有显卡，有PICe Riser卡，目前纠结2个方案寻求帮助和建议。 方案一：继续使用DL380 G9，买V100，HP电源转接线 纠结： V100 32G 不便宜，V100 16G，太老的架构，没有未来。DL380 G9装消费级显卡比较麻烦，装不下，要电源转接线。 方案二：放弃DL380 G9，买X99，要么单路128G，要么双路256G，买5060Ti 16G，5070Ti 16G或者7900XTX 求助：买那种型号的X99比较好？双路有没有兼容性问题？是不是保守点单路8根插满128G，但是散热可以会有问题？或者用双路1…",
+          "metrics": {
+            "points": 0,
+            "comments": 2,
+            "views": 58
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>手上有一台二手的 HP DL380 G9 和 16根DDR4 16GB (ECC)的条子（没有金属散热片），没有显卡，有PICe Riser卡，目前纠结2个方案寻求帮助和建议。</p>\n<p>方案一：继续使用DL380 G9，买V100，HP电源转接线<br>纠结： V100 32G 不便宜，V100 16G，太老的架构，没有未来。DL380 G9装消费级显卡比较麻烦，装不下，要电源转接线。</p>\n<p>方案二：放弃DL380 G9，买X99，要么单路128G，要么双路256G，买5060Ti 16G，5070Ti 16G或者7900XTX<br>求助：买那种型号的X99比较好？双路有没有兼容性问题？是不是保守点单路8根插满128G，但是散热可以会有问题？或者用双路16D的板子，只插8根跑单路128G，流出空间散热？</p>\n<p>纠结点：如何用好这16根DDR4，不想消费太多，又想有点未来。或许是想太多了。<img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/1f635.png?v=a469ad8ffff\" alt=\"😵\" loading=\"lazy\"></p>\n<p>欢迎任何建议和帮助</p>",
+            "text": "手上有一台二手的 HP DL380 G9 和 16根DDR4 16GB (ECC)的条子（没有金属散热片），没有显卡，有PICe Riser卡，目前纠结2个方案寻求帮助和建议。\n方案一：继续使用DL380 G9，买V100，HP电源转接线\n纠结： V100 32G 不便宜，V100 16G，太老的架构，没有未来。DL380 G9装消费级显卡比较麻烦，装不下，要电源转接线。\n方案二：放弃DL380 G9，买X99，要么单路128G，要么双路256G，买5060Ti 16G，5070Ti 16G或者7900XTX\n求助：买那种型号的X99比较好？双路有没有兼容性问题？是不是保守点单路8根插满128G，但是散热可以会有问题？或者用双路16D的板子，只插8根跑单路128G，流出空间散热？\n纠结点：如何用好这16根DDR4，不想消费太多，又想有点未来。或许是想太多了。\n欢迎任何建议和帮助",
+            "lead": "手上有一台二手的 HP DL380 G9 和 16根DDR4 16GB (ECC)的条子（没有金属散热片），没有显卡，有PICe Riser卡，目前纠结2个方案寻求帮助和建议。\n方案一：继续使用DL380 G9，买V100，HP电源转接线\n纠结： V100 32G 不便宜，V100 16G，太老的架构，没有未来。DL380 G9装消费级显卡比较麻烦，装不下，要电源转接线。\n方案二：放弃DL380 G9，买X99，要么单路128G，要么双路256G，买5060Ti 16G，5070Ti 16G或者7900XTX\n求助：买那种型号的X99比较好？双路有没有兼容性问题？是不是保守点单路8根插满128G，但是散热可以会有问题？或者用双路16D的板子，只插8根跑单路128G，流出空间散热？\n纠结点：如何用好这16根DDR4，不想消费太多，又想有点未来。或许是想太多了。",
+            "chars": 402,
+            "shown": 402,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 15.72,
+          "category": "hardware",
+          "subcategory": "build",
+          "practical": 1,
+          "slug": "bfaa1ffd2bc7",
+          "action": 3,
+          "rank": 12.8,
+          "tags": [
+            "hardware",
+            "lowspec"
+          ]
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+          "url": "https://arxiv.org/abs/2612.18973v1",
+          "id": "http://arxiv.org/abs/2612.18973v1",
+          "published": "2026-12-11T18:32:52.000Z",
+          "summary": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy. Existing methods recover accurac…",
+          "content": {
+            "html": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy. Existing methods recover accuracy in ViTs through AxM-aware retraining, but retraining LLMs is prohibitively expensive. To address this, we propose TAME, a training-free AxM error compensation technique. TAME introduces scale and bias parameters for each approximate general matrix multiplication (GEMM) so that its output closely matches the exact GEMM output. We fit these parameters from a small calibration set using regularized closed-form regression, without gradient computation or weight updates. TAME is the first training-free error compensation method for integer AxMs in transformers and the first to enable integer AxMs in billion-parameter LLMs. On ViTs, TAME is 11.1x faster in average runtime than the state-of-the-art retraining method TransAxx, while achieving slightly higher average accuracy. On LLMs, TAME calibrates Llama-2-7B in 1.4 hours on an RTX 4090 GPU with almost no accuracy loss. The corresponding AxM-based systolic-array core reduces area, delay, and power by up to 24.0%, 19.8%, and 34.9%, respectively.",
+            "text": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy. Existing methods recover accuracy in ViTs through AxM-aware retraining, but retraining LLMs is prohibitively expensive. To address this, we propose TAME, a training-free AxM error compensation technique. TAME introduces scale and bias parameters for each approximate general matrix multiplication (GEMM) so that its output closely matches the exact GEMM output. We fit these parameters from a small calibration set using regularized closed-form regression, without gradient computation or weight updates. TAME is the first training-free error compensation method for integer AxMs in transformers and the first to enable integer AxMs in billion-parameter LLMs. On ViTs, TAME is 11.1x faster in average runtime than the state-of-the-art retraining method TransAxx, while achieving slightly higher average accuracy. On LLMs, TAME calibrates Llama-2-7B in 1.4 hours on an RTX 4090 GPU with almost no accuracy loss. The corresponding AxM-based systolic-array core reduces area, delay, and power by up to 24.0%, 19.8%, and 34.9%, respectively.",
+            "lead": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy. Existing methods recover accuracy in ViTs through AxM-aware retraining, but retraining LLMs is prohibitively expensive. To address this, we propose TAME, a training-free AxM",
+            "chars": 1324,
+            "shown": 1324,
+            "truncated": false
+          },
+          "categories": [
+            "cs.AR",
+            "cs.LG"
+          ],
+          "author": "Chang Meng",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 8.9,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 1,
+          "slug": "66e3c6e662e4",
+          "action": 2,
+          "rank": 9.2,
+          "tags": [
+            "free"
+          ]
+        },
+        {
+          "sourceId": "arxiv-ecosystem",
+          "sourceName": "arXiv 检索（推理引擎与量化）",
+          "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+          "url": "https://arxiv.org/abs/2612.18616v1",
+          "id": "http://arxiv.org/abs/2612.18616v1",
+          "published": "2026-12-11T14:51:14.000Z",
+          "summary": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below…",
+          "content": {
+            "html": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions, we introduce BIRCH-TC, a training-free, 100% GPU-resident treecode for KV attention replacing hard eviction with continuous, query-adaptive four-tier evaluation: exact sinks/recent tokens, exact critical-leaf particle-to-particle (P2P), rank-r spectral quadrupole (p = 2) far-field corrections (M2P) via Stein's identity, and monopole (p = 0) approximations on negligible clusters. Evaluating N KV sources against G &lt;&lt; N queries (d = 128) favors metric-clustered treecodes (P2M + M2P + P2P over BIRCH balls) over spatial octrees or Fast Multipole (M2L) methods. We co-design (i) a zero-padding CSR-packed SoA layout with five CUDA-Graph-safe fused Triton kernels (64-wide Tensor Core tiles, zero host sync) and (ii) a 100% GPU multiblock BIRCH builder/flusher (2.53 us/tok) via matrix-free Cholesky-QR subspace iteration. On RTX 5090, our kernel reaches 1,760 GB/s (98.2% GDDR7 peak) and 7.37x speedup over cuDNN SDPA at 256k context (1.93x-2.00x on untuned H100 NVL). Across Qwen2.5-7B (128k, YaRN) and Llama-3.1-8B (64k RTX 5090; 128k H100 NVL), BIRCH-TC achieves 1.45x end-to-end speedup and 3/3 needle retrieval at 8.4%-8.6% KV bytes (11.6x-11.9x compression, 0.5% P2P tokens). On 128k Llama-3.1-8B, +1.0%-1.2% far-field bytes cuts KL divergence vs. hard pruning by 14.0x-25.6x on RULER (KL = 0.0031 at 8.6% B, 99% Top-1; KL = 0.0007 at 19.5% B, 100% Top-1), avoids a +1.39 PPL collapse on 128k prose (Moby Dick: 12.468 vs. 12.491 exact at 10.2% B), and beats Quest by 5.5x-33x in KL.",
+            "text": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions, we introduce BIRCH-TC, a training-free, 100% GPU-resident treecode for KV attention replacing hard eviction with continuous, query-adaptive four-tier evaluation: exact sinks/recent tokens, exact critical-leaf particle-to-particle (P2P), rank-r spectral quadrupole (p = 2) far-field corrections (M2P) via Stein's identity, and monopole (p = 0) approximations on negligible clusters. Evaluating N KV sources against G << N queries (d = 128) favors metric-clustered treecodes (P2M + M2P + P2P over BIRCH balls) over spatial octrees or Fast Multipole (M2L) methods. We co-design (i) a zero-padding CSR-packed SoA layout with five CUDA-Graph-safe fused Triton kernels (64-wide Tensor Core tiles, zero host sync) and (ii) a 100% GPU multiblock BIRCH builder/flusher (2.53 us/tok) via matrix-free Cholesky-QR subspace iteration. On RTX 5090, our kernel reaches 1,760 GB/s (98.2% GDDR7 peak) and 7.37x speedup over cuDNN SDPA at 256k context (1.93x-2.00x on untuned H100 NVL). Across Qwen2.5-7B (128k, YaRN) and Llama-3.1-8B (64k RTX 5090; 128k H100 NVL), BIRCH-TC achieves 1.45x end-to-end speedup and 3/3 needle retrieval at 8.4%-8.6% KV bytes (11.6x-11.9x compression, 0.5% P2P tokens). On 128k Llama-3.1-8B, +1.0%-1.2% far-field bytes cuts KL divergence vs. hard pruning by 14.0x-25.6x on RULER (KL = 0.0031 at 8.6% B, 99% Top-1; KL = 0.0007 at 19.5% B, 100% Top-1), avoids a +1.39 PPL collapse on 128k prose (Moby Dick: 12.468 vs. 12.491 exact at 10.2% B), and beats Quest by 5.5x-33x in KL.",
+            "lead": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions, we introduce BIRCH-TC, a training-free, 100% GPU-resident t",
+            "chars": 1889,
+            "shown": 1889,
+            "truncated": false
+          },
+          "categories": [
+            "cs.LG",
+            "cs.DC"
+          ],
+          "author": "Berenger Bramas",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": false,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 6.99,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 1,
+          "slug": "8283f3282eef",
+          "action": 2,
+          "rank": 9.2,
+          "tags": [
+            "free",
+            "hardware"
+          ]
         }
       ]
     },
@@ -976,6 +1217,86 @@
       "id": "local",
       "label": "本地开源",
       "items": [
+        {
+          "sourceId": "gh-ecosystem",
+          "sourceName": "GitHub 检索（生态项目更新）",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "oss",
+          "categories": [
+            "agentic-ai",
+            "ai",
+            "ai-agent",
+            "ai-agents",
+            "ai-assistant"
+          ],
+          "author": "rongxinzy",
+          "id": "1235259928",
+          "title": "rongxinzy/RongxinAI",
+          "url": "https://github.com/rongxinzy/RongxinAI",
+          "published": "2026-12-14T10:06:03.000Z",
+          "summary": "Open-source desktop AI agent: built-in free model, local GGUF models via llama.cpp, dispatch tasks from WeChat/Feishu/DingTalk. Files, browser & MCP tools. | 开源桌面 AI 智能体：内置免费模型，llama.cpp 本地 GGUF 模型，微信/飞书/钉钉直接派任务。 (★ 165 · TypeScript · agentic-ai / ai / ai-agent / ai-agents)",
+          "metrics": {
+            "stars": 165
+          },
+          "content": {
+            "html": "<p>&lt;p align=\"center\"&gt; &lt;picture&gt; &lt;source media=\"(prefers-color-scheme: dark)\" srcset=\"public/zhiyuan-logo-dark-1600.png\"&gt; &lt;img src=\"public/zhiyuan-logo-light-1600.png\" alt=\"ZhiYuan Agent\" width=\"160\"&gt; &lt;/picture&gt; &lt;/p&gt;</p>\n<p>&lt;h1 align=\"center\"&gt;ZhiYuan Agent&lt;/h1&gt;</p>\n<p>&lt;p align=\"center\"&gt;&lt;strong&gt;The open-source, local-first desktop AI agent — start free with a built-in model, run GGUF models locally, and assign tasks from WeChat, Feishu or DingTalk.&lt;/strong&gt;&lt;/p&gt;</p>\n<p>&lt;p align=\"center\"&gt;&lt;sub&gt;Repo: &lt;a href=\"https://github.com/rongxinzy/RongxinAI\"&gt;rongxinzy/RongxinAI&lt;/a&gt; · Product: ZhiYuan Agent · Site: &lt;a href=\"https://www.rongxzyai.com\"&gt;rongxzyai.com&lt;/a&gt;&lt;/sub&gt;&lt;/p&gt;</p>\n<p>&lt;p align=\"center\"&gt; &lt;a href=\"https://github.com/rongxinzy/RongxinAI/stargazers\"&gt;&lt;img src=\"https://img.shields.io/github/stars/rongxinzy/RongxinAI?style=flat&amp;logo=github\" alt=\"Stars\"&gt;&lt;/a&gt; &lt;a href=\"https://github.com/rongxinzy/RongxinAI/releases\"&gt;&lt;img src=\"https://img.shields.io/github/v/release/rongxinzy/RongxinAI?include_prereleases\" alt=\"Release\"&gt;&lt;/a&gt; &lt;a href=\"LICENSE\"&gt;&lt;img src=\"https://img.shields.io/github/license/rongxinzy/RongxinAI\" alt=\"AGPL-3.0\"&gt;&lt;/a&gt; &lt;a href=\"https://github.com/rongxinzy/RongxinAI/actions/workflows/ci.yml\"&gt;&lt;img src=\"https://img.shields.io/github/actions/workflow/status/rongxinzy/RongxinAI/ci.yml?branch=main&amp;label=CI\" alt=\"CI\"&gt;&lt;/a&gt; &lt;img src=\"https://img.shields.io/badge/platform-Windows%20%7C%20macOS-lightgrey\" alt=\"Platforms\"&gt; &lt;a href=\"https://github.com/rongxinzy/RongxinAI/releases\"&gt;&lt;img src=\"https://img.shields.io/github/downloads/rongxinzy/RongxinAI/total?label=downloads\" alt=\"Downloads\"&gt;&lt;/a&gt; &lt;img src=\"https://img.shields.io/badge/Electron-44-47848F?logo=electron&amp;logoColor=white\" alt=\"Electron 44\"&gt; &lt;img src=\"https://img.shields.io/badge/Bun-1.4-fbf0df?logo=bun&amp;logoColor=black\" alt=\"Bun 1.4\"&gt; &lt;a href=\"https://www.rongxzyai.com\"&gt;&lt;img src=\"https://img.shields.io/badge/Website-rongxzyai.com-0A66C2\" alt=\"Website\"&gt;&lt;/a&gt; &lt;a href=\"https://github.com/rongxinzy/RongxinAI/discussions\"&gt;&lt;img src=\"https://img.shields.io/badge/Discussions-Welcome-brightgreen?logo=github\" alt=\"Discussions\"&gt;&lt;/a&gt; &lt;/p&gt;</p>\n<p>&lt;p align=\"center\"&gt; &lt;a href=\"https://www.rongxzyai.com/#download\"&gt;&lt;b&gt;⬇️ Download&lt;/b&gt;&lt;/a&gt; · &lt;a href=\"#get-started\"&gt;Quick start&lt;/a&gt; · &lt;a href=\"#developer-quick-start\"&gt;Build from source&lt;/a&gt; · &lt;a href=\"README_zh.md\"&gt;中文&lt;/a&gt; &lt;/p&gt;</p>\n<p>&lt;p align=\"center\"&gt; &lt;img src=\"public/readme/zhiyuan-ppt-demo.gif\" alt=\"ZhiYuan creating a presentation from a natural-language task\" width=\"960\"&gt; &lt;/p&gt;</p>\n<h4>Why ZhiYuan</h4>\n<ul><li>🆓<strong>Free to start</strong>— built-in ZhiYuan free model, no third-party API key needed (network required; limits shown in app). Bring your own provider anytime.</li><li>💻<strong>Runs local models</strong>— browse a model marketplace, pick a GGUF model &amp; quantization, tune context / GPU / threads, powered by llama.cpp runtime.</li><li>🛠️<strong>Actually does the work</strong>— reads &amp; writes files, runs commands, operates a browser through the Playwright connector; creates PPT, Word, PDF, Excel outputs.</li><li>💬<strong>Lives in your chat apps</strong>— WeChat, WeCom, DingTalk, Feishu/Lark, QQ; plus an email (IMAP/SMTP) skill.</li><li>🧩<strong>Extensible</strong>— Experts, Skills and MCP; scheduled recurring tasks.</li><li>🔒<strong>Local first</strong>— sessions, config and task metadata stored locally; approval modes for tool execution.</li></ul>\n<h4>Get started</h4>\n<ol><li><strong>Download</strong>from the<a href=\"https://www.rongxzyai.com/#download\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">official website</a>or<a href=\"https://github.com/rongxinzy/RongxinAI/releases\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub Releases</a>:<strong>Windows</strong>x64 lite and CUDA installers (<code>.exe</code>);<strong>macOS</strong>Apple Silicon and Intel CPU builds (<code>.dmg</code>and<code>.zip</code>).</li><li><strong>Open the app</strong>and chat with the built-in free model — no API key required.</li><li><strong>Pick a project folder</strong>, describe your task, then follow progress and approve actions as it works.</li></ol>\n<p>Developers iterating on the UI can start with<code>bun run web:preview</code>after installation (Node 24.x, Bun 1.4.0). See [Developer quick start](#developer-quick-start) for setup and desktop development commands.</p>\n<p>The free model requires a network connection; availability and usage limits are shown in the app. For architectures or editions without a published installer, [run from source](#developer-quick-start).</p>\n<h4>Use local models</h4>\n<p></p>",
+            "text": "ZhiYuan Agent\nThe open-source, local-first desktop AI agent — start free with a built-in model, run GGUF models locally, and assign tasks from WeChat, Feishu or DingTalk.\nRepo: rongxinzy/RongxinAI · Product: ZhiYuan Agent · Site: rongxzyai.com\n⬇️ Download · Quick start · Build from source · 中文\nWhy ZhiYuan\n🆓 Free to start — built-in ZhiYuan free model, no third-party API key needed (network required; limits shown in app). Bring your own provider anytime.\n💻 Runs local models — browse a model marketplace, pick a GGUF model & quantization, tune context / GPU / threads, powered by llama.cpp runtime.\n🛠️ Actually does the work — reads & writes files, runs commands, operates a browser through the Playwright connector; creates PPT, Word, PDF, Excel outputs.\n💬 Lives in your chat apps — WeChat, WeCom, DingTalk, Feishu/Lark, QQ; plus an email (IMAP/SMTP) skill.\n🧩 Extensible — Experts, Skills and MCP; scheduled recurring tasks.\n🔒 Local first — sessions, config and task metadata stored locally; approval modes for tool execution.\nGet started\nDownload from the official website or GitHub Releases : Windows x64 lite and CUDA installers ( .exe ); macOS Apple Silicon and Intel CPU builds ( .dmg and .zip ).\nOpen the app and chat with the built-in free model — no API key required.\nPick a project folder , describe your task, then follow progress and approve actions as it works.\nDevelopers iterating on the UI can start with bun run web:preview after installation (Node 24.x, Bun 1.4.0). See [Developer quick start](#developer-quick-start) for setup and desktop development commands.\nThe free model requires a network connection; availability and usage limits are shown in the app. For architectures or editions without a published installer, [run from source](#developer-quick-start).\nUse local models",
+            "lead": "ZhiYuan Agent\nThe open-source, local-first desktop AI agent — start free with a built-in model, run GGUF models locally, and assign tasks from WeChat, Feishu or DingTalk.",
+            "chars": 15186,
+            "shown": 3987,
+            "truncated": true
+          },
+          "quality": 9,
+          "score": 26,
+          "category": "local",
+          "subcategory": "quantize",
+          "practical": 9,
+          "slug": "e6aa6865de88",
+          "action": 10,
+          "rank": 25,
+          "tags": [
+            "free",
+            "local",
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+          "url": "https://arxiv.org/abs/2612.19027v1",
+          "id": "http://arxiv.org/abs/2612.19027v1",
+          "published": "2026-12-11T18:58:56.000Z",
+          "summary": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across langua…",
+          "content": {
+            "html": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \\textit{true friends}: word pairs with similar form and shared meaning across related languages, covering 21 Slavic and Germanic languages in Latin and Cyrillic script. We use it in ABX-style meaning-discrimination probes on matched models that differ only in their input representation, probing isolated words, words in context, full sentences, and isolated letters across scripts. We find that character and PIXEL models align isolated true friends almost perfectly, whereas the subword model is not as aligned, especially across scripts. In context and at the sentence level, however, the differences largely disappear. At the level of single letters, character and subword models learn Latin--Cyrillic correspondences without shared input units. PIXEL models confuse letters that look alike but have different sounds in a standalone setup, but this is resolved when the script is clear from the context.",
+            "text": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \\textit{true friends}: word pairs with similar form and shared meaning across related languages, covering 21 Slavic and Germanic languages in Latin and Cyrillic script. We use it in ABX-style meaning-discrimination probes on matched models that differ only in their input representation, probing isolated words, words in context, full sentences, and isolated letters across scripts. We find that character and PIXEL models align isolated true friends almost perfectly, whereas the subword model is not as aligned, especially across scripts. In context and at the sentence level, however, the differences largely disappear. At the level of single letters, character and subword models learn Latin--Cyrillic correspondences without shared input units. PIXEL models confuse letters that look alike but have different sounds in a standalone setup, but this is resolved when the script is clear from the context.",
+            "lead": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \\textit{true friends}: word pairs wit",
+            "chars": 1330,
+            "shown": 1330,
+            "truncated": false
+          },
+          "categories": [
+            "cs.CL"
+          ],
+          "author": "Jenny Kunz",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 7,
+          "score": 7.34,
+          "category": "local",
+          "subcategory": "weights",
+          "practical": 1,
+          "slug": "2a3301b979bc",
+          "action": 4,
+          "rank": 13.4,
+          "tags": []
+        },
         {
           "sourceId": "github-trending",
           "sourceName": "GitHub 新晋 AI 项目",
@@ -1108,6 +1429,228 @@
             "agent",
             "free"
           ]
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+          "url": "https://arxiv.org/abs/2612.19037v1",
+          "id": "http://arxiv.org/abs/2612.19037v1",
+          "published": "2026-12-11T18:59:57.000Z",
+          "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from…",
+          "content": {
+            "html": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds of visual elements in the reference image, including circuit symbols, net labels and wiring connections, then reason about the relationships between these elements, before generating the structured Python code that produces native KiCad schematic designs to complete an end-to-end engineering workflow. We evaluate 13 representative VLMs on SCHetch in terms of symbol retrieval, electrical rule compliance, layout overlap, and netlist accuracy. Our results show that even the strongest models struggle to reproduce circuit connectivity faithfully. The best model, GPT-6-Astra, achieves a mean netlist Jaccard of only 51.9% for retrieval-mode reconstruction. We find that the errors exist at several steps in the reconstruction pipeline. These findings highlight how complex engineering tasks require a composition of VLM capabilities and provide a challenging end-to-end test of capabilities.",
+            "text": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds of visual elements in the reference image, including circuit symbols, net labels and wiring connections, then reason about the relationships between these elements, before generating the structured Python code that produces native KiCad schematic designs to complete an end-to-end engineering workflow. We evaluate 13 representative VLMs on SCHetch in terms of symbol retrieval, electrical rule compliance, layout overlap, and netlist accuracy. Our results show that even the strongest models struggle to reproduce circuit connectivity faithfully. The best model, GPT-6-Astra, achieves a mean netlist Jaccard of only 51.9% for retrieval-mode reconstruction. We find that the errors exist at several steps in the reconstruction pipeline. These findings highlight how complex engineering tasks require a composition of VLM capabilities and provide a challenging end-to-end test of capabilities.",
+            "lead": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabil",
+            "chars": 1412,
+            "shown": 1412,
+            "truncated": false
+          },
+          "categories": [
+            "cs.CV",
+            "cs.AI"
+          ],
+          "author": "Qinpei Luo",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 8,
+          "score": 8.54,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 1,
+          "slug": "df0709a7c6d0",
+          "action": 1,
+          "rank": 9.6,
+          "tags": [
+            "benchmark"
+          ]
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+          "url": "https://arxiv.org/abs/2612.18975v1",
+          "id": "http://arxiv.org/abs/2612.18975v1",
+          "published": "2026-12-11T18:33:13.000Z",
+          "summary": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under le…",
+          "content": {
+            "html": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under leak-free salience pooling and held-out-value evaluation, all three variables are strongly linearly decodable and, contrary to prior claims, comparably redundant (67-71 rounds of linear probe erasure before $R^2$ halves). Instead, topology separates them: speed and acceleration lie on open curves, whereas direction forms a closed ring separating motion axis from travel direction. This ring exposes two linear steering failures. First, straight-line edits stray off the representation curve for all three variables, yet break only for direction in our tests. Straight paths across the ring cut through its hollow center (0/1,148 clips), creating \"ghost states\" where motion axis and speed survive while direction collapses. Second, even when linear steering jumps directly to a valid direction at layer 16, downstream encoder attention rotates it away (77% of decay), leaving only 25% of the shift four blocks later. In contrast, a single on-manifold edit targeting a periodic spline keeps 76% after four blocks (3.6x linear steering at matched size) and beats four-layer linear clamping at similar cost. Most importantly, it redirects V-JEPA 2's 12-layer latent predictor onto the target direction (89% of achievable gain vs. 6.6% for linear steering, or 38% at matched size). While margins may shift in complex natural video, satisfying a linear probe is not the same as steering a world model.",
+            "text": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under leak-free salience pooling and held-out-value evaluation, all three variables are strongly linearly decodable and, contrary to prior claims, comparably redundant (67-71 rounds of linear probe erasure before $R^2$ halves). Instead, topology separates them: speed and acceleration lie on open curves, whereas direction forms a closed ring separating motion axis from travel direction. This ring exposes two linear steering failures. First, straight-line edits stray off the representation curve for all three variables, yet break only for direction in our tests. Straight paths across the ring cut through its hollow center (0/1,148 clips), creating \"ghost states\" where motion axis and speed survive while direction collapses. Second, even when linear steering jumps directly to a valid direction at layer 16, downstream encoder attention rotates it away (77% of decay), leaving only 25% of the shift four blocks later. In contrast, a single on-manifold edit targeting a periodic spline keeps 76% after four blocks (3.6x linear steering at matched size) and beats four-layer linear clamping at similar cost. Most importantly, it redirects V-JEPA 2's 12-layer latent predictor onto the target direction (89% of achievable gain vs. 6.6% for linear steering, or 38% at matched size). While margins may shift in complex natural video, satisfying a linear probe is not the same as steering a world model.",
+            "lead": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under leak-free salience pooling and held-out-value evaluation, all three variables are strongly linearly decodable and, contrary to prior claims, co",
+            "chars": 1715,
+            "shown": 1715,
+            "truncated": false
+          },
+          "categories": [
+            "cs.AI",
+            "cs.CV",
+            "cs.LG"
+          ],
+          "author": "Vishal Das",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 7,
+          "score": 7.3,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 1,
+          "slug": "1c5068675ba3",
+          "action": 1,
+          "rank": 8.6,
+          "tags": [
+            "free"
+          ]
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
+          "url": "https://arxiv.org/abs/2612.18963v1",
+          "id": "http://arxiv.org/abs/2612.18963v1",
+          "published": "2026-12-11T18:27:19.000Z",
+          "summary": "Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided Dia…",
+          "content": {
+            "html": "Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided Dialogue, revision-augmented), 1,065 such revisions built from the Schema-Guided Dialogue dataset, whose gold states a symbolic operator computes, and we score every turn with every-turn joint goal accuracy (JGA). Out of the box, Opus-4.6 and Sonnet-4.5 find the changed value in 74-81% of test items but return the right state in only 9-11%. We split the work: a large language model (LLM) reports the one slot each user turn sets, and a justification ledger, a symbolic truth maintenance system, keeps the receipts, a record of why each belief holds, so it can retract and restore the beliefs a change touches. We optimize every prompt, flat and ledger alike, with GEPA under one budget. With the ledger, four open models with thinking disabled or at default effort come within 0.021 JGA of tuned Opus-4.6 on single revisions when given an oracle note naming the dependent slots, and GPT-OSS-120B ties it on restate-then-revert conversations, which test the benchmark's dependency rule. On single revisions, the ledger beats a model's own tuned flat prompt significantly only for Gemma-26B and GPT-OSS-120B. On restate-then-revert, tuned flat prompts alone leave three of the four open models up to 0.32 behind tuned Opus-4.6, and the ledger adds 0.08-0.24 JGA for them. The ledger's extractor writes 4-52x fewer output tokens than a flat prompt per restate-then-revert conversation. Our claims cover value copies that a schema can declare: with links that the LLM infers itself, the open models' ledgers reach only 0.33-0.71 JGA on single revisions. We will release SGD-RA and the ledger code.",
+            "text": "Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided Dialogue, revision-augmented), 1,065 such revisions built from the Schema-Guided Dialogue dataset, whose gold states a symbolic operator computes, and we score every turn with every-turn joint goal accuracy (JGA). Out of the box, Opus-4.6 and Sonnet-4.5 find the changed value in 74-81% of test items but return the right state in only 9-11%. We split the work: a large language model (LLM) reports the one slot each user turn sets, and a justification ledger, a symbolic truth maintenance system, keeps the receipts, a record of why each belief holds, so it can retract and restore the beliefs a change touches. We optimize every prompt, flat and ledger alike, with GEPA under one budget. With the ledger, four open models with thinking disabled or at default effort come within 0.021 JGA of tuned Opus-4.6 on single revisions when given an oracle note naming the dependent slots, and GPT-OSS-120B ties it on restate-then-revert conversations, which test the benchmark's dependency rule. On single revisions, the ledger beats a model's own tuned flat prompt significantly only for Gemma-26B and GPT-OSS-120B. On restate-then-revert, tuned flat prompts alone leave three of the four open models up to 0.32 behind tuned Opus-4.6, and the ledger adds 0.08-0.24 JGA for them. The ledger's extractor writes 4-52x fewer output tokens than a flat prompt per restate-then-revert conversation. Our claims cover value copies that a schema can declare: with links that the LLM infers itself, the open models' ledgers reach only 0.33-0.71 JGA on single revisions. We will release SGD-RA and the ledger code.",
+            "lead": "Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided Dialogue, revision-augmented), 1,065 such revisions built from the Schema-Guided Dialogue dataset, whose gold states a symbolic operator compute",
+            "chars": 1912,
+            "shown": 1912,
+            "truncated": false
+          },
+          "categories": [
+            "cs.CL"
+          ],
+          "author": "Sanjay Raghavendra",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 8.89,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 1,
+          "slug": "5d8fbd5c8997",
+          "action": 1,
+          "rank": 7.6,
+          "tags": [
+            "benchmark"
+          ]
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting",
+          "url": "https://arxiv.org/abs/2612.18959v1",
+          "id": "http://arxiv.org/abs/2612.18959v1",
+          "published": "2026-12-11T18:23:18.000Z",
+          "summary": "Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step. We formulate a Stein-Bregman transport family with three coordinates: the inductive horizon $γ$, the density-power exponent $α\\in[0,1]$ spanning maximum mean discrepancy ($α=0$) to sm…",
+          "content": {
+            "html": "Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step. We formulate a Stein-Bregman transport family with three coordinates: the inductive horizon $γ$, the density-power exponent $α\\in[0,1]$ spanning maximum mean discrepancy ($α=0$) to smoothed Kullback-Leibler divergence ($α=1$), and the field evaluation law. Forward and reverse Stein identities show that raw-sample evaluation folds an order-$k^\\ast$ hidden mismatch into a degree-at-most-one field of size $σ^{-2\\lfloor k^\\ast/2\\rfloor}$, whereas noise injection yields exact Wasserstein gradient flows for every $α$. Exact Gaussian and asymptotic Laplacian weight-collapse laws impose a $d^{-\\lfloor k^\\ast/2\\rfloor}$ fixed-state local-SNR barrier across exponents, horizons, subspaces, and multi-step averages, while aligned encoders can reduce this order via Hermite projection. The squared Wasserstein error $W_2^2$ of coupled regression scales between $γ^4$ and $γ^2$, and restart sampling stabilizes errors when step gains contract. These results motivate Wiener Bregman-Stein (WBS) transport. Matched neural benchmarks across all five paradigms (2D, high-dimensional hidden structure, and $16\\times16$ digits) verify horizon, encoder-collapse, and restart predictions. On CIFAR-10, the calibrated feature-space update reaches one-step FID 18.3 at $α=1$, compared with 28.9 for legacy drifting in a separate campaign; a matched control shows a precision-recall trade-off when the exponent is lowered to $α=0.5$.",
+            "text": "Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step. We formulate a Stein-Bregman transport family with three coordinates: the inductive horizon $γ$, the density-power exponent $α\\in[0,1]$ spanning maximum mean discrepancy ($α=0$) to smoothed Kullback-Leibler divergence ($α=1$), and the field evaluation law. Forward and reverse Stein identities show that raw-sample evaluation folds an order-$k^\\ast$ hidden mismatch into a degree-at-most-one field of size $σ^{-2\\lfloor k^\\ast/2\\rfloor}$, whereas noise injection yields exact Wasserstein gradient flows for every $α$. Exact Gaussian and asymptotic Laplacian weight-collapse laws impose a $d^{-\\lfloor k^\\ast/2\\rfloor}$ fixed-state local-SNR barrier across exponents, horizons, subspaces, and multi-step averages, while aligned encoders can reduce this order via Hermite projection. The squared Wasserstein error $W_2^2$ of coupled regression scales between $γ^4$ and $γ^2$, and restart sampling stabilizes errors when step gains contract. These results motivate Wiener Bregman-Stein (WBS) transport. Matched neural benchmarks across all five paradigms (2D, high-dimensional hidden structure, and $16\\times16$ digits) verify horizon, encoder-collapse, and restart predictions. On CIFAR-10, the calibrated feature-space update reaches one-step FID 18.3 at $α=1$, compared with 28.9 for legacy drifting in a separate campaign; a matched control shows a precision-recall trade-off when the exponent is lowered to $α=0.5$.",
+            "lead": "Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step. We formulate a Stein-Bregman transport family with three coordinates: the inductive horizon $γ$, the density-power exponent $α\\in[0,1]$ spanning maximum mean discrepancy ($α=0$) to smoothed Kullback-Leibler divergence ($α=1$), and the field evaluation law. Forward and reverse Stein identities show that raw-sample evaluatio",
+            "chars": 1553,
+            "shown": 1553,
+            "truncated": false
+          },
+          "categories": [
+            "cs.LG",
+            "stat.ML"
+          ],
+          "author": "Rui Wang",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 8.89,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 1,
+          "slug": "f8b872218296",
+          "action": 1,
+          "rank": 7.6,
+          "tags": []
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization",
+          "url": "https://arxiv.org/abs/2612.18971v1",
+          "id": "http://arxiv.org/abs/2612.18971v1",
+          "published": "2026-12-11T18:32:33.000Z",
+          "summary": "We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable and system evaluations are expensive. L…",
+          "content": {
+            "html": "We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable and system evaluations are expensive. Local generative surrogates provide approximate gradients, but learning them in the full parameter space can require many evaluations. To address this issue, we put forth two surrogate-based stochastic subspace descent algorithms, SSD-STORM and SSD-AdaSTORM, that combine local learning in random subspaces with recursive variance reduction. A key ingredient is the construction of a common surrogate around two successive iterates, which provides the coupled gradient estimates required by the momentum update. Under smoothness and surrogate-gradient assumptions, we establish iteration complexities of $\\tilde{\\mathcal{O}}(α/ε^2+ασ/ε^3)$ and $\\mathcal{O}(α/ε^3)$, respectively, for obtaining $\\mathbb{E}\\|\\nabla f(\\hat{\\mathbf{x}})\\|\\leqε$, where $α=d/\\ell$ is the ratio of the ambient dimension to the sampled-subspace dimension and $σ^2$ is the reduced-gradient variance parameter. The adaptive variant does not require bounded gradients or prior knowledge of the smoothness and variance constants. Numerical experiments on synthetic and real-world benchmarks demonstrate improved target attainment and simulator-evaluation efficiency over the considered baselines.",
+            "text": "We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable and system evaluations are expensive. Local generative surrogates provide approximate gradients, but learning them in the full parameter space can require many evaluations. To address this issue, we put forth two surrogate-based stochastic subspace descent algorithms, SSD-STORM and SSD-AdaSTORM, that combine local learning in random subspaces with recursive variance reduction. A key ingredient is the construction of a common surrogate around two successive iterates, which provides the coupled gradient estimates required by the momentum update. Under smoothness and surrogate-gradient assumptions, we establish iteration complexities of $\\tilde{\\mathcal{O}}(α/ε^2+ασ/ε^3)$ and $\\mathcal{O}(α/ε^3)$, respectively, for obtaining $\\mathbb{E}\\|\\nabla f(\\hat{\\mathbf{x}})\\|\\leqε$, where $α=d/\\ell$ is the ratio of the ambient dimension to the sampled-subspace dimension and $σ^2$ is the reduced-gradient variance parameter. The adaptive variant does not require bounded gradients or prior knowledge of the smoothness and variance constants. Numerical experiments on synthetic and real-world benchmarks demonstrate improved target attainment and simulator-evaluation efficiency over the considered baselines.",
+            "lead": "We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable and system evaluations are expensive. Local generative surrogates provide approximate gradients, but learning them in the full parameter space can require many evaluations. To addr",
+            "chars": 1487,
+            "shown": 1487,
+            "truncated": false
+          },
+          "categories": [
+            "math.OC",
+            "cs.LG",
+            "stat.ML"
+          ],
+          "author": "Ayan Kumar Dutta",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 8.5,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 1,
+          "slug": "a412c176f418",
+          "action": 1,
+          "rank": 7.6,
+          "tags": []
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models",
+          "url": "https://arxiv.org/abs/2612.18958v1",
+          "id": "http://arxiv.org/abs/2612.18958v1",
+          "published": "2026-12-11T18:22:33.000Z",
+          "summary": "Background. Trained risk models often differ in error rates between groups; most remedies need retraining or the group attribute at prediction time. Pruning hidden units post hoc is an alternative, but it is rarely tested whether gains come from targeting the right units or from searching the audit set. Methods. Hidde…",
+          "content": {
+            "html": "Background. Trained risk models often differ in error rates between groups; most remedies need retraining or the group attribute at prediction time. Pruning hidden units post hoc is an alternative, but it is rarely tested whether gains come from targeting the right units or from searching the audit set. Methods. Hidden units of a multilayer perceptron were gated and scored by a first-order (Taylor) estimate of how much removing each would reduce a smooth equalized odds gap relative to loss in fit, on a labelled 10% audit set. Units were pruned greedily or rescaled by sparse optimization; a second audit split chose the edit under an AUROC tolerance of 0.01. The control was random pruning chosen by the same rule. The group attribute was used only on the audit set. Over ten seeds and five public health and census tasks, we tested edits (one-sided Wilcoxon, Holm), checked gaps against a permutation noise floor, and compared with LEACE, INLP, retraining, group thresholds, FairPrune and NeuFair. Results. On three tasks with gaps at least 3x the noise floor, targeted pruning cut equalized odds difference by 31-47% at an AUROC cost of 0.003-0.009, beating random pruning in 8-10 of 10 seeds (Holm p &lt;= 0.049); near the floor it matched random pruning. The Taylor score ranked units like exhaustive ablation (Spearman 0.98-0.99). Attribute erasure barely helped; FairPrune and NeuFair matched our gaps at 50-100x the compute. Calibration worsened modestly, and on one task the gap closed partly by missing more true cases in the group of concern. With clean audit labels, editing nearly removed planted bias in six of eight settings; edits largely transferred to new populations. Conclusions. Targeted unit editing can reduce group gaps without retraining when gaps are well above sampling noise. A noise-floor check, a matched random edit, and per-group error rates and calibration show when to trust it.",
+            "text": "Background. Trained risk models often differ in error rates between groups; most remedies need retraining or the group attribute at prediction time. Pruning hidden units post hoc is an alternative, but it is rarely tested whether gains come from targeting the right units or from searching the audit set. Methods. Hidden units of a multilayer perceptron were gated and scored by a first-order (Taylor) estimate of how much removing each would reduce a smooth equalized odds gap relative to loss in fit, on a labelled 10% audit set. Units were pruned greedily or rescaled by sparse optimization; a second audit split chose the edit under an AUROC tolerance of 0.01. The control was random pruning chosen by the same rule. The group attribute was used only on the audit set. Over ten seeds and five public health and census tasks, we tested edits (one-sided Wilcoxon, Holm), checked gaps against a permutation noise floor, and compared with LEACE, INLP, retraining, group thresholds, FairPrune and NeuFair. Results. On three tasks with gaps at least 3x the noise floor, targeted pruning cut equalized odds difference by 31-47% at an AUROC cost of 0.003-0.009, beating random pruning in 8-10 of 10 seeds (Holm p <= 0.049); near the floor it matched random pruning. The Taylor score ranked units like exhaustive ablation (Spearman 0.98-0.99). Attribute erasure barely helped; FairPrune and NeuFair matched our gaps at 50-100x the compute. Calibration worsened modestly, and on one task the gap closed partly by missing more true cases in the group of concern. With clean audit labels, editing nearly removed planted bias in six of eight settings; edits largely transferred to new populations. Conclusions. Targeted unit editing can reduce group gaps without retraining when gaps are well above sampling noise. A noise-floor check, a matched random edit, and per-group error rates and calibration show when to trust it.",
+            "lead": "Background. Trained risk models often differ in error rates between groups; most remedies need retraining or the group attribute at prediction time. Pruning hidden units post hoc is an alternative, but it is rarely tested whether gains come from targeting the right units or from searching the audit set. Methods. Hidden units of a multilayer perceptron were gated and scored by a first-order (Taylor) estimate of how much removing each would reduce a smooth e",
+            "chars": 1914,
+            "shown": 1914,
+            "truncated": false
+          },
+          "categories": [
+            "cs.AI"
+          ],
+          "author": "Jehad A. Yasin",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 7.29,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 1,
+          "slug": "34d55bd49f68",
+          "action": 1,
+          "rank": 7.6,
+          "tags": []
         }
       ]
     }
