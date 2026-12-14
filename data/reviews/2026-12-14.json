@@ -1,8 +1,8 @@
 {
   "day": "2026-12-14",
-  "reviewedAt": "2026-12-14T02:09:30.650Z",
+  "reviewedAt": "2026-12-14T10:12:02.145Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct → @cf/meta/llama-3.1-8b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,13 +15,16 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 17,
+  "total": 31,
   "blocked": [
     "7393058d4086",
     "7e7eac965479",
+    "59d55b11a6d0",
+    "87760b000b64",
+    "1006b16a2190",
     "c018e046d4c1"
   ],
-  "survivors": 14,
+  "survivors": 25,
   "items": [
     {
       "slug": "7393058d4086",
@@ -70,7 +73,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "文章提供了使用 AI 生成 MV 的详细步骤和参数。"
+        "reason": "文章提供了详细的技术栈和生成参数，具有实践性。"
       },
       "blocked": []
     },
@@ -93,10 +96,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "内容是新闻转述，没有实测数据或步骤。"
+        "reason": "内容主要是新闻转述，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（内容是新闻转述，没有实测数据或步骤。）"
+        "模型复核不通过（内容主要是新闻转述，没有实测数据或步骤。）"
       ]
     },
     {
@@ -118,7 +121,29 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "文章提供了使用 GPT-6.3 Astra 进行视频创建和 3D 建模的实验结果和分析。"
+        "reason": "文章提供了详细的实验结果和分析，具有实践性。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "798e35637e63",
+      "title": "DeepSeek 的超級代理原型系統",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 219,
+      "excerpt": "DeepSeek 團隊開源了名為 dsh-superagent-prototype 的超級代理原型系統，直指 AI 能力暴漲後真正的瓶頸其實是「人類的注意力」。 https://github.com/deepseek-ai/dsh-superagent-prototype 簡單說就是AI幫忙當架構師，替代你管理多個AI小助手 另一個是 https://github.com/stablyai/orca 也是近期最熱門的工具",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章介绍了一个开源项目，提供了链接和使用说明，具有实践性。"
       },
       "blocked": []
     },
@@ -140,10 +165,12 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "pass",
-        "reason": "文章提供了关于 Semantic Lenia 的研究和分析，包括实验结果和数据。"
+        "verdict": "fail",
+        "reason": "内容主要是学术论文摘要，没有实测数据或步骤。"
       },
-      "blocked": []
+      "blocked": [
+        "模型复核不通过（内容主要是学术论文摘要，没有实测数据或步骤。）"
+      ]
     },
     {
       "slug": "87760b000b64",
@@ -164,8 +191,35 @@
         "标题未翻译"
       ],
       "agent": {
+        "verdict": "fail",
+        "reason": "没有提供实践性内容，只是展示了一个项目的介绍。"
+      },
+      "blocked": [
+        "模型复核不通过（没有提供实践性内容，只是展示了一个项目的介绍。）"
+      ]
+    },
+    {
+      "slug": "ab3552bc9961",
+      "title": "TailRemote – 仅 500KB 的开源远程桌面工具，基于 Tailscale 网络，最高 120 帧",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "local",
+        "free",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 2805,
+      "excerpt": "TailRemote 是一款基于 Tailscale 网络的免费、开源远程桌面工具，支持 Windows、macOS 和 Linux，安装包仅有 500KB 左右，支持最高 120 FPS 的硬件编码视频串流，可相互控制。并且还支持用浏览器远程控制电脑。@ Appinn 对于使用 Tailscale 的同学来说，又多了一种远程控制电脑的方式。 只有 500KB 现在的远程控制软件，安装包动辄几十上百 MB，而 TailRemote 的安装包大小是这样的： macOS：503 KB Windows：613 KB Linux：281 KB 为了实现如此小的体积，开发者用 C 语言重新实现了一套轻量级 WebRTC 引擎 TailRTC，直接调用操作系统原生 API 和显卡硬件编码能力，没有使用 Electron、Qt、FFmpeg 等大型依赖。 打开浏览器就能远程控制 TailRemote 只需要在被控电脑上安装，之后就可以通过浏览器访问，也可以用手机扫描二维码连接。 支持： 最高 120 FPS H.265、H.264 硬件编码 点对点连接，无需厂商云服务 虚拟显示器、无显示器主机 文件传输、剪贴板 远程解锁、Windows UAC 操作 手机和平板触屏操作 默认使用 Tailscale 网络，但支持局域网直链 除了 Tailscale，TailRemote 还支持局域网，以及 H…",
+      "quality": 8,
+      "practical": 6,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
         "verdict": "pass",
-        "reason": "文章提供了使用 agx 工具的详细步骤和配置信息。"
+        "reason": "提供了实践性内容，包括具体的配置步骤和使用方法。"
       },
       "blocked": []
     },
@@ -189,10 +243,12 @@
       "hard": [],
       "warnings": [],
       "agent": {
-        "verdict": "pass",
-        "reason": "内容明显是新闻转述，但有数据和步骤。"
+        "verdict": "fail",
+        "reason": "没有提供实践性内容，只是发布了一个趋势报告的新闻。"
       },
-      "blocked": []
+      "blocked": [
+        "模型复核不通过（没有提供实践性内容，只是发布了一个趋势报告的新闻。）"
+      ]
     },
     {
       "slug": "fb3d53f34659",
@@ -215,7 +271,30 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容明显是工具介绍，有数据和步骤。"
+        "reason": "提供了实践性内容，包括具体的配置步骤和使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "54215282011e",
+      "title": "新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial",
+        "hardware"
+      ],
+      "bodyChars": 1604,
+      "excerpt": "青小蛙真的是今天才知道，原来 Ubuntu、Debian 早就有了官方的自动更新工具。 那我每天登录服务器，然后 apt update / apt upgrade 都是为了个啥啊 😭 实在不好意思，我真的是今天才知道这两条命令的。 两条命令，开启自动更新 先看当前 APT 配置有没有启用自动安装更新： apt-config dump | grep -E '^APT::Periodic::(Enable|Unattended-Upgrade|Update-Package-Lists)[[:space:]]' 重点看 APT::Periodic::Unattended-Upgrade ： 1 表示每天运行， 0 表示关闭，其他正整数表示间隔天数。 Update-Package-Lists 只负责刷新软件包列表，不会安装更新。如果 APT::Periodic::Enable 显式设为 0 ，APT 的周期任务也不会执行。下图是配置输出示例。 如果没看到 Unattended-Upgrade 的非零值，或者周期任务被关闭了，可以继续配置： 在终端中依次运行： sudo apt install unattended-upgrades apt-listchanges sudo dpkg-reconfigure --priority=low unattended-upgrades 在弹出的配…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了实践性内容，包括具体的配置步骤和使用方法。"
       },
       "blocked": []
     },
@@ -239,10 +318,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "只有新闻转述，没有数据和步骤。"
+        "reason": "没有提供实践性内容，只是讨论了一个问题，没有提供具体的解决方案。"
       },
       "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
+        "模型复核不通过（没有提供实践性内容，只是讨论了一个问题，没有提供具体的解决方案。）"
       ]
     },
     {
@@ -262,10 +341,7 @@
         "没有命中任何标签",
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容明显是工具介绍，有数据和步骤。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -287,10 +363,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容明显是实测报告，有数据和步骤。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -312,10 +385,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容明显是实测报告，有数据和步骤。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -359,6 +429,112 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "bfaa1ffd2bc7",
+      "title": "【装机求助】DDR4和X99",
+      "category": "hardware",
+      "subcategory": "build",
+      "tags": [
+        "hardware",
+        "lowspec"
+      ],
+      "bodyChars": 402,
+      "excerpt": "手上有一台二手的 HP DL380 G9 和 16根DDR4 16GB (ECC)的条子（没有金属散热片），没有显卡，有PICe Riser卡，目前纠结2个方案寻求帮助和建议。 方案一：继续使用DL380 G9，买V100，HP电源转接线 纠结： V100 32G 不便宜，V100 16G，太老的架构，没有未来。DL380 G9装消费级显卡比较麻烦，装不下，要电源转接线。 方案二：放弃DL380 G9，买X99，要么单路128G，要么双路256G，买5060Ti 16G，5070Ti 16G或者7900XTX 求助：买那种型号的X99比较好？双路有没有兼容性问题？是不是保守点单路8根插满128G，但是散热可以会有问题？或者用双路16D的板子，只插8根跑单路128G，流出空间散热？ 纠结点：如何用好这16根DDR4，不想消费太多，又想有点未来。或许是想太多了。 欢迎任何建议和帮助",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "66e3c6e662e4",
+      "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1324,
+      "excerpt": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy. Existing methods recover accuracy in ViTs through AxM-aware retraining, but retraining LLMs is prohibitively expensive. To address this, we propose TAME, a training-free AxM error compensation technique. TAME introduces scale and bias parameters for each approximate general matrix multiplication (GEMM) so that…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8283f3282eef",
+      "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "free",
+        "hardware"
+      ],
+      "bodyChars": 1889,
+      "excerpt": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions, we introduce BIRCH-TC, a training-free, 100% GPU-resident treecode for KV attention replacing hard eviction with continuous, query-adaptive four-tier evaluation: exact sinks/recent tokens, exact cri…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e6aa6865de88",
+      "title": "rongxinzy/RongxinAI",
+      "category": "local",
+      "subcategory": "quantize",
+      "tags": [
+        "free",
+        "local",
+        "agent"
+      ],
+      "bodyChars": 15186,
+      "excerpt": "ZhiYuan Agent The open-source, local-first desktop AI agent — start free with a built-in model, run GGUF models locally, and assign tasks from WeChat, Feishu or DingTalk. Repo: rongxinzy/RongxinAI · Product: ZhiYuan Agent · Site: rongxzyai.com ⬇️ Download · Quick start · Build from source · 中文 Why ZhiYuan 🆓 Free to start — built-in ZhiYuan free model, no third-party API key needed (network required; limits shown in app). Bring your own provider anytime. 💻 Runs local models — browse a model marketplace, pick a GGUF model & quantization, tune context / GPU / threads, powered by llama.cpp runt…",
+      "quality": 9,
+      "practical": 9,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2a3301b979bc",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [],
+      "bodyChars": 1330,
+      "excerpt": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \\textit{true friends}: word pairs with similar form and shared meaning across related languages, covering 21 Slavic and Germanic languages in Latin and Cyrillic script. We use…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
       "agent": null,
       "blocked": []
     },
@@ -422,6 +598,129 @@
       "domain": "qbitai.com",
       "hard": [],
       "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "df0709a7c6d0",
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark"
+      ],
+      "bodyChars": 1412,
+      "excerpt": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds of visual elements in the reference image, including circuit symbols, net label…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1c5068675ba3",
+      "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1715,
+      "excerpt": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under leak-free salience pooling and held-out-value evaluation, all three variables are strongly linearly decodable and, contrary to prior claims, comparably redundant (67-71 rounds of linear probe erasure before $R^2$ halves). Instead, topology separates them: speed and acceleration lie…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5d8fbd5c8997",
+      "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark"
+      ],
+      "bodyChars": 1912,
+      "excerpt": "Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided Dialogue, revision-augmented), 1,065 such revisions built from the Schema-Guided Dialogue dataset, whose gold states a symbolic operator computes, and we score every turn with every-turn joint goal accuracy (JGA). Out of the box, Opus-4.6 and Sonnet-4.5 find the changed value in 74-…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f8b872218296",
+      "title": "Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 1553,
+      "excerpt": "Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step. We formulate a Stein-Bregman transport family with three coordinates: the inductive horizon $γ$, the density-power exponent $α\\in[0,1]$ spanning maximum mean discrepancy ($α=0$) to smoothed Kullback-Leibler divergence ($α=1$), and the field evaluation law. Forward and reverse Stein identities show that raw-sample evaluation folds an order-$k^\\ast$ hidden mismatch into a degree-at-most-one field of size $σ^{-2\\lfloor k^\\ast/2\\rfloor}$, whereas noise injection…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a412c176f418",
+      "title": "Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 1487,
+      "excerpt": "We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable and system evaluations are expensive. Local generative surrogates provide approximate gradients, but learning them in the full parameter space can require many evaluations. To address this issue, we put forth two surrogate-based stochastic subspace descent algorithms, SSD-STORM and SSD-AdaSTORM, that combine local lea…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "34d55bd49f68",
+      "title": "Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 1914,
+      "excerpt": "Background. Trained risk models often differ in error rates between groups; most remedies need retraining or the group attribute at prediction time. Pruning hidden units post hoc is an alternative, but it is rarely tested whether gains come from targeting the right units or from searching the audit set. Methods. Hidden units of a multilayer perceptron were gated and scored by a first-order (Taylor) estimate of how much removing each would reduce a smooth equalized odds gap relative to loss in fit, on a labelled 10% audit set. Units were pruned greedily or rescaled by sparse optimization; a se…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
       "agent": null,
       "blocked": []
     }
