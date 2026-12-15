@@ -1,0 +1,1090 @@
+{
+  "day": "2026-12-15",
+  "reviewedAt": "2026-12-15T07:54:45.963Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 47,
+  "blocked": [
+    "f432d9645360",
+    "5514b2762c75",
+    "182f0f1aac8d",
+    "b38ab0af22e5",
+    "37702185a249"
+  ],
+  "survivors": 42,
+  "items": [
+    {
+      "slug": "55d0530db707",
+      "title": "7900XTX + Avalon 跑 Qwen3.8-Flash-Next IQ4_XS packed（87G）：250K 上下文实测台账、四路并发真相、上游两个回归坑",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 3067,
+      "excerpt": "机器：RX 7900 XTX（gfx1100）单卡 24G + i7-12700KF + 96G 内存，引擎 Avalon （freriadoc/Avalon，llama.cpp fork，HIP/ROCm），模型 Qwen3.8-Flash-Next UD-IQ4_XS packed （87.25 GiB / 4 分片，全量驻留主机内存 + GPU MoE 专家缓存），统一 KV 池 262144。跑了两周多，从双档并存收敛到单档终局，台账晒一下。 一、速度台账（冷缓存、temp=0、长输出口径） 场景 prefill decode 16K 提示 · 单路 2175 t/s ~109 t/s 16K 提示 · 2 路（定档 multi2-256k） 2040 t/s 105~108 t/s 67K 上下文 ~2000 t/s 78.3 t/s 249,612 token（逼近 256K 上限） 1936 t/s 61.5 t/s decode 随上下文填充从 78.3 平滑 降到 61.5，没有断崖——这是 packed 布局 + 专家缓存驻留下的样子。 MTP 草稿头用 ZHcjk（中文词表裁剪版） ，接受率从默认头的 0.165 拉到 0.51~0.73 ，投机解码收益翻几倍。 prefill 2000 t/s 这个量级靠的是 packed 布局恢复的 ring prefi…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据和步骤，属于实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "f432d9645360",
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "free"
+      ],
+      "bodyChars": 3907,
+      "excerpt": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力 量子位的朋友们 2026-12-14 15:38:20 来源： 量子位 12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。 12月14日，B站「build in bilibili·AI创造公开赛」（以下简称B站AI创造公开赛）第二赛季公布首期入围黑马榜。第二赛季赛制升级，主赛道首次采用AI与用户共同参与的评选模式；此次公布的首期榜单即由 AI 结合数据表现、内容质量等维度，对目前参赛视频综合评估得出。 赛事于10月24日启动以来，已吸引近7000名创作者参与，累计投稿量突破1.5万。其中，新赛季00后参赛者占比过半，近九成参赛者为新面孔，显示出AI创造对年轻群体和新创作者的吸引力。与第一赛季同期相比，第二赛季视频播放量已接近翻倍，播放时长增长约55%，达到1.6亿分钟。 首期上榜作品中，既有16岁高中生借助AI开发的游戏，也有14岁UP主用脑洞引发的社区创意接力，还有UP主将考研名师和单词学习融入作品的尝试。本赛季已涌现出一批跨越技术、兴趣与生活场景的创意作品。与此同时，成熟创作者持续加码，B站头部UP主贡献稿件数量较上赛季同期增长121%。赛事正吸引不同年龄、不同背景的创作者广泛参与。 年轻创作者集中涌现，14岁UP主掀起创意接力 本赛季最受关注的创…",
+      "quality": 10,
+      "practical": 5,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容没有数据或步骤，只是新闻转述。"
+      },
+      "blocked": [
+        "模型复核不通过（内容没有数据或步骤，只是新闻转述。）"
+      ]
+    },
+    {
+      "slug": "5514b2762c75",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "agent",
+        "lowspec"
+      ],
+      "bodyChars": 55850,
+      "excerpt": "Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage , interviewing Ari Weinstein . Today his team at OpenAI shipped Skydive on the Mac to enormous acclaim: View post on X ↗ The old computer use loop had to request a screenshot, send it to the model, take an action and ask for another screenshot to find out what happened. Look at the bottom half of OpenAI’s diagram . The model keeps watching while it acts. The entire desktop streams in as live video, and your voice goes straight into the model as audio tokens. By the time you say…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容没有数据或步骤，只是新闻转述。"
+      },
+      "blocked": [
+        "模型复核不通过（内容没有数据或步骤，只是新闻转述。）"
+      ]
+    },
+    {
+      "slug": "26768e6d0bdb",
+      "title": "ComfyUI v0.49.0 发布",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate"
+      ],
+      "bodyChars": 5761,
+      "excerpt": "Highlights ACE Music V1 Flash Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the \"Seemless Tiling\" and \"Seemless Tiling (VAE)\" nodes. Supported model families: Flux, Ideogram, Krea, MOSS, Qwen Image, Z image, Minimax Image. Spark attention now works on GPUs as old as the 20 and 16 series. If you don't know what spark attention is try the \"Model Sparse Attention\" node in your favourite video workflow and enjoy the speed boost at the cost of some quality. Various fixes, improvements and optimizations. What's Changed Update workflow templates to v0.11.13…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有具体的更新说明和特性介绍，属于实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "182f0f1aac8d",
+      "title": "📡 AI日报 12/15 | OpenAI 发布 Skydive、谷歌上线 Gemini Agent、Perplexity 估值 350 亿美元",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "benchmark",
+        "generate",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1079,
+      "excerpt": "AI日报 12/15 1. OpenAI 发布 Skydive：ChatGPT 可实时操控电脑 OpenAI 推出面向 macOS 的 Skydive 电脑操控界面，基于 GPT-6.1 Terra，通过实时屏幕视频流与语音指令操作应用、编辑文件与浏览网页。 官方称其操控速度达此前 17 倍；OSWorld 2.1 基准中单任务耗时从约 11 分钟降至约 2 分钟，先向部分地区 Pro/Business Premium 用户开放。 来源： The Verge （2026-12-15 03:00 CST） 2. 谷歌免费上线新版 Gemini Agent 谷歌在 Gemini App 推出新版 Gemini Agent，采用单一连续对话，覆盖移动端、网页、macOS 与 Windows。 首批在美国、加拿大、澳大利亚、韩国上线，接入 Personal Intelligence 连接，主打跨应用、多步骤任务与主动协助。 来源： Ars Technica （2026-12-15 01:00 CST） 3. Perplexity 完成 350 亿美元估值融资，英伟达参投 Perplexity CEO Aravind Srinivas 透露公司近期完成新一轮融资，估值达 350 亿美元，获英伟达“大额支持”。 企业业务已占收入 48%（含 52 家 F100 客户）；年内处理超 1 千万亿…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容没有数据或步骤，只是新闻转述。"
+      },
+      "blocked": [
+        "模型复核不通过（内容没有数据或步骤，只是新闻转述。）"
+      ]
+    },
+    {
+      "slug": "9cc1521ff237",
+      "title": "When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1376,
+      "excerpt": "In overlap-scheduled, shared-cache relaxed self-speculative serving ($δ=0.60$), step-level microbenchmark and teacher-forced local gains fail to transfer to free-running trajectory outcomes. We study this gap using TRIDENT on Clover-35B-A3B-Preview, a hybrid block-diffusion Gated Delta Network and GQA MoE model in Official Clover SGLang. First, because the 17-token causal verifier evaluates 100% of candidate blocks, drafter-only adaptation cannot shift target marginals beyond $δ=0.60$, while standard length-normalized preference optimization co-inflates shared-prefix loops. Merging Speculatio…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有具体的研究和分析，属于实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "b38ab0af22e5",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 694,
+      "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive , and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities. Anthropic , Perplexity , Google , and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helpe…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "bc7cc58f6a82",
+      "title": "LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1830,
+      "excerpt": "Autonomous network and distributed-systems operations increasingly rely on fork-join multi-agent Large Language Model (LLM) workflows: parallel worker agents start from one shared incident prompt, inspect separate telemetry or configuration files, and merge their findings at a verifier node. Re-reading the merged context from raw tokens wastes compute, yet reusing precomputed Key-Value (KV) caches on Multi-Head Latent Attention (MLA) models raises three architecture, verification, and governance challenges. Shifting a worker branch in Rotary Position Embedding (RoPE) space breaks its earlier…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "e15b0626481a",
+      "title": "Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 787,
+      "excerpt": "An agent may realize that an observation matters only after it has disappeared from context. We introduce Endless-Context-Manager, a DeepSeek Harness (DSH) plugin that delegates memory management to a long-lived subagent. While the main agent works, the Context Manager records findings, tracks which claims the evidence supports, and can flag reasoning errors. It frees space by summarizing selected passages while keeping the originals accessible. We also release Skill Router, which lets the main agent load specialized procedures as the task evolves. Across four long-horizon benchmarks in mathe…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "b39efc73db77",
+      "title": "crispens/fanqiecli",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "local",
+        "benchmark",
+        "lowspec"
+      ],
+      "bodyChars": 9319,
+      "excerpt": "番茄CLI · fanqiecli 番茄小说下载器 & 免费在线阅读器 —— 网页书城阅读器 + 免依赖跨平台单文件 CLI + AI Agent 原生 Skill。 支持番茄免费小说搜书、看目录、在线沉浸阅读与整本批量导出 TXT； 不依赖模拟器、不装 App、不做字体反混淆 ，全部接口直出明文。 Fanqie Novel Downloader & Web Reader (Tomato Novel CLI) : read Chinese web novels online in any browser, or install a zero-dependency single-file CLI ( fanqie ) for macOS, Linux, and Windows with --json pipelines and built-in AI Agent SKILL.md . 非官方项目，与番茄小说 / 字节跳动无任何关联。 ![番茄CLI 首页书城与热搜榜界面](assets/screenshots/hero-home.png) --- 这是什么 传统想把长篇网文留存到本地离线阅读，或让 AI 辅助总结设定与长文内容，往往要面对三座大山：App 封闭无法导出、网页端字体混淆乱码、自己搭爬虫还得折腾模拟器或 Python 环境。 番茄CLI（fanqiecli） 把阅读、下…",
+      "quality": 8,
+      "practical": 10,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "37702185a249",
+      "title": "大模型太卷了！DeepSeek-V4.1-Flash-1214上线！性能爆炸直逼GPT 6.2 Sol和Opus5.5！已有量化版本可以下载测试",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "local",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 6553,
+      "excerpt": "DeepSeek-V4.1-Flash-1214 发布：Agent 能力大幅跃升，GSQ-RCO GGUF 与最新性能测试盘点 发布时间： 2026 年 12 月 15 日 模型： DeepSeek-V4.1-Flash-1214 量化版本： AtomicChat GSQ-RCO GGUF 关注方向： Agent、Coding、Computer Use、本地推理、长上下文 一、DeepSeek 又更新了：这次重点不是聊天，而是 Agent 12 月 14 日，DeepSeek 正式发布了 DeepSeek-V4.1-Flash-1214 。 这次更新延续了 1017 版本的架构，但重点针对 Agent 能力进行了升级。 官方宣布，网页端、APP 和 API 已经同步切换到 1214 版本，API 调用方式和价格保持不变，依然使用： deepseek-flash 模型权重继续采用 MIT License 开放。 这次升级主要集中在三个方面： 1. 并行工具调用（Parallel Tool Calling） 这是本次升级最值得关注的变化之一。 此前的 Agent 在执行复杂任务时，经常需要： 调用工具 A → 等待返回 → 调用工具 B → 等待返回 → 调用工具 C。 1214 开始支持并行调用相互独立的工具。 例如，一个 Coding Agent 可以同时查询函数定义、搜索测试文…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "42443d701212",
+      "title": "walidboulanouar/freefall",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "lowspec",
+        "tutorial",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 22083,
+      "excerpt": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Freefall is a voice and screen agent for macOS that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still talking, and hands quick judgments to a fast decision model so the big model only plans. Try it in 60 seconds You need macOS 14 or later, the Command Line Tools ( xcode-select --install , no Xcode) and Python 3.11+ or uv . git clone https://github.com/walidboulanouar/freefall && cd freefall make app…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "c907573ce3f7",
+      "title": "STCC 复活记：从无法启动、恢复原版 CD 音乐，到 RTX 3050 上的社区 DLSS5 实验",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial",
+        "local",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 10368,
+      "excerpt": "不懂要发哪里一个板块，唯有发这里了。。。最近很喜欢复刻以前win95游戏到win11里面。。。 最终档案： https://drive.google.com/file/d/1xcKjiVmBNzYZC8x2NeOB2H2K9yNJg-yf/view?usp=sharing 整理日期：2026 年 12 月 15 日。本文是我这次实际折腾的过程记录，不是适用于所有发行版、所有电脑的通用教程。 先说明结果：游戏启动、原版背景音乐和搬家后的资源路径问题已经解决；RTX 3050 上的单次社区神经渲染有成功执行日志。后来制作的 MAX4 配置，以及原光盘程序的新修复分支，尚不能说已经完成实机画质和稳定性验证。 一、起点很简单：我只是想把游戏打开 这次的主角是《SEGA Touring Car Championship》，下面简称 STCC。 我最初没有打算做什么大型改造，只是想在现在的电脑上重新运行这款老游戏。结果打开 STCC.EXE 就遇到问题，安装 DirectPlay 后，系统又提示需要重启。 偏偏我当时不能重启电脑。 于是，需求就变成了：能不能在不随便改系统、不要求立即重启的情况下，先让这份游戏正常运行？ 后面的过程，是我在 AI 助手协助下，结合已有社区工具、程序文件、配置和日志逐步排查出来的。兼容层、音乐组件和神经渲染工具都有各自的上游作者；我这里做的是针对这份游戏的修复、…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "3eed0743441e",
+      "title": "browseros-ai/BrowserOS",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 8033,
+      "excerpt": "Put Claude Code, Codex, Cursor, and OpenCode to work on your real tasks. BrowserOS neo connects to the agents you already use, lets them use your logged-in sessions and helps you get things done! Quick start Install. Use a button above, or Homebrew: brew tap browseros-ai/tap brew install --cask browseros-neo (optional) Import from Chrome. One click brings your logins, bookmarks and extensions. Automatically connects to your agents. neo finds Claude Code, Codex, Cursor, VS Code and more on your machine and connects to them automatically. Start getting things done! Give a task to your agent and…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1574146befe8",
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 7383,
+      "excerpt": "2万+大学生涌入CANN开源社区搞开发 闻乐 2026-12-14 16:29:25 来源： 量子位 调库侠的尽头是手搓算子 闻乐 发自 凹非寺 量子位 | 公众号 QbitAI 意料之外…… 在AI写代码能力越来越强的今天，反而有更多新生代开发者，往软件栈深处扎根，钻研起那些离芯片最近的技术…… 别看现在调用模型、开发应用的门槛越来越低，可大模型参数一路冲向万亿级，算力集群的卡越堆越多，怎么把这些算力真正用好，成了不少一线开发者的新烦恼。 平时调调PyTorch接口、改改上层脚本倒不难，但一旦模型训练卡在通信瓶颈，或者推理延迟怎么都压不下来，开发者就不得不往软件栈更深处钻。 「会调库的多，懂底层的少」，成了当下AI产业规模化落地过程中暴露出的一道能力断层。 产业这边缺人，开发者那边也有了新动向。 国内一个底层AI软件开源社区，正在以惊人的速度聚拢开发者。 截至12月1日，开源一年多的 昇腾CANN ，已经汇聚超过2.5万名开发者，其中85%以上为非华为贡献者，有效贡献代码超过4672万行，开源仓下载量超过9678万次， 社区活跃度位居国内开源项目Top1 。 其中，还没走出校园的这帮年轻人，卷得也是真够猛的。 就在刚刚收官的首届CANN挑战赛中，来自全国524所高校的两万多名学生，累计提交打榜超过30万次。 最终，来自28所高校的38支队伍、99名选手会师南京大学，争夺最高10…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e2f528ad1a2c",
+      "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 667,
+      "excerpt": "Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site. These three priorities lead the design: - instant build times - easy to read, context-free greppable syntax, with call site mandatory mutability markers and linear types - AI-friendly (fast build times, low memory usage, whole language guide is <1k lines, useful error messages and suggestions etc) - batteries included: std, vendor modules, `build`, `test`, `fmt`, `api`, `check --watch` and native LSP. Comments URL: https://n…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "Show HN (AI)",
+      "domain": "bbodi.github.io",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c48c68f82c9e",
+      "title": "DeepSeek V4.1 Flash 1214的压迫感：3D 版清明上河图长卷复刻再挑战",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 1104,
+      "excerpt": "之前使用本地部署的DeepSeek V4.1 Flash 1017+DSH参加了挑战赛（本贴不是挑战赛）： https://lcz.me/topic/3434 昨晚下载了最新的1214，使用这个主题测试一下1214，正好可以比较之前的1017，原则：不给任何素材、使用Peter完全一样的提示词、一次提示（第二次提示生成单html、第三次提升关了本地测试web服务），耗时长了很多，细节提升巨大： 这版完成的内容 七幕连贯长卷 ：郊野春信 → 汴河漕运 → 虹桥飞渡 → 桥头市井 → 城门楼阙 → 街市繁华 → 御街深处。默认停在虹桥这一幕，向左拖动到最左端，就会回到郊野卷首。 全程由你手动控制，不自动播放 ： 按住画面左右拖动可展卷，上下拖动可调整俯仰，双击画面可让视角回到中间。 右上角的「远览 / 近观」按钮和滑杆，以及鼠标滚轮，都可手动调整远近。 底部 全卷缩略图 可点击、拖动红框来定位；它下面的 进度条 既可点击也可拖动，章节名可一键跳转。 不建议做自动播放，镜头不会自行移动。 人物都会做动作 ：约 750 个人物全部逐帧做程序化动画，包括步行、交谈、招徕、拱手、读书、打扇、撑伞、坐饮、奏乐、撑篙、划桨、掌舵、骑乘、抬轿、推车等，并非静止摆件。 更细的建模 ： 建筑：宋式木构梁柱、斗拱、重檐歇山/庑殿/悬山/茅草屋顶、瓦垄、椽飞、格扇门窗、平坐栏杆、彩楼欢门、酒旗招牌（孙羊正…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f6531f7b5700",
+      "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 484,
+      "excerpt": "Agent skills (SKILL.md for Claude Code, Codex, Cursor) have a loose format and nothing checks them. This is an MIT linter with 61 rules, and each one quotes the spec or vendor docs it's based on. Try it: npx -p @skillland/validator skillland check ./my-skill. I ran it on 4k+ popular skills: 1k+ never say when to use them, and 100+ pipe a download into a shell. Which rules look wrong to you? Comments URL: https://news.ycombinator.com/item?id=50889337 Points: 30 # Comments: 3",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8eab15c0e69b",
+      "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 974,
+      "excerpt": "TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools, it replays in a real browser, and exports landscape 16:9 and portrait 9:16 GIFs, MP4s and posters from a single timeline. It runs purely locally, is open source and free, and needs no sign-up. Recor…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "Show HN (AI)",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "fbb5fb553013",
+      "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 7943,
+      "excerpt": "OXIL Architecture & Metal Engineering Guide oxil is a low-level Rust + C++20 + custom Metal inference engine built directly over Apple Silicon's libmlx for hybrid MoE LLM & VLM architectures ( Qwen4-35B-A3B in v0.1 ). 1. Crate Structure crates/ ├── oxil-backend C++20 cxx bridge over libmlx + 21 hand-written Metal kernel modules ├── oxil-kv HYPIC-Qwen4 non-prefix KV engine, DriftGuard, Blake3 NVMe SSD LRU store ├── oxil-models Qwen4-35B-A3B text/vision loaders, native tokenizers, M-RoPE, DFlash2 & MTP ├── oxil-engine Single-stream Metal worker, 4-slot HotSessionPool, Darwin RAM guard, telemetr…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "HN 检索（本地推理生态）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ceda9eb45424",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 6108,
+      "excerpt": "I’m Archit, and I created AgentJam ( https://agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https://www.youtube.com/watch?v=tOZc3SI-F5w I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have. AgentJam allows you to build agents significantly faster by giv…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "HN 检索（独立开发与变现）",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "91f25bb73689",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 19178,
+      "excerpt": "Back to Articles Programmatic Inference: Compiling Requests into Self-Verifying Programs Enterprise Article Published December 14, 2026 Upvote 9 Sung An sungeunan ibm-research Danish Contractor danish ibm-research Chad DeLuca delucac ibm-research Kshitij Fadnis kpfadnis ibm-research Shanmukha Guttula Shagutt1 ibm-research Rohan Kulkarni rohan-kulkarni7 ibm-research Sadhana Kumaravel sadhanak ibm-research Hima Patel himapatel ibm-research Siva Sankalp sivasankalpp ibm-research Sara Rosenthal sjrosenthal ibm-research YZhou ZoeyZ ibm-research Granite technology demonstration · IBM Research A lan…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "33fe971cd4c0",
+      "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1438,
+      "excerpt": "A guard can deny a coding agent's tool call after making an unauthorized change. The host can honor the denial while the change persists. The Agent Enforcement Integrity Framework (AEIF) evaluates guard effects, host mediation, and tool effects per invocation. An evaluator's manifest specifies the guard's authority. A coverage profile limits what the evidence supports. Our Linux oracle, aeif_tracer, observes unmodified guards independently of the wrapper and reports INCONCLUSIVE when computed coverage degrades. Among 2,639 public hook scripts in 7 ecosystems, we found 10 source-verified cases…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cf4bcb1539f3",
+      "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 1793,
+      "excerpt": "Agent memory is a key component of modern agentic systems. Existing agent memory typically involves three parts: memory construction, retrieval, and answer generation. Among them, memory construction often relies on multiple LLM calls to organize memory histories, introducing substantial time and token overhead. While this design can leverage powerful serving models to maintain high-quality long-term memories, it becomes costly when deployed on-device. On edge devices, token computation directly translates into repeated forward passes on local accelerators such as NPUs, increasing energy cons…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "176c5c437130",
+      "title": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1848,
+      "excerpt": "AI coding agents can multiply the coding activity without comparable gains in the shipped software. Legacy modernization compounds this challenge: teams must recover institutional knowledge and establish which behaviors to preserve before they can trust a replacement. We present an innovative specification-driven framework organized around three pillars: understand before modernizing, modernize with AI, and validate with confidence. It combines evidence-linked reverse engineering, explicit rules for resolving conflicting requirements and retiring defects, and module-by-module generation with…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d56a0d41bc3b",
+      "title": "WETAP: Width-Entropy-Aware Token Tree with Probability-Depth Pruning for LLM Speculative Decoding",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1225,
+      "excerpt": "Speculative decoding (SD) accelerates LLM inference by using a draft model to generate candidate tokens and a target model to verify them in parallel. Tree-based SD methods further expand candidate sequences into a token tree to increase accepted tokens per verification. We find that the desired expansion width varies with layer-wise uncertainty, adjacent-layer entropy exhibits strong persistence, and deeper tokens can retain acceptance potential even as cumulative draft probability decreases with depth. These findings are not jointly captured by the fixed-width construction and probability-o…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ebfc6eb8c116",
+      "title": "有没有老哥用纯本地开源框架批量跑仿真人短剧/视频？求交流多机多卡调度方案",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "generate",
+        "hardware",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 1270,
+      "excerpt": "有没有老哥用纯本地开源框架批量跑仿真人短剧/视频？求交流多机多卡调度方案 最近在折腾竖屏 9:16 的仿真人短剧（类似红果那种快节奏爽剧），不想被云端商业 API 绑死，打算全程跑在自己的本地环境里： 本地 LLM（OpenAI 兼容接口）+ 多节点 ComfyUI REST API 。 目前调研了一圈，大致瞄准了下面几个能把编排和推理拆开的开源项目： OpenMontage Drama Studio ：剧本、角色、场景、道具、分镜、配音、剪辑 7 个阶段全覆盖，底层是 FastAPI + Redis + PostgreSQL + MinIO，支持按能力把任务路由给不同的 COMFYUI_SERVER_URL ，打算拿它做底座，把视频侧适配器改成调自己的本地工作流。 photoreal-short-drama-generator ：偏无头命令行驱动，主打仿真人棚拍质感和第 0 帧校验，审核通过才放行视频渲染。 comfyui-auto-drama / Toonflow-app ：前者很轻（纯 Python 标准库），方便魔改拉取式队列；后者画布生态活跃，适合人工精调。 我目前的设想与硬件环境 系统 ：Linux（Debian 13） 显卡分布 （混搭多机多卡，一卡一个独立 ComfyUI Worker 进程，尽量避免同一张卡在生图和视频底模之间频繁卸载重载）： RTX 3090（…",
+      "quality": 7,
+      "practical": 9,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "da2f846adbbe",
+      "title": "临时起意测了测公司的老硬件，来不及精调，默认下载后直跑，看看strata对老卡的友好度。",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "local",
+        "money"
+      ],
+      "bodyChars": 4273,
+      "excerpt": "Qwen4-35B-A3B 本地部署折腾了一阵子，手上正好有五个平台都能跑，跑了一轮统一口径的解码速度实测。数据发出来，公平起见没有精调，默认参数，欢迎勘误，hermes整理，请勿当真。 先说结论（500 token 长回复，引擎实测解码速度） 平台 解码速度 备注 RTX 5090 32G 307 tok/s 单卡全驻留，MTP spec=3 RTX 3090 24G 220 tok/s 单卡全驻留，MTP 双 RTX 3070 8G×2 ~104 tok/s layer split，MTP=3 双 RX 6800 16G×2 92-95 tok/s layer split，MTP=3 Mac Studio M5 Ultra 256G 86-92 tok/s oMLX oQ6e（客户端实测，有干扰） 同一个模型 Qwen4-35B-A3B UD-Q4_K_XL（Strata 引擎 / oMLX），同一组 prompt。 测试环境 RTX 5090 32GB （Win11，ROG Z790）— Strata 桌面版 q4_lite 引擎 0.1.75.1（CUDA13），MTP spec=3，--kv int8，131072 上下文，显存占用 26.7/32GB RTX 3090 24GB （Win）— Strata CUDA，MTP draft=2，全驻留 双 RX 6800…",
+      "quality": 10,
+      "practical": 5,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "54a734611576",
+      "title": "【9小时生产复盘】RTX 5060 Ti 16GB + Basalt v0.7.3 驱动 WorkBuddy 译完 1,171 道东芝菜谱（1,193 页 PDF）：实拍 6 路并发从 55.5 t/s 暴涨 7.5 倍到 416.9 t/s 的对比！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "hardware",
+        "tutorial"
+      ],
+      "bodyChars": 13120,
+      "excerpt": "前几篇帖子我们一直在 RTX 5060 Ti 16GB + 老 X99（E5-2686 v4 / PCIe 3.0 x8 / 112GB DDR3-1333） 上做标准基准与 A/B 对比，把 Basalt v0.7.3 + Swift-Qwen4-35B-A3B-NVFP4 的纸面极限基本摸清了。前天切完主力模型、配好 kv=nvfp4 + kv-pool=true + MTP (spec=5) + max-running=6 正式上线日常生产。 跑分终究是跑分， 真实生产干活跑满一整天到底什么体验？ 今天 09:00 – 18:00 整整 9 小时 ，我直接用 WorkBuddy 挂载本机 Basalt，跑了一个非常硬核的真实端到端任务：抓取 东芝石窑 Dome 日本官网水波炉在线菜谱库 ，批量日译中并排版生成完整图文 PDF 电子书。 最终成品全部交付 ： 1,171 道图文中文菜谱 ，完整覆盖 26 款机型 （ D3000 / D4000 / D5000 / D7000 各 A / B / C 版 + TD / VD / WD / XD / YD 系列） 全部翻译完成、0 占位页 ，最终生成 1,193 页、约 180 MB 的《东芝石窑 Dome 水波炉菜谱集 · 全机型》中文 PDF 成品，全程 0 元云端 API 费用 ！ 收工后我顺手把今天这 9 小时的 engi…",
+      "quality": 11,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "3483ec9796f5",
+      "title": "AMD 395小主机真的弱爆了？Qwen3.8 Flash Next下与7900 XTX的对比",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 5134,
+      "excerpt": "AMD 395小主机真的弱爆了？Qwen3.8 Flash Next下与7900 XTX的对比 备选合规标题：《Qwen3.8-Flash-Next 125B：395 迷你主机 vs 7900 XTX，Halogen / Strata / Avalon 三引擎对比》 前言 手头两台机器都在跑 Qwen3.8-Flash-Next（125B MoE，64 专家 top-8，激活 ~14B）：一台 7900 XTX 塔式机，一台 395 迷你主机。这两天各自把引擎调到能调的最优，顺手做了一次跨平台对照。想搞清楚的就一件事：DDR4-3200 双通道那 ~50GB/s 的内存墙，会把桌面 A 卡压到什么程度？弱一档的小主机又能追到哪里？ 先把丑话说在前面：这三套成绩 不是严格意义上的同量化对比 。三台配置各用了不同精度的权重，而且精度排序跟算力排序是反的——算力最弱的 395 反而跑着精度最高的权重。所以这帖既是一份性能对照，也是一次\"量化精度差对结果影响有多大\"的自然实验。 测试环境 机器 A（桌面塔式） 机器 B（迷你主机） 形态 塔式，i9-12900K Beelink GTR9 Pro GPU RX 7900 XTX 24GB（涡轮版，已降功耗，gfx1100） Ryzen AI Max+ 395 核显（gfx1151） 内存 DDR4-3200 32GB×4 = 128GB（…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "45d96907feba",
+      "title": "Strata v0.2.31 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec"
+      ],
+      "bodyChars": 8688,
+      "excerpt": "Strata 0.2.31 App 0.2.31 and Control 0.1.80 for Windows, Linux and the Mac. This release fixes the v3 update of 0.2.30 and brings the Mac up to date: the Mac gets the app, the Terminal and the Qwen4 engine 0.1.79 for the first time since 0.2.29. The Qwen4 engines for NVIDIA, AMD and Intel stay at 0.1.79. Strata updates itself: press Update in the app or run strata update . What's new The v3 update works from a 0.2.29 install. On NVIDIA PCs that came from 0.2.29, Update to v3 stopped with \"could not be prepared for the new file\" and v2 kept running (#9572). The update now finds the tokenizer f…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0ecf4f7fa28a",
+      "title": "问一下4090 48G 运行Basalt Ada是每次都死机吗？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "hardware"
+      ],
+      "bodyChars": 202,
+      "excerpt": "为啥我运行每次都会死机重启，我问AI蓝屏的原因这样给我说的： 目前优先怀疑以下原因： Basalt-Ada 的 CUDA 内核或长上下文处理存在稳定性问题。 NVIDIA 621.47 驱动与该引擎存在兼容性问题。 你的 4090 48GB 在持续高负载下存在显存或硬件稳定性问题。 但是我运行strata运行好几天都没什么问题。 不知道是引擎的问题还是什么原因，老哥们有类似的问题吗？",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2cf18b3dbe42",
+      "title": "华为营收破万亿创历史新高，美国联合盟友全力围堵多年失败！鸿蒙系统/手机/PC/汽车/云计算/AI/6G等业务集体发力，国产科技排头兵当之无愧！",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "lowspec",
+        "free"
+      ],
+      "bodyChars": 6071,
+      "excerpt": "华为的轮值董事长徐直军对媒体表示，华为今年的营收将会破 1 万亿元人民币，达到历史新高啊，已经是破掉了之前的最高纪录。那么这个消息确实是可喜可贺啊，这家民营企业是被美国政府打压多年，非但没有像其他的被美国政府打压封锁的企业一样垮掉，比如说像法国的阿尔斯通是吧，相反，华为还是这个涅槃重生，现在又强势回归，上演了一幕王者归来，确实是令人称赞。 那么作为中美两国政府都高度关注的企业是吧，它也是中美科技战，甚至说是中美两国之间的国力之战的一个关键的点。就美国政府是不惜动用举国之力，甚至要强迫全球的盟友配合，把几十个国家的资源来打压封锁华为。然后中国政府也是对华为进行了大力的支持。在华为危机的时候是吧，深圳的国资动用几百亿人民币把这个荣耀手机业务给收了下来，为华为输了一口血。然后当地的地方政府肯定是对这个华为在这个什么土地、税收方面啊，进行了各种各样的优待。然后在这个国内政府啊、国企采购的时候，那华为设备肯定是获得了相对而言比较好的这个优待。 也就是说，美国政府想要弄死华为，中国政府就一定要把华为，呃，扶持壮大。最起码从目前的效果来看的话，就华为这家公司还是没有辜负中国的期望。就是好比一个人，啊，他这个突然间生了大病，你给他打针，给他吃药，这个固然是一种呃，救命的手段，但是他还能不能活蹦乱跳，还能不能立刻这个下地干活，甚至说上战场去打仗，这还得看你自身的抗体。是吧，中国有很多企业，无论是这…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "769f65146d28",
+      "title": "Virtualizing Long-Context KV Caches with Multipole Far-Field Approximations: Zero-Sync GPU-LRU Offloading Beyond VRAM Limits",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "free",
+        "hardware"
+      ],
+      "bodyChars": 1711,
+      "excerpt": "Long-context LLM serving hits a VRAM wall: with GQA, 128k Llama-3.1-8B uses 16-25 GB KV state per sequence, exceeding 32 GB GPUs and saturating 96 GB H100s at B=4. Existing CPU-offloaded KV systems stream large token fractions over PCIe or use hard pruning that hurts accuracy. Building on Treecode Attention, MethodOff is a training-free, zero-sync KV virtualization engine using multipole approximations to decouple accuracy from VRAM residency. MethodOff keeps compact BIRCH multipole summaries (Etage B: centroids, radii, rank-4 Stein quadrupole moments) in VRAM and offloads raw CSR-packed (K,…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "3e86240ad962",
+      "title": "SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 1483,
+      "excerpt": "Agentic workflows run as DAGs of dependent LLM calls, increasingly on a single on-device GPU where only a handful of calls are active at once and speculative decoding turns idle compute into lower latency. Existing systems size its key knob, the per-step verification budget, locally -- per call or per batch -- for token throughput or per-request latency. On a workflow this is the wrong objective: a join waits for its slowest branch, and co-running workflows that share every decoding step suffer unequal slowdowns or lose their priority. Serving workflow-level goals is hard because they are def…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c075efa2c880",
+      "title": "Strata 0.2.31 发布：新增 7 款量化模型，优化模型加载与下载",
+      "category": "local",
+      "subcategory": "quantize",
+      "tags": [
+        "local",
+        "tutorial",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 2739,
+      "excerpt": "本地大模型运行工具 Strata 发布了 0.2.31 版本，主要完善了上一版本引入的 Qwen4-35B-A3B v3 模型支持，新增 7 款量化模型，并修复了不少影响使用体验的问题。 此次更新也让 macOS 版本追上了 Windows 和 Linux 版本。 鉴于最新的 Qwen4-35B-A3B 速度足够快，青小蛙已经拿它当主力模型了，虽然与 Qwen3.8-Flash-Next 有差距，但架不住速度快呀，是真的快，青小蛙能跑到 200 Token/s。3.8 还在思考的时候，4 已经开始回答第二个问题了，强烈推荐啊。 当然，有同学说：算了下运行 Qwen4-35B-A3B 的电费和 DeepSeek-Flash-V4.1 闲时差不多。没有谁规定只能用一款模型嘛，对吧。 主要更新 新增 7 款量化模型 ：包括 Unsloth UD-Q4_K_M、两款减少拒绝回答的量化模型，以及四款 Swift 微调模型，覆盖 16GB 至 24GB 显存的显卡。 引擎下载提速 ：256MB 及以上的推理引擎安装包采用 16 路并行下载，支持断点续传。 优化模型加载 ：不再重复初始化已安装的模型，也不会在加载时自动下载新引擎。 独立更新引擎 ：可以直接在设置中检查和更新推理引擎。 修复推测解码 ：解决自定义 GGUF 模型丢失 MTP 推测解码层，导致生成速度减半的问题。 改善图片识别 ：…",
+      "quality": 9,
+      "practical": 6,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a4f088e11da6",
+      "title": "matrixhub-ai/matrixhub",
+      "category": "local",
+      "subcategory": "selfhost",
+      "tags": [
+        "local",
+        "tutorial",
+        "free",
+        "privacy"
+      ],
+      "bodyChars": 1883,
+      "excerpt": "MatrixHub ![Ask DeepWiki ](https://deepwiki.com/matrixhub-ai/matrixhub) ![OpenSSF Best Practices ](https://www.bestpractices.dev/projects/13641) ![Unit tests ](https://github.com/matrixhub-ai/matrixhub/actions/workflows/unit-test.yml) ![codecov ](https://codecov.io/github/matrixhub-ai/matrixhub) MatrixHub is an open-source, self-hosted AI model registry engineered for large-scale enterprise inference. It serves as a drop-in private replacement for Hugging Face, purpose-built to accelerate vLLM and SGLang workloads. For target users, use cases, and current capabilities, see the Overview . 🌐 L…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1867fc17f686",
+      "title": "ollama v0.40.23-rc0 发布",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 1488,
+      "excerpt": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in https://github.com/ollama/ollama/pull/20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in https://github.com/ollama/ollama/pull/20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in https://github.com/ollama/ollama/pull/16218 docs: adding Teams documentation by @anra8571 in https://github.com/ollama/ollama/pull/20395 docs: adding Audio capability page by @anra8571 in https://github.com/ollama/ollama/pull/20369 mlxrunner: Qwen Mo…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ed86357ab265",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 8337,
+      "excerpt": "155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy, called 6 months to live for open models , we’re seeing the biggest wave of anti-open source AI regulation in the last few years. It’s important to note that this isn’t dramatically more egregious behavior, as there have been many seasons with proposals that would harm the open ecosystem in the past (e.g. the SB 1047 debate , which is now well more than two years old). Two federal bills led the conversation last week and rallied open-source supporters to action. It’s going to be…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "Interconnects",
+      "domain": "interconnects.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "26e3dccd5fe8",
+      "title": "【Tela移植】Tela移植项目大神已开源，我帮大家第一个吃螃蟹。影音视频生成加速23％",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "generate",
+        "free",
+        "local"
+      ],
+      "bodyChars": 1298,
+      "excerpt": "Tela项目已经上线一阵子，其加速效果爽翻了N卡玩家。 现在一论坛大神＠jatwu昨天刚刚好做好移植项目，原贴位置： https://lcz.me/topic/3840 项目下载地址在大神签名。 今天我将用我的肉体，为大家率先验证 因为定制了本地宿主机的网关规则，我所有的H3生产是强制走TP2的。而目前的Tela节点暂还做不到TP，所以作为对照组参数是过往TP2的数据对比异步生产。数据上不是那么地严谨。 成片的效果对比： 在 YouTube 打开视频 可以，异步双卡已经实际验证： 每张卡跑一个独立任务 ，而不是 TP2 共同计算一个任务。 实测速度 片段 旧 ComfyUI TP2 执行段 Tela 单卡引擎耗时 单任务墙钟对比 估算 GPU 秒 n262，124 帧 1105.0 秒 1699.5 秒 慢 53.8% 旧约 2210，Tela 约 1699 n507，生成 39 帧、交付 34 帧 218.7 秒 257.7 秒 慢 17.8% 旧约 437，Tela 约 258 n262 的 Tela 耗时细分：采样 1535.4 秒、参考编码 145.8 秒、VAE 解码 14.9 秒。 n507：采样 203.7 秒、编码 44.9 秒、解码 6.0 秒。 因此： 缩短单段生成时间：当前 Tela 配置没有优势。 **批量吞吐：可以每卡一个 worker、一个队列分派任务…",
+      "quality": 11,
+      "practical": 8,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2912803f5c04",
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "local",
+        "generate",
+        "privacy",
+        "benchmark"
+      ],
+      "bodyChars": 6849,
+      "excerpt": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027 一水 2026-12-14 15:28:29 来源： 量子位 “智效比”是模型落地的关键 编辑部 整理自MEET2027 量子位 | 公众号QbitAI 大模型竞逐的焦点，正从刷榜做题加速转向真实世界的高风险场景交付。 在 医疗健康领域 ，海外各类主流榜单依然围绕极度刁钻的医学考题或医疗编码等商业变现环节打转。 但面对国内三线以下城市患者以及不擅长阅读长篇文字的老年人，纸面上的高分依旧无法直接转化为 可用的医疗服务 。 真正的医疗AI，必须跳出标准答案的桎梏，在患者所处的真实医疗条件中给出可执行的方案。 在量子位主办的行业峰会上，蚂蚁健康事业群CTO、百灵医疗健康大模型负责人 顾进杰 分享了 百灵医疗健康大模型 （LingSante） 与健康应用 “蚂蚁阿福” 的最新实践，并给出了他对大模型下一阶段演进的核心判断： 明年大模型将从模型能力比拼，转向比拼单位投入的有效产出。效率和真实场景的价值将是接下来竞争的核心要素。 为了让模型走进真实场景，医疗AI首先需要完成 “医学人机对齐” ，根据用户身处场景，提供当下医疗条件能落地的行动建议。 交互形态同样决定了医疗服务能否触达普通人。与此同时， “智效比” 成为决定模型能否落地的硬约束。 为了完整体现顾进杰的思考，在不改变原意的基础上，量子位对演讲内容进行了编辑整理，希望能给你带…",
+      "quality": 9,
+      "practical": 6,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0bf3a48978e8",
+      "title": "MTP 提速最高 +104%（109→223 tok/s）只换0.9GB 的草稿头：Qwen4-35B-A3B 8bit",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark"
+      ],
+      "bodyChars": 2702,
+      "excerpt": "只换一个 0.9GB 的草稿头：Qwen4-35B-A3B 8bit 的 MTP 提速最高 +104%（109→223 tok/s） 背景 ddalcu/Qwen4-35B-A3B-MLX-Serve-8bit 这个仓库 12 月 7 日更新了一个文件：model-mtp.safetensors（MTP 投机解码的草稿头，0.9GB），模型卡只写了一句\"提升生成速度\"，没有数字。 MLX-serve 基准测试 替换前 替换后 MTP 草稿头的原理一句话：主模型每写一步，先让草稿头猜后面几个 token，主模型一次性验证，猜中就白赚几个 token。它只影响解码速度，不影响预填充（prefill），理论上也不改变输出——后两条我都实测验证了。 这次更新只动了这一个文件，主权重没变（仓库提交记录可查）。所以对照很干净：换文件前后各测一轮，其他全不动。 草稿头是什么：官方介绍 来自仓库 README 与模型卡（ddalcu/Qwen4-35B-A3B-MLX-Serve-8bit）： 规格 ：1 层 MTP 头，8-bit（group 64，norms/router/超连接注入门控为 bf16），0.9GB，单独放在 model-mtp.safetensors。 --mtp 启用，单请求 \"enable_mtp\": false 可关。 更新 ：2026-12-08 起换用 Qwen 官…",
+      "quality": 12,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "93dc2cb64a10",
+      "title": "DeepSeek Flash 1214 干活小能手！对比 GPT-6.3 Astra 和 Gemini 4，18 元搞定 AI 视频制作难题",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "agent",
+        "generate",
+        "money"
+      ],
+      "bodyChars": 5097,
+      "excerpt": "相信大家都应该看出来了啊，本期视频的主角毫无疑问是 DeepSeek 啊。DeepSeek V4.1 Flash 1217 版本发布了啊，据说能力进步非常的大。那么我们就不含糊啊，对它进行了标准的老三样跑分测试，是吧，也进行了 3D 测试。另外把它接入了实际的生产过程中，你看，做了一个视频，用它来生成这个 AI 视频。然后它对比的对象就是 Gemini 4，配合这个什么 Antigravity，包括这个也跟 Codex 加上 GPT-6.3 Astra 同台竞技。 那么首先我们就直接说结果啊，就是在智力上，DeepSeek V4.1 它毫无疑问跟这个 GPT-6.3 Astra，就是 GPT-6.3 Astra，呃，以及这个什么，我测试的 Gemini 4 Hydrogen 或者 Gemini Neon，它是各有优劣。甚至说在大部分的测试领域，它表现得是要更好的，而且从最后接入生产的产出效果来讲的话，它也是更好的。但是这个版本我不知道是不是我自己这个网络问题啊，我连上去经常就是它有的时候思考会断掉。就是我这个透明代理，我也没法把它关掉，因为我在做其他的项目，是吧，我有客户找我做其他的事情，我必须要把这个透明代理开着，因为必须要连接外网，而且要保持这个稳定连接。就我之前把透明代理关掉的时候，就在这个 DeepSeek 没有更新之前，啊，它的表现都比我把这个什么透明代理打开要好得多。…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d9a513b6780f",
+      "title": "SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1473,
+      "excerpt": "Masked diffusion large language models (dLLMs) generate tokens in parallel by iteratively unmasking a response canvas within a fixed forward-pass budget. Abandoning left-to-right order introduces spatial uncertainty over where a response ends and which masked slots can be committed together. Ranking slots independently can cause premature truncation and same-pass repetition, whereas fixed blocks restrict lookahead and static positional schedules remain sensitive to canvas length. We propose SHORE, a training-free decoder that addresses both global boundary and local positional uncertainty wit…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ec27f210807d",
+      "title": "FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark"
+      ],
+      "bodyChars": 1329,
+      "excerpt": "As generative AI models produce increasingly realistic imagery, detecting synthetic content has become a critical research objective. However, existing benchmarks often introduce semantic biases or miss modern, high-resolution multi-stage manipulation pipelines. We introduce FakeFlickr, a benchmark of 349,613 fully generated or locally edited images paired with 31,783 real photographs from Flickr30k. Every synthetic image shares the captions of its real counterpart, enabling controlled analyses that limit semantic shortcut learning. FakeFlickr also enables systematic investigation of recursiv…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e3a5a5f3a58f",
+      "title": "When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1455,
+      "excerpt": "Early in a trial, few control patients are available, yet the treatment effect still has to be estimated. In this paper, we study when virtual control patients from a patient model give a reliable treatment effect. We judge them by the hazard ratio of the trial rather than by patient-level accuracy. We propose a patient world model that simulates monthly laboratory values, progression and death. We combine it with a hybrid design in which a few real controls correct the risk level of the model. We test both on public oncology trials from Project Data Sphere. The data cover 72 trials (43,793 p…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "05d5d3bee063",
+      "title": "The Round Complexity of Exact Sampling with Interval Weights",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1844,
+      "excerpt": "An algorithm knows positive intervals $[L_i, U_i]$ for $n$ weights $w_1,\\dots,w_n$. It must return $m$ independent samples from $w/w(N)$ and acquire every returned item, paying $C(S)$ for distinct items queried. Exactness constrains only the output law on each $w$, leaving cross-input coupling and cross-outcome compensation free. We show how this distributional freedom governs query and round complexity under at most $r$ batches. With unlimited rounds, cached rejection sampling simultaneously minimizes every group touch probability over all exact samplers. Expanding $C(S) = \\sum_{\\varnothing…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
