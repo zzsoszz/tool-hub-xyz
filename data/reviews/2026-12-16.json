@@ -1,0 +1,611 @@
+{
+  "day": "2026-12-16",
+  "reviewedAt": "2026-12-15T16:13:54.870Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 25,
+  "blocked": [
+    "b5d5dc3232c5",
+    "29bcb04c3391",
+    "6276ecf02783",
+    "3335030f14d2"
+  ],
+  "survivors": 21,
+  "items": [
+    {
+      "slug": "917863be130a",
+      "title": "【H3视频分享】《光の誓約》MV - 中日双语字幕",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "benchmark",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1752,
+      "excerpt": "《光の誓約》MV 流程小结 在 YouTube 打开视频 字幕请选择中国语 本地 ComfyUI（RTX 5070 12G）· 26 镜 · 188.7 秒 · 1344×768 → 1080P 一、各步骤耗时（实测） 步骤 产物 耗时 分镜表 + 26 张草图（MOSS 8 步，5s/张） sketches/shot_01..26.png 131s（2.2min） 弱镜重抽（6 镜 × 2 候选 = 12 张） sketches_candidates/ 83s（1.4min） 26 镜 H3 视频提示词（三段式写作） prompts_26.json ~10min（人工） 26 镜 H3 视频（均 51s/镜，最短 38s 最长 72s） clips/shot_01..26.mp4 1338s（22.3min） 穿帮镜重跑（09 双月牙 → 单月牙） clips/shot_09.mp4 42s 26 张定稿草图 SeedVR2 放大 3584×2048（21.4s/张） hd/shot_01..26.png 556s（9.3min） 按新歌段落对齐剪辑 + 混音（慢动作补 8.3s 缺口） hikari_no_seiyaku_mv_v2.mp4 ~2min 编码 1080P 超分（19 段 × 240 帧，每段 21s） hikari_no_seiyaku_mv_v2_1080p…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了详细的视频制作流程和耗时数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "e8c1bea84ec9",
+      "title": "年底 AI 模型/Agent 横评：GPT、DeepSeek、Gemini、Claude 怎么选？本地 Qwen 能干哪些活？",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "agent",
+        "money",
+        "local",
+        "generate"
+      ],
+      "bodyChars": 5295,
+      "excerpt": "其实呢，昨天我是录了一个视频给大家推荐，就说年底这个 AI Agent 订阅计划啊怎么选？但是呢，由于这个 DeepSeek V4.1 Flash，它更新了 1214 版本，而且表现非常的惊艳，那么那个视频只能说推翻重做了。就是当下我手中使用的啊，就是 DeepSeek Harness 加上这个本地我的这个什么 Qwen 4 35B A3B 以及 Qwen 3.8 Flash Next，这个是本地的模型，是免费的，我这个三台机器都可以跑，这个是可以放开用的，是吧。我要干一些脏活啊，做一些这个验证性的任务，它们是跑这个文本大模型也好，还是跑这个 AI 音视频也好，是吧，画图也好，都能给我整得明明白白。 然后，呃，我这个主要的就是基础设施，包括我的网站也好，APP 也好啊，代码开发，或者说是其他的一些重要的任务，APP 的维护，是吧，安全的巡检，这些，呃，也包括我的这个虚拟小助手啊。这个目前还是在这个 Hermes 上，就它还有相当大一部分工作在 Hermes 上，已经在向这个 DeepSeek Harness 过渡了，处于一个两个都能并行的这么一个状态。那么它们接入的都是 DeepSeek Flash，这个是我的最重要的基础设施。然后我订阅了一个 20 美金的 Codex，也就是说 GPT 的 Plus 计划，我还订阅了 20 美金的谷歌的 Gemini 计划，好像是 Gemini…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章比较了不同的 AI 模型和代理，并提供了使用经验和建议。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "b5d5dc3232c5",
+      "title": "Public’s new trading platform is built around AI",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [],
+      "bodyChars": 691,
+      "excerpt": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro , allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could ask its AI assistant to \"create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest,\" and it will build a module that appears on a fully customizable trading dashboard. The update comes as digital trading platforms make a push for AI t…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章主要是新闻转述，没有提供实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（文章主要是新闻转述，没有提供实践性内容。）"
+      ]
+    },
+    {
+      "slug": "29bcb04c3391",
+      "title": "Automated discovery of quantum-enhanced telescopes",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1108,
+      "excerpt": "Long-baseline interferometry collects light from spatially separated telescopes to achieve higher resolution than possible with a single telescope. At optical wavelengths, however, transmission losses limit the practical extension of interferometric baselines. Quantum-assisted protocols address this limitation by distributing entanglement between telescopes and estimating the relative phase of the collected stellar light through local measurements. When two telescopes share a single path-entangled auxiliary photon, passive local measurements can access at most half of the available phase info…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章主要是学术论文的摘要，没有提供实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（文章主要是学术论文的摘要，没有提供实践性内容。）"
+      ]
+    },
+    {
+      "slug": "a4ea66607c65",
+      "title": "关于在线音频的一点心得送给老特和坛子里需要的朋友",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "free",
+        "local",
+        "generate",
+        "money"
+      ],
+      "bodyChars": 387,
+      "excerpt": "最近看到你youtube总提这个音频问题。 我想你或者坛子里的朋友或许需要。我把我目前积累到的一些心得发给你。 希望能能帮上忙。 我之前也试了很多本地的方案，各种踩坑不满意。 但现在是用在线的。 我之前为什么不用在线的，主要是怕贵。 那么重点来了，就是有多贵。还有是否能用在线免费版。 我现在一直白嫖一个叫 fish audio 的，不过一直是免费用. 要记得选这个里面的api 免费版。具体连接不放了，有兴趣的自己去搜索吧。 相信这类应该有很多。 主要是我用了几个月了，做了很多ai视频，现在消费不到2美元，应该还差不多是我乱试用消费的。 我也订阅过 pro版本，发现除了克隆声音之外 没啥用处。 而且是你克隆了之后，就立即取消订阅，他们有个7天的免费试用好像。 本人不才就发现这么多，希望能对老特和大家有点帮助。如果大家有什么好方法，也希望可以在论坛分享。",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章分享了在线音频处理的心得和经验，包括使用免费版 API。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "f60ff4b146fb",
+      "title": "sahenjp/RustXNG",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent",
+        "privacy"
+      ],
+      "bodyChars": 9725,
+      "excerpt": "RustXNG [日本語](README.ja.md) · [한국어](README.ko.md) ![技術者倫理 遵守済み ](https://技術者倫理.com) Fast, self-hosted metasearch and web extraction infrastructure for humans and AI agents, written in Rust. RustXNG merges results from independent search providers into one ranked list, then fetches and extracts page content as structured text. It runs as a single binary, speaks HTTP and MCP, and does not require an external index to start. A local index of chosen sites is optional. Key capabilities | Capability | What you get | | --- | --- | | Metasearch | One ranked list merged from many providers, with per-e…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章介绍了 RustXNG 项目，并提供了详细的功能和特点介绍。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "6276ecf02783",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 169,
+      "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "OpenAI News",
+      "domain": "openai.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容似乎是新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容似乎是新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "d145d7714409",
+      "title": "A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents",
+      "category": "tools",
+      "subcategory": null,
+      "tags": [
+        "local",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 969,
+      "excerpt": "An on-device agent's standing memory cost is its key-value (KV) cache, and compressing it below 8 bits is free on one model and catastrophic on another. Per-model schemes are indexed by model and cannot adapt to the input; with weights fixed, tool-call traces are the safest input for two Llama models and the most damaging for Qwen2.5-3B. We run one probe forward that applies INT4 to the live input and calibrate it: damage tracks the reading by a measured ratio $κ$, so a declared quality budget $q$ sets the threshold $κq$. On 75 cells the gate holds 74/75 inside a 1.2% budget against 57/75 for…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了详细的研究和实验数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "3335030f14d2",
+      "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [],
+      "bodyChars": 1920,
+      "excerpt": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs monitor their own behavior across turns, and how such monitoring relates to the occurrence of MT failures, remains poorly understood. Existing diagnoses primarily rely on anecdotal or text-based analyses, revealing little about when or why suc…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章没有提供具体的实测数据或步骤，只是对现象的分析。"
+      },
+      "blocked": [
+        "模型复核不通过（文章没有提供具体的实测数据或步骤，只是对现象的分析。）"
+      ]
+    },
+    {
+      "slug": "cc76c6f394e6",
+      "title": "llama.cpp b13335 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 2167,
+      "excerpt": "metal : fix the FA kv_rows gather for head sizes that are not multiples of 16 (#34789) The kv_rows gather kernel copied each K/V row in chunks of 4 x T4 over the flat (head, dim) space. A chunk that spanned a head boundary copied only the elements of the first head and the next chunk started past the boundary, so the leading elements of every head but the last were left uninitialized in the gathered buffer. This only happens when the head size is a multiple of 4 but not of 16 (per_head = head_size/4 is then not a multiple of 4), which no existing test covered: the hs=40 kv_rows test from #344…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了详细的代码修改和解释。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "83e3aee2bced",
+      "title": "llama.cpp b13333 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1910,
+      "excerpt": "sycl : fix sigmoid, hardsigmoid, silu, hardswish in test-backend-ops (#34459) Eliminate excessive casting of types, and repeated rounding for sigmoid, hardsigmoid. Unify sigmoid, hardsigmoid, silu, and hardswish, consistent usage of static_cast rather than C-style casting Simplify expressions by using sycl::clamp rather than nested fmin / fmax functions Improve numerical stability by splitting sigmoid and silu into two equivalent expressions to avoid overflow of intermediate values of exp(-x) for large negative values of x. Assisted-by: pi (unsloth/Qwen4-35B-A3B-GGUF:Q4_K_S via llama.cpp) Web…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了详细的代码修改和解释。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "ba2aeecae33d",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "category": "hardware",
+      "subcategory": "edge",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 6390,
+      "excerpt": "Back to Articles Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation Team Article Published December 15, 2026 Upvote 4 Antonio Tiene AntonioTN MultiverseComputingCAI Ander Alvarez Sanz ander-alvarez MultiverseComputingCAI Alessandro Genuardi AlexDGenu MultiverseComputingCAI Oliver Wirjadi oliverwirjadi MultiverseComputingCAI Bakbergen Ryskulov bryskulov-mc MultiverseComputingCAI In our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation. We fine-tuned Ash-Droid for t…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了具体的实验和结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "459b865f5d4a",
+      "title": "tela-rocm 落到 A 卡之后：两张卡对照 12-08 基准的实测（7900XTX 24G / R9700 32G，W4A8 + 干净 8 步",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 17363,
+      "excerpt": "tela-rocm 落到 A 卡之后：两张卡对照 12-08 基准的实测（7900XTX 24G / R9700 32G，W4A8 + 干净 8 步） 一句话：作者的引擎把两张卡各自往上推了一档——24G 卡交出 ComfyUI 明确 OOM 的 15 秒 1080p，32G 卡把 15 秒上限从 1080p 抬到 2400×1344（3.23 MP）。速度账不好看，我照实写。 关联帖： ① 12-08 我的基准表（tela 时代之前）： https://lcz.me/topic/3692 ② 作者 jatwu 的 tela-rocm 0.5.19 测试帖： https://lcz.me/topic/3840 ③ 仓库： https://github.com/jaseyou/tela-rocm ｜ https://github.com/jaseyou/ComfyUI-ROCm-Spark 〇、先说谢 12-08 我发那张表的时候，帖里写的是\"tela 没有 ROCm/HIP 分支，移植工作量等于重写内核层——A 卡用户现在一个字节都用不上\"，当时给的是\"等 AMD 侧的 tela 时刻到来那天，总得有一张优化之前的基准表\"。 这一天比我预想的快。 感谢 jatwu 把 tela-rocm 和 ComfyUI-ROCm-Spark 两个仓库都开源出来，而且开得很干净：README…",
+      "quality": 11,
+      "practical": 4,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "13b33a7bec99",
+      "title": "RitOnchain/awesome-free-fable",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 14725,
+      "excerpt": "![Model ](https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF) ![Runs on ](https://github.com/ggml-org/llama.cpp) ![Model license ](https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF) ![Stars ](https://github.com/RitOnchain/awesome-free-fable/stargazers) ![Checked ](#-credits) ![Follow @RitOnchain ](https://x.com/intent/follow?screen_name=RitOnchain) ![Learn the maths ](https://hft.md) ![Claude Code tools ](https://quants.md) [🖥️ Can I run it?](#️-step-0-can-my-computer-run-it) · [🛠️ Install](#️-step-1-install-the-tools) · [📥 Dow…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "89fb6b9c2a51",
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "category": "local",
+      "subcategory": "selfhost",
+      "tags": [
+        "agent",
+        "free",
+        "privacy"
+      ],
+      "bodyChars": 1489,
+      "excerpt": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch size that shrinks as contexts grow, and existing engines miss it: serial execution forfeits up to 6.35x decode throughput, and datacenter-style continuous batching loses up to 1.86x. We present BigRabbit, an offloaded MoE serving engine that keeps the batch right-sized throughout ser…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "fef2e8edf6fd",
+      "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+      "category": "local",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1914,
+      "excerpt": "Matching a preoperative human bone model with incomplete and noisy intraoperative points is an important task in computer-assisted orthopedic surgery. However, the similar shapes of long bones can make registration difficult by creating local minima. The NeuralBoneReg method learns an unsigned distance field (UDF) for each bone without using paired data. Yet its results may change depending on the training seed. In this study, the effect of training seeds is measured, and the trained UDF is compared with a training-free precomputed point-cloud distance grid (PDG), combined with caching and pl…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "480a0368e37e",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 5186,
+      "excerpt": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover. So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. For a few years, we have carefully monitored the downloads of all the most popular LLMs to understand the growth and balance of influence across open models. In recent months we’ve been seeing two clear (new) trends: An overall slowdo…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "Interconnects",
+      "domain": "interconnects.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9f04eb951f49",
+      "title": "【全网首测】耗时两周搭完 Stage 1–5 评测：别只晒 tok/s 了，M5 Ultra 512G 实测 Qwen4-35B vs Qwen3.8-Flash-Next",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 11475,
+      "excerpt": "前几天在 3667 帖 聊统一 API 测速标准，我回了句「论坛现在几乎只看 prefill/decode，不看 benchmark」，Terry 站长在 24 楼顺手让我发帖带个头。 前阵子我自己也交过几份 M5 Ultra 512GB 的纯速度实测（ 3184 、 3291 、 3310 ），测完越来越觉得只比速度意义有限。于是花了整整两周，把一套覆盖「性能 → 质量 → 长上下文 → 记忆与 RAG → Agent 实战」的 Stage 1–5 容器化评测架子搭了出来，顺手把 Qwen4-35B-A3B 和 Qwen3.8-Flash-Next 在 M5 Ultra 512G 上用同一套 oQ8e 常驻内存跑穿了一遍，交份实测作业，也算给社区打个样。 一、为什么不能只看性能 论坛晒本地部署，大多只贴几行 prefill / decode 的 tok/s 。速度确实直观，但单独拿出来比有两个问题： 速度受外因影响太大，横向根本对不齐 ：换个推理引擎（ oMLX / MLX-Serve / vLLM / SGLang / Strata ）、换个量化格式（ oQ4e / oQ8e / FP8 / NVFP4 ）、或者权重有没有 offload 到内存/SSD（比如 MoE 专家或 Engram/PLE 表放不放盘），跑出来的数字能差出一大截。再加上测速脚本如果喂了重复文本把 MT…",
+      "quality": 11,
+      "practical": 9,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c06bda2f5288",
+      "title": "DeepSeek Flash 1214 实测与华为昇腾联合后训练，国产算力能否支撑 V5 预训练？",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "benchmark",
+        "local",
+        "free",
+        "hardware"
+      ],
+      "bodyChars": 7271,
+      "excerpt": "DeepSeek 于昨天发布了 DeepSeek Flash 1214 版本。啊，这个版本我也进行了全面深度的测试，并且立刻就把它接入到了我的生产场景。它在我的生产场景中可以完全平替，甚至说做得更好。对标的对象是 GPT-6.3 Astra，这个 OpenAI 最新发布的旗舰大模型。我可以说中国模型在跟 OpenAI 的旗舰模型的对标中啊，它的这个效能是相当的棒的啊，性价比非常的高。可能说在速度上面，DeepSeek 没有以前那么快了，有点拉了。但是在这个智力上面，它的进步确实是非常的大。 那么，根据 DeepSeek 官方的呃信息来看，就是说这次的后训练是由这个英伟达加上华为的昇腾集群共同完成的。其实这个事情很早就已经得到验证了，因为深圳团队在今年很早的时候就通过昇腾的千卡集群完成了 DeepSeek V4.0 Flash 的后训练。那么，DeepSeek 的后训练我相信在很早之前也可以完全通过昇腾集群来完成的。但这一次的进步呢，就说这不是一个成熟版本的后训练，这是一个带有商业目的啊，带有这个提升要求的这么一次研发任务。啊，就说它还是要有一定的创新性的。跟以前的后训练相比，可能说技术含量要更高一点，难度要求要更大一点是吧。对于效率的要求，对于这个驱动成熟度的要求，稳定性的要求，可能都要更上一个台阶。 目前传说是 DeepSeek 的 V5 大模型在用这个昇腾集群进行从预训练开始…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f759010e42a2",
+      "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 1166,
+      "excerpt": "DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where components are placed and how they are connected affect how signals propagate, how power reaches each component, and how heat dissipates. Our electrical engineers defined 107 criteria for component placement and routing across the 14 tasks. We tested six models, running each task eight times per model. Of the 672 layouts, 652 (97%) were fully connected and passed KiCad's automated design rule check (DRC). Only 206 (31%) met every applicable engineering criterion. In layouts…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a914997cff1f",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 8982,
+      "excerpt": "Back to Articles Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB Published December 15, 2026 Update on GitHub Upvote 1 Olesia Krizhevich olesiagradium gradium david blum davencyw gradium Laurent Mazare lmz gradium Eric Bezzam bezzam Eustache Le Bihan eustlb Andres Marafioti andito On October 20, we released Gradium Phonon, open-source text-to-speech that runs with no server and no network. Many of you told us 31M parameters is still too much for microcontrollers, wearables, toys, cars, browsers and older phones. Today we open-source three much smaller Englis…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9e19ce216aa3",
+      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+      "category": "bench",
+      "subcategory": "selection",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 1034,
+      "excerpt": "For the first time in two years, I'm about to interview candidates for a new position at our company. The position is in software development. While I've done this many times before and was pretty good at it, I'm not sure what to do in the age of AI. Previously, I would give the candidate an assignment to complete. They would have about 45 minutes to design a solution, which we would then discuss. After that, they would have three hours to complete the task to the best of their abilities, and we would review their work. I strongly believe that the test should reflect the actual day to day wor…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hacker News Search",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "231e8af196ff",
+      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 1608,
+      "excerpt": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input estimate. The gain minimizes the posterior covariance within the retained input-free linear correction subspace under the adopted moment approximation. Numerical verification establishes the affine-lim…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "74ef2016cfac",
+      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [],
+      "bodyChars": 1240,
+      "excerpt": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical premise and one that injects a physical contradiction. Across all four models, solvers catch nearly every contradiction yet leave deleted premises largely unflagged, even on open gaps that textbook conv…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1380944a846e",
+      "title": "Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1057,
+      "excerpt": "Routing among small language models is often motivated by the oracle gap: the accuracy a perfect per-query selector would gain over the best single model in a fixed pool. We ask what bounds that gain when every model is small. Across 22 instruction-tuned models from 0.27B to 4.3B parameters on four benchmarks, the binding constraint is zero coverage: items that no pool member answers correctly. In two-model pools near 0.3B, 43-63% of items receive no correct answer from any member in one attempt each; by 4B this falls to 5% on GSM8K but remains 22% on MATH-500. On free-response tasks the norm…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
