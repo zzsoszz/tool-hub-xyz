@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2026-12-14T10:11:27.190Z",
+  "collectedAt": "2026-12-15T07:54:00.607Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -121,14 +121,24 @@
           "created": 1795562304
         },
         {
-          "name": "NVIDIA: Nemotron 3.5 Lightning",
-          "id": "nvidia/nemotron-3.5-lightning",
-          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
           "context": 1048576,
-          "promptPerMillion": 0.02,
-          "completionPerMillion": 0.09,
+          "promptPerMillion": 0.018,
+          "completionPerMillion": 0.19999999999999998,
           "free": false,
-          "created": 1786452751
+          "created": 1797250980
+        },
+        {
+          "name": "DeepSeek: DeepSeek Flash Latest",
+          "id": "~deepseek/deepseek-flash-latest",
+          "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
+          "context": 1048576,
+          "promptPerMillion": 0.018,
+          "completionPerMillion": 0.19999999999999998,
+          "free": false,
+          "created": 1789399150
         },
         {
           "name": "inclusionAI: Ling 3.0 Flash",
@@ -161,16 +171,6 @@
           "created": 1795227585
         },
         {
-          "name": "DeepSeek: DeepSeek Flash Latest",
-          "id": "~deepseek/deepseek-flash-latest",
-          "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-          "context": 1048576,
-          "promptPerMillion": 0.026000000000000002,
-          "completionPerMillion": 0.26,
-          "free": false,
-          "created": 1789399150
-        },
-        {
           "name": "Mistral: Mistral Nemo",
           "id": "mistralai/mistral-nemo",
           "url": "https://openrouter.ai/mistralai/mistral-nemo",
@@ -189,6 +189,16 @@
           "completionPerMillion": 0.136,
           "free": false,
           "created": 1754414231
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Lightning",
+          "id": "nvidia/nemotron-3.5-lightning",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+          "context": 1048576,
+          "promptPerMillion": 0.03,
+          "completionPerMillion": 0.15,
+          "free": false,
+          "created": 1786452751
         },
         {
           "name": "OpenAI: gpt-oss-20b",
@@ -231,6 +241,16 @@
           "created": 1733437237
         },
         {
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+          "id": "deepseek/deepseek-v4.1-flash-1017",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+          "context": 1048576,
+          "promptPerMillion": 0.036,
+          "completionPerMillion": 0.5,
+          "free": false,
+          "created": 1792225624
+        },
+        {
           "name": "Cohere: Command R7B (12-2024)",
           "id": "cohere/command-r7b-12-2024",
           "url": "https://openrouter.ai/cohere/command-r7b-12-2024",
@@ -241,16 +261,6 @@
           "created": 1734158152
         },
         {
-          "name": "DeepSeek: DeepSeek V4 Flash Latest",
-          "id": "~deepseek/deepseek-v4-flash-latest",
-          "url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest",
-          "context": 1048576,
-          "promptPerMillion": 0.0458,
-          "completionPerMillion": 0.27,
-          "free": false,
-          "created": 1785606009
-        },
-        {
           "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
           "id": "deepseek/deepseek-v4-flash-0731:batch",
           "url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731:batch",
@@ -259,6 +269,16 @@
           "completionPerMillion": 0.144,
           "free": false,
           "created": 1785478908
+        },
+        {
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
+          "context": 1048576,
+          "promptPerMillion": 0.049999999999999996,
+          "completionPerMillion": 0.19999999999999998,
+          "free": false,
+          "created": 1797250980
         },
         {
           "name": "DeepSeek: DeepSeek V4.1 Flash",
@@ -341,6 +361,16 @@
           "created": 1789176933
         },
         {
+          "name": "DeepSeek: DeepSeek V4 Flash Latest",
+          "id": "~deepseek/deepseek-v4-flash-latest",
+          "url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest",
+          "context": 1048576,
+          "promptPerMillion": 0.06,
+          "completionPerMillion": 0.18,
+          "free": false,
+          "created": 1785606009
+        },
+        {
           "name": "DeepSeek: DeepSeek V4 Flash 0731",
           "id": "deepseek/deepseek-v4-flash-0731",
           "url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
@@ -379,36 +409,6 @@
           "completionPerMillion": 0.15,
           "free": false,
           "created": 1788206780
-        },
-        {
-          "name": "Z.ai: GLM 4.7 Flash",
-          "id": "z-ai/glm-4.7-flash",
-          "url": "https://openrouter.ai/z-ai/glm-4.7-flash",
-          "context": 131072,
-          "promptPerMillion": 0.060500000000000005,
-          "completionPerMillion": 0.39999999999999997,
-          "free": false,
-          "created": 1768833913
-        },
-        {
-          "name": "Z.ai: GLM 5.3",
-          "id": "z-ai/glm-5.3",
-          "url": "https://openrouter.ai/z-ai/glm-5.3",
-          "context": 1048576,
-          "promptPerMillion": 0.0697,
-          "completionPerMillion": 1.4,
-          "free": false,
-          "created": 1787086655
-        },
-        {
-          "name": "Tencent: Hy4 flash",
-          "id": "tencent/hy4-flash",
-          "url": "https://openrouter.ai/tencent/hy4-flash",
-          "context": 1048576,
-          "promptPerMillion": 0.07,
-          "completionPerMillion": 0.28099999999999997,
-          "free": false,
-          "created": 1794838706
         }
       ]
     }
@@ -421,8 +421,8 @@
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "ef4aa47a67fca26768a5aea3252c0964039280e1a40af4ea1ba0d02a56904444",
-      "bytes": 933262
+      "sha256": "6395e428d25a4dfcee1fe7bf0554efcfe46e13247936c848ab7ae7836a98f4a9",
+      "bytes": 936203
     }
   ]
 }
