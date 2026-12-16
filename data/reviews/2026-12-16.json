@@ -1,8 +1,8 @@
 {
   "day": "2026-12-16",
-  "reviewedAt": "2026-12-15T16:13:54.870Z",
+  "reviewedAt": "2026-12-16T04:52:04.305Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 11 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,14 +15,20 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 25,
+  "total": 50,
   "blocked": [
-    "b5d5dc3232c5",
-    "29bcb04c3391",
-    "6276ecf02783",
-    "3335030f14d2"
+    "917863be130a",
+    "da39a3ee5e6b",
+    "e8c1bea84ec9",
+    "f0296ccc1729",
+    "96d08df5987b",
+    "c89a305ded37",
+    "da39a3ee5e6b",
+    "ff2380d1c077",
+    "a7813bcbc115",
+    "b5d5dc3232c5"
   ],
-  "survivors": 21,
+  "survivors": 40,
   "items": [
     {
       "slug": "917863be130a",
@@ -44,10 +50,64 @@
       "hard": [],
       "warnings": [],
       "agent": {
+        "verdict": "fail",
+        "reason": "这篇文章没有提供任何实测数据或可复现的步骤，仅仅是一个视频分享。"
+      },
+      "blocked": [
+        "模型复核不通过（这篇文章没有提供任何实测数据或可复现的步骤，仅仅是一个视频分享。）"
+      ]
+    },
+    {
+      "slug": "8a485a0ef914",
+      "title": "【实战分享】单页漫画变身 16:9 有声动画短片：ComfyUI + MiniMax H3 + VoxCPM 2.0 全流程与通用脚本开源",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "privacy",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 3487,
+      "excerpt": "先上影片 在 YouTube 打开视频 最近尝试把一页彩漫做成了一段 16:9 有声动态漫短片 。整套流程全部跑在本地/局域网 ComfyUI 上，不依赖云端商业 API，并且把过程中用到的通用脚本全部整理脱敏放出来了，换任何其他漫画页都能直接复现。 一、 先避开最大的坑：千万别把整页漫画直接塞进图生视频！ 很多人第一步会把带黑框、气泡文字、跨格拟声词的整页漫画直接丢给 I2V（图生视频）模型，结果通常是： 分镜黑框扭曲蠕动 气泡里的文字融化成乱码 人物跨格串脸 正确的工业级思路永远是： 拆格 → 去字扩图洗出纯净底片（Clean Plate） → 生成无字视频（带物理音效） → 独立生成长旁白配音 → 后期叠矢量漫画字卡与混音 二、 核心模型与工具栈 去字 / 去气泡 / 扩图洗底片 ：ComfyUI + MiniMax-H3-Image （纯文字指令就能抹除跨格拟声词和对话框，同时补全被遮挡的身体/背景，扩成 16:9） 视频生成 + 原生环境音效 ：ComfyUI + MiniMax H3 FL2VA （首帧/首尾帧图生视频，锁死原漫线条 + 自带火焰/挥锤/打铁金属声；也测了 H3 Ref2VA 番剧重绘路线） 48kHz 旁白声音设计与克隆 ：ComfyUI + ComfyUI-VoxCPM2 （ openbmb/VoxCPM2 ） 竖排漫画字卡 / 气泡 / 拟声词渲…",
+      "quality": 7,
+      "practical": 6,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
         "verdict": "pass",
-        "reason": "文章提供了详细的视频制作流程和耗时数据。"
+        "reason": "这篇文章提供了详细的实战步骤和通用脚本，读者可以按照步骤复现。"
       },
       "blocked": []
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "local",
+        "tutorial",
+        "generate",
+        "privacy"
+      ],
+      "bodyChars": 10673,
+      "excerpt": "Matrix精选 2026年11月05日 19 分钟阅读 你不知道的 AI 优雅食用指南（二）：先管好数据，再谈提示词 主作者 CG艺术实验室 少数派作者 正在探索数字创作的边界 | cgartlab.com CG艺术实验室 CG艺术实验室 少数派作者 正在探索数字创作的边界 | cgartlab.com 联合作者 CG艺术实验室 少数派作者 正在探索数字创作的边界 | cgartlab.com CG艺术实验室 CG艺术实验室 少数派作者 正在探索数字创作的边界 | cgartlab.com 正在探索数字创作的边界 | cgartlab.com 19 分钟阅读 微信扫码分享 点击下方按钮可复制链接 Matrix 首页推荐 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。 文章代表作者个人观点，少数派仅对标题和排版略作修改。 AI 辅助创作披露 ，本文基于作者真实经历独立完成，后期使用 AI 工具（DeepSeek 及 Quill Skill 结构化写作技能）进行润色与部分资料核查。 上一篇 聊的是即使你还在用网页版 AI 工具，强调的是慢一点，找回阅读文字的耐心，长期目标是从规则执行者变成规则设计师。那么在使用更复杂的 AI 功能之前，我想技巧都可以往后放放，先养…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "该文章没有提供任何实践性内容，只是一篇新闻转述，包括多个新闻条目，没有数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（该文章没有提供任何实践性内容，只是一篇新闻转述，包括多个新闻条目，没有数据或步骤。）"
+      ]
     },
     {
       "slug": "e8c1bea84ec9",
@@ -69,10 +129,193 @@
       "hard": [],
       "warnings": [],
       "agent": {
+        "verdict": "fail",
+        "reason": "这篇文章主要是关于 AI 模型和 Agent 的评测和讨论，没有提供任何实测数据或可复现的步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（这篇文章主要是关于 AI 模型和 Agent 的评测和讨论，没有提供任何实测数据或可复现的步骤。）"
+      ]
+    },
+    {
+      "slug": "f0296ccc1729",
+      "title": "📡 AI日报 12/16 | 字节Seed首谈大模型路线、Google Lyria 4 音乐模型、NYT 与 Google 达成 AI 授权协议",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "benchmark",
+        "agent",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 923,
+      "excerpt": "AI 日报 12/16 1. 36氪｜字节 Seed 首次系统分享大模型技术路线 字节跳动 Seed 管理层朱文佳首次对外系统分享大模型技术思考与路线，解释字节为何不投资外部通用大模型公司、选择集中资源押注 Scaling，并谈到如何探索 AI 下一步与搭建适合 AGI 的组织环境。 2. Ars Technica｜Google 发布 Lyria 4 音乐生成模型 Lyria 4 可生成最长约 5 分钟音频，支持上传人声采样、鼓点与器乐片段引导风格，并可对局部元素单独编辑；将接入 Gemini API、Gemini App（先向 AI Ultra 订阅者开放）及 Google Flow Music。Google 表示不会模仿指定艺人。 3. The Verge｜纽约时报与 Google 达成多年 AI 内容授权协议 协议允许 Google 用 NYT 文章训练 AI 模型，并在其 AI 产品中展示摘要与摘录；这是 NYT 继去年与 Amazon 合作后的第二份 AI 授权协议，同时 NYT 对 OpenAI、Microsoft、Perplexity 等的版权诉讼仍在进行。 4. TheNextWeb｜Goodfire 获 2 亿美元 C 轮，估值 21 亿美元 本轮由 NEA 领投，估值较 2 月的 12.5 亿美元大幅提升；Goodfire 专注 AI 可解释性，计划将资金用于…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "这篇文章主要是关于 AI 相关新闻的报道，没有提供任何实测数据或可复现的步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（这篇文章主要是关于 AI 相关新闻的报道，没有提供任何实测数据或可复现的步骤。）"
+      ]
+    },
+    {
+      "slug": "96d08df5987b",
+      "title": "国产超节点，“旗舰”来了！",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "agent",
+        "local",
+        "lowspec",
+        "hardware"
+      ],
+      "bodyChars": 4107,
+      "excerpt": "国产超节点，“旗舰”来了！ 思邈 2026-12-15 18:59:50 来源： 量子位 单柜192卡全互连 允中 发自 凹非寺 量子位 | 公众号QbitAI AI已经可以连续工作24小时了。 就在几天前，OpenAI发布新一代旗舰模型GPT-6.3 Astra，将单项任务的持续工作时间延长至24小时。在复杂编程、科学研究等任务中，AI可以自主调用工具、验证结果、调整方案，持续推进任务。 大模型又一次突破能力边界，也给AI Infra行业抛出了一道新题。 当AI从即时问答走向长时间自主工作，算力需求的增长逻辑正在发生变化。哪怕用户数量不变，Agent也可能通过多轮推理、工具调用和多智能体协作，产生数十倍乃至更高的Token消耗。 更长的上下文、更高的并发量、更复杂的模型架构，正在倒逼AI基础设施升级。 而就在今天，国产AI Infra迎来了一次重磅更新。 12月15日，光合组织2026人工智能创新大会（HAIC 2026）在北京举行。中科曙光发布新一代系列超节点，旗舰产品scaleX96、scaleX192尤为引人关注。 尤其是后者： 单柜192卡一级全互连； 55.3TB显存统一编址； 1.38PB/s聚合显存带宽； 1.2 EFlops FP4算力。 与此同时，中科曙光还展示出了基于超节点的新一代训推一体十万卡AI超集群设计方案。 这次，国产算力的创新不只发生在机柜内部，而…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "这篇文章主要是关于国产超节点产品的宣传，没有提供任何实测数据或可复现的步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（这篇文章主要是关于国产超节点产品的宣传，没有提供任何实测数据或可复现的步骤。）"
+      ]
+    },
+    {
+      "slug": "c89a305ded37",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 9016,
+      "excerpt": "Lyria 4: Evolving music generation into co-production Dec 15, 2026 | x.com Facebook LinkedIn Mail Deep musical understanding, exceptional editing, and studio-grade sound — built to collaborate with musicians from first spark to finished track. The Lyria Team Share x.com Facebook LinkedIn Mail We're introducing Lyria 4, our newest music model designed to work like a collaborator in the studio. You can build songs around your own audio recordings, rewrite specific sections, and swap instrument stems without starting from scratch. Try Lyria 4 today in Google Flow Music, Google AI Studio, the Gem…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "Google DeepMind",
+      "domain": "deepmind.google",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有数据或步骤，只是介绍 Lyria 4 的功能和特点。"
+      },
+      "blocked": [
+        "模型复核不通过（没有数据或步骤，只是介绍 Lyria 4 的功能和特点。）"
+      ]
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "benchmark",
+        "free",
+        "money"
+      ],
+      "bodyChars": 6099,
+      "excerpt": "周三 16 派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等 抱歉晚了点，但东西有点多…… 9 分钟阅读 早报速览 鸿蒙智行推出问界新 M7 4 DeepSeek V4.1 Flash-1214 发布 0 Google 发布 Lyria 4 音乐模型 0 苹果在 iOS 27.3 中上线中国公共预警系统警报推送 8 Apple Music 推出「自拍自唱」功能 0 Windows 11 将不再支持传统 BIOS 0 影石推出 Insta360 Toast 彩色墨水屏相框 0 App Store 开放订阅群组购买 2 数字人民币身份 DCID 上线 3 微星发布 STRIKE 700 WIRELESS 8K HE 磁轴键盘 0 纽约时报与 Google 签署 AI 内容授权协议 1 Xbox 扩大实体光盘转数字版计划 1 不妨一看的简讯 0 鸿蒙智行推出问界新 M7 12 月 15 日，鸿蒙智行举行问界新 M7 上市发布会。新车提供纯电和增程两种动力，增程版定价 28.98 万元起，纯电版 30.98 万元起。车身尺寸 5080×1999×1780 mm，轴距 3030 mm，风阻系数 0.249，车内配备 12.3 英寸仪表屏、16.1 英寸中控屏和 16 英寸副驾屏。 问界新 M7 全系标配 ADS 5 和面向 L3 的全域冗余架构，C 柱新…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "该文章没有提供任何实践性内容，只是一篇新闻转述，包括多个新闻条目，没有数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（该文章没有提供任何实践性内容，只是一篇新闻转述，包括多个新闻条目，没有数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "6590cd8337f2",
+      "title": "Gemini’s computer use is now free on Mac",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "lowspec",
+        "free"
+      ],
+      "bodyChars": 690,
+      "excerpt": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.\" The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it's available in English on personal Google accounts f…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
         "verdict": "pass",
-        "reason": "文章比较了不同的 AI 模型和代理，并提供了使用经验和建议。"
+        "reason": "文章介绍了 Gemini 在 Mac 上的免费使用，包括它可以处理的任务和功能。"
       },
       "blocked": []
+    },
+    {
+      "slug": "ff2380d1c077",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 8139,
+      "excerpt": "Gemini Decision 2: A frontier decision model Dec 15, 2026 | x.com Facebook LinkedIn Mail Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support. It’s faster than Gemini Decision 1, at the same $0.10 per 1M input tokens. Available now in Google AI Studio and Gemini for business. Felix Yu Principal Scientist, Google DeepMind Sarah McCarthy Product Manager, Google DeepMind Share x.com Facebook LinkedIn Mail We're releasing Gemini Decision 2, our latest decision model that delivers faster speeds and higher accu…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Google DeepMind",
+      "domain": "deepmind.google",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "该文章没有提供任何实践性内容，只是介绍 Gemini Decision 2 的功能和特点，没有数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（该文章没有提供任何实践性内容，只是介绍 Gemini Decision 2 的功能和特点，没有数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "a7813bcbc115",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 1142,
+      "excerpt": "Google's spree of AI model releases continues today with Lyria 4 , a music-generation model that can create up to five minutes of audio that some people would consider music. While the response to AI music has been, to put it kindly, unfavorable, Google is seemingly on a quest to make it respectable with Lyria 4. The DeepMind team compares Lyria 4 to the recent Nano Banana 3 image model . Like that AI, Lyria 4 offers better instruction following and iterative editing, plus it can accept file uploads to integrate with its generative outputs. This model purportedly \"understands\" the structure o…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "该文章没有提供任何实践性内容，只是介绍 Lyria 4 的功能和特点，没有数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（该文章没有提供任何实践性内容，只是介绍 Lyria 4 的功能和特点，没有数据或步骤。）"
+      ]
     },
     {
       "slug": "b5d5dc3232c5",
@@ -93,10 +336,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "文章主要是新闻转述，没有提供实践性内容。"
+        "reason": "该文章没有提供任何实践性内容，只是介绍 Public 的新交易平台及其 AI 功能，没有数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（文章主要是新闻转述，没有提供实践性内容。）"
+        "模型复核不通过（该文章没有提供任何实践性内容，只是介绍 Public 的新交易平台及其 AI 功能，没有数据或步骤。）"
       ]
     },
     {
@@ -117,13 +360,30 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "文章主要是学术论文的摘要，没有提供实践性内容。"
-      },
-      "blocked": [
-        "模型复核不通过（文章主要是学术论文的摘要，没有提供实践性内容。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e228b1a68245",
+      "title": "Sculta – 不会 3D 建模？让 AI 帮你做！仅 1.7MB，比 Blender 小 500 多倍",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "benchmark",
+        "free",
+        "tutorial"
+      ],
+      "bodyChars": 2294,
+      "excerpt": "想玩 3D 打印，没有 3D 打印机？ 有了 3D 打印机，不会自己设计模型？ 只能从网上下载别人做好的模型，想改个尺寸都不知道从哪下手？ 归根结底：我不会 3D 建模，但 AI 会啊！ Sculta 是一款仅有 1.7MB 的开源 3D 建模工具，可以让 Claude Code、Codex、Cursor 等 AI 工具根据你的描述，创建、修改并导出 3D 模型。 你只需要动动嘴，告诉 AI 想要什么，剩下的建模工作就可以交给 AI 了。 青小蛙给他的第一个问题是： 你给我一画一个例子，我可以卡在桌子下面的小盒子试试 我甚至没有告诉它尺寸： 一共生成了5个文件，分别是： .glb ：通用 3D 模型，查看、编辑、渲染，可导入 Blender 等软件 .sculta ：Sculta 建模源代码 .stl ：用于 3D 打印，导入切片软件（交给3D打印农场），准备打印 预览图是这样的： 青小蛙觉得，只需要改改尺寸，就能直接打印了啊。 Sculta 与 Blender 对比 Blender 是一款知名的免费、开源 3D 建模软件，可以用来制作 3D 模型、动画、游戏素材，也可以为 3D 打印设计模型。不过，Blender 的学习门槛并不低。 虽然 AI 也可以使用知名的开源 3D 建模软件 Blender，但专门为 AI 设计的 Sculta，在开发者公布的几何建模测试中，表现更好：…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "a4ea66607c65",
@@ -144,10 +404,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章分享了在线音频处理的心得和经验，包括使用免费版 API。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -169,10 +426,50 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章介绍了 RustXNG 项目，并提供了详细的功能和特点介绍。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "6168d9907589",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 2845,
+      "excerpt": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin , a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks. Alex Shaw (@alexgshaw) , cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team ask…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "16a126c61ac6",
+      "title": "Ask HN: How do I stop getting dumber",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 1543,
+      "excerpt": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example. See also \"The Law of Leaky Abstractions\" by Joel Spolsky: https://www.j…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -193,13 +490,8 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "内容似乎是新闻转述，没有实测数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（内容似乎是新闻转述，没有实测数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "d145d7714409",
@@ -221,10 +513,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章提供了详细的研究和实验数据。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -244,13 +533,97 @@
         "没有命中任何标签",
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "文章没有提供具体的实测数据或步骤，只是对现象的分析。"
-      },
-      "blocked": [
-        "模型复核不通过（文章没有提供具体的实测数据或步骤，只是对现象的分析。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d19ff2c8b8a4",
+      "title": "双卡 RX 7900 XTX 硬刚 Tela 原生 C++ 引擎：从 35 分钟“幻灯片”到 178 秒满血出片的 RDNA 3 折腾血泪史",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "benchmark",
+        "generate",
+        "local"
+      ],
+      "bodyChars": 4958,
+      "excerpt": "折腾过 AMD 显卡跑本地 AI 的兄弟都懂，N 卡用户点两下鼠标能跑通的东西，到了 A 卡这边往往就是一场从驱动、内核到汇编指令集的“地道战”。 这次盯上 Tela（Sfumato AI 开源的纯 C++20/CUDA 裸金属推理引擎，主攻 MiniMax-H3 视频+音频联合生成），起因很简单：Python 那套 ComfyUI 节点太重，我想在自己的双卡 RX 7900 XTX 主机上，把原生无损的 5 秒 768p 音画同步视频（1344×768、124 帧、24 FPS、32kHz 立体声 AAC）的速度和显存彻底榨干。 原本以为只是改改编译脚本、跑个 hipify 替换的事，结果这一脚踩进去，整整经历了二十多个阶段的迭代，熬过无数个盯着终端发呆的深夜，才算把这头 RDNA 3 猛兽彻底驯服。今天把整个踩坑过程、心酸经历和实测基准数据整理出来，发到抡锤者给还在折腾 ROCm 的兄弟们做个参考。 一、 硬件底座与起点：X99 老兵配双 7900 XTX 先交代一下测试平台，典型的“垃圾佬高性价比算力怪兽”： • 主板与 CPU： 华南金牌 X99-TF + Intel Xeon E5-2686 v4（18 核 36 线程）+ 128GB DDR3 内存 • 显卡： 双张 AMD Radeon RX 7900 XTX（Navi 31 / gfx1100，单卡 24GB，双卡…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b3055c81f115",
+      "title": "本来只是给吃灰 4060 找点活干，跑完 Tela 同口径对比，我看着一万多买的 R9700 陷入了沉思",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "hardware",
+        "generate"
+      ],
+      "bodyChars": 4489,
+      "excerpt": "看到坛里这周都在测 Tela，本来只是抱着“给吃灰的 4060 8G 副卡找点活干”的心态试了一把。结果顺手把主力卡 R9700 32G 升级到最新的 ComfyUI 0.49.0，拉了 完全同口径 的一采 + 1088p 二采对照……跑完数据我人直接傻了。 一句话结论 ： 在**未剪枝 34GB Ref2VA · 3 图参考 · 20 步无 LoRA（544p）+ 3D Latent 1088p 二采（4 步）**的完整生产链下： **RTX 4060 8G（Tela v0.5.21）**核心耗时 765 s（12 分 45 秒） ，直接反超 R9700 32G 稠密 Sage（821 s / 13 分 41 秒） ； R9700 必须打开 ComfyUI 0.49.0 新增的 AMD 内置 Spark 稀疏注意力（ BlockSparseAttention ） 才能扳回一局，压到 639 s（10 分 39 秒） ，但也只比 4060 快了约 19% 。 这不是硬件翻车，是 纯 C++/CUDA 裸金属引擎 + 自动 AdaLN 压缩 带来的恐怖软件栈代差；顺便也实测验证了 R9700 开 0.49.0 内置 Spark 的二采提速（ 1.64× ）几乎无损画质。 免责声明 ：所有数据仅代表本机当前硬件、驱动与版本下的单机实测，不建议跨环境直接外推。 一、测试环境 项目 主力…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "dd3a57511717",
+      "title": "【实测】RTX PRO 6000 96G + 96G RAM + Basalt v0.7.3：DeepSeek-V4.1-Flash-1214 两版量化 62→109、72→225 tok/s（精度账未对齐）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "tutorial",
+        "hardware"
+      ],
+      "bodyChars": 9023,
+      "excerpt": "昨天晚上到今早在 Basalt 上试了 DeepSeek-V4.1-Flash-1214（下称 1214）的两版量化包。机器是 RTX PRO 6000 Blackwell 96G 单卡加 96G 内存，9950X3D 16 核，引擎 Basalt v0.7.3。过程里还顺手把 24G 的 4090 挂成 peer 试了一把，结果这段绕路不太值。下面把日志里的数字按顺序摆出来。 TL;DR：96G 显存 + 96G 内存，单卡，Basalt v0.7.3，两版 1214 的 .basalt 包。STQ-2.5 单卡热起来是 62.4 / 72.1 tok/s （散文 600 / JSON 600），16K prefill 两次被 RAM guard 掐断；GSQ-RCO IQ2_XXS（IQ4_NL Engram，249.0 GB 档）落成 258,545,664,608 字节（240.8 GiB）之后专家全驻留、零落盘，散文 600 到 108.6 tok/s 、JSON 到 224.7 tok/s ，16K prefill 3516 tok/s （3.8 s）后接 117.6 tok/s 。 这是本机实测的速度，不说明质量对等：1214 的 BF16 参考还没公开，两边的 top-1 不是同一把尺。 一、机器、配置和请求 项 值 显卡 RTX PRO 6000 Blackwe…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f519850eb0e7",
+      "title": "llama.cpp b13358 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1528,
+      "excerpt": "mtmd : cast F32 K/V to F16 before attention permutation (#34737) mtmd : cast F32 K/V to F16 before attention permutation Assisted-by: Codex mtmd : always cast before permute and skip cast when already F16 Assisted-by: Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libra…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "cc76c6f394e6",
@@ -271,10 +644,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章提供了详细的代码修改和解释。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -296,10 +666,52 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章提供了详细的代码修改和解释。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2885ccaef193",
+      "title": "llama.cpp b13359 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 1425,
+      "excerpt": "sycl: report per-tile memory on multi-tile PVC and refuse buffers that exceed VRAM. \\n\\nAssisted-by: Claude Fable 5.2 (#34435) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ub…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9fe294178dcc",
+      "title": "Strata v0.2.32 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 21017,
+      "excerpt": "Strata 0.2.32 Strata 0.2.32 brings ISTA-DASLab's four K-quant builds of Qwen4-35B-A3B to every graphics card Strata supports: NVIDIA, AMD, Intel Arc and the Mac. With them come app 0.2.32, Control 0.1.82 and new 0.1.81 engines for every model, and Qwen4-35B-A3B now runs on one engine, the main strata , on NVIDIA, Intel Arc and the Mac. Strata updates itself: press Update in the app or run strata update . New: ISTA-DASLab's K-quant builds of Qwen4-35B-A3B ISTA-DASLab made four new GSQ-RCO builds of Qwen4-35B-A3B whose experts use K-quant types (Q2_K, Q3_K, Q4_K, IQ4_XS and Q2_0). Each one has…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -320,10 +732,29 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章提供了具体的实验和结果。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "877b6ae0c6a2",
+      "title": "Strata-Tunnel v0.7.0 开源分享：我又回来了！这次彻底打通了 Win + Linux 双机： 一口气跑起 DeepSeek-1214 / Qwen3.8 / Qwen4 三套方案",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "free"
+      ],
+      "bodyChars": 2041,
+      "excerpt": "各位朋友，我又回来了！ 之前跟大家说 Win + Win 到 v0.6.0 就正式收官，接下来往 Linux 方向折腾。这两天把副机彻底格成了无桌面 Ubuntu Server， Win + Linux 异构双机正式打通了 ， Strata-Tunnel v0.7.0 也已经整理推送到 GitHub。 这次主打一个实打实能日用：一根网线连两台机器，我直接从主机的一个单一入口，一口气把三套模型方案全都串起来了，想切哪个模型按一下就行，不用再手动两边杀进程、调参数。 GitHub 仓库地址： https://github.com/dongzn2017/Strata-Tunnel 单一入口：直接调用整套策略 现在主机上我自己搭了一个统一入口控制台（具体脚本各家环境不同，仓库文档里给了完整设计思路和直接喂给本地 AI 助手的生成指令），三套方案按需一键拉起： 一、DeepSeek-V4.1-Flash-1214（Unsloth UD-IQ1_M）+ Project Maya 双机 怎么跑 ：Win 主机（5070 12G）+ Linux 副机（3060 12G）异构双机， 11:29 切分。 存储策略 ：把 130 GB 专家权重挪到高速 PCIe 4.0 NVMe（D 盘），103 GB Engram 留在 E 盘。 实测速度 ：哪怕带着 SSD 专家落盘，正常思考也能稳在 20+ t…",
+      "quality": 8,
+      "practical": 8,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -437,6 +868,51 @@
       "blocked": []
     },
     {
+      "slug": "1c1029e3ac6a",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 30353,
+      "excerpt": "Back to Articles Introducing Diffusers.js: local image, video and music generation in your browser Published December 15, 2026 Update on GitHub Upvote 19 Joshua Xenova Today we're releasing Diffusers.js , a JavaScript library that runs state-of-the-art diffusion models locally, in your browser. You can generate, edit, and upscale images, make short videos and even compose songs, all on your own GPU powered by custom WebGPU kernels. There's no server and no API key, meaning none of your prompts or generations leave your device. TL;DR Eight model families, running locally: images with Qwen-Imag…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0eed3d618a97",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 11160,
+      "excerpt": "Back to Articles NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs Enterprise + Article Published December 15, 2026 Upvote 21 Vid Kocijan vkocijan nvidia Abdullah Alchihabi A-Alchihabi nvidia Aaron Zolnai-Lucas azolnailucas nvidia Myunghwan Kim mykim-ml-ai nvidia Matthias Fey rusty1s nvidia Joshua Przybylko jprzybylko nvidia Isabel Hulseman ihulseman0220 nvidia Jure Leskovec profjure nvidia Highlights (TL;DR) NVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal large language model that uses NVIDIA Kumo Tabular, a tabular foundation mo…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "9f04eb951f49",
       "title": "【全网首测】耗时两周搭完 Stage 1–5 评测：别只晒 tok/s 了，M5 Ultra 512G 实测 Qwen4-35B vs Qwen3.8-Flash-Next",
       "category": "bench",
@@ -475,6 +951,71 @@
       "practical": 2,
       "sourceName": "抡锤者 资讯",
       "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8e06f8536134",
+      "title": "Fast-Editor/Lynkr",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "local",
+        "benchmark",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 27293,
+      "excerpt": "Lynkr An LLM Gateway which optimises your token usage. 84% fewer tokens on JSON tool results. 53% fewer tokens on tool-heavy requests. Sub-300ms semantic cache hits. Zero code changes. ![npm version ](https://www.npmjs.com/package/lynkr) ![Tests ](https://github.com/Fast-Editor/Lynkr) ![License: Apache 2.0 ](LICENSE) ![Node.js ](https://nodejs.org) ![Ask DeepWiki ](https://deepwiki.com/Fast-Editor/Lynkr) 84% JSON Compression 53% Tool Token Reduction <300ms Semantic Cache Hits 14+ LLM Providers 0 Code Changes Required > Numbers from the bundled benchmark against LiteLLM on identical free local…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e3b206898fe9",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "generate"
+      ],
+      "bodyChars": 6409,
+      "excerpt": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！ 十三 2026-12-15 21:06:02 来源： 量子位 商汤SenseNova 6.9 Flash 金磊 发自 凹非寺 量子位 | 公众号 QbitAI GPT-6.3 Astra一记闪亮登场，又给AI圈带火了一个新玩法—— 让大模型写代码，重建世界著名建筑。 比如X上这位老哥，直接让GPT-6.3 Astra自己去找参考资料，然后在Blender里，把已经消失的英国伦敦水晶宫给重新盖了起来。 而且老哥玩得还挺细，觉得里面指挥家和观众的动作不够自然，又让AI自己去找真人视频，学习一下人家是怎么挥手的，回来再改一遍。 那么问题来了，这种程度的3D效果，咱们 国产大模型 能不能hold住？ 巧了，就在GPT-6.3 Astra发布没几天，我们也看到了这么一个作品。 这回，AI选址法国巴黎，盖的是 卢浮宫 。 视频地址： https://mp.weixin.qq.com/s/gHzz57FFf-HSwnsXHMIfpQ 说实话，本以为国产大模型能把玻璃金字塔和周围那一圈建筑还原出来，就已经相当可以了。 结果它直接从一片空地开始盖，城墙和塔楼先后拔地而起，随着镜头一路向外拉，宫殿沿着两侧不断延伸，逐渐围合成了大家熟悉的卢浮宫广场，玻璃金字塔这才登场，甚至到了最后，还安排上了一段塞纳河畔的夜景。 而且和上面GPT-6.3 A…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cad38e5b5fa7",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "agent",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 5921,
+      "excerpt": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车 田, 晏林 2026-12-15 19:05:05 来源： 量子位 世界模型不必二选一，群核开始批量生产机器人训练教材。 晏林 发自 凹非寺 量子位 | 公众号 QbitAI 过去一年，物理AI的训练路线正在发生变化。 上个月，伯克利拿下CoRL 2026最佳论文的 SuperMimic ，将人形机器人的训练算力需求降低了约1000倍，也把具身智能圈对仿真训练的关注推到了一个前所未有的高度。 既然机器人在虚拟世界里练功如此高效，甚至通过大规模并行训练获得复杂动作能力，那么，供机器人训练的大规模数字世界该怎么造？ 有意思的是，不只是做机器人和仿真的团队在寻找答案， 连做大语言模型的那帮人，也开始加大对3D和空间能力的投入 。 背后的本质是，大家都在找AI跨越到物理世界的路径。 但随着大语言模型展现出超预期的空间理解和任务推理能力，原本相对独立的技术路线开始出现交集。 一个行业争论也随之升温： 大模型越来越强，空间智能和世界模型，究竟会不会被吞噬？ 12月15日，在 群核科技2026空间智能峰会 上，群核董事长黄晓煌给出的答案非常明确： 不会。 两三个月前，黄晓煌密集走访了国内外的大模型和具身智能企业，还专门跑了一趟硅谷。 让他印象最深的是，一位在硅谷做自动驾驶的朋友，尝试直接将GPT接入车机，发现居然能完成倒车入…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
       "hard": [],
       "warnings": [],
       "agent": null,
@@ -537,6 +1078,27 @@
       "practical": 1,
       "sourceName": "Hacker News Search",
       "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "4deb4b0b4543",
+      "title": "DraftBridge: Bridging Neural Drafts and Context Reuse for Speculative Decoding",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1545,
+      "excerpt": "Speculative decoding reduces large language model (LLM) inference latency by drafting tokens that a target model verifies in parallel. In code editing, program repair, and multi-turn dialogue, outputs often copy long passages from the request's context, but a few newly generated tokens can break the prefix match that retrieval-based drafting needs. We introduce DraftBridge, a drafter-agnostic retrieval extension that attaches to an existing neural drafter (the host). DraftBridge uses prefixes of the host's draft as exact-match queries into the prompt and committed output, merges the retrieved…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
       "hard": [],
       "warnings": [
         "标题未翻译"
