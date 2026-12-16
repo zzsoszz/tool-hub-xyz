@@ -1,6 +1,6 @@
 {
   "day": "2026-12-16",
-  "reviewedAt": "2026-12-16T04:52:04.305Z",
+  "reviewedAt": "2026-12-16T09:59:47.898Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
   "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 11 条判定",
   "rules": {
@@ -15,20 +15,15 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 50,
+  "total": 55,
   "blocked": [
-    "917863be130a",
     "da39a3ee5e6b",
     "e8c1bea84ec9",
     "f0296ccc1729",
     "96d08df5987b",
-    "c89a305ded37",
-    "da39a3ee5e6b",
-    "ff2380d1c077",
-    "a7813bcbc115",
-    "b5d5dc3232c5"
+    "da39a3ee5e6b"
   ],
-  "survivors": 40,
+  "survivors": 50,
   "items": [
     {
       "slug": "917863be130a",
@@ -50,12 +45,10 @@
       "hard": [],
       "warnings": [],
       "agent": {
-        "verdict": "fail",
-        "reason": "这篇文章没有提供任何实测数据或可复现的步骤，仅仅是一个视频分享。"
+        "verdict": "pass",
+        "reason": "实测数据和步骤齐全。"
       },
-      "blocked": [
-        "模型复核不通过（这篇文章没有提供任何实测数据或可复现的步骤，仅仅是一个视频分享。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "8a485a0ef914",
@@ -78,7 +71,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "这篇文章提供了详细的实战步骤和通用脚本，读者可以按照步骤复现。"
+        "reason": "实测数据和步骤齐全。"
       },
       "blocked": []
     },
@@ -103,11 +96,36 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "该文章没有提供任何实践性内容，只是一篇新闻转述，包括多个新闻条目，没有数据或步骤。"
+        "reason": "内容主要是新闻转述，没有提供实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（该文章没有提供任何实践性内容，只是一篇新闻转述，包括多个新闻条目，没有数据或步骤。）"
+        "模型复核不通过（内容主要是新闻转述，没有提供实测数据或步骤。）"
       ]
+    },
+    {
+      "slug": "89f5a270b4f3",
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 3348,
+      "excerpt": "localGPT Chat on iOS and Android. Run the model on your own computer. Install on iPhone via TestFlight · Download Android APK · Download gateway · Setup guide I built localGPT because I wanted the ChatGPT experience on my phone with a model running on my own hardware. If you already use Ollama, llama.cpp, LM Studio, or vLLM , you're ready to connect. Other OpenAI-compatible servers work too. Connect your computer Install localGPT on your phone. iOS · On your iPhone, open the public beta invitation and follow the steps to install TestFlight and localGPT. You can also build from source with Xco…",
+      "quality": 7,
+      "practical": 4,
+      "sourceName": "Hacker News Search",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了设置指南和下载链接，具有实践性。"
+      },
+      "blocked": []
     },
     {
       "slug": "e8c1bea84ec9",
@@ -130,10 +148,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "这篇文章主要是关于 AI 模型和 Agent 的评测和讨论，没有提供任何实测数据或可复现的步骤。"
+        "reason": "没有实测数据或步骤，主要是作者的个人使用体验和推荐。"
       },
       "blocked": [
-        "模型复核不通过（这篇文章主要是关于 AI 模型和 Agent 的评测和讨论，没有提供任何实测数据或可复现的步骤。）"
+        "模型复核不通过（没有实测数据或步骤，主要是作者的个人使用体验和推荐。）"
       ]
     },
     {
@@ -157,10 +175,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "这篇文章主要是关于 AI 相关新闻的报道，没有提供任何实测数据或可复现的步骤。"
+        "reason": "新闻转述，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（这篇文章主要是关于 AI 相关新闻的报道，没有提供任何实测数据或可复现的步骤。）"
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
       ]
     },
     {
@@ -184,10 +202,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "这篇文章主要是关于国产超节点产品的宣传，没有提供任何实测数据或可复现的步骤。"
+        "reason": "内容主要是新闻转述，没有提供实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（这篇文章主要是关于国产超节点产品的宣传，没有提供任何实测数据或可复现的步骤。）"
+        "模型复核不通过（内容主要是新闻转述，没有提供实测数据或步骤。）"
       ]
     },
     {
@@ -208,12 +226,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "没有数据或步骤，只是介绍 Lyria 4 的功能和特点。"
+        "verdict": "pass",
+        "reason": ""
       },
-      "blocked": [
-        "模型复核不通过（没有数据或步骤，只是介绍 Lyria 4 的功能和特点。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "da39a3ee5e6b",
@@ -236,10 +252,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "该文章没有提供任何实践性内容，只是一篇新闻转述，包括多个新闻条目，没有数据或步骤。"
+        "reason": "内容主要是新闻转述，没有提供实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（该文章没有提供任何实践性内容，只是一篇新闻转述，包括多个新闻条目，没有数据或步骤。）"
+        "模型复核不通过（内容主要是新闻转述，没有提供实测数据或步骤。）"
       ]
     },
     {
@@ -263,7 +279,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "文章介绍了 Gemini 在 Mac 上的免费使用，包括它可以处理的任务和功能。"
+        "reason": ""
       },
       "blocked": []
     },
@@ -285,12 +301,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "该文章没有提供任何实践性内容，只是介绍 Gemini Decision 2 的功能和特点，没有数据或步骤。"
+        "verdict": "pass",
+        "reason": ""
       },
-      "blocked": [
-        "模型复核不通过（该文章没有提供任何实践性内容，只是介绍 Gemini Decision 2 的功能和特点，没有数据或步骤。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "a7813bcbc115",
@@ -310,12 +324,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "该文章没有提供任何实践性内容，只是介绍 Lyria 4 的功能和特点，没有数据或步骤。"
+        "verdict": "pass",
+        "reason": ""
       },
-      "blocked": [
-        "模型复核不通过（该文章没有提供任何实践性内容，只是介绍 Lyria 4 的功能和特点，没有数据或步骤。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "b5d5dc3232c5",
@@ -334,13 +346,8 @@
         "没有命中任何标签",
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "该文章没有提供任何实践性内容，只是介绍 Public 的新交易平台及其 AI 功能，没有数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（该文章没有提供任何实践性内容，只是介绍 Public 的新交易平台及其 AI 功能，没有数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "29bcb04c3391",
@@ -581,6 +588,28 @@
       "blocked": []
     },
     {
+      "slug": "e5f71147e9ff",
+      "title": "入了5060ti 16g的圈，只换显卡：RX 5700 XT 8GB 升 RTX 5060 Ti 16GB，重搭本地 AI 全家桶！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "generate",
+        "local",
+        "lowspec",
+        "hardware"
+      ],
+      "bodyChars": 525,
+      "excerpt": "机器想升级的文章见链接： 2023年老电脑，想升级到有一定生产力的配置，在7900xtx 和 5070ti之间犹豫，作何选择，高人指点！ 双十二，在老特的鼓动下，把用了几年的 RX 5700 XT 8GB 换成 七彩虹 iGame RTX 5060 Ti Ultra W DUO OC 16GB 。CPU 还是 i5‑12400F ，主板还是 铭瑄 H610M ，内存还是 32GB DDR4‑3200（16GB×2） ，硬盘是原来的 1TB NVMe ，电源、主板、内存都不变。 升级主要是为了本地 AI。我想看看显存从 8GB 到 16GB、推理环境切到 NVIDIA CUDA 后，这台老主机能把 聊天、生图、视频 跑到什么程度。 原来装了什么 这帖先记配置和部署计划，我最想看三件事：32GB 内存跑千问 35B‑A3B 时会不会频繁分页、生图从提交到出图要多久、H3 生成一条 5 秒带声音的视频到底要等几分钟。 有同样用 5060 Ti 16GB＋32GB 内存跑 Basalt 或 ComfyUI 的朋友，欢迎贴一下你的模型、分辨率和耗时，我也好拿同条件对照。同时，对新的ai全家桶，大家有啥好的建议，欢迎一起讨论。",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "dd3a57511717",
       "title": "【实测】RTX PRO 6000 96G + 96G RAM + Basalt v0.7.3：DeepSeek-V4.1-Flash-1214 两版量化 62→109、72→225 tok/s（精度账未对齐）",
       "category": "hardware",
@@ -681,6 +710,28 @@
       ],
       "bodyChars": 1425,
       "excerpt": "sycl: report per-tile memory on multi-tile PVC and refuse buffers that exceed VRAM. \\n\\nAssisted-by: Claude Fable 5.2 (#34435) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ub…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a1ea1bab7746",
+      "title": "llama.cpp b13362 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1688,
+      "excerpt": "ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUDA) (#34215) ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUDA) ggml : SSM_CONV result type follows the input (F16 keeps F32), OpenVINO rejects BF16 GDN through the native-state check, asserts ggml : SSM_CONV result takes the type of sx for every type, GDN test casts q and k before the layouts Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s…",
       "quality": 8,
       "practical": 1,
       "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
@@ -868,6 +919,27 @@
       "blocked": []
     },
     {
+      "slug": "1867fc17f686",
+      "title": "ollama v0.40.23-rc2 发布",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 1488,
+      "excerpt": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in https://github.com/ollama/ollama/pull/20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in https://github.com/ollama/ollama/pull/20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in https://github.com/ollama/ollama/pull/16218 docs: adding Teams documentation by @anra8571 in https://github.com/ollama/ollama/pull/20395 docs: adding Audio capability page by @anra8571 in https://github.com/ollama/ollama/pull/20369 mlxrunner: Qwen Mo…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "1c1029e3ac6a",
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
       "category": "local",
@@ -905,6 +977,28 @@
       "practical": 2,
       "sourceName": "Hugging Face Blog",
       "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "060d4e153b78",
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "lowspec",
+        "free"
+      ],
+      "bodyChars": 642,
+      "excerpt": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time since transfer of information is slow. I have gotten a max range of 20 metres outdoors. it is fully open source. https://github.com/sparkyniner/undertone Comments URL: https://news.ycombinator.com/item?…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "sparkyniner.github.io",
       "hard": [],
       "warnings": [
         "标题未翻译"
