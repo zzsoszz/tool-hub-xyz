@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2026-12-16T20:02:05.976Z",
+  "collectedAt": "2026-12-17T02:45:37.587Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -201,6 +201,26 @@
           "created": 1789176949
         },
         {
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "context": 1048576,
+          "promptPerMillion": 0.034,
+          "completionPerMillion": 0.45999999999999996,
+          "free": false,
+          "created": 1797250980
+        },
+        {
+          "name": "DeepSeek: DeepSeek Flash Latest",
+          "id": "~deepseek/deepseek-flash-latest",
+          "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
+          "context": 1048576,
+          "promptPerMillion": 0.034,
+          "completionPerMillion": 0.45999999999999996,
+          "free": false,
+          "created": 1789399150
+        },
+        {
           "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
           "id": "deepseek/deepseek-v4.1-flash-1017:batch",
           "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:batch",
@@ -256,7 +276,7 @@
           "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
           "context": 1048576,
           "promptPerMillion": 0.049999999999999996,
-          "completionPerMillion": 0.19999999999999998,
+          "completionPerMillion": 0.15,
           "free": false,
           "created": 1797250980
         },
@@ -389,26 +409,6 @@
           "completionPerMillion": 0.15,
           "free": false,
           "created": 1788206780
-        },
-        {
-          "name": "Z.ai: GLM 4.7 Flash",
-          "id": "z-ai/glm-4.7-flash",
-          "url": "https://openrouter.ai/z-ai/glm-4.7-flash",
-          "context": 131072,
-          "promptPerMillion": 0.060500000000000005,
-          "completionPerMillion": 0.39999999999999997,
-          "free": false,
-          "created": 1768833913
-        },
-        {
-          "name": "Z.ai: GLM 5.3",
-          "id": "z-ai/glm-5.3",
-          "url": "https://openrouter.ai/z-ai/glm-5.3",
-          "context": 1048576,
-          "promptPerMillion": 0.0697,
-          "completionPerMillion": 1.4,
-          "free": false,
-          "created": 1787086655
         }
       ]
     }
@@ -421,8 +421,8 @@
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "1ba5d982261e41a3d9be8a4a6ec2320450331e65758032eda21bb3f76ae33ae7",
-      "bytes": 951796
+      "sha256": "aaba27c3b000a3bc8608a41aa41941096a5ff4284809655ae7bfeed49caccc51",
+      "bytes": 950260
     }
   ]
 }
