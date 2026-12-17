@@ -1,0 +1,1345 @@
+{
+  "day": "2026-12-18",
+  "generatedAt": "2026-12-17T16:46:44.014Z",
+  "timezone": "Asia/Shanghai",
+  "windowHours": 48,
+  "window": {
+    "since": null,
+    "until": null
+  },
+  "counts": {
+    "sources": 42,
+    "okSources": 39,
+    "fetched": 1129,
+    "duplicates": 743,
+    "carried": 0,
+    "added": 24,
+    "fallback": 0,
+    "lowQuality": 240,
+    "published": 24
+  },
+  "sources": [
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hf-daily-papers",
+      "name": "Hugging Face Daily Papers",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "ok": true,
+      "items": 30,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "ars-ai",
+      "name": "Ars Technica AI",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "mit-tr-ai",
+      "name": "MIT Tech Review",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "arxiv-cs",
+      "name": "arXiv cs.AI/CL/LG",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hn-newest",
+      "name": "Hacker News (AI)",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News Search",
+      "ok": true,
+      "items": 25,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lobsters-ai",
+      "name": "Lobsters AI",
+      "ok": true,
+      "items": 25,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "reddit-local-llama",
+      "name": "r/LocalLLaMA",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub 新晋 AI 项目",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "microsoft-research",
+      "name": "Microsoft Research",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "name": "The Verge",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "appinn",
+      "name": "小众软件",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "ok": true,
+      "items": 30,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show-ai",
+      "name": "Show HN (AI)",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "ai-news-applied",
+      "name": "AI News (应用)",
+      "ok": true,
+      "items": 0,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "juejin",
+      "name": "掘金 AI",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "reddit-sideproject",
+      "name": "r/SideProject",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 429"
+    },
+    {
+      "id": "hn-money",
+      "name": "HN 检索（独立开发与变现）",
+      "ok": true,
+      "items": 50,
+      "queries": 5,
+      "error": null
+    },
+    {
+      "id": "reddit-saas",
+      "name": "r/SaaS 变现实操",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "lcz-hardware",
+      "name": "抡锤者 AI硬件",
+      "ok": true,
+      "items": 39,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-llm",
+      "name": "抡锤者 模型部署讨论",
+      "ok": true,
+      "items": 18,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-agent",
+      "name": "抡锤者 Agent 工具",
+      "ok": true,
+      "items": 40,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-media",
+      "name": "抡锤者 AI 音视频画图",
+      "ok": true,
+      "items": 39,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-selfmedia",
+      "name": "抡锤者 自媒体运营",
+      "ok": true,
+      "items": 36,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-web",
+      "name": "抡锤者 建站与网络赚钱",
+      "ok": true,
+      "items": 18,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-crisis",
+      "name": "抡锤者 AI 危机与机遇",
+      "ok": true,
+      "items": 36,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-news",
+      "name": "抡锤者 资讯",
+      "ok": true,
+      "items": 40,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "gh-releases",
+      "name": "GitHub 发布（ComfyUI / Strata 等）",
+      "ok": true,
+      "items": 21,
+      "queries": 8,
+      "error": null
+    },
+    {
+      "id": "hn-ecosystem",
+      "name": "HN 检索（本地推理生态）",
+      "ok": true,
+      "items": 102,
+      "queries": 12,
+      "error": null
+    },
+    {
+      "id": "gh-ecosystem",
+      "name": "GitHub 检索（生态项目更新）",
+      "ok": true,
+      "items": 60,
+      "queries": 6,
+      "error": null
+    },
+    {
+      "id": "arxiv-ecosystem",
+      "name": "arXiv 检索（推理引擎与量化）",
+      "ok": true,
+      "items": 50,
+      "queries": 5,
+      "error": null
+    }
+  ],
+  "categories": [
+    {
+      "id": "apps",
+      "label": "AI 应用",
+      "items": [
+        {
+          "sourceId": "lcz-agent",
+          "sourceName": "抡锤者 Agent 工具",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "tools",
+          "categories": [],
+          "author": "4cld62ca",
+          "id": "3955",
+          "title": "分享一下多模型协作的方法",
+          "url": "https://lcz.me/topic/3955",
+          "published": "2026-12-17T16:29:35.294Z",
+          "summary": "我在使用DSH的过程中发现单模型执行和自检有一个天然问题：用同一个模型执行和检查，它会不断的按照它的想法/路径去做，漏掉的地方大概率总会漏掉，会完全的管中窥豹，只抓住一个问题点狠狠的消费token，如果实现了还好，一旦是走偏的，那么最终它会反馈无法实现或者其他有代价的方案 我的方案是在agents.md里面写规则，比如 约束 11：先搜外网，多模型对抗，禁止闭门造车 遇到“怎么做 / 为什么坏 / 选哪个”的问题，先找外部现成答案，再动手；不允许只凭记忆或在本机反复试错。 硬性规矩 先搜再动手 ：官方文档/源码 → 项目 issue/讨论 → 社区/博客/视频 → 本地模型；用 web_search / web_fetch 跟进原…",
+          "metrics": {
+            "points": 0,
+            "comments": 0,
+            "views": 16
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>我在使用DSH的过程中发现单模型执行和自检有一个天然问题：用同一个模型执行和检查，它会不断的按照它的想法/路径去做，漏掉的地方大概率总会漏掉，会完全的管中窥豹，只抓住一个问题点狠狠的消费token，如果实现了还好，一旦是走偏的，那么最终它会反馈无法实现或者其他有代价的方案<br>我的方案是在agents.md里面写规则，比如</p>\n<h3>约束 11：先搜外网，多模型对抗，禁止闭门造车</h3>\n<blockquote><p>遇到“怎么做 / 为什么坏 / 选哪个”的问题，先找外部现成答案，再动手；不允许只凭记忆或在本机反复试错。</p></blockquote>\n<h3>硬性规矩</h3>\n<ol><li><strong>先搜再动手</strong>：官方文档/源码 → 项目 issue/讨论 → 社区/博客/视频 → 本地模型；用<code>web_search</code>/<code>web_fetch</code>跟进原文；关键结论至少 2 个独立来源；同一问题换 2–3 组关键词（中英文、报错原文、版本号、库名）；博客优先选有代码/版本/复现步骤/近期更新的。视频/字幕交 Gemini 提炼，再回原文/源码核对，AI 摘要不能作为唯一依据。</li><li><strong>受限网络与验证</strong>：直连失败用<code>network-proxy</code>或<code>searxng-search</code>，仍失败就说明限制、不编造；外部方案必须落到当前版本端到端验证，版本/参数/路径不符不要硬套；引用来源并区分“外部结论/本机验证结果”。</li><li><strong>主动对抗协作</strong>：复杂故障、架构选型、连续 2 轮无进展或用户质疑时，拉 GPT/Gemini 独立分析；先给事实包（目标/已证实/当前假设/失败实验/约束），要求反方解释、可证伪实验和风险，不追求“AI 一致”。</li><li><strong>AI 结论只作线索</strong>：GPT/Gemini/社区的结论、共识、引用必须回到源码/实测/原始日志；记录模型、版本、分歧；外部 AI 一致也可能是共同偏见。</li><li><strong>执行边界</strong>：可外包只读分析、计划、命令/代码草案；生产变更由本 agent 限定路径、可回滚、最小权限执行并复核；不交凭据，不直接 push/部署/删除/重启。</li><li><strong>GPT 路由</strong>：统一走<code>openai-responses/gpt-6.3-astra</code>；常规<code>high</code>、高风险<code>xhigh</code>、长链<code>max</code>；不再用 6.2 系。<code>workflow</code>的<code>agent()</code>不暴露 effort，必须用<code>subagent</code>的<code>provider</code>/<code>model</code>/<code>reasoning_effort</code>。Gemini 用<code>google/gemini-3.8-flash</code>；首次最小探活，失败降级并标注。</li><li><strong>多模型评审</strong>：按 quick/standard/high-stakes 分级；“初稿 → Gemini 证据包 → 修订 → GPT 对抗评审 → 汇总”，搜索必须在定稿前，不是并排三份意见；细节见<code>multi-model-review</code>skill。</li><li><strong>能力先验证</strong>：<code>gpt-image</code>只能走 Images API，不能当 chat 模型；新模型/工具先做最小能力探针，<code>/models</code>200 不代表生成可用。</li></ol>\n<p><strong>禁止</strong>：能搜却闭门造车；只搜一个结果就下结论；把视频/AI 摘要当事实；抄命令不核对版本和参数。</p>\n<p>该方案能够直接参与工作和讨论，比如我使用的是steam-headless项目，需要使用wine环境，hitman就是无法上线，和deepseek pro版本不断讨论/执行/总结，最终告诉我走不通，要么离线要么使用社区方案，增加多模型后，更正deepseek 路线，就一下搞定了，我都不知道我一直在骂他干嘛，直接请家教啊。<br><img src=\"https://upload.lcz.me/uploads/964d8a5a-d46b-4b27-9e44-dffadd39e2e6.jpeg\" alt=\"图片.jpeg\" loading=\"lazy\"></p>\n<p>费用<br><img src=\"https://upload.lcz.me/uploads/ee717bab-afca-4862-89fe-7a44360481ce.jpeg\" alt=\"图片.jpeg\" loading=\"lazy\"></p>",
+            "text": "我在使用DSH的过程中发现单模型执行和自检有一个天然问题：用同一个模型执行和检查，它会不断的按照它的想法/路径去做，漏掉的地方大概率总会漏掉，会完全的管中窥豹，只抓住一个问题点狠狠的消费token，如果实现了还好，一旦是走偏的，那么最终它会反馈无法实现或者其他有代价的方案\n我的方案是在agents.md里面写规则，比如\n约束 11：先搜外网，多模型对抗，禁止闭门造车\n遇到“怎么做 / 为什么坏 / 选哪个”的问题，先找外部现成答案，再动手；不允许只凭记忆或在本机反复试错。\n硬性规矩\n先搜再动手 ：官方文档/源码 → 项目 issue/讨论 → 社区/博客/视频 → 本地模型；用 web_search / web_fetch 跟进原文；关键结论至少 2 个独立来源；同一问题换 2–3 组关键词（中英文、报错原文、版本号、库名）；博客优先选有代码/版本/复现步骤/近期更新的。视频/字幕交 Gemini 提炼，再回原文/源码核对，AI 摘要不能作为唯一依据。\n受限网络与验证 ：直连失败用 network-proxy 或 searxng-search ，仍失败就说明限制、不编造；外部方案必须落到当前版本端到端验证，版本/参数/路径不符不要硬套；引用来源并区分“外部结论/本机验证结果”。\n主动对抗协作 ：复杂故障、架构选型、连续 2 轮无进展或用户质疑时，拉 GPT/Gemini 独立分析；先给事实包（目标/已证实/当前假设/失败实验/约束），要求反方解释、可证伪实验和风险，不追求“AI 一致”。\nAI 结论只作线索 ：GPT/Gemini/社区的结论、共识、引用必须回到源码/实测/原始日志；记录模型、版本、分歧；外部 AI 一致也可能是共同偏见。\n执行边界 ：可外包只读分析、计划、命令/代码草案；生产变更由本 agent 限定路径、可回滚、最小权限执行并复核；不交凭据，不直接 push/部署/删除/重启。\nGPT 路由 ：统一走 openai-responses/gpt-6.3-astra ；常规 high 、高风险 xhigh 、长链 max ；不再用 6.2 系。 workflow 的 agent() 不暴露 effort，必须用 subagent 的 provider / model / reasoning_effort 。Gemini 用 google/gemini-3.8-flash ；首次最小探活，失败降级并标注。\n多模型评审 ：按 quick/standard/high-stakes 分级；“初稿 → Gemini 证据包 → 修订 → GPT 对抗评审 → 汇总”，搜索必须在定稿前，不是并排三份意见；细节见 multi-model-review skill。\n能力先验证 ： gpt-image 只能走 Images API，不能当 chat 模型；新模型/工具先做最小能力探针， /models 200 不代表生成可用。\n禁止 ：能搜却闭门造车；只搜一个结果就下结论；把视频/AI 摘要当事实；抄命令不核对版本和参数。\n该方案能够直接参与工作和讨论，比如我使用的是steam-headless项目，需要使用wine环境，hitman就是无法上线，和deepseek pro版本不断讨论/执行/总结，最终告诉我走不通，要么离线要么使用社区方案，增加多模型后，更正deepseek 路线，就一下搞定了，我都不知道我一直在骂他干嘛，直接请家教啊。\n费用",
+            "lead": "我在使用DSH的过程中发现单模型执行和自检有一个天然问题：用同一个模型执行和检查，它会不断的按照它的想法/路径去做，漏掉的地方大概率总会漏掉，会完全的管中窥豹，只抓住一个问题点狠狠的消费token，如果实现了还好，一旦是走偏的，那么最终它会反馈无法实现或者其他有代价的方案\n我的方案是在agents.md里面写规则，比如\n约束 11：先搜外网，多模型对抗，禁止闭门造车\n遇到“怎么做 / 为什么坏 / 选哪个”的问题，先找外部现成答案，再动手；不允许只凭记忆或在本机反复试错。\n硬性规矩\n先搜再动手 ：官方文档/源码 → 项目 issue/讨论 → 社区/博客/视频 → 本地模型；用 web_search / web_fetch 跟进原文；关键结论至少 2 个独立来源；同一问题换 2–3 组关键词（中英文、报错原文、版本号、库名）；博客优先选有代码/版本/复现步骤/近期更新的。视频/字幕交 Gemini 提炼，再回原文/源码核对，AI 摘要不能作为唯一依据。\n受限网络与验证 ：直连失败用 network-prox",
+            "chars": 1469,
+            "shown": 1469,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 19.98,
+          "category": "apps",
+          "subcategory": "creation",
+          "practical": 7,
+          "slug": "501ab40c8c3c",
+          "action": 10,
+          "rank": 24,
+          "tags": [
+            "local",
+            "generate",
+            "benchmark",
+            "tutorial"
+          ]
+        },
+        {
+          "sourceId": "hn-show-ai",
+          "sourceName": "Show HN (AI)",
+          "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+          "url": "https://github.com/arden-hq/arden",
+          "id": "https://news.ycombinator.com/item?id=50927116",
+          "published": "2026-12-16T22:18:39.000Z",
+          "summary": "hey hn, i wanted a personal agent, but i didn't want to spend a whole day setting one up. i also don't think an agent harness alone is something i should be paying a subscription for. so i built my own and open-sourced the entire stack: desktop app, agent harness, iOS app, relay between devices, memory system, etc you…",
+          "content": {
+            "html": "<p>hey hn,<p>i wanted a personal agent, but i didn't want to spend a whole day setting one up. i also don't think an agent harness alone is something i should be paying a subscription for.<p>so i built my own and open-sourced the entire stack: desktop app, agent harness, iOS app, relay between devices, memory system, etc\nyou can think of it as free (no subscription for the app itself), opensource alternative to grok bot / dots / claude duet / muse\napple silicon only for now, unfortunately<p>architecture is pretty simple: it's an electron app, with bundled agent loop. i also decided to write a couple of libs to work with job queue, pubsub, git-like storage for memory\nall the data stored locally, in sqlite db and in markdown memory files\ni also was thinking about safety a lot, so every secret stored in vault, and model can't use it blindly; tool execution rules are strict as well.<p>tested on meta's gaia2-mini vs stock OpenClaw and Hermes: 82.0% untimed (65.6% overall) at ~$0.046/task – on par with both (78.9%/64.4% and 79.7%/63.8%). check benchmarks/ is in the repo.<p>you may connect any model, or use chatgpt sub (in case of any cloud model, your request would be sent to the provider, ofc)<p>would be glad to answer any questions!</p></p></p></p></p></p></p>\n<hr><p>Comments URL:<a href=\"https://news.ycombinator.com/item?id=50927116\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://news.ycombinator.com/item?id=50927116</a></p>\n<p>Points: 13</p>\n<p># Comments: 2</p>",
+            "text": "hey hn, i wanted a personal agent, but i didn't want to spend a whole day setting one up. i also don't think an agent harness alone is something i should be paying a subscription for. so i built my own and open-sourced the entire stack: desktop app, agent harness, iOS app, relay between devices, memory system, etc\nyou can think of it as free (no subscription for the app itself), opensource alternative to grok bot / dots / claude duet / muse\napple silicon only for now, unfortunately architecture is pretty simple: it's an electron app, with bundled agent loop. i also decided to write a couple of libs to work with job queue, pubsub, git-like storage for memory\nall the data stored locally, in sqlite db and in markdown memory files\ni also was thinking about safety a lot, so every secret stored in vault, and model can't use it blindly; tool execution rules are strict as well. tested on meta's gaia2-mini vs stock OpenClaw and Hermes: 82.0% untimed (65.6% overall) at ~$0.046/task – on par with both (78.9%/64.4% and 79.7%/63.8%). check benchmarks/ is in the repo. you may connect any model, or use chatgpt sub (in case of any cloud model, your request would be sent to the provider, ofc) would be glad to answer any questions!\nComments URL: https://news.ycombinator.com/item?id=50927116\nPoints: 13\n# Comments: 2",
+            "lead": "hey hn, i wanted a personal agent, but i didn't want to spend a whole day setting one up. i also don't think an agent harness alone is something i should be paying a subscription for. so i built my own and open-sourced the entire stack: desktop app, agent harness, iOS app, relay between devices, memory system, etc\nyou can think of it as free (no subscription for the app itself), opensource alternative to grok bot / dots / claude duet / muse\napple silicon o",
+            "chars": 1324,
+            "shown": 1324,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "pos1mortem",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {
+            "points": 13,
+            "comments": 2
+          },
+          "quality": 6,
+          "score": 22.07,
+          "category": "apps",
+          "subcategory": "agents",
+          "practical": 6,
+          "slug": "f7ab23b48e50",
+          "action": 6,
+          "rank": 15.6,
+          "tags": [
+            "free",
+            "lowspec",
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "theverge",
+          "sourceName": "The Verge",
+          "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+          "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+          "id": "https://www.theverge.com/?p=1057751",
+          "published": "2026-12-17T15:00:00.000Z",
+          "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messag…",
+          "content": {
+            "html": "<figure><img src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100\" alt=\"A photo illustration of Signal president Meredith Whittaker.\" loading=\"lazy\"><figcaption></figcaption></figure>\n<p>Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change.</p>\n<p>Four years ago, when<a href=\"https://www.theverge.com/23409716/signal-encryption-messaging-sms-meredith-whittaker-imessage-whatsapp-china\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Meredith was on the show</a>, the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s frontier AI models, which are accessible to anyone with an internet connection and are powering new agents that want ever more personal data to perform actions on our behalf. That data includes your credit card info, emails, calendar, and, yes, your Signal messages.</p>\n<p>You’ll hear Meredith call this breaking the blood-brain barrier between the operating system and the app. She says if nothing changes, Signal might not be able to provide meaningful privacy to its users within a year or two.</p>\n<div><img src=\"https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24792604/The_Verge_Decoder_Tileart.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100\" alt=\"\" loading=\"lazy\"><p><em>Verge</em>subscribers, don’t forget you get exclusive access to ad-free<em>Decoder</em>wherever you get your podcasts. Head<a href=\"https://www.theverge.com/account/podcasts\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">here</a>. Not a subscriber? You can<a href=\"https://www.theverge.com/subscribe\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">sign up here</a>.</p></div>\n<p>Signal has already<a href=\"https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">moved</a>to block screenshots on iOS and Android to keep Siri, Gemini, and other agents out. But as Meredith puts it, Signal is just a small fish in an ocean — one that’s being actively polluted by much larger forces that now threaten the very idea of privacy and encryption itself.</p>\n<p>Meredith is not shy, and this got spicy. You’ll hear her really dig into the AI industry, Big Tech leaders, and why she feels like the current wave of AI backlash is unlike anything she’s ever seen.</p>\n<p>Real quick: If you’re going to be at CES next month, come hang out with us. On January 7th,<em>Decoder</em>is going live at the Brooklyn Bowl in Las Vegas with<em>Billboard</em>’s Kristin Robinson, talking about what happens when the tech industry and the entertainment industry keep crashing into each other.</p>\n<p>Google’s Rick Osterloh, who runs the company’s platforms and devices business, will join me onstage, too, and I have a long list of questions for him.<em>The Vergecast</em>is up right after us, so you get two shows for the price of zero. Just RSVP at<a href=\"https://pmx.swoogo.com/decoder-live-ces-2027\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">theverge.com/decoderlive</a>. Yes, there’s bowling. Yes, there’s an open bar. Yes, you should come.</p>\n<p>Before we get going, do me a favor and<a href=\"https://www.youtube.com/@decoderpod\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">subscribe to<em>Decoder</em>on YouTube</a>, where we put out new episodes every Monday and Thursday.</p>\n<p>Okay: Signal president Meredith Whittaker. Here we go.</p>\n<p>Open<a href=\"https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">this post</a>in the browser to view the embed.</p>\n<p><em>This interview has been lightly edited for length and clarity.</em></p>\n<p><strong>Meredith Whittaker, you’re the president of the Signal Foundation. You are the co-founder of the AI Now Institute. Welcome back to</strong><strong><em>Decoder</em></strong><strong>.</strong></p>\n<p>Great to be here now.</p>\n<p><strong>It’s been too long since we talked to each other. The last time you were on the show was four years ago. It’s a lifetime.</strong></p>\n<p>Yeah, like 20,000 years ago in tech, it feels like.</p>\n<p><strong>Since then, Claude has become alive. Literally one lifetime. I’m just baiting you.</strong></p>\n<p>Do not come at me with that. It is a long year, and I’m crawling over the fin…</p>",
+            "text": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change.\nFour years ago, when Meredith was on the show , the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s frontier AI models, which are accessible to anyone with an internet connection and are powering new agents that want ever more personal data to perform actions on our behalf. That data includes your credit card info, emails, calendar, and, yes, your Signal messages.\nYou’ll hear Meredith call this breaking the blood-brain barrier between the operating system and the app. She says if nothing changes, Signal might not be able to provide meaningful privacy to its users within a year or two.\nVerge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. Head here . Not a subscriber? You can sign up here .\nSignal has already moved to block screenshots on iOS and Android to keep Siri, Gemini, and other agents out. But as Meredith puts it, Signal is just a small fish in an ocean — one that’s being actively polluted by much larger forces that now threaten the very idea of privacy and encryption itself.\nMeredith is not shy, and this got spicy. You’ll hear her really dig into the AI industry, Big Tech leaders, and why she feels like the current wave of AI backlash is unlike anything she’s ever seen.\nReal quick: If you’re going to be at CES next month, come hang out with us. On January 7th, Decoder is going live at the Brooklyn Bowl in Las Vegas with Billboard ’s Kristin Robinson, talking about what happens when the tech industry and the entertainment industry keep crashing into each other.\nGoogle’s Rick Osterloh, who runs the company’s platforms and devices business, will join me onstage, too, and I have a long list of questions for him. The Vergecast is up right after us, so you get two shows for the price of zero. Just RSVP at theverge.com/decoderlive . Yes, there’s bowling. Yes, there’s an open bar. Yes, you should come.\nBefore we get going, do me a favor and subscribe to Decoder on YouTube , where we put out new episodes every Monday and Thursday.\nOkay: Signal president Meredith Whittaker. Here we go.\nOpen this post in the browser to view the embed.\nThis interview has been lightly edited for length and clarity.\nMeredith Whittaker, you’re the president of the Signal Foundation. You are the co-founder of the AI Now Institute. Welcome back to Decoder .\nGreat to be here now.\nIt’s been too long since we talked to each other. The last time you were on the show was four years ago. It’s a lifetime.\nYeah, like 20,000 years ago in tech, it feels like.\nSince then, Claude has become alive. Literally one lifetime. I’m just baiting you.\nDo not come at me with that. It is a long year, and I’m crawling over the fin…",
+            "lead": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change.\nFour years ago, when Meredith was on the show , the biggest threat to encryption was",
+            "chars": 64265,
+            "shown": 3201,
+            "truncated": true
+          },
+          "categories": [
+            "AI",
+            "Apps",
+            "Decoder",
+            "Podcasts",
+            "Privacy",
+            "Security",
+            "Tech"
+          ],
+          "author": "Nilay Patel",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "apps",
+          "metrics": {},
+          "quality": 8,
+          "score": 15.65,
+          "category": "apps",
+          "subcategory": "office",
+          "practical": 2,
+          "slug": "49d867b9dd09",
+          "action": 3,
+          "rank": 12.8,
+          "tags": [
+            "free"
+          ]
+        },
+        {
+          "sourceId": "sspai",
+          "sourceName": "少数派",
+          "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+          "url": "https://sspai.com/post/120090",
+          "id": "",
+          "published": "2026-12-17T06:16:18.000Z",
+          "summary": "Matrix精选 2026年12月07日 11 分钟阅读 2026年个人淘宝店经营报告&我用AI做了什么辅助工作流 主作者 老木曾雪菜 少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家 老木曾雪菜 老木曾雪菜 少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家 联合作者 老木曾雪菜 少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家 老木曾雪菜 老木曾雪菜 少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家 文具爱好者、特斯拉车主、什么值得买首席生活家 11 分钟阅读 微信扫码分享 点击下方按钮可复制链接 Matrix 首页推荐 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经…",
+          "content": {
+            "html": "<article><div><div><div><div><span><img src=\"https://cdn-static.sspai.com/ui/img-placeholder.png\" alt=\"Matrix精选\" loading=\"lazy\"><span>Matrix精选</span></span><span>2026年12月07日</span><span>11 分钟阅读</span></div></div></div></div><h3>2026年个人淘宝店经营报告&amp;我用AI做了什么辅助工作流</h3><div><div><div><span><div><div><span>主作者</span></div></div></span><div><div><a href=\"https://sspai.com/u/ogka2gu7/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2022/03/07/f865fb30253f0f2f9840e9c72a57c4ca.jpeg?imageMogr2/auto-orient/thumbnail/!72x72r/gravity/center/crop/72x72/ignore-error/1\" alt=\"老木曾雪菜\" loading=\"lazy\"></a><span><div><div><div><div><a href=\"https://sspai.com/u/ogka2gu7\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2022/03/07/f865fb30253f0f2f9840e9c72a57c4ca.jpeg?imageMogr2/auto-orient/thumbnail/!100x100r/gravity/center/crop/100x100/ignore-error/1\" alt=\"\" loading=\"lazy\"></a></div></div></div></div></span></div></div></div></div></div><div><div><div>老木曾雪菜</div></div></div><div><div><div><i></i></div></div></div><span>少数派作者</span><div>文具爱好者、特斯拉车主、什么值得买首席生活家</div><span></span><a href=\"https://sspai.com/u/ogka2gu7/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div><span>老木曾雪菜</span></div><span><div><div><div><div><a href=\"https://sspai.com/u/ogka2gu7\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2022/03/07/f865fb30253f0f2f9840e9c72a57c4ca.jpeg?imageMogr2/auto-orient/thumbnail/!100x100r/gravity/center/crop/100x100/ignore-error/1\" alt=\"\" loading=\"lazy\"></a></div></div></div></div></span></a><div><div><div>老木曾雪菜</div></div></div><div><div><div><i></i></div></div></div><span>少数派作者</span><div>文具爱好者、特斯拉车主、什么值得买首席生活家</div><span></span><span>联合作者</span><span><div><div><a href=\"https://sspai.com/u/ogka2gu7/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2022/03/07/f865fb30253f0f2f9840e9c72a57c4ca.jpeg?imageMogr2/auto-orient/thumbnail/!72x72r/gravity/center/crop/72x72/ignore-error/1\" alt=\"老木曾雪菜\" loading=\"lazy\"></a><span><div><div><div><div><a href=\"https://sspai.com/u/ogka2gu7\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2022/03/07/f865fb30253f0f2f9840e9c72a57c4ca.jpeg?imageMogr2/auto-orient/thumbnail/!100x100r/gravity/center/crop/100x100/ignore-error/1\" alt=\"\" loading=\"lazy\"></a></div></div></div></div></span></div></div><div><div><div>老木曾雪菜</div></div></div><div><div><div><i></i></div></div></div><span>少数派作者</span></span><div>文具爱好者、特斯拉车主、什么值得买首席生活家</div><span></span><div><a href=\"https://sspai.com/u/ogka2gu7/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div><span>老木曾雪菜</span><div><i></i></div></div></a></div><span><div><div><div><div><a href=\"https://sspai.com/u/ogka2gu7\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2022/03/07/f865fb30253f0f2f9840e9c72a57c4ca.jpeg?imageMogr2/auto-orient/thumbnail/!100x100r/gravity/center/crop/100x100/ignore-error/1\" alt=\"\" loading=\"lazy\"></a></div></div></div></div><div><div><div>老木曾雪菜</div></div></div><div><div><div><i></i></div></div></div><span>少数派作者</span></span><div>文具爱好者、特斯拉车主、什么值得买首席生活家</div><span></span><span>文具爱好者、特斯拉车主、什么值得买首席生活家</span><div><span>11 分钟阅读</span><span><div><div><span><span><div><div><div>微信扫码分享</div></div></div></span></span></div></div></span></div><div></div><div></div><a href=\"https://service.weibo.com/share/share.php?url=?ref=weibo&amp;title=%E3%80%902026%E5%B9%B4%E4%B8%AA%E4%BA%BA%E6%B7%98%E5%AE%9D%E5%BA%97%E7%BB%8F%E8%90%A5%E6%8A%A5%E5%91%8A%26%E6%88%91%E7%94%A8AI%E5%81%9A%E4%BA%86%E4%BB%80%E4%B9%88%E8%BE%85%E5%8A%A9%E5%B7%A5%E4%BD%9C%E6%B5%81%E3%80%91%E5%A4%AB%E5%A6%BB%E5%85%BC%E8%81%8C%E5%BC%80%E5%BA%97%E7%9A%84%E7%AC%AC%E4%B8%89%E5%B9%B4%EF%BC%8C%E6%88%91%E4%BB%AC%E4%B8%8D%E4%BB%85%E5%AF%B9%E7%BB%8F%E8%90%A5%E6%9C%89%E4%BA%86%E6%9B%B4%E6%88%90%E7%86%9F%E7%9A%84%E7%90%86%E8%A7%A3%EF%BC%8C%E4%B9%9F%E5%BC%80%E5%A7%8B%E5%80%9F%E5%8A%A9%20AI%20%E6%9B%B4%E4%BB%8E%E5%AE%B9%E5%9C%B0%E5%BA%94%E5%AF%B9%E5%90%84%E7%A7%8D%E5%9B%B0%E9%9A%BE%E3%80%82%EF%BC%88%E6%9D%A5%E8%87%AA%20%40%E5%B0%91%E6%95%B0%E6%B4%BEsspai%EF%BC%89%E5%85%A8%E6%96%87%EF%BC%9A&amp;pic=https%3A%2F%2Frssfile.sspai.com%2F2026%2F12%2F06%2F9c2bf917311101093fbec1c5de074587.png%3FimageMogr2%2Fauto-orient%2Fignore-error%2F1&amp;appkey=3196502474#\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"></a><div></div><div>点击下方按钮可复制链接</div><span></span><span></span><div><img src=\"https://cdnfile.sspai.com/2026/12/06/9c2bf917311101093fbec1c5de074587.png?imageMogr2/auto-orient/thumbnail/!1374x/gravity/center/crop/1374x/ignore-error/1\" alt=\"2026年个人淘宝店经营报告&amp;我用AI做了什么辅助工作流\" loading=\"lazy\"></div><div><div><div><div><p><strong>Matrix 首页推荐</strong></p><p>Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。</p><p>文章代表作者个人观点，少数派仅对标题和排版略作修改。</p><hr><h3><strong>前言</strong></h3><p>2024 年 9 月底，我们夫妻两人注册了公司，开了一家淘宝店。第一篇写了为什么开、怎么开起来；2025 年的一周年，写了那一年的经营情况评审和心态变化。现在是 2026 年12月，店铺又经营了一年。</p><p>今年较为反常识的是，在直播电商占比提高、宏观经济整体收缩的情况下，我们的经营情况变得更好了，我个人认为是经营经验更高、选品定价做得更成熟、以及整体的经营思路在市场环境里没有大的偏向；同时，今年我把工作上积累的AI应用经验，放在了淘宝店上，形成了AI算利润、AI出收入报表、AI基于个人店铺数据分析等基础性的应用，一定程度上降低了精力投入和扩展了经营视野。</p><p>前两年我们讨论的更多是「能不能做成」：从第一个月赚几百块，到一周年淘宝店小二十万的销售额、两万上下的净收入，再到承认它就是个「吃不饱也饿不死」的稳定小生意。</p><p>今年写给自己的总结与在少数派的分享讲两个方面：</p><p>一是把 2026 年的经营情况完整盘一遍——收入、毛利、结构、节奏，以及今年遇到的变化等。去年就有读者表示看到了第一篇的后续很有趣，那么今年我想更细致得分享出来。</p><p>二是我今年在经营里真正用起来的东西：AI，就实在讲讲AI到底帮我做了哪些事，效果如何。</p><p>先把阅读注意事项放前面：【第三个年头继续分享是因为觉得氛围很有趣，不会透露经营店铺名字、品类，不含任何广告因素】。</p><h3><strong>一、2026 年的经营结果</strong></h3><h3><strong>1. 大盘经营数据</strong></h3><figure><img src=\"https://cdnfile.sspai.com/2026/12/06/2f09c91008aa4965e719d6654efa10bb.jpg?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"\" loading=\"lazy\"></figure><p>先看淘宝店的总盘子，2026年截至12月初，年度的总营收面上是27.6万元，这里要扣除部分发货前退款、发货后退款，以及有5万元异常款，总营收约21.5万元，相比去年有所提高。我们的闲鱼店营收提高更多，截至12月初，总营收约22.5万，预计全年营收会接近50万，综合毛利率约11%，整体全年预计毛利润是5万元左右。</p><h3><strong>2. 和 2025 年比</strong></h3><p>2025 年全年淘宝店的实际销售额约21万，综合毛利率 12%，淘宝店带给我们的净收入约2万出头，当时全平台合计4.5万，所以说今年相比2025年是增长扩大的一个状态。</p><figure><img src=\"https://cdnfile.sspai.com/2026/12/06/e8fadfd9f8a4b2388e8e2fee4372c890.jpeg?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"\" loading=\"lazy\"></figure><h3><strong>3. 平台结构</strong></h3><p>今年闲鱼店铺直接从L4级做到了L7级鱼小铺，整体增长显著，目前看销售额是闲鱼＞淘宝，但因为淘宝同产品客单价高、手续费低，综合利润贡献度来看，淘宝还是占有最高占比，此外我们也通过卡片拓展了微信私域（先款后货形式），有了几千块的营收，整体占比约1-2%。</p><h3><strong>二、拆开看：几个软性维度</strong></h3><h3><strong>1.评价与打分</strong></h3><figure><img src=\"https://cdnfile.sspai.com/2026/12/06/1f83398770bdd14ba8ae5e0c4f4a7244.jpeg?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"\" loading=\"lazy\"></figure><p>今年的中差评基本没有，退货率也保持在了一个比较健康的状态，约1%-2%，整体店铺得分因为物流用的便宜所以分低，因为兼职淘宝店客服3分钟回复率不高，其它的分数都拿满了，我自认为还是在打分上很有竞争力，比去年经常吃差评好很多，主要原因是今年订单老客户比例更高，老客户基本上是不会给中差评的。</p><h3><strong>2.货源采购与客单价</strong></h3><figure><img src=\"https://cdnfile.sspai.com/2026/12/06/93cc431ebf682b59f57b60214f44f3dc.jpeg?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"\" loading=\"lazy\"></figure><p>去年为我们贡献了全年10万+营收的明星单品今年因为品牌方管控+货源采购两方面叠加，全年只卖了几千元的销售额。以及因为一个稳定的上级不再代理几个品牌，导致我们有多个品牌直接上涨了成本或放弃了品类，多个品牌方来淘宝店的讨伐在加剧，在这一系列的背景下，我们自主尝试了几个品牌管理力度弱的品牌售卖，取得了一定的成功，并且积极打价格战，所以今年是货源采购技术的进一步增强与客单价收缩，单量大幅度提高。</p><h3><strong>3. 流量与转化</strong></h3><figure><img src=\"https://cdnfile.sspai.com/2026/12/06/98fde59d13dec56a75205e482065d439.jpeg?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"\" loading=\"lazy\"></figure><p>我们依旧不参加平台大促，但投流做了几个低成本的尝试，一个是淘宝官方在618和双11给了投流优惠券，一共花了2块钱，抵扣200元营销费用，我只能说真的很垃圾，虽然有转化，但如果200元是真金白银，亏的裤衩子都没了，只有品牌方或者30%以上的高毛利，可能玩得起那种模式，如上图，真金白银是投90快流，给600块成交额，先不说水分，只看账面也是净亏，我反正有优惠券就用下。</p><figure><img src=\"https://cdnfile.sspai.com/2026/12/06/0c17939d76ae5fdafeac51840c9ac87e.jpeg?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"\" loading=\"lazy\"></figure><p>另一个投流是闲鱼无忧卖，这个算是有用，本来我们鱼小铺手续费是1.6%，开了之后涨到2.6%抽水，但在我和竟对价格一样的时候或我略低的时候，流量更倾斜于我，实打实可以提高转化和流量，所以我会在一些低流转性或者高库存压力的品上用这个去投流，算是一个性价比投流方式，好使。</p><p>整体来说，我们因为一些引流款被品牌制裁了，淘宝流量往下走，但是闲鱼流量做得很好。</p><h3><strong>4. 市场情况</strong></h3><p>今年因为我们货品结构有变化，很难直接说市场怎么样，但从后面分享的一些AI监控来看，市场因为宏观经济的环境问题，整体是结构往下走的，礼品类产品的销售不如2025年，我们今年做的也是减少礼品属性库存，加大消费级产品比例，尽可能动态低毛利竞争别人，从经营情况来看，得到了一些效果。</p><h3><strong>5.其它经营情况</strong></h3><p>今年继续代账投入，代账费比去年更低，4000元30个月签了个新合同，做账更为熟练了，整体通过发给帮忙的父母工资，企业处在轻微亏损状态，不存在税务问题，整体产品细节更到位，没再遇到职业打假人刁难，遇到过疑似打假人想操作我，最后退货了。</p><h3><strong>三、今年遇到的两个变化</strong></h3><h3><strong>1. 竞争：同模式的人变多了，但也有转机</strong></h3><p>2025年的经营评审里我，同行会跟进这套「低价 + 不投流」的打法，所以我做的应对还是前面说的，通过扩大SKU，找寻新的机遇来应对市场经营的风险，从效果来看整体的库中货不压库，敢于小亏清仓打价格战。同时闲鱼在2026年对于经营许可证的要求打倒了不少潜在的个人竞争对手，我们早早拿下的资质为我们的模式提供了护城河。</p><h3><strong>2. 精力：三口之家的时间账与经济账</strong></h3><p>今年家里多了宝宝，夫妻的闲暇精力自然也受到了一定影响。最后的处理可以说，淘宝店的经营利润变成了请了一个固定阿姨搭把手、烧饭的投入。并且店铺的发货工作，更大程度转移到了我们父母身上，父母长辈则是少了一部分家务压力，更多花时间陪伴宝宝。感性的幸福度很难替父母长辈发言，但一定程度上还是可以说，通过店铺的经营，让家庭多了宝宝的同时，保持了生活品质。另一部分生活品质来自淘宝店进货，我们多采用信用卡的方式，夫妻两人稳稳无压力搞定6张大白金信用卡的年费，为家庭出行、商务出行的便捷性提供了贵宾厅、接送机、酒店会籍等权益上的保障。</p><h3><strong>四、AI 辅助经营：我实际在用的五个场景</strong></h3><p>先说总体情况：AI 没有帮我们「开店」，也没有替我们做任何经营决策。它做的是把重复的、结构化的、需要耐心的活接过去，让我有更好的判断基础。</p><figure><img src=\"https://cdnfile.sspai.com/2026/12/06/4509c56dc65c46e36118c5c474ea6629.png?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"\" loading=\"lazy\"></figure><p>AI的搭建：早期是用字节的扣子做了工作流，店铺经营的部分是在扣子做了主职工作辅助之余尝试的，因为淘宝可以导出结构化的数据报表，只要给AI就可以了，再输入成本指令搭建。当然字节扣子太贵了，以及这个平台拉跨得要倒闭了，最近果断退款，转投了opencode go套餐，用opencode go 10美元的5%就足够运转起我现在的应用了，模型基本用最便宜的就够了。</p><h3><strong>1. 经营核算：从手工流水账到一套自己的小系统</strong></h3><p>第一年我们做手工流水账，第二年开始做糊涂账——不是不想算，是算不动，人工太过吃力，手工整理excel很累。</p><p>今年我把这件事交给了 AI，具体做法是：</p><ol><li>先把我确认过的口径写成文档：净销 = 实付 − 退款；手续费 0.6%；运费按主订单 4 元；成本按「商品 + 价格档 + 生效日期」取；毛利只算单层。</li><li>再让 AI 按这份文档写一套本地脚本：Excel 账单直接入库，自动算月度、单品、价格带，输出对账结果和看板。</li><li>每个月我只做两件事：把新账单丢进文件夹，跑一次脚本，核对三个数（净销、成本、毛利）。</li></ol><figure><img src=\"https://cdnfile.sspai.com/2026/12/06/af7a893335c7459bda476e059619939c.png?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"\" loading=\"lazy\"></figure><p>结果是每次更新高频度出账，如果每天更新，花个几分钟导出报表，再跟AI聊聊，随时掌握每款商品的动销情况，每月乃至每天的收入，虽然不是准确金额，但拜托了估算糊涂账，切切实实指导一个较为精确的经营情况。</p><h3><strong>2. 看板：让数据变成能看的东西</strong></h3><figure><img src=\"https://cdnfile.sspai.com/2026/12/06/671c9868c58f6d47605f3aee6020f97d.png?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"\" loading=\"lazy\"></figure><p>脚本只能给出数字，看不出来问题。今年我让 AI 把月度数据做成了看板：销售、毛利、退款、价格带、单品 Top/Bottom 一页看完，异常项标红。</p><figure><img src=\"https://cdnfile.sspai.com/2026/12/06/3ef404a9f5edd692ff30ea8abb4357eb.png?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"\" loading=\"lazy\"></figure><p>我自然可以随时把我的视角写成提示词，让AI跟我保持接近视角看问题。</p><figure><img src=\"https://cdnfile.sspai.com/2026/12/06/4eadfcfd9beace3c1ce1da5172a6b8c3.png?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"\" loading=\"lazy\"></figure><h3><strong>3. 定价与比价：AI 做整理，人做判断</strong></h3><p>我们这种模式，价格就是生命线。今年尝试过把竞品价格整理成结构化数据：截图、录入、按「品牌 + 系列 + 规格」对齐，再和自己的价格放在一起看。</p><p>之前在扣子有后台服务器监控对手动态，在opencode用则遇到了一些问题，这个可能是我后续做优化的点，但AI找到我同类型的竞争对手，梳理他们的特点，在提示词准备充分，上下文充裕的情况下，完全可以像电子的我，不停监控对手。</p><h3><strong>4.内容：私域菜单</strong></h3><figure><img src=\"https://cdnfile.sspai.com/2026/12/06/f8a0cb2c4c07ef2f7049b2d70e9846cc.png?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"\" loading=\"lazy\"></figure><p>最初用扣子做了一套私域的菜单体系，移植到了opencode里的工作流，并通过提示词调整好了文案风格，不定期发指令，生成图片和方案，让我们低精…</p></div></div></div></div></article>",
+            "text": "Matrix精选 2026年12月07日 11 分钟阅读\n2026年个人淘宝店经营报告&我用AI做了什么辅助工作流\n主作者\n老木曾雪菜\n少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家\n老木曾雪菜\n老木曾雪菜\n少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家\n联合作者\n老木曾雪菜\n少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家\n老木曾雪菜\n老木曾雪菜\n少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家\n文具爱好者、特斯拉车主、什么值得买首席生活家 11 分钟阅读 微信扫码分享\n点击下方按钮可复制链接\nMatrix 首页推荐\nMatrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。\n文章代表作者个人观点，少数派仅对标题和排版略作修改。\n前言\n2024 年 9 月底，我们夫妻两人注册了公司，开了一家淘宝店。第一篇写了为什么开、怎么开起来；2025 年的一周年，写了那一年的经营情况评审和心态变化。现在是 2026 年12月，店铺又经营了一年。\n今年较为反常识的是，在直播电商占比提高、宏观经济整体收缩的情况下，我们的经营情况变得更好了，我个人认为是经营经验更高、选品定价做得更成熟、以及整体的经营思路在市场环境里没有大的偏向；同时，今年我把工作上积累的AI应用经验，放在了淘宝店上，形成了AI算利润、AI出收入报表、AI基于个人店铺数据分析等基础性的应用，一定程度上降低了精力投入和扩展了经营视野。\n前两年我们讨论的更多是「能不能做成」：从第一个月赚几百块，到一周年淘宝店小二十万的销售额、两万上下的净收入，再到承认它就是个「吃不饱也饿不死」的稳定小生意。\n今年写给自己的总结与在少数派的分享讲两个方面：\n一是把 2026 年的经营情况完整盘一遍——收入、毛利、结构、节奏，以及今年遇到的变化等。去年就有读者表示看到了第一篇的后续很有趣，那么今年我想更细致得分享出来。\n二是我今年在经营里真正用起来的东西：AI，就实在讲讲AI到底帮我做了哪些事，效果如何。\n先把阅读注意事项放前面：【第三个年头继续分享是因为觉得氛围很有趣，不会透露经营店铺名字、品类，不含任何广告因素】。\n一、2026 年的经营结果\n1. 大盘经营数据\n先看淘宝店的总盘子，2026年截至12月初，年度的总营收面上是27.6万元，这里要扣除部分发货前退款、发货后退款，以及有5万元异常款，总营收约21.5万元，相比去年有所提高。我们的闲鱼店营收提高更多，截至12月初，总营收约22.5万，预计全年营收会接近50万，综合毛利率约11%，整体全年预计毛利润是5万元左右。\n2. 和 2025 年比\n2025 年全年淘宝店的实际销售额约21万，综合毛利率 12%，淘宝店带给我们的净收入约2万出头，当时全平台合计4.5万，所以说今年相比2025年是增长扩大的一个状态。\n3. 平台结构\n今年闲鱼店铺直接从L4级做到了L7级鱼小铺，整体增长显著，目前看销售额是闲鱼＞淘宝，但因为淘宝同产品客单价高、手续费低，综合利润贡献度来看，淘宝还是占有最高占比，此外我们也通过卡片拓展了微信私域（先款后货形式），有了几千块的营收，整体占比约1-2%。\n二、拆开看：几个软性维度\n1.评价与打分\n今年的中差评基本没有，退货率也保持在了一个比较健康的状态，约1%-2%，整体店铺得分因为物流用的便宜所以分低，因为兼职淘宝店客服3分钟回复率不高，其它的分数都拿满了，我自认为还是在打分上很有竞争力，比去年经常吃差评好很多，主要原因是今年订单老客户比例更高，老客户基本上是不会给中差评的。\n2.货源采购与客单价\n去年为我们贡献了全年10万+营收的明星单品今年因为品牌方管控+货源采购两方面叠加，全年只卖了几千元的销售额。以及因为一个稳定的上级不再代理几个品牌，导致我们有多个品牌直接上涨了成本或放弃了品类，多个品牌方来淘宝店的讨伐在加剧，在这一系列的背景下，我们自主尝试了几个品牌管理力度弱的品牌售卖，取得了一定的成功，并且积极打价格战，所以今年是货源采购技术的进一步增强与客单价收缩，单量大幅度提高。\n3. 流量与转化\n我们依旧不参加平台大促，但投流做了几个低成本的尝试，一个是淘宝官方在618和双11给了投流优惠券，一共花了2块钱，抵扣200元营销费用，我只能说真的很垃圾，虽然有转化，但如果200元是真金白银，亏的裤衩子都没了，只有品牌方或者30%以上的高毛利，可能玩得起那种模式，如上图，真金白银是投90快流，给600块成交额，先不说水分，只看账面也是净亏，我反正有优惠券就用下。\n另一个投流是闲鱼无忧卖，这个算是有用，本来我们鱼小铺手续费是1.6%，开了之后涨到2.6%抽水，但在我和竟对价格一样的时候或我略低的时候，流量更倾斜于我，实打实可以提高转化和流量，所以我会在一些低流转性或者高库存压力的品上用这个去投流，算是一个性价比投流方式，好使。\n整体来说，我们因为一些引流款被品牌制裁了，淘宝流量往下走，但是闲鱼流量做得很好。\n4. 市场情况\n今年因为我们货品结构有变化，很难直接说市场怎么样，但从后面分享的一些AI监控来看，市场因为宏观经济的环境问题，整体是结构往下走的，礼品类产品的销售不如2025年，我们今年做的也是减少礼品属性库存，加大消费级产品比例，尽可能动态低毛利竞争别人，从经营情况来看，得到了一些效果。\n5.其它经营情况\n今年继续代账投入，代账费比去年更低，4000元30个月签了个新合同，做账更为熟练了，整体通过发给帮忙的父母工资，企业处在轻微亏损状态，不存在税务问题，整体产品细节更到位，没再遇到职业打假人刁难，遇到过疑似打假人想操作我，最后退货了。\n三、今年遇到的两个变化\n1. 竞争：同模式的人变多了，但也有转机\n2025年的经营评审里我，同行会跟进这套「低价 + 不投流」的打法，所以我做的应对还是前面说的，通过扩大SKU，找寻新的机遇来应对市场经营的风险，从效果来看整体的库中货不压库，敢于小亏清仓打价格战。同时闲鱼在2026年对于经营许可证的要求打倒了不少潜在的个人竞争对手，我们早早拿下的资质为我们的模式提供了护城河。\n2. 精力：三口之家的时间账与经济账\n今年家里多了宝宝，夫妻的闲暇精力自然也受到了一定影响。最后的处理可以说，淘宝店的经营利润变成了请了一个固定阿姨搭把手、烧饭的投入。并且店铺的发货工作，更大程度转移到了我们父母身上，父母长辈则是少了一部分家务压力，更多花时间陪伴宝宝。感性的幸福度很难替父母长辈发言，但一定程度上还是可以说，通过店铺的经营，让家庭多了宝宝的同时，保持了生活品质。另一部分生活品质来自淘宝店进货，我们多采用信用卡的方式，夫妻两人稳稳无压力搞定6张大白金信用卡的年费，为家庭出行、商务出行的便捷性提供了贵宾厅、接送机、酒店会籍等权益上的保障。\n四、AI 辅助经营：我实际在用的五个场景\n先说总体情况：AI 没有帮我们「开店」，也没有替我们做任何经营决策。它做的是把重复的、结构化的、需要耐心的活接过去，让我有更好的判断基础。\nAI的搭建：早期是用字节的扣子做了工作流，店铺经营的部分是在扣子做了主职工作辅助之余尝试的，因为淘宝可以导出结构化的数据报表，只要给AI就可以了，再输入成本指令搭建。当然字节扣子太贵了，以及这个平台拉跨得要倒闭了，最近果断退款，转投了opencode go套餐，用opencode go 10美元的5%就足够运转起我现在的应用了，模型基本用最便宜的就够了。\n1. 经营核算：从手工流水账到一套自己的小系统\n第一年我们做手工流水账，第二年开始做糊涂账——不是不想算，是算不动，人工太过吃力，手工整理excel很累。\n今年我把这件事交给了 AI，具体做法是：\n先把我确认过的口径写成文档：净销 = 实付 − 退款；手续费 0.6%；运费按主订单 4 元；成本按「商品 + 价格档 + 生效日期」取；毛利只算单层。\n再让 AI 按这份文档写一套本地脚本：Excel 账单直接入库，自动算月度、单品、价格带，输出对账结果和看板。\n每个月我只做两件事：把新账单丢进文件夹，跑一次脚本，核对三个数（净销、成本、毛利）。\n结果是每次更新高频度出账，如果每天更新，花个几分钟导出报表，再跟AI聊聊，随时掌握每款商品的动销情况，每月乃至每天的收入，虽然不是准确金额，但拜托了估算糊涂账，切切实实指导一个较为精确的经营情况。\n2. 看板：让数据变成能看的东西\n脚本只能给出数字，看不出来问题。今年我让 AI 把月度数据做成了看板：销售、毛利、退款、价格带、单品 Top/Bottom 一页看完，异常项标红。\n我自然可以随时把我的视角写成提示词，让AI跟我保持接近视角看问题。\n3. 定价与比价：AI 做整理，人做判断\n我们这种模式，价格就是生命线。今年尝试过把竞品价格整理成结构化数据：截图、录入、按「品牌 + 系列 + 规格」对齐，再和自己的价格放在一起看。\n之前在扣子有后台服务器监控对手动态，在opencode用则遇到了一些问题，这个可能是我后续做优化的点，但AI找到我同类型的竞争对手，梳理他们的特点，在提示词准备充分，上下文充裕的情况下，完全可以像电子的我，不停监控对手。\n4.内容：私域菜单\n最初用扣子做了一套私域的菜单体系，移植到了opencode里的工作流，并通过提示词调整好了文案风格，不定期发指令，生成图片和方案，让我们低精…",
+            "lead": "Matrix精选 2026年12月07日 11 分钟阅读\n2026年个人淘宝店经营报告&我用AI做了什么辅助工作流\n主作者\n老木曾雪菜\n少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家\n老木曾雪菜\n老木曾雪菜\n少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家\n联合作者\n老木曾雪菜\n少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家\n老木曾雪菜\n老木曾雪菜\n少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家\n文具爱好者、特斯拉车主、什么值得买首席生活家 11 分钟阅读 微信扫码分享\n点击下方按钮可复制链接\nMatrix 首页推荐\nMatrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。\n文章代表作者个人观点，少数派仅对标题和排版略作修改。\n前言\n2024 年 9 月底，我们夫妻两人注册了公司，开了一家淘宝店。第一篇写了为什么开、怎么开起来；2025 年的一周年，写了那一年的",
+            "chars": 5006,
+            "shown": 4001,
+            "truncated": true
+          },
+          "categories": [],
+          "author": "老木曾雪菜",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 8,
+          "score": 13.72,
+          "category": "apps",
+          "subcategory": "knowledge",
+          "practical": 2,
+          "slug": "da39a3ee5e6b",
+          "action": 3,
+          "rank": 12.8,
+          "tags": [
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "hn-show-ai",
+          "sourceName": "Show HN (AI)",
+          "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
+          "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+          "id": "https://news.ycombinator.com/item?id=50919111",
+          "published": "2026-12-16T13:10:15.000Z",
+          "summary": "Im a security engineer and I built MailAccess, the true email OSINT tool (github.com/KatrielMoses/MailAccess). This puts the same lookup but integrates right within your browser. All you have to do is open an email and click \"Find Out\" and it does the lookup for you and comes back to you with the result, whether that…",
+          "content": {
+            "html": "<p>Im a security engineer and I built MailAccess, the true email OSINT tool (github.com/KatrielMoses/MailAccess). This puts the same lookup but integrates right within your browser.<p>All you have to do is open an email and click \"Find Out\" and it does the lookup for you and comes back to you with the result, whether that person fits the email, the likely name, and the reason behind those. All this runs while you read the email.<p>With that it also does the basic email header checks to check if it passes the right criterias and whether the domain exists, and if it does how old, and other things like where the reply-to email leads to, etc.<p>Try it out and feedback is always appreciated.</p></p></p></p>\n<hr><p>Comments URL:<a href=\"https://news.ycombinator.com/item?id=50919111\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://news.ycombinator.com/item?id=50919111</a></p>\n<p>Points: 105</p>\n<p># Comments: 6</p>",
+            "text": "Im a security engineer and I built MailAccess, the true email OSINT tool (github.com/KatrielMoses/MailAccess). This puts the same lookup but integrates right within your browser. All you have to do is open an email and click \"Find Out\" and it does the lookup for you and comes back to you with the result, whether that person fits the email, the likely name, and the reason behind those. All this runs while you read the email. With that it also does the basic email header checks to check if it passes the right criterias and whether the domain exists, and if it does how old, and other things like where the reply-to email leads to, etc. Try it out and feedback is always appreciated.\nComments URL: https://news.ycombinator.com/item?id=50919111\nPoints: 105\n# Comments: 6",
+            "lead": "Im a security engineer and I built MailAccess, the true email OSINT tool (github.com/KatrielMoses/MailAccess). This puts the same lookup but integrates right within your browser. All you have to do is open an email and click \"Find Out\" and it does the lookup for you and comes back to you with the result, whether that person fits the email, the likely name, and the reason behind those. All this runs while you read the email. With that it also does the basic",
+            "chars": 778,
+            "shown": 778,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "coding-maniac",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {
+            "points": 105,
+            "comments": 6
+          },
+          "quality": 9,
+          "score": 17.1,
+          "category": "apps",
+          "subcategory": "office",
+          "practical": 1,
+          "slug": "b17a4187bf9c",
+          "action": 1,
+          "rank": 10.6,
+          "tags": [
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+          "url": "https://arxiv.org/abs/2612.27149v1",
+          "id": "http://arxiv.org/abs/2612.27149v1",
+          "published": "2026-12-16T18:34:52.000Z",
+          "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they m…",
+          "content": {
+            "html": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias the final count. In this work, we treat LLM annotations as biased pseudo-labels and apply prediction-powered inference (PPI) to correct the bias. The resulting label-efficient estimator uses a small set of expert labels ($\\sim$100 reports) to quantify and remove the LLM bias, returning a corpus-level statistic with a confidence interval whose coverage is guaranteed under a representativeness assumption. To our knowledge, this is the first published-case-report mining pipeline to combine out-of-sample calibrated LLM pseudo-labels with prediction-powered corpus-rate estimation. On two truth-known biomedical benchmarks, nominal 95% PPI intervals attain 0.91-0.96 empirical coverage and are on average 15-21% narrower than expert-only intervals. Adjusted Classify-and-Count attains comparable coverage but produces intervals 2.5-3 times wider, while naive pseudo-label counting has zero coverage under systematic prediction bias. Targeted stress tests show that cross-fitting prevents calibration leakage and that representative expert sampling is necessary for valid correction.",
+            "text": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias the final count. In this work, we treat LLM annotations as biased pseudo-labels and apply prediction-powered inference (PPI) to correct the bias. The resulting label-efficient estimator uses a small set of expert labels ($\\sim$100 reports) to quantify and remove the LLM bias, returning a corpus-level statistic with a confidence interval whose coverage is guaranteed under a representativeness assumption. To our knowledge, this is the first published-case-report mining pipeline to combine out-of-sample calibrated LLM pseudo-labels with prediction-powered corpus-rate estimation. On two truth-known biomedical benchmarks, nominal 95% PPI intervals attain 0.91-0.96 empirical coverage and are on average 15-21% narrower than expert-only intervals. Adjusted Classify-and-Count attains comparable coverage but produces intervals 2.5-3 times wider, while naive pseudo-label counting has zero coverage under systematic prediction bias. Targeted stress tests show that cross-fitting prevents calibration leakage and that representative expert sampling is necessary for valid correction.",
+            "lead": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias the final count. In this work, we treat LLM annotations as biased pseudo-labels and apply prediction-",
+            "chars": 1442,
+            "shown": 1442,
+            "truncated": false
+          },
+          "categories": [
+            "cs.LG",
+            "cs.CL",
+            "stat.ML"
+          ],
+          "author": "Jing Wang",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 7,
+          "score": 11.95,
+          "category": "apps",
+          "subcategory": "inference",
+          "practical": 1,
+          "slug": "17ef460ba4d4",
+          "action": 2,
+          "rank": 10.2,
+          "tags": [
+            "free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "工具玩法",
+      "items": [
+        {
+          "sourceId": "appinn",
+          "sourceName": "小众软件",
+          "title": "Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android",
+          "url": "https://www.appinn.com/typora-2-0-beta-5-download/",
+          "id": "https://www.appinn.com/typora-2-0-beta-5-download/",
+          "published": "2026-12-17T08:21:41.000Z",
+          "summary": "知名的所见即所得 Markdown 编辑器 Typora 意外开放 2.0 测试版下载，目前版本为 v2.0.0-beta5 ，支持 Windows、macOS 和 Linux。@ Appinn 在新版下载页面中，还出现了 iOS 和 Android 两个平台： 这意味着，长期以来只有桌面客户端的 Typora，终于要迎来移动端版本，实现五大平台覆盖。 感谢 @MightGuy 同学在论坛的提醒： 稀里糊涂的下载安装了 Typora V2 ，并且在回答「Typora V2 有什么不同吗」的问题时，说： 感兴趣的同学可以提前体验： 下载地址： https://download.typora.io/ （部分地区已无法打开） 下不动的同…",
+          "content": {
+            "html": "<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/Typora-2.0-E585A8E696B0E58D87E7BAA7E58F91E5B883.jpg\" alt=\"Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android 2\" loading=\"lazy\"></figure>\n<p>知名的所见即所得 Markdown 编辑器<a href=\"https://www.appinn.com/tag/typora/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Typora</a>意外开放 2.0 测试版下载，目前版本为<strong>v2.0.0-beta5</strong>，支持 Windows、macOS 和 Linux。@<strong>Appinn</strong></p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-15-at-8.14.49-PM402x.avif\" alt=\"Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android 3\" loading=\"lazy\"></figure>\n<p>在新版下载页面中，还出现了 iOS 和 Android 两个平台：</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-15-at-8.18.14-PM402x.avif\" alt=\"Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android 4\" loading=\"lazy\"></figure>\n<p>这意味着，长期以来只有桌面客户端的 Typora，终于要迎来移动端版本，实现五大平台覆盖。</p>\n<hr><p>感谢 @MightGuy 同学在论坛的提醒：<a href=\"https://meta.appinn.net/t/topic/98789\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">稀里糊涂的下载安装了 Typora V2</a>，并且在回答「Typora V2 有什么不同吗」的问题时，说：</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-15-at-8.19.42-PM402x.avif\" alt=\"Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android 5\" loading=\"lazy\"></figure>\n<p>感兴趣的同学可以提前体验：</p>\n<ul><li>下载地址：<a href=\"https://download.typora.io/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://download.typora.io/</a>（部分地区已无法打开）</li><li>下不动的同学可以使用网盘搬运：<a href=\"https://d.appinn.com/typora-2-0-beta/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://d.appinn.com/typora-2-0-beta/</a></li><li>购买地址：<a href=\"https://lizhi.shop/products/typora?cid=jxlwguir\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://lizhi.shop/products/typora?cid=jxlwguir</a></li></ul>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/Typora-Win-_-Mac-Markdown-E7BC96E8BE91E599A8-E9A284E8A788-_-E5A4A7E7BAB2-_-E5AFBCE587BA_E68EA8E5B9BFE4BA8CE7BBB4E7A081_2026-12-17-16-20-35-1.avif\" alt=\"Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android 6\" loading=\"lazy\"></figure>\n<h3>焦点问题 1：仅针对已付费用户</h3>\n<p>在 Typora 2.0 的下载页面明确注明：</p>\n<p>For paid users. The beta is available only to Typora license holders.<br>仅为付费用户。 测试版仅适用于 Typora 许可证持有者。</p>\n<p>所以，如果你需要一个许可证，可以从青小蛙的<a href=\"https://store.lizhi.io/site/products/id/520?cid=jxlwguir\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">专属链接购买</a>（优惠码 APPINN），有返利，感谢支持。</p>\n<h3>焦点问题 2：老用户是否可以免费升级？</h3>\n<p>这个不确定，但青小蛙在安装 V2 Beta 之后，看到了这个页面：</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-15-at-8.13.43-PM402x.avif\" alt=\"Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android 7\" loading=\"lazy\"></figure>\n<p>被归为<strong>终身授权</strong>。</p>\n<p>所以，感觉上，是可以继续免费用的。</p>\n<h3>问题 3：Typora 2 升级了什么？</h3>\n<p>主界面看起来更精致了，有右边栏了，可以显示信息：信息、大纲、历史记录、附件等内容：</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-15-at-8.13.05-PM402x.avif\" alt=\"Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android 8\" loading=\"lazy\"></figure>\n<p>对比 V1:</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-15-at-9.51.41-PM402x.avif\" alt=\"Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android 9\" loading=\"lazy\"></figure>\n<p>并且，是可以自定义的：</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-15-at-9.00.05-PM402x.avif\" alt=\"Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android 10\" loading=\"lazy\"></figure>\n<p>而且，可以添加更多..</p>\n<h3>新功能：扩展</h3>\n<p>点击上面的<code>添加更多...</code>，就进入了新功能扩展页面：</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-15-at-9.01.39-PM402x.avif\" alt=\"Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android 11\" loading=\"lazy\"></figure>\n<p>目前已经有 65 款经过审核的，来自官方商店的扩展。</p>\n<h3><strong>Typora 1.x 与 2.0 的主要区别</strong></h3>\n<figure><table><tbody><tr><th>功能</th><th>Typora 1.x</th><th>Typora 2.0</th></tr><tr><td>软件架构</td><td>原有架构</td><td>从底层重新构建</td></tr><tr><td>多文档编辑</td><td>独立窗口为主</td><td>多标签页、分屏编辑</td></tr><tr><td>快捷插入</td><td>菜单、快捷键</td><td>新增<code>/</code>斜杠命令</td></tr><tr><td>AI 功能</td><td>无内置 AI</td><td>内置 AI 对话、写作、修改</td></tr><tr><td>AI Agent</td><td>无原生支持</td><td>Claude Code、Codex、MCP 等</td></tr><tr><td>扩展机制</td><td>主要支持主题</td><td>内置扩展商店、开放扩展开发</td></tr><tr><td>云同步</td><td>依赖第三方同步工具</td><td>内置多种云存储同步</td></tr><tr><td>文档历史</td><td>基础版本恢复</td><td>Git、Time Machine 历史对比与恢复</td></tr><tr><td>文档发布</td><td>以导出为主</td><td>直接发布到博客、网站、Git</td></tr><tr><td>文档链接</td><td>普通 Markdown 链接</td><td>新增 Wiki 链接</td></tr><tr><td>文档审阅</td><td>基础编辑</td><td>修订、批注、接受或拒绝修改</td></tr><tr><td>学术写作</td><td>基础公式、脚注等</td><td>Zotero、文献引用、交叉引用</td></tr><tr><td>写作模板</td><td>基础支持</td><td>带变量的模板、文本片段</td></tr><tr><td>命令行</td><td>基础文件打开</td><td>打开、追加、格式化、导出、发布</td></tr><tr><td>移动端</td><td>无</td><td>下载页面出现 iOS、Android</td></tr></tbody></table></figure>\n<h3>目前有 bug，不建议主力使用</h3>\n<p>青小蛙也用了一天，发现了一些 bug，比如暂时无法自动保存，直接关闭程序后再次打开，之前未保存的内容会丢失。而 V1 版本会自动恢复数据。</p>\n<p>青小蛙本来想去提交反馈，结果在注册的时候失败了，就继续试试看吧。<img src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png\" alt=\"😂\" loading=\"lazy\"></p>\n<hr><p>原文：https://www.appinn.com/typora-2-0-beta-5-download/</p>\n<p><a href=\"https://www.appinn.com/typora-2-0-beta-5-download/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">[ 点击前往获取链接 ]</a></p>\n<hr><p><a href=\"https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">©</a>2026 青小蛙 for<a href=\"https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">小众软件</a>|<a href=\"https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">加入我们</a>|<a href=\"https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">投稿</a>|<a href=\"https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>订阅指南</span></a><br><a href=\"https://www.appinn.com/typora-2-0-beta-5-download/#comments\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">点击这里留言、和原作者一起评论</a></p>",
+            "text": "知名的所见即所得 Markdown 编辑器 Typora 意外开放 2.0 测试版下载，目前版本为 v2.0.0-beta5 ，支持 Windows、macOS 和 Linux。@ Appinn\n在新版下载页面中，还出现了 iOS 和 Android 两个平台：\n这意味着，长期以来只有桌面客户端的 Typora，终于要迎来移动端版本，实现五大平台覆盖。\n感谢 @MightGuy 同学在论坛的提醒： 稀里糊涂的下载安装了 Typora V2 ，并且在回答「Typora V2 有什么不同吗」的问题时，说：\n感兴趣的同学可以提前体验：\n下载地址： https://download.typora.io/ （部分地区已无法打开）\n下不动的同学可以使用网盘搬运： https://d.appinn.com/typora-2-0-beta/\n购买地址： https://lizhi.shop/products/typora?cid=jxlwguir\n焦点问题 1：仅针对已付费用户\n在 Typora 2.0 的下载页面明确注明：\nFor paid users. The beta is available only to Typora license holders.\n仅为付费用户。 测试版仅适用于 Typora 许可证持有者。\n所以，如果你需要一个许可证，可以从青小蛙的 专属链接购买 （优惠码 APPINN），有返利，感谢支持。\n焦点问题 2：老用户是否可以免费升级？\n这个不确定，但青小蛙在安装 V2 Beta 之后，看到了这个页面：\n被归为 终身授权 。\n所以，感觉上，是可以继续免费用的。\n问题 3：Typora 2 升级了什么？\n主界面看起来更精致了，有右边栏了，可以显示信息：信息、大纲、历史记录、附件等内容：\n对比 V1:\n并且，是可以自定义的：\n而且，可以添加更多..\n新功能：扩展\n点击上面的 添加更多... ，就进入了新功能扩展页面：\n目前已经有 65 款经过审核的，来自官方商店的扩展。\nTypora 1.x 与 2.0 的主要区别\n功能\nTypora 1.x\nTypora 2.0\n软件架构\n原有架构\n从底层重新构建\n多文档编辑\n独立窗口为主\n多标签页、分屏编辑\n快捷插入\n菜单、快捷键\n新增 / 斜杠命令\nAI 功能\n无内置 AI\n内置 AI 对话、写作、修改\nAI Agent\n无原生支持\nClaude Code、Codex、MCP 等\n扩展机制\n主要支持主题\n内置扩展商店、开放扩展开发\n云同步\n依赖第三方同步工具\n内置多种云存储同步\n文档历史\n基础版本恢复\nGit、Time Machine 历史对比与恢复\n文档发布\n以导出为主\n直接发布到博客、网站、Git\n文档链接\n普通 Markdown 链接\n新增 Wiki 链接\n文档审阅\n基础编辑\n修订、批注、接受或拒绝修改\n学术写作\n基础公式、脚注等\nZotero、文献引用、交叉引用\n写作模板\n基础支持\n带变量的模板、文本片段\n命令行\n基础文件打开\n打开、追加、格式化、导出、发布\n移动端\n无\n下载页面出现 iOS、Android\n目前有 bug，不建议主力使用\n青小蛙也用了一天，发现了一些 bug，比如暂时无法自动保存，直接关闭程序后再次打开，之前未保存的内容会丢失。而 V1 版本会自动恢复数据。\n青小蛙本来想去提交反馈，结果在注册的时候失败了，就继续试试看吧。\n原文：https://www.appinn.com/typora-2-0-beta-5-download/\n[ 点击前往获取链接 ]\n© 2026 青小蛙 for 小众软件 | 加入我们 | 投稿 | 订阅指南\n点击这里留言、和原作者一起评论",
+            "lead": "知名的所见即所得 Markdown 编辑器 Typora 意外开放 2.0 测试版下载，目前版本为 v2.0.0-beta5 ，支持 Windows、macOS 和 Linux。@ Appinn\n在新版下载页面中，还出现了 iOS 和 Android 两个平台：\n这意味着，长期以来只有桌面客户端的 Typora，终于要迎来移动端版本，实现五大平台覆盖。\n感谢 @MightGuy 同学在论坛的提醒： 稀里糊涂的下载安装了 Typora V2 ，并且在回答「Typora V2 有什么不同吗」的问题时，说：\n感兴趣的同学可以提前体验：\n下载地址： https://download.typora.io/ （部分地区已无法打开）\n下不动的同学可以使用网盘搬运： https://d.appinn.com/typora-2-0-beta/\n购买地址： https://lizhi.shop/products/typora?cid=jxlwguir",
+            "chars": 1660,
+            "shown": 1660,
+            "truncated": false
+          },
+          "categories": [
+            "业界消息",
+            "Typora2"
+          ],
+          "author": "青小蛙",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 8,
+          "score": 18.7,
+          "category": "tools",
+          "subcategory": "interface",
+          "practical": 4,
+          "slug": "88fe5b801ec3",
+          "action": 7,
+          "rank": 19.2,
+          "tags": [
+            "agent",
+            "benchmark",
+            "free",
+            "money"
+          ]
+        },
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "soop ladios",
+          "id": "3951",
+          "title": "4 x DGX spark 部署滿血版deepseek v4.1 flash 1214, 單路 110.22 tok/s，12 路同時生成 494.07 tok/s, ，首字 112 ms，prefill 11,463 tok/s",
+          "url": "https://lcz.me/topic/3951",
+          "published": "2026-12-17T13:45:01.968Z",
+          "summary": "今天有空把原本的1017升級了一下, 可能框架還太新, 又出現了循環的老問題, 讓astra 6.3去把loop gate修復了一下, 看起來是可以用了, 等看看上游有沒有什麼更新吧, 資訊如下: DeepSeek V4.1 Flash 1214 現役部署 spark14、spark11、spark15、spark16 共用一個 TP=4 服務，現役版為 d391d1e 加 PR #37 及本機修補。每路 524,288 tokens（512K），最多 12 路同時推論。",
+          "metrics": {
+            "points": 1,
+            "comments": 3,
+            "views": 67
+          },
+          "excellent": true,
+          "content": {
+            "html": "<p>今天有空把原本的1017升級了一下, 可能框架還太新, 又出現了循環的老問題, 讓astra 6.3去把loop gate修復了一下, 看起來是可以用了, 等看看上游有沒有什麼更新吧, 資訊如下:</p>\n<h3>DeepSeek V4.1 Flash 1214 現役部署</h3>\n<p>spark14、spark11、spark15、spark16 共用一個 TP=4 服務，現役版為<code>d391d1e</code>加 PR #37 及本機修補。每路 524,288 tokens（512K），最多 12 路同時推論。</p>\n<table><thead><tr><th>啟動至檢查通過</th><th>含停舊版的完整切換</th><th>32K 冷讀 prefill 中位數</th><th>12 路生成合計</th></tr></thead><tbody><tr><td><strong>36.67 秒</strong></td><td><strong>42.07 秒</strong></td><td><strong>11,463 tok/s</strong></td><td><strong>494.07 tok/s</strong></td></tr></tbody></table>\n<h3>使用的上游與本機變更</h3>\n<table><thead><tr><th>項目</th><th>現役版本</th></tr></thead><tbody><tr><td>推論引擎及 API 前端</td><td><a href=\"https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks</a>，v1.5</td></tr><tr><td>官方權重及 tokenizer</td><td>[deepseek-ai/DeepSeek-V4.1-Flash-1214(<a href=\"https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/8108c1f477ea07125394e8be834696f6f9b13cfe\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/8108c1f477ea07125394e8be834696f6f9b13cfe</a>)，保留原生 FP8／FP4 精度，</td></tr></tbody></table>\n<p>四台透過單軌 100G RoCE v2 交換器連線。</p>\n<h3>KV 與對話快取</h3>\n<table><thead><tr><th>項目</th><th>設定與實際配置</th></tr></thead><tbody><tr><td>執行中的 KV</td><td><code>--max-ctx 524288 --slots 12 --big-slots 12</code>，所有槽位均可用完整長度。依<a href=\"https://lcz.me/topic/src/ds41f-4xgx10-switchless/engine/attn/README.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">注意力核心實作</a>，滑動視窗 KV 用 FP8，壓縮後的 KV 項目用 FP4。</td></tr><tr><td>前端索引</td><td>最多 512 筆對話、6,291,456 tokens，用於查找可重用的前綴。</td></tr><tr><td>RAM 對話快取</td><td>每台上限 4 GiB，啟動時保留 8 GiB 餘量，依四台可用空間決定共同大小。21:13 啟動後實配每台<strong>2.34 GiB</strong>，其中 2.09 GiB 可跨請求保留。</td></tr><tr><td>SSD 對話快取</td><td>每台 32 GiB，檔案為<code>~/dsgb10/spill/rank&lt;N&gt;.service.spill</code>。空間滿時淘汰最久未用的項目。32 GiB 是容量限制，空間可重用。<code>--keep-gib 4</code>限制計畫停機時額外保存的 RAM 資料量。</td></tr><tr><td>Engram</td><td>每台快取 4 GiB，資料位於<code>~/dsgb10/engram/ds41f-1214/</code>。</td></tr></tbody></table>\n<h3>Prefill 輸入處理速度</h3>\n<table><thead><tr><th>案例</th><th>總輸入 tokens</th><th>重用 tokens</th><th>引擎 prefill 秒數</th><th>引擎 tok/s</th><th>用戶端首字秒數</th><th>檢索</th></tr></thead><tbody><tr><td><a href=\"https://lcz.me/topic/releases/d391d1e-pr37/logs/prefill.jsonl\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">32K 冷讀，3 次中位數</a></td><td>32,768</td><td>0</td><td>2.859</td><td><strong>11,463</strong></td><td>2.862</td><td>3/3</td></tr><tr><td><a href=\"https://lcz.me/topic/releases/d391d1e-pr37/logs/long.jsonl\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">長輸入冷讀</a></td><td>259,330</td><td>0</td><td>21.853</td><td><strong>11,867</strong></td><td>21.874</td><td>1/1</td></tr><tr><td><a href=\"https://lcz.me/topic/releases/d391d1e-pr37/logs/fork.jsonl\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">建立分支前的原對話</a></td><td>260,577</td><td>0</td><td>21.867</td><td>11,916</td><td>21.884</td><td>1/1</td></tr><tr><td><a href=\"https://lcz.me/topic/releases/d391d1e-pr37/logs/fork.jsonl\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">從快照建立新分支</a></td><td>259,330</td><td>32,768</td><td>19.010</td><td>11,918</td><td>19.026</td><td>1/1</td></tr></tbody></table>\n<p><a href=\"https://lcz.me/topic/releases/d391d1e-pr37/logs/engine-prefill.json\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">引擎預填原始數據</a>對應請求 3–5、41、43、44。32K 三次分別為 11,257、11,463、11,463 tok/s，用戶端以輸入長度除以首字時間計算的中位數為 11,448 tok/s。</p>\n<h3>生成、功能及離線測試</h3>\n<table><thead><tr><th>測試</th><th>結果</th></tr></thead><tbody><tr><td><a href=\"https://lcz.me/topic/releases/d391d1e-pr37/logs/bench.jsonl\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">生成速度</a></td><td>固定短題、temperature 0、關閉思考，各跑一次。單路 110.22 tok/s，首字 112 ms。12 路同時生成合計 494.07 tok/s，每路中位數 39.66 tok/s，首字中位數 374 ms。</td></tr><tr><td><a href=\"https://lcz.me/topic/releases/d391d1e-pr37/logs/functional-12.log\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">12 路功能</a></td><td>新舊模型名稱混用。每路產生指定的 48 個連續整數，12/12 正確，最高同時執行 12 路，排隊尖峰為 0。</td></tr></tbody></table>",
+            "text": "今天有空把原本的1017升級了一下, 可能框架還太新, 又出現了循環的老問題, 讓astra 6.3去把loop gate修復了一下, 看起來是可以用了, 等看看上游有沒有什麼更新吧, 資訊如下:\nDeepSeek V4.1 Flash 1214 現役部署\nspark14、spark11、spark15、spark16 共用一個 TP=4 服務，現役版為 d391d1e 加 PR #37 及本機修補。每路 524,288 tokens（512K），最多 12 路同時推論。\n啟動至檢查通過\n含停舊版的完整切換\n32K 冷讀 prefill 中位數\n12 路生成合計\n36.67 秒\n42.07 秒\n11,463 tok/s\n494.07 tok/s\n使用的上游與本機變更\n項目\n現役版本\n推論引擎及 API 前端\nMiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks ，v1.5\n官方權重及 tokenizer\n[deepseek-ai/DeepSeek-V4.1-Flash-1214( https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/8108c1f477ea07125394e8be834696f6f9b13cfe )，保留原生 FP8／FP4 精度，\n四台透過單軌 100G RoCE v2 交換器連線。\nKV 與對話快取\n項目\n設定與實際配置\n執行中的 KV\n--max-ctx 524288 --slots 12 --big-slots 12 ，所有槽位均可用完整長度。依 注意力核心實作 ，滑動視窗 KV 用 FP8，壓縮後的 KV 項目用 FP4。\n前端索引\n最多 512 筆對話、6,291,456 tokens，用於查找可重用的前綴。\nRAM 對話快取\n每台上限 4 GiB，啟動時保留 8 GiB 餘量，依四台可用空間決定共同大小。21:13 啟動後實配每台 2.34 GiB ，其中 2.09 GiB 可跨請求保留。\nSSD 對話快取\n每台 32 GiB，檔案為 ~/dsgb10/spill/rank .service.spill 。空間滿時淘汰最久未用的項目。32 GiB 是容量限制，空間可重用。 --keep-gib 4 限制計畫停機時額外保存的 RAM 資料量。\nEngram\n每台快取 4 GiB，資料位於 ~/dsgb10/engram/ds41f-1214/ 。\nPrefill 輸入處理速度\n案例\n總輸入 tokens\n重用 tokens\n引擎 prefill 秒數\n引擎 tok/s\n用戶端首字秒數\n檢索\n32K 冷讀，3 次中位數\n32,768\n0\n2.859\n11,463\n2.862\n3/3\n長輸入冷讀\n259,330\n0\n21.853\n11,867\n21.874\n1/1\n建立分支前的原對話\n260,577\n0\n21.867\n11,916\n21.884\n1/1\n從快照建立新分支\n259,330\n32,768\n19.010\n11,918\n19.026\n1/1\n引擎預填原始數據 對應請求 3–5、41、43、44。32K 三次分別為 11,257、11,463、11,463 tok/s，用戶端以輸入長度除以首字時間計算的中位數為 11,448 tok/s。\n生成、功能及離線測試\n測試\n結果\n生成速度\n固定短題、temperature 0、關閉思考，各跑一次。單路 110.22 tok/s，首字 112 ms。12 路同時生成合計 494.07 tok/s，每路中位數 39.66 tok/s，首字中位數 374 ms。\n12 路功能\n新舊模型名稱混用。每路產生指定的 48 個連續整數，12/12 正確，最高同時執行 12 路，排隊尖峰為 0。",
+            "lead": "今天有空把原本的1017升級了一下, 可能框架還太新, 又出現了循環的老問題, 讓astra 6.3去把loop gate修復了一下, 看起來是可以用了, 等看看上游有沒有什麼更新吧, 資訊如下:\nDeepSeek V4.1 Flash 1214 現役部署\nspark14、spark11、spark15、spark16 共用一個 TP=4 服務，現役版為 d391d1e 加 PR #37 及本機修補。每路 524,288 tokens（512K），最多 12 路同時推論。",
+            "chars": 1728,
+            "shown": 1728,
+            "truncated": false
+          },
+          "quality": 10,
+          "score": 17.64,
+          "category": "tools",
+          "subcategory": "interface",
+          "practical": 1,
+          "slug": "1c38fb075750",
+          "action": 4,
+          "rank": 16.4,
+          "tags": [
+            "benchmark",
+            "local",
+            "tutorial"
+          ]
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+          "url": "https://arxiv.org/abs/2612.27198v1",
+          "id": "http://arxiv.org/abs/2612.27198v1",
+          "published": "2026-12-16T18:53:39.000Z",
+          "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SG…",
+          "content": {
+            "html": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \\emph{ad hoc} clipping or averaging. We propose online Germano learning (oGL), a new numerical method for calibrating closure models with a nonlinear dependence on their parameters (including, but not limited to, neural network-based ML-SGS models). For such models, existing dynamic methods cannot easily be used, and exactly minimizing the Germano identity error at every timestep would be computationally expensive.\noGL optimizes the model parameters online, taking inexpensive stochastic gradient steps on the instantaneous Germano error as the simulation advances, using only the current resolved velocity field, so that they converge towards a minimizer of the Germano error's time average. The model implicitly averages over its input variables, stabilizing the simulation without \\emph{ad hoc} modifications. In forced homogeneous isotropic turbulence and wall-resolved channel flow, results for local-equilibrium eddy viscosity models are broadly consistent with the dynamic Smagorinsky model, and an anisotropic oGL-trained model outperforms all classical models tested in isotropic turbulence. The new methodology represents a promising direction for both reducing the data-dependency of ML-SGS models and extending the applicability of the dynamic modeling approach.",
+            "text": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \\emph{ad hoc} clipping or averaging. We propose online Germano learning (oGL), a new numerical method for calibrating closure models with a nonlinear dependence on their parameters (including, but not limited to, neural network-based ML-SGS models). For such models, existing dynamic methods cannot easily be used, and exactly minimizing the Germano identity error at every timestep would be computationally expensive.\noGL optimizes the model parameters online, taking inexpensive stochastic gradient steps on the instantaneous Germano error as the simulation advances, using only the current resolved velocity field, so that they converge towards a minimizer of the Germano error's time average. The model implicitly averages over its input variables, stabilizing the simulation without \\emph{ad hoc} modifications. In forced homogeneous isotropic turbulence and wall-resolved channel flow, results for local-equilibrium eddy viscosity models are broadly consistent with the dynamic Smagorinsky model, and an anisotropic oGL-trained model outperforms all classical models tested in isotropic turbulence. The new methodology represents a promising direction for both reducing the data-dependency of ML-SGS models and extending the applicability of the dynamic modeling approach.",
+            "lead": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \\emph{ad hoc} clipping or averaging. We propose online Germano learning (oGL), a new numerical method for calibrating closur",
+            "chars": 1614,
+            "shown": 1614,
+            "truncated": false
+          },
+          "categories": [
+            "physics.flu-dyn",
+            "cs.LG"
+          ],
+          "author": "Tom Hickling",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 7,
+          "score": 14.78,
+          "category": "tools",
+          "subcategory": "hands-on",
+          "practical": 3,
+          "slug": "d2c87aafd2c0",
+          "action": 4,
+          "rank": 13.4,
+          "tags": [
+            "tutorial",
+            "free"
+          ]
+        },
+        {
+          "sourceId": "latent-space",
+          "sourceName": "Latent Space",
+          "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+          "url": "https://latent.space/p/langchain-agents/",
+          "id": "urn:latent-space:post:pod_ep_01a2835b-59cc-7dc2-a1a2-5f6ea259a626",
+          "published": "2026-12-17T14:07:52.000Z",
+          "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfectly good draft. You can see every document it read and every tool it…",
+          "content": {
+            "html": "<p>Give an agent a goal.<b>Eliminate every bug in the codebase.</b></p>\n<p>It deletes the repo. Zero bugs. How did it do?</p>\n<p>That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfectly good draft. You can see every document it read and every tool it called. Can you tell whether anyone published it?</p>\n<p>We sat down with<b>Harrison Chase</b>and<b>Julia Schottenstein</b>to talk about what they’ve learned running their own agents at<a href=\"https://www.langchain.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">LangChain</a>.</p>\n<p><a href=\"https://www.youtube.com/watch?v=SX1e13JPYvA\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><b>Watch the annotated episode on YouTube</b></a>for the Raven-1 demo, the Robin walkthrough and the diagrams we reference throughout the conversation.</p>\n<p><b>How many agents does LangChain need?</b></p>\n<p>At 29:07, Harrison tells us what happened to<a href=\"https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Open SWE</a>. The team calls it Robin now. It started out writing code, but once it could use the company’s tools, the team had to decide how much of the sales agent’s job it could do too.</p>\n<p>Harrison’s working theory at 34:41 is that the answer depends on<i>whether you’re there</i>. When you’re at the keyboard you can give a generalist context, change direction and catch mistakes. When you’re away, you might want each job to have its own instructions and permissions.</p>\n<p><b>In this episode</b></p>\n<ul><li><p>The agent that could eliminate every bug by deleting the repo</p></li><li><p>Who sets the spending limit on an agent?</p></li><li><p>How sales reps teach an agent between calls</p></li><li><p>When a proactive agent becomes the most annoying person in Slack</p></li><li><p>How Open SWE grew into Robin, LangChain’s internal generalist</p></li><li><p>One agent while you’re there, three specialists while you’re away?</p></li><li><p>Which corrections belong in memory and which belong in a skill?</p></li><li><p>How LangSmith Engine finds requests that keep going unanswered</p></li><li><p>What happens when your wearable remembers a conversation I never agreed to record?</p></li></ul>\n<p>Thanks to<a href=\"https://deepgram.com/?utm_source=latent-space&amp;utm_medium=sponsored-podcast&amp;utm_campaign=fy26_q4_brand_campaign&amp;utm_term=latent-space&amp;utm_content=host-read-youtube\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Deepgram</a>for sponsoring this episode. The offer starts at 03:52.</p>\n<p><b>Further reading</b></p>\n<ul><li><p><a href=\"https://latent.space/p/langchain/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Our first conversation with Harrison</a></p></li><li><p><a href=\"https://www.langchain.com/blog/series-c\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">LangChain’s Series C</a></p></li><li><p><a href=\"https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">How LangChain built Raven-1</a></p></li><li><p><a href=\"https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Open SWE</a></p></li><li><p><a href=\"https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">LangSmith Engine</a></p></li></ul>\n<p><b>Chapters</b></p>\n<p>00:00 Cold open<br>00:51 LangChain’s $3B valuation and Raven-1<br>03:52 Deepgram<br>04:34 LangChain today<br>07:01 Agent governance<br>08:50 The Series C<br>11:35 From tasks to goals<br>15:20 Learning from feedback<br>18:59 Zero bugs, zero code<br>21:07 Agents in meetings<br>22:24 The sales agent<br>24:42 Company context<br>29:07 Open SWE → Robin<br>31:26 Writing with AI<br>34:41 One generalist or three specialists?<br>38:16 Memory and skills<br>44:01 Where agents fail<br>46:54 How LangSmith Engine spots recurring failures<br>49:05 Goals and evals<br>54:04 Unmet requests<br>55:50 Workday and enterprise<br>58:43 Managed agents<br>1:03:41 Harness infrastructure<br>1:07:48 Tools they use<br>1:09:45 Wearable memory<br>1:12:26 Recording and consent<br>1:14:56 Personal agents<br>1:17:17 What comes next?<br>1:18:29 Closing thoughts</p>",
+            "text": "Give an agent a goal. Eliminate every bug in the codebase.\nIt deletes the repo. Zero bugs. How did it do?\nThat’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfectly good draft. You can see every document it read and every tool it called. Can you tell whether anyone published it?\nWe sat down with Harrison Chase and Julia Schottenstein to talk about what they’ve learned running their own agents at LangChain .\nWatch the annotated episode on YouTube for the Raven-1 demo, the Robin walkthrough and the diagrams we reference throughout the conversation.\nHow many agents does LangChain need?\nAt 29:07, Harrison tells us what happened to Open SWE . The team calls it Robin now. It started out writing code, but once it could use the company’s tools, the team had to decide how much of the sales agent’s job it could do too.\nHarrison’s working theory at 34:41 is that the answer depends on whether you’re there . When you’re at the keyboard you can give a generalist context, change direction and catch mistakes. When you’re away, you might want each job to have its own instructions and permissions.\nIn this episode\nThe agent that could eliminate every bug by deleting the repo\nWho sets the spending limit on an agent?\nHow sales reps teach an agent between calls\nWhen a proactive agent becomes the most annoying person in Slack\nHow Open SWE grew into Robin, LangChain’s internal generalist\nOne agent while you’re there, three specialists while you’re away?\nWhich corrections belong in memory and which belong in a skill?\nHow LangSmith Engine finds requests that keep going unanswered\nWhat happens when your wearable remembers a conversation I never agreed to record?\nThanks to Deepgram for sponsoring this episode. The offer starts at 03:52.\nFurther reading\nOur first conversation with Harrison\nLangChain’s Series C\nHow LangChain built Raven-1\nOpen SWE\nLangSmith Engine\nChapters\n00:00 Cold open\n00:51 LangChain’s $3B valuation and Raven-1\n03:52 Deepgram\n04:34 LangChain today\n07:01 Agent governance\n08:50 The Series C\n11:35 From tasks to goals\n15:20 Learning from feedback\n18:59 Zero bugs, zero code\n21:07 Agents in meetings\n22:24 The sales agent\n24:42 Company context\n29:07 Open SWE → Robin\n31:26 Writing with AI\n34:41 One generalist or three specialists?\n38:16 Memory and skills\n44:01 Where agents fail\n46:54 How LangSmith Engine spots recurring failures\n49:05 Goals and evals\n54:04 Unmet requests\n55:50 Workday and enterprise\n58:43 Managed agents\n1:03:41 Harness infrastructure\n1:07:48 Tools they use\n1:09:45 Wearable memory\n1:12:26 Recording and consent\n1:14:56 Personal agents\n1:17:17 What comes next?\n1:18:29 Closing thoughts",
+            "lead": "Give an agent a goal. Eliminate every bug in the codebase.\nIt deletes the repo. Zero bugs. How did it do?\nThat’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfectly good draft. You can see every document it read and every tool it called. Can you tell whether anyone published it?\nWe sat down with Harrison Chase and Julia Schottenstein to talk about what they’ve learned",
+            "chars": 2790,
+            "shown": 2790,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "Latent.Space",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "opinion",
+          "metrics": {},
+          "quality": 9,
+          "score": 17.38,
+          "category": "tools",
+          "subcategory": "prompt",
+          "practical": 1,
+          "slug": "2a85a3defbc8",
+          "action": 2,
+          "rank": 12.2,
+          "tags": [
+            "tutorial",
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+          "url": "https://arxiv.org/abs/2612.27143v1",
+          "id": "http://arxiv.org/abs/2612.27143v1",
+          "published": "2026-12-16T18:31:25.000Z",
+          "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we…",
+          "content": {
+            "html": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who is able to decide which variables to measure from a countably infinite collection of potential variables. The agent represents her uncertainty about the causal structure of her environment by means of an exchangeable probability distribution over directed acyclic graphs (DAGs). We show that the exchangeability assumption imposes restrictions on the causal structures to which the agent can assign positive probability, even when her prior has full support under restriction. In particular, with probability one, enlarging any finite set of measured variables by a finite number of additional variables leaves unchanged the directed and bidirected edges of the latent projection among the originally measured variables. For instance, upon learning that the restriction to three variables consists precisely of the chain $X\\dedge T\\dedge Y$, the agent assigns probability one to the existence of another directed path from $X$ to $Y$ which avoids $T$. We also show that if all finite latent projections are almost surely free of bidirected edges, the original DAG is almost surely empty. For finite systems under a random order prior, we obtain bounds on the probability that measuring additional variables removes edges from the projection. Finally, we give conditions under which, for any strictly positive joint distribution of the measured variables, the same finite DAG and the same observational distribution are compatible with positive, negative and zero causal risk differences for a binary treatment and outcome.",
+            "text": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who is able to decide which variables to measure from a countably infinite collection of potential variables. The agent represents her uncertainty about the causal structure of her environment by means of an exchangeable probability distribution over directed acyclic graphs (DAGs). We show that the exchangeability assumption imposes restrictions on the causal structures to which the agent can assign positive probability, even when her prior has full support under restriction. In particular, with probability one, enlarging any finite set of measured variables by a finite number of additional variables leaves unchanged the directed and bidirected edges of the latent projection among the originally measured variables. For instance, upon learning that the restriction to three variables consists precisely of the chain $X\\dedge T\\dedge Y$, the agent assigns probability one to the existence of another directed path from $X$ to $Y$ which avoids $T$. We also show that if all finite latent projections are almost surely free of bidirected edges, the original DAG is almost surely empty. For finite systems under a random order prior, we obtain bounds on the probability that measuring additional variables removes edges from the projection. Finally, we give conditions under which, for any strictly positive joint distribution of the measured variables, the same finite DAG and the same observational distribution are compatible with positive, negative and zero causal risk differences for a binary treatment and outcome.",
+            "lead": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who is able to decide which variables to measure from a countably infinite collection of potential variables. The agent rep",
+            "chars": 1863,
+            "shown": 1863,
+            "truncated": false
+          },
+          "categories": [
+            "math.ST",
+            "cs.AI",
+            "stat.ME",
+            "stat.ML"
+          ],
+          "author": "Mauricio Gonzalez-Soto",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 11.95,
+          "category": "tools",
+          "subcategory": null,
+          "practical": 1,
+          "slug": "9de747921a12",
+          "action": 2,
+          "rank": 9.2,
+          "tags": [
+            "agent",
+            "free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hardware",
+      "label": "AI 硬件",
+      "items": [
+        {
+          "sourceId": "lcz-agent",
+          "sourceName": "抡锤者 Agent 工具",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "tools",
+          "categories": [],
+          "author": "Terry",
+          "id": "3949",
+          "title": "本地模型的能力边界：5070 Ti、4090D 48G 和 Qwen 实际能干哪些活？",
+          "url": "https://lcz.me/topic/3949",
+          "published": "2026-12-17T13:20:00.000Z",
+          "summary": "现在给大家录视频的时候，我两台服务器都开着啊，都在工作。然后你们看到的两张显卡正在发光的那个，是 AMD 的 9700X，加上铭瑄的瑷珈 B850，加上 5070 Ti 16G，加上 4060 Ti 16G，两张显卡组成的一个服务器啊。上面是装了 Windows 11，也装了这个 Ubuntu。我平时如果说我玩游戏的话，或者说我有一些客户的项目要做，需要用到渲染的，那就在这台机器上用 Windows。它大部分时候，我基本上现在是不关机了啊，就是跑这个 Ubuntu。然后上面装了这个本地的大模型，包括 Qwen 3.8 Flash Next 以及 Qwen 4 35B A3B。啊，也装了音频、视频啊、图片大模型，比如说这个 VoxC…",
+          "metrics": {
+            "points": 0,
+            "comments": 1,
+            "views": 57
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>现在给大家录视频的时候，我两台服务器都开着啊，都在工作。然后你们看到的两张显卡正在发光的那个，是 AMD 的 9700X，加上铭瑄的瑷珈 B850，加上 5070 Ti 16G，加上 4060 Ti 16G，两张显卡组成的一个服务器啊。上面是装了 Windows 11，也装了这个 Ubuntu。我平时如果说我玩游戏的话，或者说我有一些客户的项目要做，需要用到渲染的，那就在这台机器上用 Windows。它大部分时候，我基本上现在是不关机了啊，就是跑这个 Ubuntu。然后上面装了这个本地的大模型，包括 Qwen 3.8 Flash Next 以及 Qwen 4 35B A3B。啊，也装了音频、视频啊、图片大模型，比如说这个 VoxCPM、小红书 TTS，然后 H3 Image、Qwen Image，以及这个 MiniMax H3 视频模型。</p>\n<p><img src=\"https://upload.lcz.me/uploads/c1a38389-b893-400b-8b96-a266a01b5003.jpg\" alt=\"本地模型的能力边界封面\" loading=\"lazy\"></p>\n<p>那另外一台在角落的，就本来是放在我右手边的啊，被新的服务器给占了位置。啊，那台是放在桌子底下，放在角落。它还是我的这个老的主力，就是 4090 48G 加上 E5-2666 v3 处理器，啊，加上这个 X99 CD3 的主板。啊，那现在这一台是 7900 XTX，加上 E5-2696 v3，加 128G DDR3。啊，我那个 4090D 48G 那个服务器配的是，呃，64G 的啊，而且是双通道的这个主板啊，它也是 DDR3 的内存。那么现在 AMD 这个为什么没开机？因为最近我的工作绝大部分是用在线模型完成的，我在线模型的额度用不完。啊，在线我是订阅了 GPT 跟这个 Gemini 的 20 美金计划，然后我平时的工作主力就是用 DeepSeek Harness 加上 DeepSeek V4.1 Flash，现在是 1214 版本，它的工作效率也非常不错。</p>\n<p>我现在不是在推进小特的频道吗？就是它前期的这个音频，还是有很多细节问题，它是处理不好，就是没有办法像在线模型那样读得非常流畅。但是呢，最近处理得已经不错了。啊，有些细节的问题我还没有去抠，但是总体上，啊，今天我做视频的时候，它已经可以一次成型了。也包括这个配图、画面，它基本上就可以一次成型，就不需要再改了。那之前我用这个什么 Gemini 加上 Antigravity，或者用这个 GPT-6.3 Astra 加上 Codex 来做的话，它最终讲实话，就是做过多少轮之后，可能说一开始它们的表现并不比 DeepSeek 差，甚至比 DeepSeek 的表现还好一点。但是你一旦要抠细节，这个讲实话还是 DeepSeek 它的一次性成功率要更高一点。</p>\n<p>当然了，这个只是我个人的喜好。就是说基础能力，这三个组合，应该说 GPT 的组合跟这个 DeepSeek 是差不多的，然后 Gemini 加上 Antigravity，它是能力上要稍微差一点。不过我的这个 Gemini 订阅计划，因为我订的是 20 美金的嘛，我没有什么高级模型。啊，我只能用到 Neon，用到这个 Hydrogen，就这两个模型可能说并不能代表谷歌最强大的实力啊。</p>\n<p><img src=\"https://upload.lcz.me/uploads/55c87cd8-50c3-4fd2-a7df-4bf7bd8a9900.jpg\" alt=\"AI 视频制作工作流（AI 示意图）\" loading=\"lazy\"></p>\n<p>那讲一下我在这个本地部署的这个感受。就是说实话，AMD 的显卡是暂时歇菜，刚才不是说了吗？第一是因为在线模型我用得多，因为我现在是处于一个打样的阶段，要把这个生产流程、把 Skill 全部给固定下来。这个过程肯定是要用在线的模型，本地模型是不行的。有很多能力，呃，本地模型现在也不行，比如说它的多模态能力，就识图它的准确率，呃，识视频的准确率，包括说这个它的效率。那么现在本地的这个 Qwen 4 35B A3B，或者 Qwen 3.8 Flash Next，它们在这方面是不行的。另外就是有些工作啊，需要用到这个 computer use，就操作浏览器。那这一块它也是不行的，就本地模型。</p>\n<p>但我们可以期待一下，可能说很快会发布这个 Qwen 4 27B 或者 Qwen 4.0 Flash。我个人估计啊，就是你本地模型如果说就想在这一块能够替代这个在线模型，怎么着也得等到 Qwen 4.0 Flash 上这个 125B A6B 的模型。就如果模型尺寸相对于 3.8 Flash 不变的话，那它随着这个 Qwen 4 架构的变化，随着这个底座的进步，它是有可能能取代在线模型的工作。就如果指望 Qwen 4 35B A3B 这样的小模型，或者 Qwen 4 27B 啊，假设它发布了，指望这种小模型是不行的，因为这个东西跟知识库还真有关系。</p>\n<p>啊，那么两台 N 卡的服务器啊，我都是开着。就是 AMD 的显卡呢，它讲实话，现在生成音频也好，还是生成视频也好，或者图片也好，啊，它生成的质量跟 N 卡是没有区别的，但是它的效率啊，确实是跟 N 卡是不能比。加上我已经有 3 张 N 卡了，所以说，呃，从这个入门级的，到这个中端，到这个相对专业一点的，这些卡我都有，那我就没有必要在 AMD 的显卡上面去折腾。就如果说我的生产任务特别巨大、特别繁重，我可能会把 AMD 的显卡开起来，让它也来跑这个 MiniMax H3，或者跑 H3 Image，或者跑这个 VoxCPM、小红书 TTS。但是现在就是两台服务器已经完全够我用了，而且实际上 4060 Ti 16G 我基本上没有用过啊，我用的都是 5070 Ti 跟这个 4090D 48G 两张显卡。</p>\n<p>诶，这里要讲一讲这个体验。就是说实话，因为之前呢，当我非常需要显卡的能力的时候，就尤其需要它的强算力，需要它的这个大带宽，需要大显存的时候，那个时候我对这个 4090 48G 它的这个噪音，就是这个涡轮卡、魔改卡的噪音，我本人是可以接受的，我并不觉得它特别吵。现在有了这个 5070 Ti，你如果对比的话，这个体验差距还是蛮大的。你之前呢，有很多事情这个 5070 Ti 肯定是干不了的，比如说在 LTX 2.0 还是 2.3，是吧，5070 Ti 你就装不下这个权重，你要用这个内存作为缓存。如果说你不是 DDR5 的平台，啊，即便你是 DDR5 的平台，那体验其实也不怎么好。如果不是 DDR5 的平台，那体验那简直就是糟糕至极。它在这个跑视频这一块，它就直接玩不了，就只能用 4090D 48G 来跑。</p>\n<p><img src=\"https://upload.lcz.me/uploads/1fc3abed-5427-4761-8a26-15dee18f75aa.jpg\" alt=\"开放式与涡轮式显卡散热（AI 示意图）\" loading=\"lazy\"></p>\n<p>但是现在讲实话，在我用这个 MiniMax H3 来做视频片段的时候，它在绝大部分的情况下，这张 5070 Ti 它跑出来的速度跟这个 4090 48G 是相差不大的。再加上它安静，完全没有噪音，所以说，呃，我在最近的视频中给大家推荐的都是，你尽量上 50 系列的。而且它性价比最高的就是 5070 Ti 16G。5080，如果说你不在意这个价格高一点的话，它的性价比也非常不错。因为它现在在本地跑这个大模型能力也很强，是吧，AI 音视频、画图，它是完全覆盖，效率很高。然后它的功耗也不高，300 瓦。你哪怕是放两张，是吧，像我这个主板本身就支持两张，我的这个机箱就比较大，完全不需要用什么转接线，就直接两张显卡怼上去，那它的效率就非常高。</p>\n<p>而且这两张 50 系列的卡，是吧，像我是 9,000 多块钱啊，不到一万，买的这个京东自营的二手。新卡的话，实际上二线也就一万一，你两张卡也就两万二，那比这个什么 4090 或者 4090D 48G 便宜一万块钱呢，甚至这个价格跟这个 4090 24G 成色比较好的二手卡是差不多的。但是它是双卡 TP 跑这个 27B 模型，还是说跑两个 MiniMax H3 实例，或者说是跑这个什么 Strata、Basalt 这些新的推理框架，跑 MoE 大模型，Qwen 3.8 Flash Next 或者 Qwen 4 35B A3B，它的表现都是非常好的，就几乎是没有短板的。…</p>",
+            "text": "现在给大家录视频的时候，我两台服务器都开着啊，都在工作。然后你们看到的两张显卡正在发光的那个，是 AMD 的 9700X，加上铭瑄的瑷珈 B850，加上 5070 Ti 16G，加上 4060 Ti 16G，两张显卡组成的一个服务器啊。上面是装了 Windows 11，也装了这个 Ubuntu。我平时如果说我玩游戏的话，或者说我有一些客户的项目要做，需要用到渲染的，那就在这台机器上用 Windows。它大部分时候，我基本上现在是不关机了啊，就是跑这个 Ubuntu。然后上面装了这个本地的大模型，包括 Qwen 3.8 Flash Next 以及 Qwen 4 35B A3B。啊，也装了音频、视频啊、图片大模型，比如说这个 VoxCPM、小红书 TTS，然后 H3 Image、Qwen Image，以及这个 MiniMax H3 视频模型。\n那另外一台在角落的，就本来是放在我右手边的啊，被新的服务器给占了位置。啊，那台是放在桌子底下，放在角落。它还是我的这个老的主力，就是 4090 48G 加上 E5-2666 v3 处理器，啊，加上这个 X99 CD3 的主板。啊，那现在这一台是 7900 XTX，加上 E5-2696 v3，加 128G DDR3。啊，我那个 4090D 48G 那个服务器配的是，呃，64G 的啊，而且是双通道的这个主板啊，它也是 DDR3 的内存。那么现在 AMD 这个为什么没开机？因为最近我的工作绝大部分是用在线模型完成的，我在线模型的额度用不完。啊，在线我是订阅了 GPT 跟这个 Gemini 的 20 美金计划，然后我平时的工作主力就是用 DeepSeek Harness 加上 DeepSeek V4.1 Flash，现在是 1214 版本，它的工作效率也非常不错。\n我现在不是在推进小特的频道吗？就是它前期的这个音频，还是有很多细节问题，它是处理不好，就是没有办法像在线模型那样读得非常流畅。但是呢，最近处理得已经不错了。啊，有些细节的问题我还没有去抠，但是总体上，啊，今天我做视频的时候，它已经可以一次成型了。也包括这个配图、画面，它基本上就可以一次成型，就不需要再改了。那之前我用这个什么 Gemini 加上 Antigravity，或者用这个 GPT-6.3 Astra 加上 Codex 来做的话，它最终讲实话，就是做过多少轮之后，可能说一开始它们的表现并不比 DeepSeek 差，甚至比 DeepSeek 的表现还好一点。但是你一旦要抠细节，这个讲实话还是 DeepSeek 它的一次性成功率要更高一点。\n当然了，这个只是我个人的喜好。就是说基础能力，这三个组合，应该说 GPT 的组合跟这个 DeepSeek 是差不多的，然后 Gemini 加上 Antigravity，它是能力上要稍微差一点。不过我的这个 Gemini 订阅计划，因为我订的是 20 美金的嘛，我没有什么高级模型。啊，我只能用到 Neon，用到这个 Hydrogen，就这两个模型可能说并不能代表谷歌最强大的实力啊。\n那讲一下我在这个本地部署的这个感受。就是说实话，AMD 的显卡是暂时歇菜，刚才不是说了吗？第一是因为在线模型我用得多，因为我现在是处于一个打样的阶段，要把这个生产流程、把 Skill 全部给固定下来。这个过程肯定是要用在线的模型，本地模型是不行的。有很多能力，呃，本地模型现在也不行，比如说它的多模态能力，就识图它的准确率，呃，识视频的准确率，包括说这个它的效率。那么现在本地的这个 Qwen 4 35B A3B，或者 Qwen 3.8 Flash Next，它们在这方面是不行的。另外就是有些工作啊，需要用到这个 computer use，就操作浏览器。那这一块它也是不行的，就本地模型。\n但我们可以期待一下，可能说很快会发布这个 Qwen 4 27B 或者 Qwen 4.0 Flash。我个人估计啊，就是你本地模型如果说就想在这一块能够替代这个在线模型，怎么着也得等到 Qwen 4.0 Flash 上这个 125B A6B 的模型。就如果模型尺寸相对于 3.8 Flash 不变的话，那它随着这个 Qwen 4 架构的变化，随着这个底座的进步，它是有可能能取代在线模型的工作。就如果指望 Qwen 4 35B A3B 这样的小模型，或者 Qwen 4 27B 啊，假设它发布了，指望这种小模型是不行的，因为这个东西跟知识库还真有关系。\n啊，那么两台 N 卡的服务器啊，我都是开着。就是 AMD 的显卡呢，它讲实话，现在生成音频也好，还是生成视频也好，或者图片也好，啊，它生成的质量跟 N 卡是没有区别的，但是它的效率啊，确实是跟 N 卡是不能比。加上我已经有 3 张 N 卡了，所以说，呃，从这个入门级的，到这个中端，到这个相对专业一点的，这些卡我都有，那我就没有必要在 AMD 的显卡上面去折腾。就如果说我的生产任务特别巨大、特别繁重，我可能会把 AMD 的显卡开起来，让它也来跑这个 MiniMax H3，或者跑 H3 Image，或者跑这个 VoxCPM、小红书 TTS。但是现在就是两台服务器已经完全够我用了，而且实际上 4060 Ti 16G 我基本上没有用过啊，我用的都是 5070 Ti 跟这个 4090D 48G 两张显卡。\n诶，这里要讲一讲这个体验。就是说实话，因为之前呢，当我非常需要显卡的能力的时候，就尤其需要它的强算力，需要它的这个大带宽，需要大显存的时候，那个时候我对这个 4090 48G 它的这个噪音，就是这个涡轮卡、魔改卡的噪音，我本人是可以接受的，我并不觉得它特别吵。现在有了这个 5070 Ti，你如果对比的话，这个体验差距还是蛮大的。你之前呢，有很多事情这个 5070 Ti 肯定是干不了的，比如说在 LTX 2.0 还是 2.3，是吧，5070 Ti 你就装不下这个权重，你要用这个内存作为缓存。如果说你不是 DDR5 的平台，啊，即便你是 DDR5 的平台，那体验其实也不怎么好。如果不是 DDR5 的平台，那体验那简直就是糟糕至极。它在这个跑视频这一块，它就直接玩不了，就只能用 4090D 48G 来跑。\n但是现在讲实话，在我用这个 MiniMax H3 来做视频片段的时候，它在绝大部分的情况下，这张 5070 Ti 它跑出来的速度跟这个 4090 48G 是相差不大的。再加上它安静，完全没有噪音，所以说，呃，我在最近的视频中给大家推荐的都是，你尽量上 50 系列的。而且它性价比最高的就是 5070 Ti 16G。5080，如果说你不在意这个价格高一点的话，它的性价比也非常不错。因为它现在在本地跑这个大模型能力也很强，是吧，AI 音视频、画图，它是完全覆盖，效率很高。然后它的功耗也不高，300 瓦。你哪怕是放两张，是吧，像我这个主板本身就支持两张，我的这个机箱就比较大，完全不需要用什么转接线，就直接两张显卡怼上去，那它的效率就非常高。\n而且这两张 50 系列的卡，是吧，像我是 9,000 多块钱啊，不到一万，买的这个京东自营的二手。新卡的话，实际上二线也就一万一，你两张卡也就两万二，那比这个什么 4090 或者 4090D 48G 便宜一万块钱呢，甚至这个价格跟这个 4090 24G 成色比较好的二手卡是差不多的。但是它是双卡 TP 跑这个 27B 模型，还是说跑两个 MiniMax H3 实例，或者说是跑这个什么 Strata、Basalt 这些新的推理框架，跑 MoE 大模型，Qwen 3.8 Flash Next 或者 Qwen 4 35B A3B，它的表现都是非常好的，就几乎是没有短板的。…",
+            "lead": "现在给大家录视频的时候，我两台服务器都开着啊，都在工作。然后你们看到的两张显卡正在发光的那个，是 AMD 的 9700X，加上铭瑄的瑷珈 B850，加上 5070 Ti 16G，加上 4060 Ti 16G，两张显卡组成的一个服务器啊。上面是装了 Windows 11，也装了这个 Ubuntu。我平时如果说我玩游戏的话，或者说我有一些客户的项目要做，需要用到渲染的，那就在这台机器上用 Windows。它大部分时候，我基本上现在是不关机了啊，就是跑这个 Ubuntu。然后上面装了这个本地的大模型，包括 Qwen 3.8 Flash Next 以及 Qwen 4 35B A3B。啊，也装了音频、视频啊、图片大模型，比如说这个 VoxCPM、小红书 TTS，然后 H3 Image、Qwen Image，以及这个 MiniMax H3 视频模型。\n那另外一台在角落的，就本来是放在我右手边的啊，被新的服务器给占了位置。啊，那台是放在桌子底下，放在角落。它还是我的这个老的主力，就是 4090 48G 加上 E5-266",
+            "chars": 4133,
+            "shown": 3177,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 19.22,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "b1a2e6bb7047",
+          "action": 6,
+          "rank": 17.6,
+          "tags": [
+            "hardware",
+            "local",
+            "generate",
+            "money"
+          ]
+        },
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "馨歆",
+          "id": "3944",
+          "title": "【16GB 显存续测】更新mtp spec=8 Decode速度又创新高！Basalt v0.8.0 又更新了！三代同机 38 项深度横评（16K→1M / 1–20 路并发 / Swift-Qwen4 / 82GB IQ3）+ doctor / gpu-plan 实测体验",
+          "url": "https://lcz.me/topic/3944",
+          "published": "2026-12-17T08:10:30.765Z",
+          "summary": "接前几篇同机系列实测（ v0.7.1 → v0.7.2 → v0.7.3 → Swift-Qwen4 → 82GB Qwen3.8-FN IQ3_XXS ），Basalt 刚放出了 v0.8.0 （commit bb70ebecd4 ，116 位贡献者合入）。 看完 Release Notes 发现这波更新体量非常大——一边把 Qwen4 / Qwen3.8-FN 的 NVFP4 Prefill、宽窗口 DFlash 2、AVX2 CPU 核、Windows 锁页防 OOM 全部再抠了一轮，另一边把 工程化运维短板 （ basalt doctor 、 config check 、 --gpu-plan 显存干跑、 OpenAPI…",
+          "metrics": {
+            "points": 0,
+            "comments": 3,
+            "views": 130
+          },
+          "excellent": true,
+          "content": {
+            "html": "<hr><p>接前几篇同机系列实测（<code>v0.7.1 → v0.7.2 → v0.7.3 → Swift-Qwen4 → 82GB Qwen3.8-FN IQ3_XXS</code>），Basalt 刚放出了<strong>v0.8.0</strong>（commit<code>bb70ebecd4</code>，116 位贡献者合入）。</p>\n<p>看完 Release Notes 发现这波更新体量非常大——一边把<strong>Qwen4 / Qwen3.8-FN 的 NVFP4 Prefill、宽窗口 DFlash 2、AVX2 CPU 核、Windows 锁页防 OOM</strong>全部再抠了一轮，另一边把<strong>工程化运维短板</strong>（<code>basalt doctor</code>、<code>config check</code>、<code>--gpu-plan</code>显存干跑、<code>OpenAPI 3.1</code>、在线清缓存）一口气补齐了，顺带还上线了<strong>v3 分卷包</strong>和<strong>DeepSeek-V4.1 原生 MXFP8/BF16 支持</strong>。</p>\n<p>在同一台<strong>RTX 5060 Ti 16GB + 老 X99（E5-2686 v4 AVX2 / PCIe 3.0 x8 / 112GB DDR3）</strong>上，严格沿用前几篇的同参数、同语料、同<code>seed=42</code>，连跑了整整<strong>38 项同口径对照</strong>（涵盖双生产模型基准、单路<code>16K → 1M</code>超长上下文、<code>4K / 16K × 1–20</code>路高并发、<code>--gpu-plan</code>干跑与全栈服务端冒烟）。</p>\n<p>先把最核心的结论摆在前面，方便大家一眼拍板要不要升：</p>\n<h3>一句话总评（“无短板全线提升”！）</h3>\n<ul><li><strong>最大惊喜——单卡 16GB 首次破 500 tok/s！</strong>：默认<code>spec=8</code>零魔改下，<code>4K 16x prose</code>实时总吞吐从 v0.7.3 的<code>387.0</code>直接飙到<strong><code>498.0 tok/s</code>（+28.7%），峰值首次冲破<code>514 tok/s</code>！</strong><code>16K 20x prose</code>暴涨<strong>+29.5%</strong>冲上<strong><code>417.5 tok/s</code>（峰 470）</strong>；结构化并发（<code>structured</code>）更是全线起飞（<code>4K 20x +33.3%</code>、<code>16K 12x +31.3%</code>、<code>16K 16x +41.5%</code>）！</li><li><strong>抹平了 v0.7.3 唯一的遗憾</strong>：上篇我们如实测出过 v0.7.3 升 16-bit Decode 激活后，1–4 路低并发比 v0.7.2 略慢 4%–8%；<strong>v0.8.0 在保留 16-bit 高精度的前提下，一口气把 1–6 路全线拉高 +13% ～ +26%</strong>（<code>4K 1x</code>从<code>104.5 → 132.0</code>，<code>4K 4x</code>从<code>231.0 → 292.0</code>，大幅反超 v0.7.2！）。</li><li><strong>单路 16K → 1M 超长上下文全面提速</strong>：<code>64K</code>Prefill 冲到<code>9,546 t/s (+9.3%)</code>、Decode<code>130.8 t/s (+7.5%)</code>；<strong><code>768K</code>Prefill 暴涨 +26.1%（TTFT 142.4s → 113.0s，整整快了 29.4 秒！）</strong>；<code>512K</code>Decode 重回破百（<code>101.9 t/s</code>）；<strong><code>1M</code>极限上下文</strong>TTFT 缩到<strong><code>215.0s</code></strong>（比 v0.7.2 累计快了<strong>30.2 秒</strong>），Decode 升至<strong><code>70.9 t/s</code>(+6.5%)</strong>，热专家命中率还从<code>77.5%</code>跳到<strong><code>84.7%</code>(+7.2pt)</strong>！</li><li><strong>双主力模型基准零回归全绿</strong>：<strong>Swift-Qwen4-35B</strong><code>pp16K / pp64K</code>双双<strong>破万</strong>（<code>10,435 / 10,582 t/s</code>），日常主力 MTP 验证耗时实降<strong>-11.7%</strong>；昨天刚测的 81.6 GiB<strong>Qwen3.8-FN IQ3_XXS</strong>吃满新版 AVX2 8-token IQ 核 + 额外挤出 74 个 VRAM 槽，<code>tg prose</code>提升<strong>+9.9%</strong>！</li></ul>\n<hr><h3>一、Basalt v0.8.0 到底更新了什么？（精简划重点）</h3>\n<p><img src=\"https://upload.lcz.me/uploads/909dd084-1edc-4f8b-a833-3bd89b6f0955.png\" alt=\"Basalt v0.8.0 核心更新全景与升级速查\" loading=\"lazy\"></p>\n<ol><li><p><strong>引擎与内核提速（直接兑现为下面的实测涨幅）</strong></p><ul><li><strong>NVFP4 长提示词 Prefill 加速</strong>：<code>--kv nvfp4</code>启用 direct-decode split-D 注意力 + 融合 BF16 K/V 追加，32K 以上提示词自动走 split-D。</li></ul></li><li><strong>Decode / Batched DFlash 2 / MTP 微架构精调</strong>：宽窗口 batched DFlash 2 hyper-connection 路径 +<code>x2048</code>pair kernel；Sliced Q8 MMA 预取流水线；int8 LM head 按 bit-plane 存放+精确 6-bit 筛查；<code>gdn_commit_lazy</code>延后至 routed experts 之后避免抢 SM；block drafter 阈值放宽至<code>0.7</code>；MTP 草稿词表精简为 Qwen4 最常用 24,000 token。</li><li><strong>Prompt Lookup 跳过期间持续学习</strong>：复制/改写密集型流量在跳过 drafter 时不再冻结 batch policy（官方 5090 实测此类场景提速约<strong>+25%</strong>）。</li><li><strong>AVX2 CPU 8-token IQ 内核</strong>：减少寄存器溢出，直接给老 Xeon / 无 AVX-512 平台的超大混合内存 MoE 续命提速。</li><li><strong>Windows 锁页防 OOM</strong>：累计 host-VMM 锁页封顶 WDDM 物理内存 50%，终结 Windows 下偶发的<code>cudaMemGetInfo</code>OOM；单卡 page-locked expert complement 45% 上限并保留 lend 区域；<code>--ple-io ram</code>跨副本共享表；默认 VRAM 预留调整为 544 MiB（仅满卡分配失败时保底）。</li><li><p><strong>诊断体检、配置校验与显存干跑规划</strong></p><ul><li><strong><code>basalt doctor [--json]</code></strong>&amp;<strong><code>basalt config check FILE [--json]</code></strong>：启动前检查驱动（需 R580+）、GPU、cuBLAS、<code>uv.lock</code>依赖、模型路径与配置键；配置非法直接以退出码<strong>78</strong>拒绝启动，不再无限重启死循环（像以前<code>--max-context 8k</code>被静默解析成<code>8</code>的坑彻底封堵）。</li></ul></li><li><strong><code>--gpu-plan</code>显存/内存干跑</strong>：不用加载几十 GB 权重，几秒钟调用与真实启动完全一致的布局算法，精准算出每卡权重/KV/热专家槽与各 KV 格式的最大可启动上下文（官方实测误差 &lt; 75–220 MiB），还支持<code>--plan-reclaim-mib</code>算热切换余量。</li><li><strong><code>--kv-pool full | N</code></strong>：从布尔开关升级为 token 下限控制（<code>on</code>默认弹性、<code>full</code>满额锁定、<code>N</code>如<code>32k</code>指定保底 token 数）。</li><li><p><strong>服务端 API、Web 控制台与大模型生态</strong></p><ul><li>内置<strong>OpenAPI 3.1</strong>（<code>GET /openapi.json</code>、<code>/docs</code>、<code>/redoc</code>，免 API Key）；新增<code>--web-host</code>/<code>--web-port</code>分离控制台与 API 端口（方便内网穿透只暴露 API）；新增<strong><code>POST /v1/cache/clear</code></strong>在线清 RAM/磁盘对话缓存；新增<code>--max-loaded-models</code>（多卡分卡）、<code>--max-queue</code>(429) /<code>--queue-timeout</code>(503)。</li></ul></li><li>服务端 Python 流式解析器全面线性化，对话 KV 前缀哈希提速<strong>31×–266×</strong>；Web 控制台新增<strong>Stats</strong>统计图表页与多语言原地切换；<code>/v1/models</code>正式输出每个模型的<code>kv</code>与<code>reasoning.default_effort</code>。</li><li>新增<strong>v3 分卷<code>.basalt</code>（默认 480 GB 自动切分）</strong></li></ol>",
+            "text": "接前几篇同机系列实测（ v0.7.1 → v0.7.2 → v0.7.3 → Swift-Qwen4 → 82GB Qwen3.8-FN IQ3_XXS ），Basalt 刚放出了 v0.8.0 （commit bb70ebecd4 ，116 位贡献者合入）。\n看完 Release Notes 发现这波更新体量非常大——一边把 Qwen4 / Qwen3.8-FN 的 NVFP4 Prefill、宽窗口 DFlash 2、AVX2 CPU 核、Windows 锁页防 OOM 全部再抠了一轮，另一边把 工程化运维短板 （ basalt doctor 、 config check 、 --gpu-plan 显存干跑、 OpenAPI 3.1 、在线清缓存）一口气补齐了，顺带还上线了 v3 分卷包 和 DeepSeek-V4.1 原生 MXFP8/BF16 支持 。\n在同一台 RTX 5060 Ti 16GB + 老 X99（E5-2686 v4 AVX2 / PCIe 3.0 x8 / 112GB DDR3） 上，严格沿用前几篇的同参数、同语料、同 seed=42 ，连跑了整整 38 项同口径对照 （涵盖双生产模型基准、单路 16K → 1M 超长上下文、 4K / 16K × 1–20 路高并发、 --gpu-plan 干跑与全栈服务端冒烟）。\n先把最核心的结论摆在前面，方便大家一眼拍板要不要升：\n一句话总评（“无短板全线提升”！）\n最大惊喜——单卡 16GB 首次破 500 tok/s！ ：默认 spec=8 零魔改下， 4K 16x prose 实时总吞吐从 v0.7.3 的 387.0 直接飙到 498.0 tok/s （+28.7%），峰值首次冲破 514 tok/s ！ 16K 20x prose 暴涨 +29.5% 冲上 417.5 tok/s （峰 470） ；结构化并发（ structured ）更是全线起飞（ 4K 20x +33.3% 、 16K 12x +31.3% 、 16K 16x +41.5% ）！\n抹平了 v0.7.3 唯一的遗憾 ：上篇我们如实测出过 v0.7.3 升 16-bit Decode 激活后，1–4 路低并发比 v0.7.2 略慢 4%–8%； v0.8.0 在保留 16-bit 高精度的前提下，一口气把 1–6 路全线拉高 +13% ～ +26% （ 4K 1x 从 104.5 → 132.0 ， 4K 4x 从 231.0 → 292.0 ，大幅反超 v0.7.2！）。\n单路 16K → 1M 超长上下文全面提速 ： 64K Prefill 冲到 9,546 t/s (+9.3%) 、Decode 130.8 t/s (+7.5%) ； 768K Prefill 暴涨 +26.1%（TTFT 142.4s → 113.0s，整整快了 29.4 秒！） ； 512K Decode 重回破百（ 101.9 t/s ）； 1M 极限上下文 TTFT 缩到 215.0s （比 v0.7.2 累计快了 30.2 秒 ），Decode 升至 70.9 t/s (+6.5%) ，热专家命中率还从 77.5% 跳到 84.7% (+7.2pt) ！\n双主力模型基准零回归全绿 ： Swift-Qwen4-35B pp16K / pp64K 双双 破万 （ 10,435 / 10,582 t/s ），日常主力 MTP 验证耗时实降 -11.7% ；昨天刚测的 81.6 GiB Qwen3.8-FN IQ3_XXS 吃满新版 AVX2 8-token IQ 核 + 额外挤出 74 个 VRAM 槽， tg prose 提升 +9.9% ！\n一、Basalt v0.8.0 到底更新了什么？（精简划重点）\n引擎与内核提速（直接兑现为下面的实测涨幅）\nNVFP4 长提示词 Prefill 加速 ： --kv nvfp4 启用 direct-decode split-D 注意力 + 融合 BF16 K/V 追加，32K 以上提示词自动走 split-D。\nDecode / Batched DFlash 2 / MTP 微架构精调 ：宽窗口 batched DFlash 2 hyper-connection 路径 + x2048 pair kernel；Sliced Q8 MMA 预取流水线；int8 LM head 按 bit-plane 存放+精确 6-bit 筛查； gdn_commit_lazy 延后至 routed experts 之后避免抢 SM；block drafter 阈值放宽至 0.7 ；MTP 草稿词表精简为 Qwen4 最常用 24,000 token。\nPrompt Lookup 跳过期间持续学习 ：复制/改写密集型流量在跳过 drafter 时不再冻结 batch policy（官方 5090 实测此类场景提速约 +25% ）。\nAVX2 CPU 8-token IQ 内核 ：减少寄存器溢出，直接给老 Xeon / 无 AVX-512 平台的超大混合内存 MoE 续命提速。\nWindows 锁页防 OOM ：累计 host-VMM 锁页封顶 WDDM 物理内存 50%，终结 Windows 下偶发的 cudaMemGetInfo OOM；单卡 page-locked expert complement 45% 上限并保留 lend 区域； --ple-io ram 跨副本共享表；默认 VRAM 预留调整为 544 MiB（仅满卡分配失败时保底）。\n诊断体检、配置校验与显存干跑规划\nbasalt doctor [--json] & basalt config check FILE [--json] ：启动前检查驱动（需 R580+）、GPU、cuBLAS、 uv.lock 依赖、模型路径与配置键；配置非法直接以退出码 78 拒绝启动，不再无限重启死循环（像以前 --max-context 8k 被静默解析成 8 的坑彻底封堵）。\n--gpu-plan 显存/内存干跑 ：不用加载几十 GB 权重，几秒钟调用与真实启动完全一致的布局算法，精准算出每卡权重/KV/热专家槽与各 KV 格式的最大可启动上下文（官方实测误差 < 75–220 MiB），还支持 --plan-reclaim-mib 算热切换余量。\n--kv-pool full | N ：从布尔开关升级为 token 下限控制（ on 默认弹性、 full 满额锁定、 N 如 32k 指定保底 token 数）。\n服务端 API、Web 控制台与大模型生态\n内置 OpenAPI 3.1 （ GET /openapi.json 、 /docs 、 /redoc ，免 API Key）；新增 --web-host / --web-port 分离控制台与 API 端口（方便内网穿透只暴露 API）；新增 POST /v1/cache/clear 在线清 RAM/磁盘对话缓存；新增 --max-loaded-models （多卡分卡）、 --max-queue (429) / --queue-timeout (503)。\n服务端 Python 流式解析器全面线性化，对话 KV 前缀哈希提速 31×–266× ；Web 控制台新增 Stats 统计图表页与多语言原地切换； /v1/models 正式输出每个模型的 kv 与 reasoning.default_effort 。\n新增 v3 分卷 .basalt （默认 480 GB 自动切分）",
+            "lead": "接前几篇同机系列实测（ v0.7.1 → v0.7.2 → v0.7.3 → Swift-Qwen4 → 82GB Qwen3.8-FN IQ3_XXS ），Basalt 刚放出了 v0.8.0 （commit bb70ebecd4 ，116 位贡献者合入）。\n看完 Release Notes 发现这波更新体量非常大——一边把 Qwen4 / Qwen3.8-FN 的 NVFP4 Prefill、宽窗口 DFlash 2、AVX2 CPU 核、Windows 锁页防 OOM 全部再抠了一轮，另一边把 工程化运维短板 （ basalt doctor 、 config check 、 --gpu-plan 显存干跑、 OpenAPI 3.1 、在线清缓存）一口气补齐了，顺带还上线了 v3 分卷包 和 DeepSeek-V4.1 原生 MXFP8/BF16 支持 。\n在同一台 RTX 5060 Ti 16GB + 老 X99（E5-2686 v4 AVX2 / PCIe 3.0 x8 / 112GB DDR3） ",
+            "chars": 11379,
+            "shown": 3199,
+            "truncated": true
+          },
+          "quality": 12,
+          "score": 16.89,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 2,
+          "slug": "c2a9ffed2e98",
+          "action": 3,
+          "rank": 16.8,
+          "tags": [
+            "benchmark",
+            "lowspec"
+          ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "github-actions[bot]",
+          "id": "486489467",
+          "title": "llama.cpp b13418 发布",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13418",
+          "published": "2026-12-17T14:19:32.000Z",
+          "summary": "CUDA: avoid J=32 MMQ register spills on RDNA3 (#31751) hip : avoid RDNA3 MMQ spills in the J=32 kernel hip : use a constexpr unroll count for the J=32 MMQ loop Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ub…",
+          "content": {
+            "html": "<p>&lt;details open&gt;</p>\n<p>CUDA: avoid J=32 MMQ register spills on RDNA3 (#31751)</p>\n<ul><li>hip : avoid RDNA3 MMQ spills in the J=32 kernel</li></ul>\n<ul><li>hip : use a constexpr unroll count for the J=32 MMQ loop</li></ul>\n<p>&lt;/details&gt;</p>\n<p><strong>Website:</strong></p>\n<ul><li>&lt;https://llama.app&gt;</li></ul>\n<p><strong>Attestations:</strong></p>\n<ul><li>&lt;https://github.com/ggml-org/llama.cpp/attestations/82889200&gt;</li></ul>\n<p><strong>macOS/iOS:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-macos-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">macOS Apple Silicon (arm64)</a></li><li>macOS Apple Silicon (arm64, KleidiAI enabled)<a href=\"https://github.com/ggml-org/llama.cpp/pull/23780\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-xcframework.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">iOS XCFramework</a></li></ul>\n<p><strong>Linux:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 24.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-26.04-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-zdnn-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (zDNN)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-vulkan-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-vulkan-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/cudart-llama-b13418-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.8 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/cudart-llama-b13418-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/cudart-llama-b13418-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-rocm-10.0-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (ROCm 10.0)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-openvino-2026.5.1-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-sycl-fp32-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP32)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-ubuntu-sycl-fp16-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP16)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-linux-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Android:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-android-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-android-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Windows:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-win-cpu-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-win-cpu-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-win-opencl-adreno-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (OpenCL Adreno)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/cudart-llama-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.4 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/cudart-llama-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/cudart-llama-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-win-vulkan-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-win-vulkan-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-win-openvino-2026.5.1-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-win-sycl-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (SYCL)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-bin-win-rocm-10.0-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (ROCm 10.0)</a></li></ul>\n<p><strong>openEuler:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/pull/23705\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li>openEuler x86 (310p)</li><li>openEuler x86 (910b, ACL Graph)</li><li>openEuler aarch64 (310p)</li><li>openEuler aarch64 (910b, ACL Graph)</li></ul>\n<p><strong>UI:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13418/llama-b13418-ui.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">UI</a></li></ul>",
+            "text": "CUDA: avoid J=32 MMQ register spills on RDNA3 (#31751)\nhip : avoid RDNA3 MMQ spills in the J=32 kernel\nhip : use a constexpr unroll count for the J=32 MMQ loop\nWebsite:\nAttestations:\nmacOS/iOS:\nmacOS Apple Silicon (arm64)\nmacOS Apple Silicon (arm64, KleidiAI enabled) DISABLED\niOS XCFramework\nLinux:\nUbuntu x64 (CPU)\nUbuntu arm64 (CPU)\nUbuntu 24.04 s390x (CPU)\nUbuntu 26.04 s390x (CPU)\nUbuntu 26.04 s390x (zDNN)\nUbuntu x64 (Vulkan)\nUbuntu arm64 (Vulkan)\nUbuntu x64 (CUDA 12) - CUDA 12.8 libraries\nUbuntu x64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu arm64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu x64 (ROCm 10.0)\nUbuntu x64 (OpenVINO)\nUbuntu x64 (SYCL FP32)\nUbuntu x64 (SYCL FP16)\nLinux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nAndroid:\nAndroid arm64 (CPU)\nAndroid arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nWindows:\nWindows x64 (CPU)\nWindows arm64 (CPU)\nWindows arm64 (OpenCL Adreno)\nWindows x64 (CUDA 12) - CUDA 12.4 DLLs\nWindows x64 (CUDA 13) - CUDA 13.5 DLLs\nWindows arm64 (CUDA 13) - CUDA 13.5 DLLs\nWindows x64 (Vulkan)\nWindows arm64 (Vulkan)\nWindows x64 (OpenVINO)\nWindows x64 (SYCL)\nWindows x64 (ROCm 10.0)\nopenEuler:\nDISABLED\nopenEuler x86 (310p)\nopenEuler x86 (910b, ACL Graph)\nopenEuler aarch64 (310p)\nopenEuler aarch64 (910b, ACL Graph)\nUI:\nUI",
+            "lead": "CUDA: avoid J=32 MMQ register spills on RDNA3 (#31751)\nhip : avoid RDNA3 MMQ spills in the J=32 kernel\nhip : use a constexpr unroll count for the J=32 MMQ loop\nWebsite:\nAttestations:\nmacOS/iOS:\nmacOS Apple Silicon (arm64)\nmacOS Apple Silicon (arm64, KleidiAI enabled) DISABLED\niOS XCFramework\nLinux:\nUbuntu x64 (CPU)\nUbuntu arm64 (CPU)\nUbuntu 24.04 s390x (CPU)\nUbuntu 26.04 s390x (CPU)\nUbuntu 26.04 s390x (zDNN)\nUbuntu x64 (Vulkan)\nUbuntu arm64 (Vulkan)\nUbuntu",
+            "chars": 1462,
+            "shown": 1462,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 20.6,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 1,
+          "slug": "2534f808e728",
+          "action": 3,
+          "rank": 12.8,
+          "tags": [
+            "local",
+            "tutorial"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "label": "本地开源",
+      "items": [
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "sirwang",
+          "id": "3942",
+          "title": "DeepSeek4.1-1216-BF16,本地 64GVRAM+256GRAM+2TSSD部署过程折腾~~~~",
+          "url": "https://lcz.me/topic/3942",
+          "published": "2026-12-17T03:04:25.913Z",
+          "summary": "DS4.1的1216突然就发布了， 个人一直对这个模型有些心底的‘溺爱’，看到 unsloth 发布了它的N多压缩版，而且宣称‘准确度几乎无损失’于是动了心去本地部署一下。 另外，双卡2080TI本地部署QWEN4的我看到其它有人写的很详细了，我就不再赘述了。 昨天新开源的DeepSeek4.1-1216，unsloth的BF16版本，共699G的权重文件。 64G显存+256G内存+2TSSD，4、6、8层的Moe载入，跑起来只有个位数的TOKEN.... [破涕为笑] 一个下午+半个晚上的时间，ChatGpt换了20个session才搞定的部署。 可能很快就有更快的部署方式和更强的性能表现，可玩AI就在于折腾吧。 重点： 4层…",
+          "metrics": {
+            "points": 1,
+            "comments": 15,
+            "views": 381
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>DS4.1的1216突然就发布了， 个人一直对这个模型有些心底的‘溺爱’，看到 unsloth 发布了它的N多压缩版，而且宣称‘准确度几乎无损失’于是动了心去本地部署一下。 另外，双卡2080TI本地部署QWEN4的我看到其它有人写的很详细了，我就不再赘述了。<br><img src=\"https://upload.lcz.me/uploads/10e34717-5429-49ea-83a3-e043019ca72b.jpg\" alt=\"a5543265e5c41f9ae76ec5b3f5a4b25a.jpg\" loading=\"lazy\"><br><img src=\"https://upload.lcz.me/uploads/06ccbcfc-0d2c-469f-8f36-497dcf651a57.jpg\" alt=\"fc32a44e948563d5e6ae190307722390.jpg\" loading=\"lazy\"></p>\n<p>昨天新开源的DeepSeek4.1-1216，unsloth的BF16版本，共699G的权重文件。 64G显存+256G内存+2TSSD，4、6、8层的Moe载入，跑起来只有个位数的TOKEN.... [破涕为笑]</p>\n<p><img src=\"https://upload.lcz.me/uploads/982492df-b1b9-442f-932a-7cfb8886686b.jpeg\" alt=\"image.jpeg\" loading=\"lazy\"></p>\n<p><img src=\"https://upload.lcz.me/uploads/cd8ff6c2-a86e-405c-a53f-ca47a924aa80.jpg\" alt=\"453b14cc63cae58bcac07119fe73c731.jpg\" loading=\"lazy\"></p>\n<p>一个下午+半个晚上的时间，ChatGpt换了20个session才搞定的部署。<br><img src=\"https://upload.lcz.me/uploads/cb60fe9c-8160-47db-aad3-bd99b2bd9050.jpg\" alt=\"2e62ce603cc5ecb26e8215f2362c05ee.jpg\" loading=\"lazy\"></p>\n<p>可能很快就有更快的部署方式和更强的性能表现，可玩AI就在于折腾吧。<br><img src=\"https://upload.lcz.me/uploads/8cc397d9-5a44-4f69-b457-9fb4b70c4e9c.jpeg\" alt=\"image.jpeg\" loading=\"lazy\"><br>重点： 4层/3.8T/S<img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/1f915.png?v=27f1366c859\" alt=\"🤕\" loading=\"lazy\"></p>\n<p><img src=\"https://upload.lcz.me/uploads/b5950abf-3637-4935-8ede-d487770c2d7c.jpeg\" alt=\"image.jpeg\" loading=\"lazy\"></p>\n<p>引用 ChatGPT 6.3对于人生和AI的一些感悟：<br>///////////// **<br>未来有一种能力会变得极其珍贵。<br>在没有推荐、没有奖励、没有观众、没有外界期待的情况下，你依然知道自己想做什么。<br>我会建议人们保留一些无聊的时间。<br>不带耳机地散步，偶尔脱离信息流，允许自己发呆，允许一些奇怪的念头慢慢长出来。<br>不要每一次困惑都立刻询问 AI，也不要每一次产生兴趣都立刻让 AI 为你制定一套学习计划.....<br>**/////////////</p>\n<p>感谢INTEL 提供显卡<br>感谢Deepseek开源模型<br>感谢Unsloth的Dequantization<br>感谢ChatGPT提供了超出API限制的部署方案....</p>\n<p>接下来，我还会继续优化和跟着别人学习这个咋部署下去。如果是DS4的，我还会继续回帖，如果是极度期待的、还未发布的 qwen4-27B，我就另外开帖了。</p>",
+            "text": "DS4.1的1216突然就发布了， 个人一直对这个模型有些心底的‘溺爱’，看到 unsloth 发布了它的N多压缩版，而且宣称‘准确度几乎无损失’于是动了心去本地部署一下。 另外，双卡2080TI本地部署QWEN4的我看到其它有人写的很详细了，我就不再赘述了。\n昨天新开源的DeepSeek4.1-1216，unsloth的BF16版本，共699G的权重文件。 64G显存+256G内存+2TSSD，4、6、8层的Moe载入，跑起来只有个位数的TOKEN.... [破涕为笑]\n一个下午+半个晚上的时间，ChatGpt换了20个session才搞定的部署。\n可能很快就有更快的部署方式和更强的性能表现，可玩AI就在于折腾吧。\n重点： 4层/3.8T/S\n引用 ChatGPT 6.3对于人生和AI的一些感悟：\n///////////// **\n未来有一种能力会变得极其珍贵。\n在没有推荐、没有奖励、没有观众、没有外界期待的情况下，你依然知道自己想做什么。\n我会建议人们保留一些无聊的时间。\n不带耳机地散步，偶尔脱离信息流，允许自己发呆，允许一些奇怪的念头慢慢长出来。\n不要每一次困惑都立刻询问 AI，也不要每一次产生兴趣都立刻让 AI 为你制定一套学习计划.....\n**/////////////\n感谢INTEL 提供显卡\n感谢Deepseek开源模型\n感谢Unsloth的Dequantization\n感谢ChatGPT提供了超出API限制的部署方案....\n接下来，我还会继续优化和跟着别人学习这个咋部署下去。如果是DS4的，我还会继续回帖，如果是极度期待的、还未发布的 qwen4-27B，我就另外开帖了。",
+            "lead": "DS4.1的1216突然就发布了， 个人一直对这个模型有些心底的‘溺爱’，看到 unsloth 发布了它的N多压缩版，而且宣称‘准确度几乎无损失’于是动了心去本地部署一下。 另外，双卡2080TI本地部署QWEN4的我看到其它有人写的很详细了，我就不再赘述了。\n昨天新开源的DeepSeek4.1-1216，unsloth的BF16版本，共699G的权重文件。 64G显存+256G内存+2TSSD，4、6、8层的Moe载入，跑起来只有个位数的TOKEN.... [破涕为笑]\n一个下午+半个晚上的时间，ChatGpt换了20个session才搞定的部署。\n可能很快就有更快的部署方式和更强的性能表现，可玩AI就在于折腾吧。\n重点： 4层/3.8T/S\n引用 ChatGPT 6.3对于人生和AI的一些感悟：\n///////////// **\n未来有一种能力会变得极其珍贵。\n在没有推荐、没有奖励、没有观众、没有外界期待的情况下，你依然知道自己想做什么。\n我会建议人们保留一些无聊的时间。\n不带耳机地散步，偶尔脱离信息流",
+            "chars": 733,
+            "shown": 733,
+            "truncated": false
+          },
+          "quality": 9,
+          "score": 22.55,
+          "category": "local",
+          "subcategory": "weights",
+          "practical": 5,
+          "slug": "55867721c097",
+          "action": 10,
+          "rank": 25,
+          "tags": [
+            "local",
+            "hardware",
+            "lowspec",
+            "free"
+          ]
+        },
+        {
+          "sourceId": "ars-ai",
+          "sourceName": "Ars Technica AI",
+          "title": "Open models had a moment this year: Here's what you need to know about them.",
+          "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+          "id": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+          "published": "2026-12-17T12:00:05.000Z",
+          "summary": "There's no question that open source AI had a moment in 2026. As we enter another year that may bring further development and deployment of open models, it's worth taking stock of what open source AI is and isn't—and what it can and can't offer. Following a few breakthrough moments in late 2025, many companies and ind…",
+          "content": {
+            "html": "<p>There's no question that open source AI had a moment in 2026. As we enter another year that may bring further development and deployment of open models, it's worth taking stock of what open source AI is and isn't—and what it can and can't offer.</p>\n<p>Following a few breakthrough moments in late 2025, many companies and individual developers spent this year using new agentic AI-centric workflows at a large scale, generally with powerful but pricey proprietary models from companies like Anthropic and OpenAI. But by the middle of the year, many of those same companies were realizing that the economics, including the cost of tokens, simply didn't add up.</p>\n<p>Meanwhile, open-weights models—especially those from Chinese frontier labs—started posting benchmarks that put them only slightly behind those proprietary leaders, often at a fraction of the inference cost. Companies started piloting open models, people became ideological about it, and debates emerged over what does and doesn't count as open source.</p>\n<p><a href=\"https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/#comments\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Comments</a></p>",
+            "text": "There's no question that open source AI had a moment in 2026. As we enter another year that may bring further development and deployment of open models, it's worth taking stock of what open source AI is and isn't—and what it can and can't offer.\nFollowing a few breakthrough moments in late 2025, many companies and individual developers spent this year using new agentic AI-centric workflows at a large scale, generally with powerful but pricey proprietary models from companies like Anthropic and OpenAI. But by the middle of the year, many of those same companies were realizing that the economics, including the cost of tokens, simply didn't add up.\nMeanwhile, open-weights models—especially those from Chinese frontier labs—started posting benchmarks that put them only slightly behind those proprietary leaders, often at a fraction of the inference cost. Companies started piloting open models, people became ideological about it, and debates emerged over what does and doesn't count as open source.\nRead full article\nComments",
+            "lead": "There's no question that open source AI had a moment in 2026. As we enter another year that may bring further development and deployment of open models, it's worth taking stock of what open source AI is and isn't—and what it can and can't offer.\nFollowing a few breakthrough moments in late 2025, many companies and individual developers spent this year using new agentic AI-centric workflows at a large scale, generally with powerful but pricey proprietary mo",
+            "chars": 1038,
+            "shown": 1038,
+            "truncated": false
+          },
+          "categories": [
+            "AI",
+            "Features",
+            "agentic AI",
+            "Agentic AI Foundation",
+            "large language models",
+            "Linux Foundation",
+            "Mark Collier",
+            "Mark Surtani",
+            "Ming-Yu Liu",
+            "NVIDIA",
+            "open source",
+            "Open weights AI",
+            "open-weights models",
+            "PyTorch",
+            "red hat",
+            "Stephen Watt"
+          ],
+          "author": "Samuel Axon",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "apps",
+          "metrics": {},
+          "quality": 8,
+          "score": 18.8,
+          "category": "local",
+          "subcategory": "weights",
+          "practical": 1,
+          "slug": "82b4cc9627bf",
+          "action": 1,
+          "rank": 9.6,
+          "tags": [
+            "free"
+          ]
+        },
+        {
+          "sourceId": "hf-blog",
+          "sourceName": "Hugging Face Blog",
+          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "id": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "published": "2026-12-17T00:00:00.000Z",
+          "summary": "Back to Articles Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness Published December 17, 2026 Update on GitHub Upvote 1 Avijit Ghosh evijit hfpolicy Irene Solaiman irenesolaiman hfpolicy Third-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their sa…",
+          "content": {
+            "html": "<main><div><div><div><div><div><div></div></div></div></div></div></div><div><a href=\"https://huggingface.co/blog\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Back to Articles</a></div><h3><a href=\"https://huggingface.co/blog/mapping-evaluation-ecosystem#mapping-the-ai-evaluation-ecosystem-expertise-access-and-openness\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</span></h3><div><div><div><span>Published\nDecember 17, 2026</span></div></div></div><a href=\"https://github.com/huggingface/blog/blob/main/mapping-evaluation-ecosystem.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Update on GitHub</a><div><div><div><a href=\"https://huggingface.co/login?next=%2Fblog%2Fmapping-evaluation-ecosystem\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div>Upvote<div>1</div></div></a></div></div></div><ul><li><a href=\"https://huggingface.co/IJ-Reynolds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/ONsBIwgX4qfJGMTV0rD3q.jpeg\" alt=\"\" loading=\"lazy\"></a></li><li></li></ul><div></div><div><div><div><div><div><span><span><a href=\"https://huggingface.co/evijit\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6413251362e6057cbb6259bd/k8UMg_tnorG_uCXidybZ7.jpeg\" alt=\"Avijit Ghosh's avatar\" loading=\"lazy\"></a></span></span><div><a href=\"https://huggingface.co/evijit\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>Avijit Ghosh</span><div><span><span><span>evijit</span></span></span><div><div></div></div></div></a></div></div></div></div></div></div><div><a href=\"https://huggingface.co/hfpolicy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6413251362e6057cbb6259bd/QG_3ddXXIYQB_pjvmcFCs.jpeg\" alt=\"Hugging Face Policy Team's avatar\" loading=\"lazy\"></a><a href=\"https://huggingface.co/hfpolicy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">hfpolicy</a></div><div><span><span><a href=\"https://huggingface.co/irenesolaiman\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/62543749b777cd32720675c2/EF_KRZO4hTo8TWXOtvc-n.png\" alt=\"Irene Solaiman's avatar\" loading=\"lazy\"></a></span></span><div><a href=\"https://huggingface.co/irenesolaiman\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>Irene Solaiman</span><div><span><span><span>irenesolaiman</span></span></span><div><div></div></div></div></a></div></div><div><a href=\"https://huggingface.co/hfpolicy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6413251362e6057cbb6259bd/QG_3ddXXIYQB_pjvmcFCs.jpeg\" alt=\"Hugging Face Policy Team's avatar\" loading=\"lazy\"></a><a href=\"https://huggingface.co/hfpolicy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">hfpolicy</a></div><div><div><div><div><div><span></span><div></div></div></div></div></div></div><p>Third-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation tools has enabled a broader community of researchers to assess model capabilities, investigate potential harms and develop safeguards tailored to different deployment contexts.</p><p>Drawing on our work with the<a href=\"https://evalevalai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">EvalEval Coalition</a>, an open community of evaluation researchers and practitioners, and discussions at recent evaluator convenings, we examine how access to frontier models is distributed across the evaluation ecosystem, the range of risks assessed and the role of open evaluation infrastructure in broadening participation and facilitating public scrutiny.</p><p><strong>We introduce the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation, alongside guidance on openness and disclosure to support a stronger evaluation ecosystem.</strong>The Rolodex brings together information on organizational expertise, previous evaluation engagements, publicly documented commitments and the availability of benchmarks and evaluation tools.</p><p>Of the 72 organizations reviewed, 31 had documented pre-release or embedded access, including six with embedded access through arrangements with Anthropic or OpenAI. Organizations headquartered in the US and UK accounted for 25 of the 31. Access also varied considerably across areas of expertise, with organizations specializing in safeguards and monitoring more frequently receiving access than those focused on consumer safety, societal harms, fairness or regional and linguistic contexts.</p><p>We will continue to expand this resource as new models, evaluation partnerships and research findings are announced.</p><h3><a href=\"https://huggingface.co/blog/mapping-evaluation-ecosystem#the-rolodex\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>The Rolodex</span></h3><p>The Rolodex includes organizations that conduct, commission or support evaluations of open-weight and closed-weight frontier models. We identified organizations through publicly documented evaluations, model and system cards, research publications and announcements of evaluation partnerships.</p><p><strong>Third-party evaluations</strong>are assessments conducted by organizations external to the model developer. These include evaluations of publicly available models and assessments conducted before release. A subset of third-party evaluators participate in<strong>embedded evaluations</strong>, where researchers gain access to developers’ internal systems, documentation and personnel. Pre-release and embedded evaluations may overlap.</p><p>Readers can explore the Rolodex by<strong>area of expertise, geographic location, institutional affiliation, availability of public benchmarks and evaluation tools, and documented relationships with model developers</strong>. Open model developers and AI Safety and Security Institutes can use the directory to identify potential evaluation partners, examine their previous work and discover resources relevant to their assessments.</p><p><a href=\"https://evijit-blog-assets.static.hf.space/december-rolodex-blog/rolodex.html?v=a3cefff0\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Explore the full interactive Rolodex ↗</a></p><h3><a href=\"https://huggingface.co/blog/mapping-evaluation-ecosystem#timeline-of-third-party-evaluations\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>Timeline of Third-Party Evaluations</span></h3><p>Recent evaluations span model families across open and closed weights. While some are conducted pre-release, open weights have enabled international testing post-release as well.</p><p>Figure 1 traces these developments from November 2024 to December 2026.</p><p><em><strong>Figure 1.</strong></em><em>Selected developments in third-party AI evaluation, November 2024–December 2026. The timeline covers evaluation arrangements, security incidents, emerging standards and policy proposals.</em></p><h3><a href=\"https://huggingface.co/blog/mapping-evaluation-ecosystem#distribution-of-access-and-expertise\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>Distribution of access and expertise</span></h3><p>The range of risks examined before deployment depends in part on which organizations have access to unreleased models and internal systems.…</p></main>",
+            "text": "Back to Articles\nMapping the AI Evaluation Ecosystem: Expertise, Access and Openness\nPublished\nDecember 17, 2026\nUpdate on GitHub Upvote 1\nAvijit Ghosh evijit\nhfpolicy\nIrene Solaiman irenesolaiman\nhfpolicy\nThird-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation tools has enabled a broader community of researchers to assess model capabilities, investigate potential harms and develop safeguards tailored to different deployment contexts.\nDrawing on our work with the EvalEval Coalition , an open community of evaluation researchers and practitioners, and discussions at recent evaluator convenings, we examine how access to frontier models is distributed across the evaluation ecosystem, the range of risks assessed and the role of open evaluation infrastructure in broadening participation and facilitating public scrutiny.\nWe introduce the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation, alongside guidance on openness and disclosure to support a stronger evaluation ecosystem. The Rolodex brings together information on organizational expertise, previous evaluation engagements, publicly documented commitments and the availability of benchmarks and evaluation tools.\nOf the 72 organizations reviewed, 31 had documented pre-release or embedded access, including six with embedded access through arrangements with Anthropic or OpenAI. Organizations headquartered in the US and UK accounted for 25 of the 31. Access also varied considerably across areas of expertise, with organizations specializing in safeguards and monitoring more frequently receiving access than those focused on consumer safety, societal harms, fairness or regional and linguistic contexts.\nWe will continue to expand this resource as new models, evaluation partnerships and research findings are announced.\nThe Rolodex\nThe Rolodex includes organizations that conduct, commission or support evaluations of open-weight and closed-weight frontier models. We identified organizations through publicly documented evaluations, model and system cards, research publications and announcements of evaluation partnerships.\nThird-party evaluations are assessments conducted by organizations external to the model developer. These include evaluations of publicly available models and assessments conducted before release. A subset of third-party evaluators participate in embedded evaluations , where researchers gain access to developers’ internal systems, documentation and personnel. Pre-release and embedded evaluations may overlap.\nReaders can explore the Rolodex by area of expertise, geographic location, institutional affiliation, availability of public benchmarks and evaluation tools, and documented relationships with model developers . Open model developers and AI Safety and Security Institutes can use the directory to identify potential evaluation partners, examine their previous work and discover resources relevant to their assessments.\nExplore the full interactive Rolodex ↗\nTimeline of Third-Party Evaluations\nRecent evaluations span model families across open and closed weights. While some are conducted pre-release, open weights have enabled international testing post-release as well.\nFigure 1 traces these developments from November 2024 to December 2026.\nFigure 1. Selected developments in third-party AI evaluation, November 2024–December 2026. The timeline covers evaluation arrangements, security incidents, emerging standards and policy proposals.\nDistribution of access and expertise\nThe range of risks examined before deployment depends in part on which organizations have access to unreleased models and internal systems.…",
+            "lead": "Back to Articles\nMapping the AI Evaluation Ecosystem: Expertise, Access and Openness\nPublished\nDecember 17, 2026\nUpdate on GitHub Upvote 1\nAvijit Ghosh evijit\nhfpolicy\nIrene Solaiman irenesolaiman\nhfpolicy\nThird-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation t",
+            "chars": 21186,
+            "shown": 3902,
+            "truncated": true
+          },
+          "categories": [],
+          "author": "",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "metrics": {},
+          "quality": 6,
+          "score": 17.4,
+          "category": "local",
+          "subcategory": null,
+          "practical": 1,
+          "slug": "2521eacaea28",
+          "action": 2,
+          "rank": 9.2,
+          "tags": [
+            "free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bench",
+      "label": "评测选型",
+      "items": [
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+          "url": "https://arxiv.org/abs/2612.27110v1",
+          "id": "http://arxiv.org/abs/2612.27110v1",
+          "published": "2026-12-16T18:16:10.000Z",
+          "summary": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Privacy risks often restrict sharing or analysis of such data. Existing large language model (LLM)-ba…",
+          "content": {
+            "html": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Privacy risks often restrict sharing or analysis of such data. Existing large language model (LLM)-based approaches do not resolve these risks, exposing sensitive records during training or inference, and are themselves suboptimal for structured-data generation. We introduce Neighborhood-Informed Free-text Tabular Synthesis (NIFTSy), a privacy-aware, training-free, modular framework that separates structured synthesis from free-text generation. A differentially private non-parametric Gaussian copula generates structured columns independently, while an LLM module synthesizes free text using retrieved examples that serve as few-shot context, shaping length, vocabulary, style, and content without fine-tuning on each data set or accessing sensitive records. NIFTSy supports the generation of diverse free-text column types with the use of local or hosted LLMs. Across nine data sets, NIFTSy generally achieves higher structured fidelity than the evaluated fine-tuned LLM baseline. Retrieved examples outperform random and no examples in distribution and consistency with the structured attributes. Our evaluation reveals trade-offs across metrics and substantial variation among LLM judges, highlighting the need for complementary measures and multiple judges to assess synthetic-data quality.",
+            "text": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Privacy risks often restrict sharing or analysis of such data. Existing large language model (LLM)-based approaches do not resolve these risks, exposing sensitive records during training or inference, and are themselves suboptimal for structured-data generation. We introduce Neighborhood-Informed Free-text Tabular Synthesis (NIFTSy), a privacy-aware, training-free, modular framework that separates structured synthesis from free-text generation. A differentially private non-parametric Gaussian copula generates structured columns independently, while an LLM module synthesizes free text using retrieved examples that serve as few-shot context, shaping length, vocabulary, style, and content without fine-tuning on each data set or accessing sensitive records. NIFTSy supports the generation of diverse free-text column types with the use of local or hosted LLMs. Across nine data sets, NIFTSy generally achieves higher structured fidelity than the evaluated fine-tuned LLM baseline. Retrieved examples outperform random and no examples in distribution and consistency with the structured attributes. Our evaluation reveals trade-offs across metrics and substantial variation among LLM judges, highlighting the need for complementary measures and multiple judges to assess synthetic-data quality.",
+            "lead": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Privacy risks often restrict sharing or analysis of such data. Existing large language model (LLM)-based approaches do not resolve these risks, exposing sensitive records during training or inference, and are themselves suboptimal for structu",
+            "chars": 1517,
+            "shown": 1517,
+            "truncated": false
+          },
+          "categories": [
+            "cs.LG",
+            "cs.CL"
+          ],
+          "author": "Gabriel D{í}az Ramos",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 7,
+          "score": 13.52,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 2,
+          "slug": "ab0c7cc9a736",
+          "action": 2,
+          "rank": 10.2,
+          "tags": [
+            "free"
+          ]
+        },
+        {
+          "sourceId": "hn-algolia",
+          "sourceName": "Hacker News Search",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "categories": [
+            "story",
+            "author_dmalch",
+            "story_50936888"
+          ],
+          "author": "",
+          "id": "50936888",
+          "title": "Which LLM reads 18th–19th century Russian handwriting best",
+          "url": "https://verso-genealogy.github.io/articles/en/models/",
+          "published": "2026-12-17T15:09:43.000Z",
+          "summary": "Which model reads old Russian records best: a test of LLM configurations on 18th-19th century handwriting Dmitry Malchikov 23 November 2026 This article answers one question: which LLM reads old Russian handwritten documents best. I measured how the leading models perform on a specially selected set of records and com…",
+          "content": {
+            "html": "<article><h3>Which model reads old Russian records best: a test of LLM configurations on 18th-19th century handwriting</h3><div><a href=\"https://github.com/dmalch\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Dmitry Malchikov</a>23 November 2026</div><figure><img src=\"https://verso-genealogy.github.io/articles/img/en/cover.jpg\" alt=\"A revision list of 1850: Nastasya is written twice, the models read Natalya\" loading=\"lazy\"></figure><p>This article answers one question: which LLM reads old Russian handwritten documents best. I measured how the leading models perform on a specially selected set of records and compared them by the number of reading errors and by cost. The best result came from Gemini 4 Carbon at low effort: it leaves as few unnoticed reading errors as Claude Fable 5.2 and Gemini 4 Neon, and costs six to eight times less.</p><h3>Why this matters</h3><p>Ever since LLMs became widely available, people who do genealogy have been trying to use them to read old documents. The dream of a machine that quickly reads hundreds of pages written in a difficult hand and an unfamiliar orthography, and then analyses them, has always been tempting. Early models did this poorly: either there were too many errors, or the model did not understand the structure of the document. As the models and the ways of using them improved, they became usable for reading old manuscripts. In my experience, starting roughly with Gemini 3 Pro the recognition reached an acceptable level, and it became possible to build an LLM into the reading workflow.</p><p>Today almost every leading model reads such documents and understands their structure. The question is no longer whether an LLM can be used to read parish registers, but which model to take and what it costs.</p><div></div><h3>How this measurement differs from others</h3><p>There are already several comparisons of LLMs on historical manuscripts, but almost all of them are in English and other Western European languages, and they measure the character error rate (CER). Examples are the<a href=\"https://arxiv.org/abs/2411.03340\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">paper by Mark Humphries and colleagues</a>, his<a href=\"https://generativehistory.substack.com/p/gemini-3-solves-handwriting-recognition\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">blog</a>and the<a href=\"https://arxiv.org/abs/2503.15195\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">work by Crosilla and co-authors</a>. On Russian material there is a<a href=\"https://arxiv.org/abs/2510.06743\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">paper</a>on printed books of the 18th century and an<a href=\"https://habr.com/ru/companies/yandex/articles/1038044/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">article by Yandex</a>(in Russian) about their own system for parish registers.</p><p>I did not find an open comparison of general-purpose models on Russian parish registers (metric books) and revision lists (the tax censuses of the Russian Empire). I also needed a metric more detailed than CER: one that shows which errors in names the model itself flagged as doubtful and which it let through silently. For genealogy this is what matters, so I decided to measure everything myself.</p><h3>What was measured and how</h3><p>A few words about the method. I selected records from my own collection of documents: four parishes, five archives, the years 1788-1886. There are 167 records in total: 50 births, 35 marriages, 35 deaths and 47 households from revision lists and confession lists. They contain 993 people. Some of the records I once indexed by hand. The rest had already been read by Claude agents straight from the scans. Before the test I proofread all 167 against the scan to make sure the reference is correct.</p><p>The quality of the images in the set varies a lot. About half of the set comes from the archives' online reading rooms, these are scans. The rest are photographs, some of them taken from a monitor screen, with moire.</p><p>The model reads a cropped frame of one record. Together with the frame it gets a general instruction: write as in the source, in the pre-reform orthography, change only the grammatical case, do not guess what is illegible and put \"?\" instead, list doubtful fields separately, return the answer as JSON.</p><p>Here is how it looks on one birth record of 1874. The frame the model receives:</p><figure><img src=\"https://verso-genealogy.github.io/articles/img/example-crop.jpg\" alt=\"An example frame: a birth record of 1874\" loading=\"lazy\"></figure><p>And the answer of Gemini 4 Carbon at low effort. I removed the empty fields and the place of residence to keep the example short:</p><pre><code>{\n\"record\": {\"record_num\": \"71\", \"gender\": \"male\", \"b_day\": \"17\", \"k_day\": \"18\"},\n\"persons\": [\n{\"slot\": \"child\", \"name\": \"Сергѣй\"},\n{\"slot\": \"father\", \"name\": \"Ананія\", \"patronymic\": \"Ефимовъ\", \"status\": \"крестьянин\"},\n{\"slot\": \"mother\", \"name\": \"Надежда\", \"patronymic\": \"Ѳокина\", \"status\": \"жена крестьянина\"},\n{\"slot\": \"godparent\", \"name\": \"Романъ\", \"patronymic\": \"Андрѣе…</code></pre></article>",
+            "text": "Which model reads old Russian records best: a test of LLM configurations on 18th-19th century handwriting\nDmitry Malchikov 23 November 2026\nThis article answers one question: which LLM reads old Russian handwritten documents best. I measured how the leading models perform on a specially selected set of records and compared them by the number of reading errors and by cost. The best result came from Gemini 4 Carbon at low effort: it leaves as few unnoticed reading errors as Claude Fable 5.2 and Gemini 4 Neon, and costs six to eight times less.\nWhy this matters\nEver since LLMs became widely available, people who do genealogy have been trying to use them to read old documents. The dream of a machine that quickly reads hundreds of pages written in a difficult hand and an unfamiliar orthography, and then analyses them, has always been tempting. Early models did this poorly: either there were too many errors, or the model did not understand the structure of the document. As the models and the ways of using them improved, they became usable for reading old manuscripts. In my experience, starting roughly with Gemini 3 Pro the recognition reached an acceptable level, and it became possible to build an LLM into the reading workflow.\nToday almost every leading model reads such documents and understands their structure. The question is no longer whether an LLM can be used to read parish registers, but which model to take and what it costs.\nHow this measurement differs from others\nThere are already several comparisons of LLMs on historical manuscripts, but almost all of them are in English and other Western European languages, and they measure the character error rate (CER). Examples are the paper by Mark Humphries and colleagues , his blog and the work by Crosilla and co-authors . On Russian material there is a paper on printed books of the 18th century and an article by Yandex (in Russian) about their own system for parish registers.\nI did not find an open comparison of general-purpose models on Russian parish registers (metric books) and revision lists (the tax censuses of the Russian Empire). I also needed a metric more detailed than CER: one that shows which errors in names the model itself flagged as doubtful and which it let through silently. For genealogy this is what matters, so I decided to measure everything myself.\nWhat was measured and how\nA few words about the method. I selected records from my own collection of documents: four parishes, five archives, the years 1788-1886. There are 167 records in total: 50 births, 35 marriages, 35 deaths and 47 households from revision lists and confession lists. They contain 993 people. Some of the records I once indexed by hand. The rest had already been read by Claude agents straight from the scans. Before the test I proofread all 167 against the scan to make sure the reference is correct.\nThe quality of the images in the set varies a lot. About half of the set comes from the archives' online reading rooms, these are scans. The rest are photographs, some of them taken from a monitor screen, with moire.\nThe model reads a cropped frame of one record. Together with the frame it gets a general instruction: write as in the source, in the pre-reform orthography, change only the grammatical case, do not guess what is illegible and put \"?\" instead, list doubtful fields separately, return the answer as JSON.\nHere is how it looks on one birth record of 1874. The frame the model receives:\nAnd the answer of Gemini 4 Carbon at low effort. I removed the empty fields and the place of residence to keep the example short:\n{\n\"record\": {\"record_num\": \"71\", \"gender\": \"male\", \"b_day\": \"17\", \"k_day\": \"18\"},\n\"persons\": [\n{\"slot\": \"child\", \"name\": \"Сергѣй\"},\n{\"slot\": \"father\", \"name\": \"Ананія\", \"patronymic\": \"Ефимовъ\", \"status\": \"крестьянин\"},\n{\"slot\": \"mother\", \"name\": \"Надежда\", \"patronymic\": \"Ѳокина\", \"status\": \"жена крестьянина\"},\n{\"slot\": \"godparent\", \"name\": \"Романъ\", \"patronymic\": \"Андрѣе…",
+            "lead": "Which model reads old Russian records best: a test of LLM configurations on 18th-19th century handwriting\nDmitry Malchikov 23 November 2026\nThis article answers one question: which LLM reads old Russian handwritten documents best. I measured how the leading models perform on a specially selected set of records and compared them by the number of reading errors and by cost. The best result came from Gemini 4 Carbon at low effort: it leaves as few unnoticed r",
+            "chars": 12677,
+            "shown": 4001,
+            "truncated": true
+          },
+          "metrics": {
+            "points": 2,
+            "comments": 1
+          },
+          "quality": 6,
+          "score": 15.47,
+          "category": "bench",
+          "subcategory": "cost",
+          "practical": 1,
+          "slug": "250d75751ca5",
+          "action": 2,
+          "rank": 9.2,
+          "tags": []
+        },
+        {
+          "sourceId": "arxiv-ecosystem",
+          "sourceName": "arXiv 检索（推理引擎与量化）",
+          "title": "ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference",
+          "url": "https://arxiv.org/abs/2612.26034v1",
+          "id": "http://arxiv.org/abs/2612.26034v1",
+          "published": "2026-12-16T07:15:47.000Z",
+          "summary": "Speculative decoding accelerates large language model inference by drafting tokens cheaply and verifying them in parallel. When exact tree verification stops at a mismatch, the decoder can leave a target-supported sibling and its already scored descendants unused. We propose ReTree, a training-free decoder that checks…",
+          "content": {
+            "html": "Speculative decoding accelerates large language model inference by drafting tokens cheaply and verifying them in parallel. When exact tree verification stops at a mismatch, the decoder can leave a target-supported sibling and its already scored descendants unused. We propose ReTree, a training-free decoder that checks how often a candidate appeared at a mismatch with the same target token, compares their target probabilities at the current node, and applies a stop-token guard. ReTree continues along a recovered branch using the original logits within the same tree budget. A request-local path prior guides candidate allocation. At temperature 0 with a 16-node budget, ReTree achieves 9.3-10.5% higher decoding speedup and 11.8-12.9% greater mean accepted length than DDTree, averaged over seven tasks on Qwen3-4B and Qwen3-8B. On 400 held-out MATH-500 problems, greedy accuracy remains close to DDTree's on both models. On Qwen3-4B, the speedup advantage over DominoTree is more pronounced at larger tree budgets. The ablations show a speed gain from sibling recovery.",
+            "text": "Speculative decoding accelerates large language model inference by drafting tokens cheaply and verifying them in parallel. When exact tree verification stops at a mismatch, the decoder can leave a target-supported sibling and its already scored descendants unused. We propose ReTree, a training-free decoder that checks how often a candidate appeared at a mismatch with the same target token, compares their target probabilities at the current node, and applies a stop-token guard. ReTree continues along a recovered branch using the original logits within the same tree budget. A request-local path prior guides candidate allocation. At temperature 0 with a 16-node budget, ReTree achieves 9.3-10.5% higher decoding speedup and 11.8-12.9% greater mean accepted length than DDTree, averaged over seven tasks on Qwen3-4B and Qwen3-8B. On 400 held-out MATH-500 problems, greedy accuracy remains close to DDTree's on both models. On Qwen3-4B, the speedup advantage over DominoTree is more pronounced at larger tree budgets. The ablations show a speed gain from sibling recovery.",
+            "lead": "Speculative decoding accelerates large language model inference by drafting tokens cheaply and verifying them in parallel. When exact tree verification stops at a mismatch, the decoder can leave a target-supported sibling and its already scored descendants unused. We propose ReTree, a training-free decoder that checks how often a candidate appeared at a mismatch with the same target token, compares their target probabilities at the current node, and applie",
+            "chars": 1075,
+            "shown": 1075,
+            "truncated": false
+          },
+          "categories": [
+            "cs.CL"
+          ],
+          "author": "Yongji Long",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": false,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 11.01,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 2,
+          "slug": "264ecc7ad924",
+          "action": 2,
+          "rank": 9.2,
+          "tags": [
+            "free"
+          ]
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+          "url": "https://arxiv.org/abs/2612.27115v1",
+          "id": "http://arxiv.org/abs/2612.27115v1",
+          "published": "2026-12-16T18:20:35.000Z",
+          "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, w…",
+          "content": {
+            "html": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. To make this possible, every route is demonstrated on the same questions, so that the choice of route is not tied to the dataset a question comes from. A small share of training trajectories also switch to the other visual route when the first one fails. Learned this way, the routes strengthen each other, and each route usually matches or beats the same route trained alone. When the first visual step fails on a navigation benchmark, training with the switching trajectories raises the accuracy from 44.7% to 65.2%. With supervised fine-tuning alone, our model achieves the highest five-benchmark average among the published models we compare with. Reinforcement learning with only a final-answer reward then shifts its route use toward the visual routes and strengthens the routes it favors, raising this average further. A visual reasoner need not choose between mind and hand.",
+            "text": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. To make this possible, every route is demonstrated on the same questions, so that the choice of route is not tied to the dataset a question comes from. A small share of training trajectories also switch to the other visual route when the first one fails. Learned this way, the routes strengthen each other, and each route usually matches or beats the same route trained alone. When the first visual step fails on a navigation benchmark, training with the switching trajectories raises the accuracy from 44.7% to 65.2%. With supervised fine-tuning alone, our model achieves the highest five-benchmark average among the published models we compare with. Reinforcement learning with only a final-answer reward then shifts its route use toward the visual routes and strengthens the routes it favors, raising this average further. A visual reasoner need not choose between mind and hand.",
+            "lead": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We intr",
+            "chars": 1461,
+            "shown": 1461,
+            "truncated": false
+          },
+          "categories": [
+            "cs.CV",
+            "cs.AI"
+          ],
+          "author": "Xinkun Wang",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 13.53,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 2,
+          "slug": "ef55481ed1f5",
+          "action": 1,
+          "rank": 7.6,
+          "tags": [
+            "benchmark"
+          ]
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+          "url": "https://arxiv.org/abs/2612.27211v1",
+          "id": "http://arxiv.org/abs/2612.27211v1",
+          "published": "2026-12-16T18:56:23.000Z",
+          "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards…",
+          "content": {
+            "html": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell per physics category, an agent fills in the failure modes and their quoted limits, and each simulated reading carries an error band. What simulation cannot decide becomes safe bench steps. The agent writes each simulation, but the harness computes the error band and grades the reading, so the agent cannot grade its own test. On 15 open-source boards, PCBUnit checked 2.8 times as many parts as a bare agent given the same simulators and datasheets, quoted every limit from the page it cited and took 25 times as many verdicts from validated simulators. Its bench plans would leave 0.1% of the risk (vs. 82%), with no step that could damage the board. More details can be found at https://hopwinslab.com/project/2027-MobiSys-PCBUnit.",
+            "text": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell per physics category, an agent fills in the failure modes and their quoted limits, and each simulated reading carries an error band. What simulation cannot decide becomes safe bench steps. The agent writes each simulation, but the harness computes the error band and grades the reading, so the agent cannot grade its own test. On 15 open-source boards, PCBUnit checked 2.8 times as many parts as a bare agent given the same simulators and datasheets, quoted every limit from the page it cited and took 25 times as many verdicts from validated simulators. Its bench plans would leave 0.1% of the risk (vs. 82%), with no step that could damage the board. More details can be found at https://hopwinslab.com/project/2027-MobiSys-PCBUnit.",
+            "lead": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell pe",
+            "chars": 1192,
+            "shown": 1192,
+            "truncated": false
+          },
+          "categories": [
+            "cs.AI",
+            "cs.AR",
+            "cs.SE"
+          ],
+          "author": "Ruirong Huang",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 11.98,
+          "category": "bench",
+          "subcategory": "compare",
+          "practical": 1,
+          "slug": "23f00ac78821",
+          "action": 1,
+          "rank": 7.6,
+          "tags": [
+            "agent",
+            "free"
+          ]
+        },
+        {
+          "sourceId": "arxiv-ecosystem",
+          "sourceName": "arXiv 检索（推理引擎与量化）",
+          "title": "TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models",
+          "url": "https://arxiv.org/abs/2612.26137v1",
+          "id": "http://arxiv.org/abs/2612.26137v1",
+          "published": "2026-12-16T08:31:47.000Z",
+          "summary": "Diffusion language models (DLMs) offer a competitive non-autoregressive approach to text generation, but their iterative denoising process is computationally expensive, prompting recent studies to accelerate inference by reusing key-value states across denoising steps. While standard KV caching works well for static s…",
+          "content": {
+            "html": "Diffusion language models (DLMs) offer a competitive non-autoregressive approach to text generation, but their iterative denoising process is computationally expensive, prompting recent studies to accelerate inference by reusing key-value states across denoising steps. While standard KV caching works well for static sequences, it fails for a growing class of variable-length DLMs that dynamically insert and delete tokens during generation. We observe that because any mid-sequence edit shifts the absolute positions of previously cached tokens, the resulting invalidation of their rotary phase significantly disrupts downstream predictions and severely degrades accuracy. To address this limitation, we propose TideCache, the first training-free KV caching architecture specifically designed for insertion-deletion editing in variable-length DLMs. TideCache eliminates the two primary sources of cache staleness introduced by length modifications by applying an exact position correction that re-rotates the phase of each cached token to its updated index, alongside a content correction mechanism to refresh representations drifting from bidirectional context edits. Evaluated on two distinct regimes of variable-length generation, TideCache cuts generation FLOPs by up to 8.5$\\times$ while staying within 1.2 points of full recomputation on code infilling, and reduces edit-phase FLOPs by 3.5-4.2$\\times$ at a cost of at most 1.1 points on iterative editing.",
+            "text": "Diffusion language models (DLMs) offer a competitive non-autoregressive approach to text generation, but their iterative denoising process is computationally expensive, prompting recent studies to accelerate inference by reusing key-value states across denoising steps. While standard KV caching works well for static sequences, it fails for a growing class of variable-length DLMs that dynamically insert and delete tokens during generation. We observe that because any mid-sequence edit shifts the absolute positions of previously cached tokens, the resulting invalidation of their rotary phase significantly disrupts downstream predictions and severely degrades accuracy. To address this limitation, we propose TideCache, the first training-free KV caching architecture specifically designed for insertion-deletion editing in variable-length DLMs. TideCache eliminates the two primary sources of cache staleness introduced by length modifications by applying an exact position correction that re-rotates the phase of each cached token to its updated index, alongside a content correction mechanism to refresh representations drifting from bidirectional context edits. Evaluated on two distinct regimes of variable-length generation, TideCache cuts generation FLOPs by up to 8.5$\\times$ while staying within 1.2 points of full recomputation on code infilling, and reduces edit-phase FLOPs by 3.5-4.2$\\times$ at a cost of at most 1.1 points on iterative editing.",
+            "lead": "Diffusion language models (DLMs) offer a competitive non-autoregressive approach to text generation, but their iterative denoising process is computationally expensive, prompting recent studies to accelerate inference by reusing key-value states across denoising steps. While standard KV caching works well for static sequences, it fails for a growing class of variable-length DLMs that dynamically insert and delete tokens during generation. We observe that b",
+            "chars": 1463,
+            "shown": 1463,
+            "truncated": false
+          },
+          "categories": [
+            "cs.CL",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "author": "Dongjin Lee",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": false,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 9.91,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 1,
+          "slug": "f9640eb40836",
+          "action": 1,
+          "rank": 7.6,
+          "tags": [
+            "free"
+          ]
+        },
+        {
+          "sourceId": "arxiv-ecosystem",
+          "sourceName": "arXiv 检索（推理引擎与量化）",
+          "title": "EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving",
+          "url": "https://arxiv.org/abs/2612.26085v1",
+          "id": "http://arxiv.org/abs/2612.26085v1",
+          "published": "2026-12-16T07:52:29.000Z",
+          "summary": "In prefill/decode (P/D) disaggregated LLM serving, data-parallel attention (DPA) partitions a decode instance into multiple ranks, each managing an independent, finite key-value (KV) cache. Greedy prefix affinity can exhaust memory on popular ranks and trap requests in local allocation queues, while load-only balancin…",
+          "content": {
+            "html": "In prefill/decode (P/D) disaggregated LLM serving, data-parallel attention (DPA) partitions a decode instance into multiple ranks, each managing an independent, finite key-value (KV) cache. Greedy prefix affinity can exhaust memory on popular ranks and trap requests in local allocation queues, while load-only balancing sacrifices cached prefixes and re-transfers KV state. We present EvoDP, an intra-instance decode rank scheduler that delivers capacity-safe admission, high prefix reuse, and balanced multi-rank execution. EvoDP gates admission at the controller against asynchronous worker capacity, scores bounded preferred ranks by locality and multi-resource workload, and coordinates cross-rank spill with targeted queue-head protection. We evaluate EvoDP on GLM-5.3 across three prefill nodes and two decode nodes (40 H200 GPUs). On production trace replay, EvoDP cuts logical KV traffic by 45.6% and raises 4 s TTFT goodput by 3.9% over token-count balancing, while lowering TTFT p99 by 44.6% against cache-aware routing. Under decode memory pressure, EvoDP raises 4 s TTFT attainment to 92.0% (vs. 84.3% on token-count balancing and 61.5% on cache-aware routing) while reducing TTFT p99 by 44.9% and 89.8%.",
+            "text": "In prefill/decode (P/D) disaggregated LLM serving, data-parallel attention (DPA) partitions a decode instance into multiple ranks, each managing an independent, finite key-value (KV) cache. Greedy prefix affinity can exhaust memory on popular ranks and trap requests in local allocation queues, while load-only balancing sacrifices cached prefixes and re-transfers KV state. We present EvoDP, an intra-instance decode rank scheduler that delivers capacity-safe admission, high prefix reuse, and balanced multi-rank execution. EvoDP gates admission at the controller against asynchronous worker capacity, scores bounded preferred ranks by locality and multi-resource workload, and coordinates cross-rank spill with targeted queue-head protection. We evaluate EvoDP on GLM-5.3 across three prefill nodes and two decode nodes (40 H200 GPUs). On production trace replay, EvoDP cuts logical KV traffic by 45.6% and raises 4 s TTFT goodput by 3.9% over token-count balancing, while lowering TTFT p99 by 44.6% against cache-aware routing. Under decode memory pressure, EvoDP raises 4 s TTFT attainment to 92.0% (vs. 84.3% on token-count balancing and 61.5% on cache-aware routing) while reducing TTFT p99 by 44.9% and 89.8%.",
+            "lead": "In prefill/decode (P/D) disaggregated LLM serving, data-parallel attention (DPA) partitions a decode instance into multiple ranks, each managing an independent, finite key-value (KV) cache. Greedy prefix affinity can exhaust memory on popular ranks and trap requests in local allocation queues, while load-only balancing sacrifices cached prefixes and re-transfers KV state. We present EvoDP, an intra-instance decode rank scheduler that delivers capacity-safe",
+            "chars": 1217,
+            "shown": 1217,
+            "truncated": false
+          },
+          "categories": [
+            "cs.DC",
+            "cs.LG"
+          ],
+          "author": "Zuxi Chen",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": false,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 8.66,
+          "category": "bench",
+          "subcategory": "compare",
+          "practical": 1,
+          "slug": "ac516838d491",
+          "action": 1,
+          "rank": 7.6,
+          "tags": []
+        }
+      ]
+    }
+  ]
+}
