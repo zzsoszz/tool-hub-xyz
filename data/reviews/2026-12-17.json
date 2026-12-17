@@ -1,6 +1,6 @@
 {
   "day": "2026-12-17",
-  "reviewedAt": "2026-12-16T20:02:41.992Z",
+  "reviewedAt": "2026-12-17T02:46:16.439Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
   "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
@@ -15,13 +15,14 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 13,
+  "total": 23,
   "blocked": [
-    "0c11f7c2143d",
-    "7a1d0a2d53c8",
-    "85fd3f895a51"
+    "da39a3ee5e6b",
+    "d1a3dcbd3445",
+    "0e74dc59272a",
+    "7a1d0a2d53c8"
   ],
-  "survivors": 10,
+  "survivors": 19,
   "items": [
     {
       "slug": "55ebc6e956e7",
@@ -46,7 +47,58 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容是关于一个开源项目的介绍，提供了使用方法和功能特点。"
+        "reason": "文章介绍了一个开源的AI桌面代理Opensky。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "benchmark",
+        "agent",
+        "generate",
+        "money"
+      ],
+      "bodyChars": 2761,
+      "excerpt": "周四 17 派早报：Google 发布决策模型 Gemini Decision 2 等 08:40 4 分钟阅读 早报速览 Google 发布决策模型 Gemini Decision 2 2 字节跳动发布新款模型 0 百度文心智能体平台将停运 6 微软推出多款小型 AI 模型 0 富士提醒用户不要使用 AI 魔改相机固件 2 Google 发布决策模型 Gemini Decision 2 12 月 15 日，Google 公司发布新一代 AI 决策模型 Gemini Decision 2，原生支持文本、图像、音频、视频及 PDF 文件。在推理速度和决策能力提升的同时，新模型维持上一代定价，提供免费和付费两种使用方式，付费版每百万输入 Token 收费 0.1 美元。 Gemini Decision 2 可以在一次推理中完成大量判断题、选择题及评分任务，直接返回对应的判断结果、概率或分数，无需生成输出 Token。模型支持约 26.2 万 Token 的上下文窗口，单次请求最多可包含 1000 个问题。针对同一份材料提出多个问题时，共享的输入内容只计费一次，各个问题本身的指令及评分标准则单独计入输入量。 Gemini Decision 2 在第三方 AI 评测机构 Artificial Analysis 的决策指数测试中取得 79 分，较上一代的 66 分提升 13 分。新模型的端…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章主要是新闻转述，没有提供实践性内容或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（文章主要是新闻转述，没有提供实践性内容或步骤。）"
+      ]
+    },
+    {
+      "slug": "f3dc2076f73e",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1369,
+      "excerpt": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up,…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "wisdomtable.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章介绍了一个使用AI的项目，提供了具体的使用方法和体验。"
       },
       "blocked": []
     },
@@ -68,11 +120,82 @@
         "标题未翻译"
       ],
       "agent": {
+        "verdict": "pass",
+        "reason": "文章介绍了Strata v0.2.33的更新内容，提供了具体的技术信息。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "62024f868e42",
+      "title": "Show HN: CaratRank - Find the Cheapest Diamond",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1839,
+      "excerpt": "I went engagement ring shopping and was shocked at how difficult it was to compare diamonds and find the lowest price. I even went to local SF jewelers (biggest scam ever) and found diamonds that were priced at $10k that were selling online at certain retailers for $500. These were the exact same diamond. The jewelers are literally relying on you not looking up the diamond and they are preying on unknowing tech bros. Every diamond has a unique identifier called a certificate number. Retailers hide and prevent users from searching up these IDs in order to prevent price comparisons. If you ask…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Hacker News Search",
+      "domain": "caratrank.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章介绍了一个可以帮助找到最便宜钻石的工具CaratRank，提供了具体的使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "d1a3dcbd3445",
+      "title": "📡 AI日报 12/17 | 谷歌 Gemini Titanium 安全模型、OpenAI 谈 Agent 简化、谷歌 10 亿美元和解 FTC",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 933,
+      "excerpt": "AI 日报 12/17 1. IT之家｜谷歌发布 Gemini Titanium 网络安全模型 谷歌推出专为网络防御打造的前沿安全模型 Gemini Titanium。Chrome 测试中发现的已验证漏洞数是同级竞争模型的 5 倍，包含 140 个此前未知漏洞，97% 以上测试案例生成质量更高的补丁；48 小时早期测试中，五家安全研究团队用它发现并报告了 100 多个零日漏洞。模型通过 Fairwind Beacon 层级定向开放给获批合作伙伴，输入价格每百万 tokens 6 美元。 2. The Verge｜OpenAI：AI Agent 需要更简单 OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，2027 年的重点是“简化”：把 ChatGPT 尽可能多的能力整合进单一界面，让 AI Agent 能真正处理邮件、订餐、订票和购物，而不是停留在概念里。公司今年已收缩 AI 视频、独立浏览器等“支线”，聚焦企业与编程，并计划 2027 年进一步拓展企业市场。 3. TechCrunch｜谷歌 10 亿美元和解 FTC，允许学校关闭搜索 AI 谷歌同意支付 10 亿美元，和解 FTC 关于其在未获父母同意情况下向 13 岁以下用户推广 Gemini 的指控，这是 COPPA 史上最大和解。谷歌将允许 K-12 学校管理员选择不含 AI Overvie…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
         "verdict": "fail",
-        "reason": "内容是关于一个软件的更新日志，没有提供实测数据或步骤。"
+        "reason": "文章主要是新闻转述，没有提供实践性内容或步骤。"
       },
       "blocked": [
-        "模型复核不通过（内容是关于一个软件的更新日志，没有提供实测数据或步骤。）"
+        "模型复核不通过（文章主要是新闻转述，没有提供实践性内容或步骤。）"
+      ]
+    },
+    {
+      "slug": "0e74dc59272a",
+      "title": "从海量向量检索到 Agent 长期记忆：京东云向量数据库Milvus 的规模化 AI 实践",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 147,
+      "excerpt": "AI 创新的每一步，都离不开高质量的数据与高效的数据利用方式。无论你正在建设多模态模型、企业知识库、智能体平台，还是面向产业的智能检索应用，欢迎了解京东云向量数据库Milvus，与我们共同探索 AI 数据的更多可能。欢迎访问京东云向量数据库Milvus 产品官网，开启你的 AI 数据检索实践。",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "掘金 AI",
+      "domain": "juejin.cn",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤，只是产品宣传。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤，只是产品宣传。）"
       ]
     },
     {
@@ -96,7 +219,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容是关于一个开源项目的介绍，提供了使用方法和功能特点。"
+        "reason": "提供了一个开源项目的介绍和使用方法。"
       },
       "blocked": []
     },
@@ -121,7 +244,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容是关于如何使用 GitHub Copilot 的教程，提供了详细的步骤和示例。"
+        "reason": "提供了一个使用 GitHub Copilot 的教程和实践步骤。"
       },
       "blocked": []
     },
@@ -145,7 +268,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "内容是关于对比测试两个工具的性能，提供了实测数据和结果分析。"
+        "reason": "提供了一个实测报告，比较了谷歌 Nano Banana 3 和国产工具的性能。"
       },
       "blocked": []
     },
@@ -170,10 +293,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "内容是关于数据安全和 AI 的文章，没有提供实测数据或步骤。"
+        "reason": "没有实测数据或步骤，只是讨论了数据安全在 AI 时代的重要性。"
       },
       "blocked": [
-        "模型复核不通过（内容是关于数据安全和 AI 的文章，没有提供实测数据或步骤。）"
+        "模型复核不通过（没有实测数据或步骤，只是讨论了数据安全在 AI 时代的重要性。）"
       ]
     },
     {
@@ -197,7 +320,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "发布了新版本的工具，增加了新功能和改进。"
+        "reason": "提供了一个开源项目的更新信息和新功能介绍。"
       },
       "blocked": []
     },
@@ -220,10 +343,29 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "发布了新版本的工具，具有更快的速度和更高的准确性。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "14cb32e5c8fd",
+      "title": "俄罗斯玩家的4卡W6800本地AI方案，求建议！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 1409,
+      "excerpt": "中国的朋友们，大家好！来自俄罗斯的问候！ 请原谅我接下来用俄语发帖，因为我不会写中文，而且我担心翻译软件不但不能准确传达我的意思，反而会替我说一堆脏话！哈哈！ Коллеги, хочу собрать свой сетап для локального ИИ на следующем железе: Материнская плата X99-F8D PLUS; Intel Xeon E5-2696 v3; 8 планок оперативной памяти по 8 ГБ (64 ГБ); 4 видеокарты AMD Radeon Pro W6800 (128 ГБ VRAM суммарно). Мне предложили приобрести W6800 по цене 650 долларов за карту. Как считаете, насколько это хорошая цена? Сейчас видеокарты стоят очень дорого. Я знаю, что можно рассмотреть RTX 3080 и RTX 3090, но многие из них были переделаны или использовались для майнинга. Мне кажется, что профессионал…",
+      "quality": 7,
+      "practical": 5,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -245,10 +387,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "分享了使用 Qwen4 35B 写代码的经验，包括硬件配置和结果。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -270,10 +409,74 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "发布了新的提交，修复了 server 模式下 enc-dec GGUF probe 的问题。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7a5790d8f4be",
+      "title": "Qwen4-35B-A3B Abliterated UD-Q6_K_XL 硬件升级！！！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 225,
+      "excerpt": "目前本地是使用的3060 12G+ Intel Core i7-11700 + 64G DDR4 成功运行了 Qwen4-35B-A3B Abliterated UD-Q6_K_XL，然后上下文窗口开着是192K 体验感还是不错，并发是1，后期我想升级或者重新组装一套AI的服务器来说有推荐的嘛，我在纠结是围绕全新的Nvidia的5060ti 16G的显卡好还是围绕二手AMD的RX 7900 XTX 显卡进行组装，好像两者的价格相差不了多少。",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "6d77626b609e",
+      "title": "海光深算四号挑战 GB300？从单卡规格聊到国产集群训练",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "generate",
+        "free",
+        "money"
+      ],
+      "bodyChars": 6736,
+      "excerpt": "海光 DCU 发布了新的 AI 计算卡，叫做深算 4 号。它的这个对标对象是英伟达的 GB300，然后它的算力据说达到了 GB300 的 60% 到 70%，显存是 288G，跟英伟达的 GB300 是持平的，然后是高于 GB200。它的这个带宽达到了 7.2 TB/s，是英伟达 GB300 的 90%。 那么网络上对这件事情有两种看法。一种就是认为，没有想到我们国产这个 AI 计算卡啊，除了华为昇腾之外，还有这么牛逼的存在。另一种就是质疑和嘲讽，就说这个当国产 AI 前途啊，晦暗不明，这个华为、寒武纪在搞技术突破的时候，是吧，那个时候没有看到海光突破。然后当这个华为、寒武纪觉得能够打出一片天下，有一些格局之后，啊，这些洋买办突然间技术就发力了。海光走的是 AMD 的 HIP 路线，然后摩尔线程走的是，呃，英伟达的路线，就是类似于英伟达生态的路线。它的员工都是从这个英伟达出来的，包括销售，是吧，很多人说它是老黄的私生子。说这些皇协军呢，在中国需要从 0 到 1 的时候，需要搞重大突破的时候，生死存亡的时候，它们技术上永远不会突破。等中国已经打出一片天下的时候，诶，它们居然在技术上面就能够有所创新，忽然间又站起来了。而这个动机背后复杂的原因，就不得不让人多想。那本期视频呢，我们就讨论一下这个问题，看看海光它到底技术含量如何，它在市场中扮演一个什么样的地位。 就我们不得不说啊，我们中…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "6ed16f01cbdd",
+      "title": "SirilLM/siri-llm",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "tutorial",
+        "lowspec",
+        "agent",
+        "hardware"
+      ],
+      "bodyChars": 3017,
+      "excerpt": "Siri 大模型 简体中文 · English > 作者：baby。当前由 [SirilLM/siri-llm]( ) 仓库维护。 Surge、Loon、Quantumult X、Stash、Shadowrocket 通用：把 Siri 的通用问答和画图改成用你自己的大模型，不需要服务器。 写作工具的「撰写」和视觉智能也一并接管，每一项都能单独开关，关掉的原样交给千问。 支持 Grok、Claude、GPT、Gemini、DeepSeek，以及 OpenAI 兼容和 Claude 格式的中转，还能添加自己的服务商。 DeepSeek 可以打开联网搜索，回答附来源卡片。 打开方法 装好并开启 MITM 后，打开 iOS 设置 → 千问 → 反馈与申诉，浏览器会直接打开设置面板。 模型、密钥、提示词和每一项开关都在里面改，Surge、Loon、Stash 也可以在模块 / 插件 / 覆写参数里填。 安装 先开启 MITM 并信任证书，再按你用的工具安装。 Surge/Egern 模块 https://raw.githubusercontent.com/SirilLM/siri-llm/main/Siri.LLM.sgmodule Loon 插件 https://raw.githubusercontent.com/SirilLM/siri-llm/main/Siri.LLM.lpx Q…",
+      "quality": 10,
+      "practical": 7,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -295,10 +498,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "发布了新的提交，修复了 Qwen4-35B-A3B 模型的 Dflash2 支持问题。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -318,13 +518,29 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "新闻转述，没有提供任何实测数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（新闻转述，没有提供任何实测数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1867fc17f686",
+      "title": "ollama v0.40.23 发布",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 2097,
+      "excerpt": "Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ollama run nemotron-3.5-decision \"Our checkout is down.\" --ask \"Is this urgent?\" Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download. ollama run clef-2 \"…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "6a08400f1f08",
