@@ -1,0 +1,585 @@
+{
+  "day": "2026-12-18",
+  "reviewedAt": "2026-12-17T16:50:20.286Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 24,
+  "blocked": [
+    "f7ab23b48e50",
+    "49d867b9dd09",
+    "88fe5b801ec3",
+    "2a85a3defbc8",
+    "9de747921a12"
+  ],
+  "survivors": 19,
+  "items": [
+    {
+      "slug": "501ab40c8c3c",
+      "title": "分享一下多模型协作的方法",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "local",
+        "generate",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 1469,
+      "excerpt": "我在使用DSH的过程中发现单模型执行和自检有一个天然问题：用同一个模型执行和检查，它会不断的按照它的想法/路径去做，漏掉的地方大概率总会漏掉，会完全的管中窥豹，只抓住一个问题点狠狠的消费token，如果实现了还好，一旦是走偏的，那么最终它会反馈无法实现或者其他有代价的方案 我的方案是在agents.md里面写规则，比如 约束 11：先搜外网，多模型对抗，禁止闭门造车 遇到“怎么做 / 为什么坏 / 选哪个”的问题，先找外部现成答案，再动手；不允许只凭记忆或在本机反复试错。 硬性规矩 先搜再动手 ：官方文档/源码 → 项目 issue/讨论 → 社区/博客/视频 → 本地模型；用 web_search / web_fetch 跟进原文；关键结论至少 2 个独立来源；同一问题换 2–3 组关键词（中英文、报错原文、版本号、库名）；博客优先选有代码/版本/复现步骤/近期更新的。视频/字幕交 Gemini 提炼，再回原文/源码核对，AI 摘要不能作为唯一依据。 受限网络与验证 ：直连失败用 network-proxy 或 searxng-search ，仍失败就说明限制、不编造；外部方案必须落到当前版本端到端验证，版本/参数/路径不符不要硬套；引用来源并区分“外部结论/本机验证结果”。 主动对抗协作 ：复杂故障、架构选型、连续 2 轮无进展或用户质疑时，拉 GPT/Gemini 独立分析…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据或有复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "f7ab23b48e50",
+      "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "free",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 1324,
+      "excerpt": "hey hn, i wanted a personal agent, but i didn't want to spend a whole day setting one up. i also don't think an agent harness alone is something i should be paying a subscription for. so i built my own and open-sourced the entire stack: desktop app, agent harness, iOS app, relay between devices, memory system, etc you can think of it as free (no subscription for the app itself), opensource alternative to grok bot / dots / claude duet / muse apple silicon only for now, unfortunately architecture is pretty simple: it's an electron app, with bundled agent loop. i also decided to write a couple o…",
+      "quality": 6,
+      "practical": 6,
+      "sourceName": "Show HN (AI)",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，既没有数据也没有步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，既没有数据也没有步骤）"
+      ]
+    },
+    {
+      "slug": "49d867b9dd09",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 64265,
+      "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show , the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s f…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，既没有数据也没有步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，既没有数据也没有步骤）"
+      ]
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 5006,
+      "excerpt": "Matrix精选 2026年12月07日 11 分钟阅读 2026年个人淘宝店经营报告&我用AI做了什么辅助工作流 主作者 老木曾雪菜 少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家 老木曾雪菜 老木曾雪菜 少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家 联合作者 老木曾雪菜 少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家 老木曾雪菜 老木曾雪菜 少数派作者 文具爱好者、特斯拉车主、什么值得买首席生活家 文具爱好者、特斯拉车主、什么值得买首席生活家 11 分钟阅读 微信扫码分享 点击下方按钮可复制链接 Matrix 首页推荐 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。 文章代表作者个人观点，少数派仅对标题和排版略作修改。 前言 2024 年 9 月底，我们夫妻两人注册了公司，开了一家淘宝店。第一篇写了为什么开、怎么开起来；2025 年的一周年，写了那一年的经营情况评审和心态变化。现在是 2026 年12月，店铺又经营了一年。 今年较为反常识的是，在直播电商占比提高、宏观经济整体收缩的情况下，我们的经营情况变得更好了，我个人认为是经营经验更高、选品定价做得更成熟、以及整体的经营思路在市场环境里没有大的偏向；同时，今年我把工作上积累…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据或有复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "b17a4187bf9c",
+      "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 778,
+      "excerpt": "Im a security engineer and I built MailAccess, the true email OSINT tool (github.com/KatrielMoses/MailAccess). This puts the same lookup but integrates right within your browser. All you have to do is open an email and click \"Find Out\" and it does the lookup for you and comes back to you with the result, whether that person fits the email, the likely name, and the reason behind those. All this runs while you read the email. With that it also does the basic email header checks to check if it passes the right criterias and whether the domain exists, and if it does how old, and other things like…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "chromewebstore.google.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据或有复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "17ef460ba4d4",
+      "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1442,
+      "excerpt": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias the final count. In this work, we treat LLM annotations as biased pseudo-labels and apply prediction-powered inference (PPI) to correct the bias. The resulting label-efficient estimator uses a small set of expert labels ($\\sim$100 reports)…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容有实测数据或有复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "88fe5b801ec3",
+      "title": "Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent",
+        "benchmark",
+        "free",
+        "money"
+      ],
+      "bodyChars": 1660,
+      "excerpt": "知名的所见即所得 Markdown 编辑器 Typora 意外开放 2.0 测试版下载，目前版本为 v2.0.0-beta5 ，支持 Windows、macOS 和 Linux。@ Appinn 在新版下载页面中，还出现了 iOS 和 Android 两个平台： 这意味着，长期以来只有桌面客户端的 Typora，终于要迎来移动端版本，实现五大平台覆盖。 感谢 @MightGuy 同学在论坛的提醒： 稀里糊涂的下载安装了 Typora V2 ，并且在回答「Typora V2 有什么不同吗」的问题时，说： 感兴趣的同学可以提前体验： 下载地址： https://download.typora.io/ （部分地区已无法打开） 下不动的同学可以使用网盘搬运： https://d.appinn.com/typora-2-0-beta/ 购买地址： https://lizhi.shop/products/typora?cid=jxlwguir 焦点问题 1：仅针对已付费用户 在 Typora 2.0 的下载页面明确注明： For paid users. The beta is available only to Typora license holders. 仅为付费用户。 测试版仅适用于 Typora 许可证持有者。 所以，如果你需要一个许可证，可以从青小蛙的 专属链接购买 （优惠码 AP…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容是软件更新新闻，缺乏实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（内容是软件更新新闻，缺乏实践性内容。）"
+      ]
+    },
+    {
+      "slug": "1c38fb075750",
+      "title": "4 x DGX spark 部署滿血版deepseek v4.1 flash 1214, 單路 110.22 tok/s，12 路同時生成 494.07 tok/s, ，首字 112 ms，prefill 11,463 tok/s",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "benchmark",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1728,
+      "excerpt": "今天有空把原本的1017升級了一下, 可能框架還太新, 又出現了循環的老問題, 讓astra 6.3去把loop gate修復了一下, 看起來是可以用了, 等看看上游有沒有什麼更新吧, 資訊如下: DeepSeek V4.1 Flash 1214 現役部署 spark14、spark11、spark15、spark16 共用一個 TP=4 服務，現役版為 d391d1e 加 PR #37 及本機修補。每路 524,288 tokens（512K），最多 12 路同時推論。 啟動至檢查通過 含停舊版的完整切換 32K 冷讀 prefill 中位數 12 路生成合計 36.67 秒 42.07 秒 11,463 tok/s 494.07 tok/s 使用的上游與本機變更 項目 現役版本 推論引擎及 API 前端 MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks ，v1.5 官方權重及 tokenizer [deepseek-ai/DeepSeek-V4.1-Flash-1214( https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/8108c1f477ea07125394e8be834696f6f9b13cfe )，保留原生 FP8／FP4 精度， 四台透過單…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容涉及具体的模型部署和性能测试，具有实践性。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "d2c87aafd2c0",
+      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 1614,
+      "excerpt": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \\emph{ad hoc} clipping or averaging. We propose online Germano learning (oGL), a new numerical method for calibrating closure models with a nonlinear dependence on their parameters (including, but not limited to, neural network-based ML-SGS models). For such mode…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容是一篇研究论文，提供了具体的方法和算法，具有实践性。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "2a85a3defbc8",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 2790,
+      "excerpt": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfectly good draft. You can see every document it read and every tool it called. Can you tell whether anyone published it? We sat down with Harrison Chase and Julia Schottenstein to talk about what they’ve learned running their own agents at LangChain . Watch the annotated episode on YouTube for the Raven-1 demo, the Robin walkthrough and the diagram…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容是访谈记录，缺乏实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（内容是访谈记录，缺乏实践性内容。）"
+      ]
+    },
+    {
+      "slug": "9de747921a12",
+      "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+      "category": "tools",
+      "subcategory": null,
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1863,
+      "excerpt": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who is able to decide which variables to measure from a countably infinite collection of potential variables. The agent represents her uncertainty about the causal structure of her environment by means of an exchangeable probability distribution over directed ac…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容是研究论文，但缺乏具体的实践步骤和数据。"
+      },
+      "blocked": [
+        "模型复核不通过（内容是研究论文，但缺乏具体的实践步骤和数据。）"
+      ]
+    },
+    {
+      "slug": "b1a2e6bb7047",
+      "title": "本地模型的能力边界：5070 Ti、4090D 48G 和 Qwen 实际能干哪些活？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "generate",
+        "money"
+      ],
+      "bodyChars": 4133,
+      "excerpt": "现在给大家录视频的时候，我两台服务器都开着啊，都在工作。然后你们看到的两张显卡正在发光的那个，是 AMD 的 9700X，加上铭瑄的瑷珈 B850，加上 5070 Ti 16G，加上 4060 Ti 16G，两张显卡组成的一个服务器啊。上面是装了 Windows 11，也装了这个 Ubuntu。我平时如果说我玩游戏的话，或者说我有一些客户的项目要做，需要用到渲染的，那就在这台机器上用 Windows。它大部分时候，我基本上现在是不关机了啊，就是跑这个 Ubuntu。然后上面装了这个本地的大模型，包括 Qwen 3.8 Flash Next 以及 Qwen 4 35B A3B。啊，也装了音频、视频啊、图片大模型，比如说这个 VoxCPM、小红书 TTS，然后 H3 Image、Qwen Image，以及这个 MiniMax H3 视频模型。 那另外一台在角落的，就本来是放在我右手边的啊，被新的服务器给占了位置。啊，那台是放在桌子底下，放在角落。它还是我的这个老的主力，就是 4090 48G 加上 E5-2666 v3 处理器，啊，加上这个 X99 CD3 的主板。啊，那现在这一台是 7900 XTX，加上 E5-2696 v3，加 128G DDR3。啊，我那个 4090D 48G 那个服务器配的是，呃，64G 的啊，而且是双通道的这个主板啊，它也是 DDR3 的内存。那么现在 A…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容涉及具体的硬件配置和模型部署，具有实践性。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "c2a9ffed2e98",
+      "title": "【16GB 显存续测】更新mtp spec=8 Decode速度又创新高！Basalt v0.8.0 又更新了！三代同机 38 项深度横评（16K→1M / 1–20 路并发 / Swift-Qwen4 / 82GB IQ3）+ doctor / gpu-plan 实测体验",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec"
+      ],
+      "bodyChars": 11379,
+      "excerpt": "接前几篇同机系列实测（ v0.7.1 → v0.7.2 → v0.7.3 → Swift-Qwen4 → 82GB Qwen3.8-FN IQ3_XXS ），Basalt 刚放出了 v0.8.0 （commit bb70ebecd4 ，116 位贡献者合入）。 看完 Release Notes 发现这波更新体量非常大——一边把 Qwen4 / Qwen3.8-FN 的 NVFP4 Prefill、宽窗口 DFlash 2、AVX2 CPU 核、Windows 锁页防 OOM 全部再抠了一轮，另一边把 工程化运维短板 （ basalt doctor 、 config check 、 --gpu-plan 显存干跑、 OpenAPI 3.1 、在线清缓存）一口气补齐了，顺带还上线了 v3 分卷包 和 DeepSeek-V4.1 原生 MXFP8/BF16 支持 。 在同一台 RTX 5060 Ti 16GB + 老 X99（E5-2686 v4 AVX2 / PCIe 3.0 x8 / 112GB DDR3） 上，严格沿用前几篇的同参数、同语料、同 seed=42 ，连跑了整整 38 项同口径对照 （涵盖双生产模型基准、单路 16K → 1M 超长上下文、 4K / 16K × 1–20 路高并发、 --gpu-plan 干跑与全栈服务端冒烟）。 先把最核心的结论摆在前面，方便大家一…",
+      "quality": 12,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2534f808e728",
+      "title": "llama.cpp b13418 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1462,
+      "excerpt": "CUDA: avoid J=32 MMQ register spills on RDNA3 (#31751) hip : avoid RDNA3 MMQ spills in the J=32 kernel hip : use a constexpr unroll count for the J=32 MMQ loop Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (RO…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "55867721c097",
+      "title": "DeepSeek4.1-1216-BF16,本地 64GVRAM+256GRAM+2TSSD部署过程折腾~~~~",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "hardware",
+        "lowspec",
+        "free"
+      ],
+      "bodyChars": 733,
+      "excerpt": "DS4.1的1216突然就发布了， 个人一直对这个模型有些心底的‘溺爱’，看到 unsloth 发布了它的N多压缩版，而且宣称‘准确度几乎无损失’于是动了心去本地部署一下。 另外，双卡2080TI本地部署QWEN4的我看到其它有人写的很详细了，我就不再赘述了。 昨天新开源的DeepSeek4.1-1216，unsloth的BF16版本，共699G的权重文件。 64G显存+256G内存+2TSSD，4、6、8层的Moe载入，跑起来只有个位数的TOKEN.... [破涕为笑] 一个下午+半个晚上的时间，ChatGpt换了20个session才搞定的部署。 可能很快就有更快的部署方式和更强的性能表现，可玩AI就在于折腾吧。 重点： 4层/3.8T/S 引用 ChatGPT 6.3对于人生和AI的一些感悟： ///////////// ** 未来有一种能力会变得极其珍贵。 在没有推荐、没有奖励、没有观众、没有外界期待的情况下，你依然知道自己想做什么。 我会建议人们保留一些无聊的时间。 不带耳机地散步，偶尔脱离信息流，允许自己发呆，允许一些奇怪的念头慢慢长出来。 不要每一次困惑都立刻询问 AI，也不要每一次产生兴趣都立刻让 AI 为你制定一套学习计划..... **///////////// 感谢INTEL 提供显卡 感谢Deepseek开源模型 感谢Unsloth的Dequantizat…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "82b4cc9627bf",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1038,
+      "excerpt": "There's no question that open source AI had a moment in 2026. As we enter another year that may bring further development and deployment of open models, it's worth taking stock of what open source AI is and isn't—and what it can and can't offer. Following a few breakthrough moments in late 2025, many companies and individual developers spent this year using new agentic AI-centric workflows at a large scale, generally with powerful but pricey proprietary models from companies like Anthropic and OpenAI. But by the middle of the year, many of those same companies were realizing that the economic…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2521eacaea28",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "category": "local",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 21186,
+      "excerpt": "Back to Articles Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness Published December 17, 2026 Update on GitHub Upvote 1 Avijit Ghosh evijit hfpolicy Irene Solaiman irenesolaiman hfpolicy Third-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation tools has enabled a broader community of researchers to assess model capabilities, investigate potential harms and develop safeguards tailor…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ab0c7cc9a736",
+      "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1517,
+      "excerpt": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Privacy risks often restrict sharing or analysis of such data. Existing large language model (LLM)-based approaches do not resolve these risks, exposing sensitive records during training or inference, and are themselves suboptimal for structured-data generation. We introduce Neighborhood-Informed Free-text Tabular Synthesis (NIFTSy), a privacy-aware, training-free, modular frame…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "250d75751ca5",
+      "title": "Which LLM reads 18th–19th century Russian handwriting best",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [],
+      "bodyChars": 12677,
+      "excerpt": "Which model reads old Russian records best: a test of LLM configurations on 18th-19th century handwriting Dmitry Malchikov 23 November 2026 This article answers one question: which LLM reads old Russian handwritten documents best. I measured how the leading models perform on a specially selected set of records and compared them by the number of reading errors and by cost. The best result came from Gemini 4 Carbon at low effort: it leaves as few unnoticed reading errors as Claude Fable 5.2 and Gemini 4 Neon, and costs six to eight times less. Why this matters Ever since LLMs became widely avai…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hacker News Search",
+      "domain": "verso-genealogy.github.io",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "264ecc7ad924",
+      "title": "ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1075,
+      "excerpt": "Speculative decoding accelerates large language model inference by drafting tokens cheaply and verifying them in parallel. When exact tree verification stops at a mismatch, the decoder can leave a target-supported sibling and its already scored descendants unused. We propose ReTree, a training-free decoder that checks how often a candidate appeared at a mismatch with the same target token, compares their target probabilities at the current node, and applies a stop-token guard. ReTree continues along a recovered branch using the original logits within the same tree budget. A request-local path…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ef55481ed1f5",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark"
+      ],
+      "bodyChars": 1461,
+      "excerpt": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. To make this possibl…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "23f00ac78821",
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1192,
+      "excerpt": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell per physics category, an agent fills in the failure modes and their quoted limits, and each simulated reading carries an error band. What sim…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f9640eb40836",
+      "title": "TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1463,
+      "excerpt": "Diffusion language models (DLMs) offer a competitive non-autoregressive approach to text generation, but their iterative denoising process is computationally expensive, prompting recent studies to accelerate inference by reusing key-value states across denoising steps. While standard KV caching works well for static sequences, it fails for a growing class of variable-length DLMs that dynamically insert and delete tokens during generation. We observe that because any mid-sequence edit shifts the absolute positions of previously cached tokens, the resulting invalidation of their rotary phase si…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ac516838d491",
+      "title": "EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [],
+      "bodyChars": 1217,
+      "excerpt": "In prefill/decode (P/D) disaggregated LLM serving, data-parallel attention (DPA) partitions a decode instance into multiple ranks, each managing an independent, finite key-value (KV) cache. Greedy prefix affinity can exhaust memory on popular ranks and trap requests in local allocation queues, while load-only balancing sacrifices cached prefixes and re-transfers KV state. We present EvoDP, an intra-instance decode rank scheduler that delivers capacity-safe admission, high prefix reuse, and balanced multi-rank execution. EvoDP gates admission at the controller against asynchronous worker capac…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
