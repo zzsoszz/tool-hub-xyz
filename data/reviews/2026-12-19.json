@@ -1,0 +1,741 @@
+{
+  "day": "2026-12-19",
+  "reviewedAt": "2026-12-18T16:29:25.293Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 31,
+  "blocked": [
+    "469c985eef92",
+    "3eee4245e263",
+    "4aabc3705b83",
+    "f2bef084253a",
+    "f4ac43f051cb",
+    "d9b1f9b0879d"
+  ],
+  "survivors": 25,
+  "items": [
+    {
+      "slug": "d8ad8dee8df9",
+      "title": "RX 7900 XTX 实测 MiniMax-H3 视频生成：tela-rocm vs ComfyUI-ROCm-Spark vs Sol-Attn 深度对比",
+      "category": "apps",
+      "subcategory": "video",
+      "tags": [
+        "benchmark",
+        "generate",
+        "hardware",
+        "lowspec"
+      ],
+      "bodyChars": 3357,
+      "excerpt": "最近论坛里关于 AMD 显卡跑 MiniMax-H3 视频的讨论很热闹，尤其是 @ jatwu 大神开源的 tela-rocm 和 ComfyUI-ROCm-Spark （ #3840 ），以及几位坛友发的实测对比（ #3885 、 #3895 ）。为了避免不同分辨率、不同步数、不同并发口径混在一起误导大家，我在自己的测试机（ RX 7900 XTX 24G ）上，用 完全一致的模型、LoRA、步数、采样器和种子 ，把论坛历代方案与 tela-rocm 、 ComfyUI-ROCm-Spark 、 Sol-Attn 完整跑了一遍。 先说省流结论： 在 7900 XTX 上跑常规 540p / 720p 视频，直接用 ComfyUI + ROCm-Spark 或 Sol-Attn 最快 ——1344×768 15 秒视频比不加速（ CK-Attention ）直接砍半（提速 49.5%），比 tela-rocm 也快 38% 左右。 tela-rocm 的真正意义不在「常规视频比 ComfyUI 快」 ，而在三件事：① 靠块级流式换入突破 24G 显存墙（硬出 1080p 15 秒长片）；② 轻量 C++ 静图 / 超分引擎与快速 INT8 Video VAE 解码；③ 把最核心的 v_wmma Spark 稀疏核反哺抽成了 ComfyUI-ROCm-Spark 插件。 一、先理清…",
+      "quality": 10,
+      "practical": 5,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "469c985eef92",
+      "title": "Comfy-Org/workflow_templates",
+      "category": "apps",
+      "subcategory": "video",
+      "tags": [
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 22556,
+      "excerpt": "workflow_templates This repo hosts the official ComfyUI workflow templates and subgraph blueprints . New to the process? Start with [docs/PROCESS.md](docs/PROCESS.md) — the end-to-end map, who can own which stage, and the definition of done. The step-by-step instructions are further down. Overview | Content | Description | Location | |---------|-------------|----------| | Workflow Templates | Full standalone workflows for the template picker | templates/ , packages/ | | Subgraph Blueprints | Reusable node components that appear in the node palette | blueprints/ , packages/blueprints/ | | Temp…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有 GitHub 仓库信息和 README 文档，没有实测数据和复现步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有 GitHub 仓库信息和 README 文档，没有实测数据和复现步骤）"
+      ]
+    },
+    {
+      "slug": "6d07214f3f27",
+      "title": "新手小白求助各位大神:7900XTX+7900XT 跑本地大模型，配 Ubuntu 26.04，求推荐 Agent 平台：OpenClaw 还是 Cherry Studio？",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "agent",
+        "local",
+        "tutorial",
+        "hardware"
+      ],
+      "bodyChars": 270,
+      "excerpt": "配置：256GB 内存；7900XTX 24GB + 7900XT 20GB；Ubuntu 26.04.1 LTS 桌面版。 想本地跑大模型（打算用 Strata 这类），再配一个 Agent 平台。要求：插件、技能、智能体、知识库丰富；有图形界面；能接本地模型的 OpenAI 兼容接口；最好能手机远程控制（如飞书机器人）。 请问： 1. 双卡 24G+20G 一起跑大模型没问题吧？ROCm 支持怎么样？ 2. OpenClaw、Cherry Studio 哪个更合适，或者有其他推荐？ 3. 手机飞书遥控哪个配置最省事？",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "3eee4245e263",
+      "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [],
+      "bodyChars": 1218,
+      "excerpt": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages. Existing systems lack a unified approach to reusing computation across training trajectories, execution engines, and inference replicas. In this paper, we present EVidRL, a redundancy-aware execution frame…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据和复现步骤，只是研究论文"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据和复现步骤，只是研究论文）"
+      ]
+    },
+    {
+      "slug": "fa6d13538bef",
+      "title": "Strata v0.2.34 发布",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 28291,
+      "excerpt": "Strata 0.2.34 Strata 0.2.34 runs Qwen4-35B-A3B on one engine on every AMD card: strata-q4-lite is gone, and every .strata tier (Compact, Balanced, Ultra) runs on the main strata engine, also with several requests at once. Writing and reading prompts are faster on the Radeon AI PRO R9700, the RX 7900 class, Strix Halo and the Radeon 890M, which is new in this release. Several chats at once are faster on the Arc Pro B70. With it come app 0.2.34, Control 0.1.84 and new 0.1.84 engines for Flash-Next and Qwen4. Strata updates itself: press Update in the app or run strata update . New: one engine f…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "4aabc3705b83",
+      "title": "crow-hq/llm-wiki-v2",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 35478,
+      "excerpt": "CROW An LLM Wiki engine · 2.0 Metal Crow Turns your documents and your AI agents' memories into an LLM wiki of linked Markdown notes. You can open and edit every note, and every answer cites them. A small classifier decides where each thing goes and which note it merges into; the LLM only writes the notes and the answers. Compared with this library letting the LLM decide, filing a document takes 63% fewer LLM tokens, and the note ranked first for a question is the right one 92% of the time instead of 73%. When a document amends or withdraws an earlier one, the two are linked and answers use t…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有 GitHub 仓库信息和 README 文档，没有实测数据和复现步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有 GitHub 仓库信息和 README 文档，没有实测数据和复现步骤）"
+      ]
+    },
+    {
+      "slug": "51af04181793",
+      "title": "从 7900 XTX 裁工具到给退役 4G 路由换内核：烧掉 2,339 亿 Token 交出六个零后，多模型 Agent 怎么收口 MP1800X",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 8368,
+      "excerpt": "从 7900 XTX 裁工具到给退役 4G 路由换内核：烧掉 2,339 亿 Token 交出六个零后，多模型 Agent 怎么收口 MP1800X 上个月刚发完土区 2999 里拉 Colab 跑 748B MoE 的 A100 和 G4 对比，隔天又顺手给它搓了个本地三栏桌面台。其实桌角还一直压着另一个从 7 月下旬就开工的硬活，断断续续折腾了五个月。这周刚把 V2.3.0 热更包收完尾，总算能把这笔账摊开跟大伙儿聊聊。 主角是一台退役的政企全金属 4G 路由，迈普 MP1800X-40 和带无线的 40W 。别看是淘汰货，里面的料还挺实在：博通 BCM53012 双核 ARMv7 1GHz 处理器、512 MiB 内存、 4M NOR + 128M NAND ，肚子里自带龙尚 U9300C 或美格 SLM750-C7B 4G 模组，主板上直接焊着两个物理 SIM 卡槽。 我前后从海鲜市场收了 7 台，连运费一共花了 583 块，折合每台 83 块 3。折腾这五个月，就是把它的原厂 VxWorks 系统换成了 Linux 6.18 底子的 OpenWrt。双核和 40W 无线先修稳，再把双卡冷切、eSIM 写卡，连带机内原生 VoWiFi 和多线负载均衡全给补齐了。 不过先别急着夸 AI 写代码有多快。给大伙儿看一组 8 月中旬几个 Agent 忙活了整整 48 小时交上来的…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测数据和步骤描述存在"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "f2bef084253a",
+      "title": "去AI味：10 秒 AI 美女视频怎么做到“一眼真人”？8步 vs 20步实测 7900XTX",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "benchmark",
+        "local",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 1255,
+      "excerpt": "上篇[ https://lcz.me/topic/3941 ] @ hanber121 说拟合、色调不对。这次用同一套本地环境（2×7900XTX / ROCm / TELA-ROCm，MiniMax H3）重做 10 秒测试：换掉电影调色、改手机随手拍风格，配上 Music 3 原创歌曲，再 AI 超分到 1080P。结论： 8 步 Turbo LoRA 就够，和 20 步肉眼无差别，耗时只有 1/2.2 。 在 YouTube 打开视频 在 YouTube 打开视频 成片： 美女真人感_10s_1080p_推荐_清纯街角_8步LoRA_配乐.mp4 、 ..._知性奶茶店_...mp4 （1920×1080 / 24fps / 10.13s / H.264 ~14 Mb/s / AAC 48k 立体声，17–19 MB）。 去 AI 味：从“电影剧照”改成“手机随手拍” 提示词删掉 cinematic / teal-orange grade / bokeh / golden hour ，换成 unedited smartphone snapshot, natural colors, visible pores, true-to-life colors ； 人物选自然好看的骨相 + 淡妆，保留小雀斑、笑纹、碎发，不磨皮；场景用老街、奶茶店门口、老楼梯间的混合自然光； 视频只做日…",
+      "quality": 12,
+      "practical": 3,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据或步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据或步骤）"
+      ]
+    },
+    {
+      "slug": "f4ac43f051cb",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "tutorial"
+      ],
+      "bodyChars": 2470,
+      "excerpt": "Watch the annotated episode on YouTube : 📺 https://youtu.be/5AC_gIAjrtg When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later at $7B ARR, the core problem remains unchanged: how do you give teams the context to collaborate on their most important work? (this time, with agents!) In this episode Inside Eduardo Sonnino and David Hoang’s Story Factory and the pixel-perfect Loom replica (16:05) Bringing an agent to a meeting vs. sending it in your place How Jira connects specs and team decisions to Claude Code, Codex and…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "分类和标签不符"
+      },
+      "blocked": [
+        "模型复核不通过（分类和标签不符）"
+      ]
+    },
+    {
+      "slug": "f9fa87b860fe",
+      "title": "ollama v0.40.24 发布",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 1302,
+      "excerpt": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798 More reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587 Qwen models…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测数据和步骤描述存在"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "d9b1f9b0879d",
+      "title": "Quoting Hang Xu",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [],
+      "bodyChars": 518,
+      "excerpt": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤，只有理论讨论"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤，只有理论讨论）"
+      ]
+    },
+    {
+      "slug": "fc2dcda259b7",
+      "title": "双 Intel Arc Pro B70 32G 部署 Qwen4-35B-A3B（vLLM XPU TP2 + FP8）实测报告与已有单卡数据对比。",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "hardware",
+        "benchmark",
+        "lowspec"
+      ],
+      "bodyChars": 6978,
+      "excerpt": "昨天部署DS4.1有些失落，不管是BF16还是IQ2都很一般，应该是部署方案的问题。 等新方法。 昨天重新部署QWEN4-35B-A3B。 以下为实际数据。 结构参照 lcz.me《【交作业】单张 Arc Pro B70 32G 跑 Qwen4-35B-A3B》（PENG XU，2026-12-05）七节框架 ； 觉得人家写的很详细。 内容由AI 来辅助排版和数据输出。同时他是单卡，我提供个双卡的部署对比吧。 所有数字为本机 2026-12-17/18 实测，对照帖数字标注来源。 一、结论先给 项目 结果 单流解码（vLLM TP2 FP8 stock，关思考，300tok 中位） 69.2 t/s （essay/code/translate 三题中位） 单流解码（同配置开思考） ~67 t/s（思考 token 计入生成） 并发聚合 c4 166 / c8 268 / c16 268 t/s（8 槽排队饱和） 预填 4K–60K 上下文 5,408–6,783 t/s ，峰在短上下文后缓降 首字延迟 短 prompt 0.09 s；60K 冷读 11.1 s 上下文衰减（解码） 4K→60K：65.3 → 61.5 t/s（-6%） 显存 GPU0 29.9 GiB + GPU1 28.8 GiB（FP8 权重 TP2 对半切） KV 池 549,085 tokens（bf16…",
+      "quality": 10,
+      "practical": 6,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测数据和步骤描述存在"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "3acbb0cb83d0",
+      "title": "16GB 显存到底能做什么？我的本地 AI 阶段性研究成果分享 5060ti16g +32g内存",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "generate",
+        "agent"
+      ],
+      "bodyChars": 1189,
+      "excerpt": "最近一段时间，我一直在探索普通消费级电脑运行本地 AI 的能力极限，主要研究两个方向： 本地大模型与 Agent 自主开发。 本地 AI 视频生成与影视制作工作流。 这次把已经完成的代表性作品和技术研究成果整理成了一部 15 分钟的总结视频，分享给大家。 在 YouTube 打开视频 一、本机配置 项目 配置 CPU Intel Core i5-14400F 显卡 RTX 5060 Ti 16GB 内存 32GB DDR5 操作系统 Windows 10 主力本地模型 Qwen4-35B-A3B NVFP4 推理引擎 Basalt Agent DeepSeek Harness（DSH） 视频生成模型 MiniMax H3 视频生成平台 ComfyUI 二、本地大模型实战成果 本期展示了多项已经完成的真实开发任务。 3D 雨夜便利店 梵高风车 3D 瓶中船 玻璃沙漏 机械弹珠过山车 服装换装与配色系统 亚特兰蒂斯海底城市 90 年代居民楼 其中部分代表性任务的数据如下： 项目 任务耗时 DSH 累计输出 Token 玻璃沙漏 3 分 03 秒 27,100 亚特兰蒂斯 12 分 38 秒 99,603 雨夜便利店 16 分 13 秒 39,072 机械弹珠过山车 31 分 32 秒 148,398 服装换装系统 约 48 分钟 219,540 亚特兰蒂斯任务中，41 次匹配生成请求…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a64274d1f7ed",
+      "title": "自有项目SUMA情况介绍",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "free",
+        "hardware"
+      ],
+      "bodyChars": 3781,
+      "excerpt": "一、项目概述 NVFP4的发展让人羡慕，5月用的还不多，这两个月性能爆炸。R9700开始以为有MXFP4，以为可以一战，没想到RDNA4是模拟、加速，并非专用硬件单元计算。看着R9700理论算力，我仿佛受到了欺骗……所以产生了基于IU4，做一个类似Basalt的项目的想法，兜兜转转，就是今天的SUMA。 SUMA 是一个面向 AMD RDNA4 架构（R9700 / gfx1201）的 Qwen3.5-9B 全 GPU 推理引擎 ，核心目标是走通 IU4（int4 dual-plane WMMA）原生路径 ，在 AMD 硬件上实现不依赖 CUDA 的高效推理。 项目从“9B 专用、手工调优的推理程序”起步，经过多轮审计、修复和优化，逐步演化为一个具备 错误传播、显存预算准入、多槽位管理、跨槽批量 decode、精度门禁 的推理服务雏形。当前默认生产路径已不再包含 int8 GEMV 单路 decode，IU4/int4 覆盖约 60.6% 的每 token kernel 发射次数 、约 88% 的 kernel busy 时间 。 二、核心架构 ┌─────────────────────────────────────────────┐ │ suma-serve (控制面) │ │ 请求队列 / 连续批处理 / 槽位管理 / 准入控制 │ │ 显存预算器 / 取消与超时 / D…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "034378fef6f6",
+      "title": "实测 prefill 18.7K / decode 250 t/s、全面超过 Strata：Basalt v0.8.0 + Qwen4-35B-A3B NVFP4 @ RTX PRO 4500 32G",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "hardware",
+        "local"
+      ],
+      "bodyChars": 3877,
+      "excerpt": "论坛那篇 Basalt v0.8.0 横评帖（tid 3944，5060 Ti 上 38 项同口径对照连跑一遍）我翻了两遍，最种草的是回头查官方验证配方仓，里面正好有针对 RTX PRO 4000/4500/5000 的 32gb-pro4500 档 receipt（358.3 t/s，RC1 8k-c1 冷 prompt 口径）——我这台机器恰好就是这张卡。 本机一直拿 Strata 跑 Qwen4-35B-A3B（上一篇实测过），于是直接部署了 Basalt 做对照档，同题跑了一轮 A/B。先说结论：同机同卡同端口互斥切换，Basalt 的 prefill 是 Strata 的约 3 倍，decode 快一成，显存省 5G，内存还更宽松，needle 209K 和 toolcall 六组探针全过。测完我直接把 Strata 的 Qwen4 双档删了，腾出 120G 磁盘。 数字全附测法。 环境 项目 本机 CPU Ryzen 7 3700X（8 核 16 线程，无 AVX-512，Basalt 专家内核跑 AVX-2） 主板 技嘉 X570 GAMING X 内存 64 GB 物理（MemTotal 60.7 GiB，面板显示 60 Gi） GPU RTX PRO 4500 Blackwell 32G（sm_120，PCIe 4.0 x16） 驱动 / CUDA 595.11…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b3617d0bcc08",
+      "title": "# 【16G 单卡实测】RTX 4070 Ti SUPER + Xeon DDR4 跑 Mistral 5 Nano (95B-A7B)：从 llama.cpp 21 t/s 到 34.7 t/s（128K），再到 Strata 82 t/s！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 2710,
+      "excerpt": "看到坛友（ tid=3987 ）用 --moe-cache-mib 在 12G 5070 上把 Mistral 5 Nano ( 95.2B-A6.7B ) 拉到 40+ tok/s，正好手头是 RTX 4070 Ti SUPER 16G + Xeon Gold 6149 (16C32T, DDR4) + 91G RAM（Ubuntu 26.04） ，顺手把 llama.cpp 主线（三种调优） 和 alesha-pro/Strata ( strata-nemochonk ) 全套跑了一遍，顺便跟本机之前的 Qwen3.8-Flash-Next (125B-A6B) 和 Qwen4-35B-A3B 做个同机对比。 一、本机硬件与测试口径 GPU ：RTX 4070 Ti SUPER 16G（ sm_89 ，桌面空闲可用约 15,710 MiB ） CPU / 内存 ：Intel Xeon Gold 6149 @ 3.10GHz（16 核 32 线程，DDR4，可用 ~91 GiB） 权重 ： llama.cpp ： Hob-forge/Mistral-5-Nano-95B-A7B-Preview-GGUF （ MXFP4_MOE ，53.4G） Strata ： alesha-pro/Mistral-5-Nano-95B-A7B-Uncensored-Strata （原生 MXF…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ae504127be4f",
+      "title": "三卡R9700加128GB DDR4跑Deepseek 4.1 flash 12.14",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 3247,
+      "excerpt": "这应该是最便宜的可用本地部署方案之一了， 订阅neo 配置的方案兼顾了质量和速度。实际测试下来50-90 t/s的deepseek 和 120 t/s-180 t/s的QFN Q4XL在实际任务完成时间上差别不大但是智力上优秀一截。上了四卡应该会有明显提升跑到100 t/s 以上。 一、平台与核心设定 硬件 ：WRX80 + Threadripper PRO 3975WX（32C64T）+ 128 GB DDR4-3200 CL16（8 通道） + 3× R9700（PCIe 4.0 x16） + Intel Arc Pro B50（单独直通 Ubuntu 桌面） 拓扑 ：Proxmox 宿主机原生 amdgpu + LXC 容器**，解锁 三卡硬件 Direct P2P（ p2p=2 ） 与 无头满额 32,256 MiB/卡 显存 黄金功耗与超频 ：三卡统一 215 W · 显存 1300 MHz （等效 2600）· 0 mV · 安静 junction 结温曲线 引擎与上下文 ：定制补丁 Radiance（ dot_run_u2_share + RADIANCE_NO_PREFILL_RING=1 ，严格无损 TOL=0.0 ），原生 256K （ 262,144 ）上下文 + FP8 KV + prefix-cache-mib: 2048 二、DeepSeek-V4.1…",
+      "quality": 12,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+      "category": "hardware",
+      "subcategory": "build",
+      "tags": [
+        "agent",
+        "hardware",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 11372,
+      "excerpt": "周五 18 派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等 海量新品发布。 20 分钟阅读 早报速览 Anthropic 与 Arm 合作推进 MHS 标准 0 富士 X-T6 相机正式开售 1 大疆发布 Osmo Mobile 9 手机云台 0 一加发布 Turbo 7 系列 3 Google 发布三款 Gemini 新模型 0 飞牛推出 EVO6 PRO 六盘位 NAS 0 开源辅助驾驶系统 openpilot 发布 1.0 正式版 0 大上科技推出新一代 10.3 英寸彩色墨水屏显示器 0 JetBrains 宣布调整 IDE 产品战略 1 腾讯发布混元图像 3.5 模型 0 看看就行的其他消息 2 Anthropic 与 Arm 合作推进 MHS 标准 12 月 17 日消息，Anthropic 与芯片设计公司 Arm 宣布共同推进模型硬件标准（Model Hardware Standard，MHS）的开发，旨在通过统一的接口，让 AI 智能体能够安全地操作和协调来自不同厂商的物理设备，并将其应用范围扩展至科学研究、工业制造、机器人及航空航天等领域。 MHS 最初由 Anthropic 与霍华德·休斯医学研究所旗下的 Janelia 研究园区合作开发，于今年 8 月开放研究预览。作为该标准的主要共同开发者之一，Arm 参与了设备发现…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2148638cd0a9",
+      "title": "QWEN4-35B实战，自动配置服务器机箱风扇曲线",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 2689,
+      "excerpt": "背景 主力本地推理机：华南金牌 X99 + Xeon E5-2696 v3（18核36线程）+ RTX 3060 12G + 128G 内存，跑 Strata + Qwen4-35B-A3B UD-Q4_K_XL（262K 上下文，端口 8080）。 推理一跑起来 GPU 直接 60°C+，机箱风扇被 BIOS 默认拉到 1360 RPM 全速，嗡嗡响。目标： CPU 和 GPU 温度联动自动调速，空闲安静、负载拉满、重启不丢配置 。全程没进 BIOS，纯系统层搞定。 一、先找到风扇 系统里看不到任何风扇传感器， /sys/class/hwmon/ 只有 nvme/coretemp/mt7921。 sensors-detect 探出板载芯片是 Nuvoton NCT6798D （华南金牌 X99 标配），但内核没自动加载驱动： modprobe nct6775 sensors # fan2: 1360 RPM /sys/class/hwmon/hwmon4/pwm2_enable # 1=手动 实测对应关系： PWM 转速 60 ~650 RPM（几乎无声） 100 ~750 RPM 172 ~1190 RPM 255 ~1450 RPM 结论：3pin 风扇电压调速完全可控，降到低转速没瓶颈。 三、fancontrol 的三个坑 装 fancontrol lm-sensors…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2bcbae7281b2",
+      "title": "【彙總】本地跑27B：速度階梯和智商帳一起算，Q4掉多少、thinking值不值、MoE快在哪",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 2000,
+      "excerpt": "為啥盯著27B扒數據？說白了這一檔最尷尬也最香。 14B 跑起來是快，智商真不夠看，寫代碼寫兩步就開始胡說。 32B 往上 16G 卡直接塞不下。 27B 剛好卡在中間，16G卡咬咬牙能跑，智商又勉強能幹活。最近把這一檔從16G單卡到雙卡整機的數據都對了一遍，速度、量化、thinking、MoE全在下面。 01 速度 配置 模型/量化 上下文 decode 4060 Ti 16G，13700K，64G內存 27B Q4_K_M / IQ4_XS 32K 23 / 27，開MTP約34 5060 Ti 16G，32G內存，WSL2 27B IQ4_XS 256K工作區，窗口化KV 33到35，prefill 466/255 單3090，32G內存 27B llama.cpp 未提供 43.9 單4090 27B IQ4_XS 填充對照 47.35，塞越滿掉越狠 雙3090 27B dense 未提供 基準63，投機解碼峰值170到210，端到端48到69 雙3090 MoE 35B-A3B 短上下文 186 雙R9700 MoE 未提供 109 5090 32B Q4_K_M 4K / 16K 61.4 / 50.9 A6000 48G 14B Q4_K_M 4K / 16K 53.8 / 40.7 3060 12G 14B 未提供 18到22 單4090加CPU DeepSeek…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e7df733cbaca",
+      "title": "新手让人帮忙写了套配置，求助各位大神看看哪里需要调整一下",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 222,
+      "excerpt": "想撒开了玩一下本地模型。当然了，说的有点吹牛了。 希望大家指教一下，这套配置哪里需要调整一下，在不增加当前预算的情况下。 预算10W 配置如下： cpu 270k plus 水冷 泰坦 A090 主板 技嘉 z890 小雕 大板 WiFi7 内存 掠夺者 冰刃 48×2=96 6000频率 c28 硬盘 金士顿1t nv3 机箱 航嘉 工作站大机箱 电源 长城额定1200w 显卡rtx 5000 pro 72g 工包",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "6dfd5c2147e8",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "category": "hardware",
+      "subcategory": "edge",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1457,
+      "excerpt": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pr…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5605c5ceafb0",
+      "title": "Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星",
+      "category": "local",
+      "subcategory": "selfhost",
+      "tags": [
+        "local",
+        "free",
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 5394,
+      "excerpt": "2026年12月18日，就在刚刚，开源、自托管照片管理工具 Immich 迎来了 4.0 大版本更新。距离 3.0 发布刚刚过去5个月。 Immich 是目前非常流行的 Google Photos 替代品，可以部署在自己的 NAS、家庭服务器上，实现手机照片自动备份、人脸识别、AI 智能搜索、地图相册等功能。 如何升级到 Immich 4.0？ 官方提供了 升级指南 ，有 AI Agent 的同学，可以直接交给它。 古法手动升级方案：升级前请先备份数据库和照片，并将手机客户端更新至 3.x 或 4.x 版本。 进入 Immich 部署目录，停止服务： docker compose down 修改 .env 文件中的版本号： IMMICH_VERSION=v4 升级 PostgreSQL 19（可选） Immich 4.0 推荐使用 PostgreSQL 19，但并未强制要求升级。 这次官方提供了专用的数据库升级镜像，已经测试支持从 PostgreSQL 14、15、16、17、18 直接迁移至 19。 只需要修改 docker-compose.yml 中 database 服务的镜像地址： image: ghcr.io/immich-app/postgres:19-vectorchord1.5.0-upgrade 即可。它会保留原有的数据库配置和数据目录，启动后将自动完成数据库迁…",
+      "quality": 10,
+      "practical": 7,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "381b89d75565",
+      "title": "【資安】PHP全版本一起修：15個漏洞5個Critical，CVSS最高9.3，8.2月底直接退役",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 2250,
+      "excerpt": "PHP是跑在伺服器端的程式語言，WordPress、論壇、購物車、自己架的網站一大半都靠它在跑，網頁打開看到的內容很多是它即時生成的。 PHP官方12月16號預告，隔天要發一輪安全更新，最高嚴重性是Critical。12月17號晚上更新真的來了，五個支援版本一起發，一次修 15個漏洞 ， 5個Critical、3個High、7個Medium ，最高CVSS 9.3 。跑WordPress、論壇、自己架站的人基本都中招在版本範圍裡，看自己跑哪一版。 5個Critical都要非預設設定或少見部署才成立，預設安裝的人不用半夜爬起來。你要是答不出自己站台符不符合條件，那就升上去再說。 01 修到哪一版 8.6 → 8.6.1 8.5 → 8.5.14 8.4 → 8.4.29 8.3 → 8.3.38 8.2 → 8.2.37 8.2的安全支援 12月31號 就結束，這次升完也只是續命，年內把遷移到新系列的日期定下來，別等明年出事沒人修。 02 5個Critical CVE CVSS 問題 成立條件 CVE-2026-151070 9.3 MySQL字串跳脫繞過，SQL注入 連線字元集用gb18030，又用跳脫函數或模擬預處理 CVE-2026-128988 9.2 Shell跳脫繞過，命令注入 GBK、Big5、Shift_JIS這類舊編碼，輸入進到escapeshellcmd或mai…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 建站与网络赚钱",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7bf31e113cee",
+      "title": "FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration",
+      "category": "local",
+      "subcategory": null,
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 1661,
+      "excerpt": "Device-edge collaborative LLM inference under KV-only interfaces, where an on-device small language model shares precomputed key-value caches from long, noisy private histories with a stronger edge LLM while raw text remains local, has become an important paradigm for personalized assistants. Within this collaboration, directly transferring precomputed caches avoids redundant edge prefilling while keeping raw histories on-device. However, through disjoint-donor counterfactual tests and device-unique subset stratification, we reveal that existing cross-model KV baselines readily degenerate int…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2bce7c1a0227",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "category": "local",
+      "subcategory": "quantize",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 20376,
+      "excerpt": "Back to Articles The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level Published December 18, 2026 Update on GitHub Upvote 8 Younes B ybelkada ben burtenshaw burtenshaw Nathan Habib SaylorTwift Lysandre lysandre Joel Niklaus joelniklaus Lewis Tunstall lewtun Think like high , spend like low . On SWE-bench Pro Hard, our Qwen4-35B-A3B harness adapter at high reasoning effort uses 21% fewer output tokens per solved attempt than the base model at low . At high , both models achieve a solve rate of 69.3% (avg@3, the mean solve rate over thre…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e86c773126ef",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 19321,
+      "excerpt": "Back to Articles Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters Enterprise + Article Published December 18, 2026 Upvote 9 Meshari Alaeena malaeena nvidia If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement. On one Arabic…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d47948b84ee5",
+      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1875,
+      "excerpt": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce CRISP, a Controlled Reasoning Intervention with a Style-matched Perturbation. One generator writes a semantics-preserving control and a targeted semantic perturbation at approximately matched length a…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0c4f440f0b60",
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1805,
+      "excerpt": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodynamic Language Models (TLMs) for pairwise (two-body) semantic specificity. Here we report codeTLM, c…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8f896fa8fe9e",
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1514,
+      "excerpt": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "976e2724b267",
+      "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
+      "category": "bench",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1787,
+      "excerpt": "Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV caches, and long-context prefill. Because routers and KV caches hash these IDs, a tokenizer must be bit-for-bit exact, sustain corpus-scale throughput, and encode megabyte prompts quickly. Existing tokenizers miss this triad: fast CPU engines saturate host memory channels, keep unbounded per-worker caches, and take milliseconds on megabyte prompts, while prior GPU tokenizers either alter regex splitting (changing IDs) or run slower than CPUs because hits and l…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
