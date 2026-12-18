@@ -1,6 +1,6 @@
 {
   "day": "2026-12-18",
-  "generatedAt": "2026-12-17T16:46:44.014Z",
+  "generatedAt": "2026-12-18T01:40:19.630Z",
   "timezone": "Asia/Shanghai",
   "windowHours": 48,
   "window": {
@@ -9,14 +9,14 @@
   },
   "counts": {
     "sources": 42,
-    "okSources": 39,
-    "fetched": 1129,
-    "duplicates": 743,
-    "carried": 0,
-    "added": 24,
+    "okSources": 38,
+    "fetched": 1108,
+    "duplicates": 758,
+    "carried": 19,
+    "added": 17,
     "fallback": 0,
-    "lowQuality": 240,
-    "published": 24
+    "lowQuality": 203,
+    "published": 41
   },
   "sources": [
     {
@@ -214,10 +214,10 @@
     {
       "id": "hn-show-ai",
       "name": "Show HN (AI)",
-      "ok": true,
-      "items": 20,
+      "ok": false,
+      "items": 0,
       "queries": 1,
-      "error": null
+      "error": "HTTP 502"
     },
     {
       "id": "ai-news-applied",
@@ -257,7 +257,7 @@
       "ok": false,
       "items": 0,
       "queries": 1,
-      "error": "HTTP 404"
+      "error": "HTTP 429"
     },
     {
       "id": "lcz-hardware",
@@ -271,7 +271,7 @@
       "id": "lcz-llm",
       "name": "抡锤者 模型部署讨论",
       "ok": true,
-      "items": 18,
+      "items": 19,
       "queries": 1,
       "error": null
     },
@@ -335,7 +335,7 @@
       "id": "hn-ecosystem",
       "name": "HN 检索（本地推理生态）",
       "ok": true,
-      "items": 102,
+      "items": 110,
       "queries": 12,
       "error": null
     },
@@ -351,9 +351,9 @@
       "id": "arxiv-ecosystem",
       "name": "arXiv 检索（推理引擎与量化）",
       "ok": true,
-      "items": 50,
+      "items": 40,
       "queries": 5,
-      "error": null
+      "error": "1/5 次检索失败"
     }
   ],
   "categories": [
@@ -523,6 +523,42 @@
           ]
         },
         {
+          "sourceId": "hf-blog",
+          "sourceName": "Hugging Face Blog",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "published": "2026-12-17T19:24:18.000Z",
+          "summary": "Back to Articles Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 3 Christopher Clark chrisc36 allenai Kyle Wiggers Ai2Comms allenai 📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin A few weeks ago we released Molmo 3 , an update to the Molmo 2 vi…",
+          "content": {
+            "html": "<main><div><div><div><div><div><div></div></div></div></div></div></div><div><a href=\"https://huggingface.co/blog\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Back to Articles</a></div><h3><a href=\"https://huggingface.co/blog/allenai/molmo3-vllm#adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>Adding segmentation and text-free pointing to vLLM for Molmo 3</span></h3><div><div><a href=\"https://huggingface.co/blog\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span><span>Enterprise</span></span><span>Article</span></a><div><span>Published\nDecember 17, 2026</span></div></div></div><div><div><div><a href=\"https://huggingface.co/login?next=%2Fblog%2Fallenai%2Fmolmo3-vllm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div>Upvote<div>3</div></div></a></div></div></div><ul><li><a href=\"https://huggingface.co/zer0hax\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://huggingface.co/avatars/6b245007fd0f84211ea94f23.svg\" alt=\"\" loading=\"lazy\"></a></li><li><a href=\"https://huggingface.co/darrowoflykos\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/yu32gPCVLqnpeQd_MMZ74.png\" alt=\"\" loading=\"lazy\"></a></li><li><a href=\"https://huggingface.co/KyleY\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://huggingface.co/avatars/64de05549bc64767a6171769.svg\" alt=\"\" loading=\"lazy\"></a></li><li></li></ul><div></div><div><div><div><div><div><span><span><a href=\"https://huggingface.co/chrisc36\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://huggingface.co/avatars/65c92082f3764ed670119351.svg\" alt=\"Christopher Clark's avatar\" loading=\"lazy\"></a></span></span><div><a href=\"https://huggingface.co/chrisc36\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>Christopher Clark</span><div><span><span><span>chrisc36</span></span></span><div><div></div></div></div></a></div></div></div></div></div></div><div><a href=\"https://huggingface.co/allenai\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/652db071b62cf1f8463221e2/CxxwFiaomTa1MCX_B7-pT.png\" alt=\"Ai2's avatar\" loading=\"lazy\"></a><a href=\"https://huggingface.co/allenai\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">allenai</a></div><div><span><span><a href=\"https://huggingface.co/Ai2Comms\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://huggingface.co/avatars/638e39b249de7ae552d977b5.svg\" alt=\"Kyle Wiggers's avatar\" loading=\"lazy\"></a></span></span><div><a href=\"https://huggingface.co/Ai2Comms\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>Kyle Wiggers</span><div><span><span><span>Ai2Comms</span></span></span><div><div></div></div></div></a></div></div><div><a href=\"https://huggingface.co/allenai\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/652db071b62cf1f8463221e2/CxxwFiaomTa1MCX_B7-pT.png\" alt=\"Ai2's avatar\" loading=\"lazy\"></a><a href=\"https://huggingface.co/allenai\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">allenai</a></div><div><div><div><div><div><span></span><div></div></div></div></div></div></div><p>📄<a href=\"https://allenai.org/papers/molmo3\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Tech Report</a>| 🤗<a href=\"https://huggingface.co/collections/allenai/molmo3\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Models and data</a>| 💻<a href=\"https://github.com/allenai/molmo3-vllm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">vLLM plugin</a></p><p><a href=\"https://www.datocms-assets.com/64837/1797437069-molmo3-vllm-six-steps-cover.png\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://www.datocms-assets.com/64837/1797437069-molmo3-vllm-six-steps-cover.png\" alt=\"Abstract illustration of a wireframe cube connected by a pink dotted path through six angled dark teal planes to a pink circle on an Ai2 beige background\" loading=\"lazy\"></a></p><p>A few weeks ago we released<a href=\"https://allenai.org/blog/molmo3\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Molmo 3</a>, an update to the<a href=\"https://allenai.org/blog/molmo2\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Molmo 2</a>vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks.</p><p>I will leave the details of Molmo 3 to the<a href=\"https://allenai.org/blog/molmo3\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">original post</a>and the<a href=\"https://allenai.org/papers/molmo3\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">tech report</a>. Here, I am going to describe my adventure porting Molmo 3 into vLLM, a codebase for optimized LLM and VLM inference. vLLM is a great open-source tool, but it is not set up to accommodate these kinds of modeling changes, so this involved a number of hacks to sneak the components Molmo 3 needs into its model pipeline. I will also discuss my experience coding the project and the more general issue of how code infrastructure affects AI model design.</p><h3><a href=\"https://huggingface.co/blog/allenai/molmo3-vllm#the-molmo-3-model\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>The Molmo 3 model</span></h3><p>First, a quick overview of Molmo 3 and how the pointing and segmentation heads work.</p><p><a href=\"https://www.datocms-assets.com/64837/1797288140-molmo3-vllm-1.png\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://www.datocms-assets.com/64837/1797288140-molmo3-vllm-1.png\" alt=\"Molmo 2 architecture showing the vision transformer, connector, and language model\" loading=\"lazy\"></a></p><p><em>A flow schematic using Molmo 2 as an example.</em></p><p>Molmo 3 follows a pretty standard VLM approach that combines a<em>language model</em>, a<em>vision transformer</em>(ViT), and a<em>connector</em>, as shown above.</p><ul><li>The image is processed by the ViT to produce ViT features for each 14x14 image patch.</li><li>The features are pooled by the connector to build pooled features that cover 28x28 image patches. These pooled features will be given to the language model as<em>visual tokens</em>.</li><li>Those visual tokens, and the embeddings for the input text, are processed by the language model to build hidden states for each token and predict the next token.</li></ul><h3><a href=\"https://huggingface.co/blog/allenai/molmo3-vllm#pointing-and-segmentation\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>Pointing and segmentation</span></h3><p><a href=\"https://www.datocms-assets.com/64837/1797288140-molmo3-vllm-2.png\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://www.datocms-assets.com/64837/1797288140-molmo3-vllm-2.png\" alt=\"How Molmo 3 selects image regions for pointing and segmentation\" loading=\"lazy\"></a></p><p>Typical VLMs point by outputting image coordinates in literal text (e.g., generating “x=64.2, y=45.2”). In<a href=\"https://arxiv.org/abs/2603.28069\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">MolmoPoint</a>we argued that this is an inherently clunky and inefficient approach, and found that using an attention-based pointing head improved performance and learning efficiency. Molmo 3 uses this approach and extends it to support segmentation. The way it works is:</p><ul><li>Image keys are built for different regions of the image, at three levels of granularity:<ul><li><em>patch</em>keys are built for each visual token, representing a 28x28 patch, using the final hidden state of that token;</li></ul></li><li><em>subpatch</em>keys are built from the ViT features before pooling with the connector, and represent 14x14 regions;</li><li><em>location</em>keys represent 16 regions within each subpatch, each one marking a 3.5x3.5 pixel region, and are built from the ViT features.</li></ul><li>Grounding tokens are added to the vocabulary. Three for pointing:<code>&lt;|PATCH|&gt;</code>,<code>&lt;|SUBPATCH|&gt;</code>,<code>&lt;|LOCATION|&gt;</code>and one for segmentation:<code>&lt;|MASK|&gt;</code>.</li><li>When the model gets a pointing token as input, it activates a pointing head that builds a query vector using the token’s final hidden state, and then uses it to score the keys at the corresponding level of granularity through dot-product attention. These heads select the highest-scoring key and return its index, which we call<em>location IDs</em>.</li><li>The model points in a coarse-to-fine manner by emitting the token sequence<code>&lt;|PATCH|&gt;</code><code>&lt;|SUBPATCH|&gt;</code><code>&lt;|LOCATION|&gt;</code>, which progressively selects finer-grained locations at each level of granularity. Post-processing converts these location IDs back into image coordinates.</li><li>When these grounding tokens are used as input, their location IDs are embedded into their input embeddings by building features based on the location they selected, and then adding those features to the subsequent token’s embedding.</li><li>The model builds a mask by emitting a<code>&lt;|PATCH|&gt;</code>token to generate a coarse-grained anchor point, and then a<code>&lt;|MASK|&gt;</code> token, which activates a mask head. This head builds patch, subpatch, and location queries, which are scored against the same keys. The scores are summed to produce a segmentation mask.…</li></main>",
+            "text": "Back to Articles\nAdding segmentation and text-free pointing to vLLM for Molmo 3\nEnterprise Article Published\nDecember 17, 2026\nUpvote 3\nChristopher Clark chrisc36\nallenai\nKyle Wiggers Ai2Comms\nallenai\n📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin\nA few weeks ago we released Molmo 3 , an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks.\nI will leave the details of Molmo 3 to the original post and the tech report . Here, I am going to describe my adventure porting Molmo 3 into vLLM, a codebase for optimized LLM and VLM inference. vLLM is a great open-source tool, but it is not set up to accommodate these kinds of modeling changes, so this involved a number of hacks to sneak the components Molmo 3 needs into its model pipeline. I will also discuss my experience coding the project and the more general issue of how code infrastructure affects AI model design.\nThe Molmo 3 model\nFirst, a quick overview of Molmo 3 and how the pointing and segmentation heads work.\nA flow schematic using Molmo 2 as an example.\nMolmo 3 follows a pretty standard VLM approach that combines a language model , a vision transformer (ViT), and a connector , as shown above.\nThe image is processed by the ViT to produce ViT features for each 14x14 image patch.\nThe features are pooled by the connector to build pooled features that cover 28x28 image patches. These pooled features will be given to the language model as visual tokens .\nThose visual tokens, and the embeddings for the input text, are processed by the language model to build hidden states for each token and predict the next token.\nPointing and segmentation\nTypical VLMs point by outputting image coordinates in literal text (e.g., generating “x=64.2, y=45.2”). In MolmoPoint we argued that this is an inherently clunky and inefficient approach, and found that using an attention-based pointing head improved performance and learning efficiency. Molmo 3 uses this approach and extends it to support segmentation. The way it works is:\nImage keys are built for different regions of the image, at three levels of granularity: patch keys are built for each visual token, representing a 28x28 patch, using the final hidden state of that token;\nsubpatch keys are built from the ViT features before pooling with the connector, and represent 14x14 regions;\nlocation keys represent 16 regions within each subpatch, each one marking a 3.5x3.5 pixel region, and are built from the ViT features.\nGrounding tokens are added to the vocabulary. Three for pointing: , , and one for segmentation: .\nWhen the model gets a pointing token as input, it activates a pointing head that builds a query vector using the token’s final hidden state, and then uses it to score the keys at the corresponding level of granularity through dot-product attention. These heads select the highest-scoring key and return its index, which we call location IDs .\nThe model points in a coarse-to-fine manner by emitting the token sequence , which progressively selects finer-grained locations at each level of granularity. Post-processing converts these location IDs back into image coordinates.\nWhen these grounding tokens are used as input, their location IDs are embedded into their input embeddings by building features based on the location they selected, and then adding those features to the subsequent token’s embedding.\nThe model builds a mask by emitting a token to generate a coarse-grained anchor point, and then a token, which activates a mask head. This head builds patch, subpatch, and location queries, which are scored against the same keys. The scores are summed to produce a segmentation mask.…",
+            "lead": "Back to Articles\nAdding segmentation and text-free pointing to vLLM for Molmo 3\nEnterprise Article Published\nDecember 17, 2026\nUpvote 3\nChristopher Clark chrisc36\nallenai\nKyle Wiggers Ai2Comms\nallenai\n📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin\nA few weeks ago we released Molmo 3 , an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the",
+            "chars": 18828,
+            "shown": 3972,
+            "truncated": true
+          },
+          "categories": [],
+          "author": "",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "metrics": {},
+          "quality": 6,
+          "score": 21.08,
+          "category": "apps",
+          "subcategory": "inference",
+          "practical": 3,
+          "slug": "826ff95d406e",
+          "action": 4,
+          "rank": 12.4,
+          "tags": [
+            "free",
+            "local"
+          ]
+        },
+        {
           "sourceId": "hn-show-ai",
           "sourceName": "Show HN (AI)",
           "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
@@ -598,6 +634,46 @@
           "tags": [
             "free"
           ]
+        },
+        {
+          "sourceId": "ars-ai",
+          "sourceName": "Ars Technica AI",
+          "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+          "id": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+          "published": "2026-12-17T19:18:22.000Z",
+          "summary": "New LG software aims to make it easier for people to view a chatbot alongside other content, like a spreadsheet or game. Today, LG announced AIbyMe for Windows 11. The app’s primary purpose is making it easy for people to connect with OpenAI's ChatGPT or Google's Gemini and view the selected chatbot’s responses on a s…",
+          "content": {
+            "html": "<p>New LG software aims to make it easier for people to view a chatbot alongside other content, like a spreadsheet or game.</p>\n<p>Today, LG announced AIbyMe for Windows 11. The app’s primary purpose is making it easy for people to connect with OpenAI's ChatGPT or Google's Gemini and view the selected chatbot’s responses on a supported LG monitor. Chatbot responses display in a dedicated section of the monitor that LG calls SideStage.</p>\n<p>AIbyMe will be available next year on three gaming monitors: the LG UltraGear evo GX9 (45GX950C), LG UltraFine evo (40U990C), and the 44G900C (full product name not disclosed).</p>\n<p><a href=\"https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Read full article</a></p>\n<p><a href=\"https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/#comments\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Comments</a></p>",
+            "text": "New LG software aims to make it easier for people to view a chatbot alongside other content, like a spreadsheet or game.\nToday, LG announced AIbyMe for Windows 11. The app’s primary purpose is making it easy for people to connect with OpenAI's ChatGPT or Google's Gemini and view the selected chatbot’s responses on a supported LG monitor. Chatbot responses display in a dedicated section of the monitor that LG calls SideStage.\nAIbyMe will be available next year on three gaming monitors: the LG UltraGear evo GX9 (45GX950C), LG UltraFine evo (40U990C), and the 44G900C (full product name not disclosed).\nRead full article\nComments",
+            "lead": "New LG software aims to make it easier for people to view a chatbot alongside other content, like a spreadsheet or game.\nToday, LG announced AIbyMe for Windows 11. The app’s primary purpose is making it easy for people to connect with OpenAI's ChatGPT or Google's Gemini and view the selected chatbot’s responses on a supported LG monitor. Chatbot responses display in a dedicated section of the monitor that LG calls SideStage.",
+            "chars": 638,
+            "shown": 638,
+            "truncated": false
+          },
+          "categories": [
+            "AI",
+            "Tech",
+            "chatbots",
+            "generative ai",
+            "LG",
+            "Monitors"
+          ],
+          "author": "Scharon Harding",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "apps",
+          "metrics": {},
+          "quality": 8,
+          "score": 21.87,
+          "category": "apps",
+          "subcategory": "office",
+          "practical": 2,
+          "slug": "d2aa08076f3d",
+          "action": 1,
+          "rank": 9.6,
+          "tags": []
         }
       ]
     },
@@ -689,6 +765,125 @@
           ]
         },
         {
+          "sourceId": "github-blog",
+          "sourceName": "GitHub Blog",
+          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "id": "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+          "published": "2026-12-17T23:34:10.000Z",
+          "summary": "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work. If you missed the event, here’s what we covered: GitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose. We…",
+          "content": {
+            "html": "<p><a href=\"https://github.com/events/github-copilot-day/2026-12?utm_source=day-qa-blog-day-website&amp;utm_medium=blog&amp;utm_campaign=github-copilot-day-during-post-event-dec-2026\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub Copilot Day streamed live on December 15, 2026</a>to discuss the latest and greatest from the people building it and the developers putting it to work.</p>\n<p>If you missed the event, here’s what we covered:</p>\n<ul><li><a href=\"https://www.youtube.com/watch?v=BGAVxG5_ybs&amp;t=840s\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub Copilot Fusion</a>picks the model, or combination of models, for each task at the effort level you choose. We also partnered with Microsoft AI for Good Lab and<a href=\"https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks?utm_source=day-qa-fusion-energy-saving-blog&amp;utm_medium=blog&amp;utm_campaign=github-copilot-day-during-post-event-dec-2026\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">announced new energy savings from Copilot Fusion</a>: 58% lower cost than Opus 5.5 Max with Claude Code and 41% lower energy.</li><li><a href=\"https://www.youtube.com/watch?v=BGAVxG5_ybs&amp;t=2200s\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Software factories</a>in GitHub Copilot build a team’s standards, checks, and reviews into workflows that agents can run around the clock. You set the direction, review the results, and decide what merges. You can build these factories with the Copilot SDK alongside<a href=\"https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk?utm_source=day-qa-blog-decision-model-changelog&amp;utm_medium=blog&amp;utm_campaign=github-copilot-day-during-post-event-dec-2026\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">decision models and programmatic tool calling</a>, both now in public preview.</li><li><a href=\"https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/?utm_source=day-qa-blog-cloud-computer-use-changelog&amp;utm_medium=blog&amp;utm_campaign=github-copilot-day-during-post-event-dec-2026\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Computer use in cloud sessions</a>lets GitHub Copilot run and test apps in its cloud sandbox, then share screenshots and videos for you to review. Cloud sandboxes now have a<a href=\"https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/?utm_source=day-qa-blog-build-test-cloud-changelog&amp;utm_medium=blog&amp;utm_campaign=github-copilot-day-during-post-event-dec-2026\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">file browser, terminal, port forwarding, and Tailscale connectivity</a>, all generally available.</li><li><a href=\"https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/?utm_source=day-qa-blog-automations-changelog&amp;utm_medium=blog&amp;utm_campaign=github-copilot-day-during-post-event-dec-2026\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Automations</a>can be copied between repositories, shared with a link, and attach their results to issues and pull requests.</li><li>In<a href=\"https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/?utm_source=day-qa-ccr-changelog&amp;utm_medium=blog&amp;utm_campaign=github-copilot-day-during-post-event-dec-2026\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub Copilot code review</a>, Adaptive and Max review effort, secret protection AI scan, dependency vulnerabilities, and license scans are generally available.</li><li><a href=\"https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/?utm_source=day-qa-blog-agent-merge-changelog&amp;utm_medium=blog&amp;utm_campaign=github-copilot-day-during-post-event-dec-2026\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Agent Merge in the cloud</a>can address review feedback and code scanning alerts, and organizations can turn it on with one policy.</li><li><a href=\"https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Pull request artifacts</a>are in public preview, and<a href=\"https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/?utm_source=day-qa-blog-noodles-changelog&amp;utm_medium=blog&amp;utm_campaign=github-copilot-day-during-post-event-dec-2026\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub Noodles</a>is in technical preview by invitation.</li><li>Mary Shaw, an applied AI engineer at OpenAI,<a href=\"https://www.youtube.com/watch?v=BGAVxG5_ybs&amp;t=8820s\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">demoed GPT-6.3 Astra in GitHub Copilot</a>by adding 3D furniture placement to a sample online store in VS Code.<a href=\"https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/?utm_source=day-qa-blog-gpt-63-astra-changelog&amp;utm_medium=blog&amp;utm_campaign=github-copilot-day-during-post-event-dec-2026\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GPT-6.3 Astra is generally available in GitHub Copilot</a>, including in GitHub Copilot Fusion.</li><li>Developer and streamer bashbunni closed the day with<a href=\"https://www.youtube.com/watch?v=BGAVxG5_ybs&amp;t=12500s\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">an hour of live coding</a>in GitHub Copilot CLI, letting GitHub Copilot Fusion choose the models while she modded Stardew Valley to add Canadian items such as craftable poutine and bagged milk.</li></ul>\n<p>Our live audience sent in questions through the event page, YouTube chat, and X. We put together this post to summarize and answer the 12 most frequently asked questions.</p>\n<div><a href=\"https://www.youtube.com/watch?v=BGAVxG5_ybs\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://i.ytimg.com/vi/BGAVxG5_ybs/hqdefault.jpg\" alt=\"GitHub Copilot Day livestream\" loading=\"lazy\"><span></span></a></div>\n<h3><span></span><a href=\"https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/#github-copilot-fusion\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub Copilot Fusion<span></span></a></h3>\n<h3><span></span><a href=\"https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/#how-does-github-copilot-fusion-pick-a-model\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">How does GitHub Copilot Fusion pick a model?<span></span></a></h3>\n<p>For each request, GitHub Copilot Fusion looks at what the task needs, such as reasoning, code generation, debugging, or tool use. It then chooses the most efficient approach that meets the quality bar for your effort level, and it checks each model's real-time health and availability before routing. It uses one of three execution patterns:</p>\n<ul><li><strong>Single:</strong>one model does the work. Most requests run this way.</li><li><strong>Cascade:</strong>an efficient model writes a draft, and a judge accepts it or escalates to a stronger model.</li><li><strong>Critique:</strong>one model drafts, other models review it in parallel, and the first model revises. The reviewers point out problems and never edit the draft.</li></ul>\n<p>GitHub Copilot Fusion picks from models across providers, limited to the ones your plan includes and your organization allows. That pool changes as GitHub evaluates new models.…</p>",
+            "text": "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work.\nIf you missed the event, here’s what we covered:\nGitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose. We also partnered with Microsoft AI for Good Lab and announced new energy savings from Copilot Fusion : 58% lower cost than Opus 5.5 Max with Claude Code and 41% lower energy.\nSoftware factories in GitHub Copilot build a team’s standards, checks, and reviews into workflows that agents can run around the clock. You set the direction, review the results, and decide what merges. You can build these factories with the Copilot SDK alongside decision models and programmatic tool calling , both now in public preview.\nComputer use in cloud sessions lets GitHub Copilot run and test apps in its cloud sandbox, then share screenshots and videos for you to review. Cloud sandboxes now have a file browser, terminal, port forwarding, and Tailscale connectivity , all generally available.\nAutomations can be copied between repositories, shared with a link, and attach their results to issues and pull requests.\nIn GitHub Copilot code review , Adaptive and Max review effort, secret protection AI scan, dependency vulnerabilities, and license scans are generally available.\nAgent Merge in the cloud can address review feedback and code scanning alerts, and organizations can turn it on with one policy.\nPull request artifacts are in public preview, and GitHub Noodles is in technical preview by invitation.\nMary Shaw, an applied AI engineer at OpenAI, demoed GPT-6.3 Astra in GitHub Copilot by adding 3D furniture placement to a sample online store in VS Code. GPT-6.3 Astra is generally available in GitHub Copilot , including in GitHub Copilot Fusion.\nDeveloper and streamer bashbunni closed the day with an hour of live coding in GitHub Copilot CLI, letting GitHub Copilot Fusion choose the models while she modded Stardew Valley to add Canadian items such as craftable poutine and bagged milk.\nOur live audience sent in questions through the event page, YouTube chat, and X. We put together this post to summarize and answer the 12 most frequently asked questions.\nGitHub Copilot Fusion\nHow does GitHub Copilot Fusion pick a model?\nFor each request, GitHub Copilot Fusion looks at what the task needs, such as reasoning, code generation, debugging, or tool use. It then chooses the most efficient approach that meets the quality bar for your effort level, and it checks each model's real-time health and availability before routing. It uses one of three execution patterns:\nSingle: one model does the work. Most requests run this way.\nCascade: an efficient model writes a draft, and a judge accepts it or escalates to a stronger model.\nCritique: one model drafts, other models review it in parallel, and the first model revises. The reviewers point out problems and never edit the draft.\nGitHub Copilot Fusion picks from models across providers, limited to the ones your plan includes and your organization allows. That pool changes as GitHub evaluates new models.…",
+            "lead": "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work.\nIf you missed the event, here’s what we covered:\nGitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose. We also partnered with Microsoft AI for Good Lab and announced new energy savings from Copilot Fusion : 58% lower cost than Opus 5.5 Max with Cl",
+            "chars": 12263,
+            "shown": 3198,
+            "truncated": true
+          },
+          "categories": [
+            "AI & ML",
+            "GitHub Copilot",
+            "AI",
+            "AI models",
+            "code review",
+            "automation"
+          ],
+          "author": "Cami Williams",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 9,
+          "score": 15.62,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 1,
+          "slug": "8fae465004a8",
+          "action": 4,
+          "rank": 15.4,
+          "tags": [
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "github-actions[bot]",
+          "id": "487072293",
+          "title": "ollama v0.40.24-rc1 发布",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
+          "published": "2026-12-17T22:05:01.000Z",
+          "summary": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.",
+          "content": {
+            "html": "<h4>MolmoWeb2</h4>\n<p>Ai2's<a href=\"https://ollama.com/library/molmoweb2\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">molmoweb2</a>is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.</p>\n<pre><code>ollama pull molmoweb2:9b</code></pre>\n<p>Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page.</p>\n<h4>What's Changed</h4>\n<ul><li>Clef 2 now runs on Windows and Linux by<a href=\"https://github.com/dhiltgen\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@dhiltgen</a>in<a href=\"https://github.com/ollama/ollama/pull/20602\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">#20602</a></li><li><code>ollama launch pi</code>now sets up Pi through the Ollama plugin by<a href=\"https://github.com/hoyyeva\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@hoyyeva</a>in<a href=\"https://github.com/ollama/ollama/pull/19798\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">#19798</a></li><li>More reliable tool calling through the OpenAI-compatible API by<a href=\"https://github.com/Sampsonyu\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@Sampsonyu</a>in<a href=\"https://github.com/ollama/ollama/pull/20564\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">#20564</a>and<a href=\"https://github.com/milennalim\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@milennalim</a>in<a href=\"https://github.com/ollama/ollama/pull/20587\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">#20587</a></li><li>Qwen models no longer return an error when a reply contains a malformed tool call and no tools were requested by<a href=\"https://github.com/jaingaurav\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@jaingaurav</a>in<a href=\"https://github.com/ollama/ollama/pull/20597\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">#20597</a></li><li>Fixed a crash when loading Qwen4 with a draft model on Apple silicon by<a href=\"https://github.com/jaingaurav\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@jaingaurav</a>in<a href=\"https://github.com/ollama/ollama/pull/20592\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">#20592</a></li><li>Better memory tracking on macOS by<a href=\"https://github.com/Lanqiao-Luca\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@Lanqiao-Luca</a>in<a href=\"https://github.com/ollama/ollama/pull/19897\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">#19897</a></li><li>Updated dependencies by<a href=\"https://github.com/pdevine\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@pdevine</a>in<a href=\"https://github.com/ollama/ollama/pull/20635\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">#20635</a></li></ul>\n<h4>New Contributors</h4>\n<ul><li>@Sampsonyu made their first contribution in https://github.com/ollama/ollama/pull/20564</li><li>@Lanqiao-Luca made their first contribution in https://github.com/ollama/ollama/pull/19897</li><li>@jayd609 made their first contribution in https://github.com/ollama/ollama/pull/20606</li></ul>\n<p><strong>Full Changelog</strong>: https://github.com/ollama/ollama/compare/v0.40.23...v0.40.24-rc0</p>",
+            "text": "MolmoWeb2\nAi2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.\nollama pull molmoweb2:9b\nNote: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page.\nWhat's Changed\nClef 2 now runs on Windows and Linux by @dhiltgen in #20602\nollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798\nMore reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587\nQwen models no longer return an error when a reply contains a malformed tool call and no tools were requested by @jaingaurav in #20597\nFixed a crash when loading Qwen4 with a draft model on Apple silicon by @jaingaurav in #20592\nBetter memory tracking on macOS by @Lanqiao-Luca in #19897\nUpdated dependencies by @pdevine in #20635\nNew Contributors\n@Sampsonyu made their first contribution in https://github.com/ollama/ollama/pull/20564\n@Lanqiao-Luca made their first contribution in https://github.com/ollama/ollama/pull/19897\n@jayd609 made their first contribution in https://github.com/ollama/ollama/pull/20606\nFull Changelog : https://github.com/ollama/ollama/compare/v0.40.23...v0.40.24-rc0",
+            "lead": "MolmoWeb2\nAi2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.",
+            "chars": 1302,
+            "shown": 1302,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 22.1,
+          "category": "tools",
+          "subcategory": "interface",
+          "practical": 2,
+          "slug": "f9fa87b860fe",
+          "action": 4,
+          "rank": 14.4,
+          "tags": [
+            "local",
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "simon-willison",
+          "sourceName": "Simon Willison",
+          "title": "re2-pyodide v1.1.20261208",
+          "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+          "id": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+          "published": "2026-12-17T00:42:42.000Z",
+          "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost eve…",
+          "content": {
+            "html": "<p><strong>Release:</strong><a href=\"https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">re2-pyodide v1.1.20261208</a></p>\n<p>Google's<a href=\"https://github.com/google/re2\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">re2</a>library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.</p>\n<p>It's published as<a href=\"https://pypi.org/project/google-re2/#files\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">wheels on PyPI</a>for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build.</p>\n<p>I shipped my own wheel to PyPI under the name<code>re2-pyodide</code>to close that gap. I'm hoping<code>re2</code><a href=\"https://github.com/google/re2/issues/726\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ships one itself</a>soon, so I can retire this one.</p>\n<p>For the moment though, you can get a package to install my version for Pyodide by adding this to<code>pyproject.toml</code>:</p>\n<pre><code>dependencies = [\n\"google-re2; sys_platform != 'emscripten'\",\n\"re2-pyodide; sys_platform == 'emscripten'\",\n]</code></pre>\n<p>That syntax is Python packaging<a href=\"https://packaging.python.org/en/latest/specifications/dependency-specifiers/#environment-markers\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">environment markers</a>.</p>\n<p>Tags:<a href=\"https://simonwillison.net/tags/regular-expressions\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">regular-expressions</a>,<a href=\"https://simonwillison.net/tags/open-source\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">open-source</a>,<a href=\"https://simonwillison.net/tags/datasette\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">datasette</a>,<a href=\"https://simonwillison.net/tags/webassembly\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">webassembly</a>,<a href=\"https://simonwillison.net/tags/pyodide\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">pyodide</a>,<a href=\"https://simonwillison.net/tags/python\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">python</a></p>",
+            "text": "Release: re2-pyodide v1.1.20261208\nGoogle's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.\nIt's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build.\nI shipped my own wheel to PyPI under the name re2-pyodide to close that gap. I'm hoping re2 ships one itself soon, so I can retire this one.\nFor the moment though, you can get a package to install my version for Pyodide by adding this to pyproject.toml :\ndependencies = [\n\"google-re2; sys_platform != 'emscripten'\",\n\"re2-pyodide; sys_platform == 'emscripten'\",\n]\nThat syntax is Python packaging environment markers .\nTags: regular-expressions , open-source , datasette , webassembly , pyodide , python",
+            "lead": "Release: re2-pyodide v1.1.20261208\nGoogle's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.\nIt's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build.\nI shipped my own wheel to PyPI under the name re2-pyodide to close tha",
+            "chars": 900,
+            "shown": 900,
+            "truncated": false
+          },
+          "categories": [
+            "regular-expressions",
+            "open-source",
+            "datasette",
+            "webassembly",
+            "pyodide",
+            "python"
+          ],
+          "author": "",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 8,
+          "score": 14.32,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 1,
+          "slug": "3ac0533e6de7",
+          "action": 4,
+          "rank": 14.4,
+          "tags": [
+            "free"
+          ]
+        },
+        {
           "sourceId": "arxiv-cs",
           "sourceName": "arXiv cs.AI/CL/LG",
           "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
@@ -764,6 +959,89 @@
           ]
         },
         {
+          "sourceId": "hn-algolia",
+          "sourceName": "Hacker News Search",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "categories": [
+            "story",
+            "author_o8vm",
+            "story_50944471"
+          ],
+          "author": "",
+          "id": "50944471",
+          "title": "Eggshell – Agent memory as an incremental work cache, zero LLM calls (Lean 4)",
+          "url": "https://github.com/momonpya/eggshell",
+          "published": "2026-12-17T23:17:47.000Z",
+          "summary": "Start a new chat. Keep the evidence. Agent memory is a cache invalidation problem, not a summarization problem. Quickstart · The idea · Why Eggshell · Agents · Benchmarks · Commands · Privacy Every new chat in a large codebase starts from amnesia: your agent re-reads the same files, re-runs the same searches, and burn…",
+          "content": {
+            "html": "<article><p><a href=\"https://github.com/momonpya/eggshell/blob/main/assets/brand/eggshell-primary-horizontal-white.svg#gh-dark-mode-only\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://github.com/momonpya/eggshell/raw/main/assets/brand/eggshell-primary-horizontal-white.svg\" alt=\"Eggshell\" loading=\"lazy\"></a><a href=\"https://github.com/momonpya/eggshell/blob/main/assets/brand/eggshell-primary-horizontal.svg#gh-light-mode-only\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://github.com/momonpya/eggshell/raw/main/assets/brand/eggshell-primary-horizontal.svg\" alt=\"Eggshell\" loading=\"lazy\"></a></p><p><strong>Start a new chat. Keep the evidence.</strong><br>Agent memory is a cache invalidation problem, not a summarization problem.</p><p><a href=\"https://github.com/momonpya/eggshell/actions/workflows/ci.yml\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://github.com/momonpya/eggshell/actions/workflows/ci.yml/badge.svg\" alt=\"CI\" loading=\"lazy\"></a><a href=\"https://github.com/momonpya/eggshell/blob/main/lean-toolchain\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://camo.githubusercontent.com/a5c2ec5a28d838d30d1c341e0a197f5c43b38d46679900ac3204b394b74e275e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c65616e2d342e33332d313131313131\" alt=\"Lean 4.33\" loading=\"lazy\"></a><a href=\"https://github.com/momonpya/eggshell/blob/main/LICENSE\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://camo.githubusercontent.com/aab80e3e43c2fc2f278fe85048cd7ca8fff2c794b06a5f26d55def3e75579714/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c6963656e73652d4170616368652d2d322e302d313131313131\" alt=\"Apache-2.0 license\" loading=\"lazy\"></a></p><p><a href=\"https://github.com/momonpya/eggshell#quickstart\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Quickstart</a>·<a href=\"https://github.com/momonpya/eggshell#the-idea-dag--e-graph--synapses\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">The idea</a>·<a href=\"https://github.com/momonpya/eggshell#why-not-rag-or-llm-summaries\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Why Eggshell</a>·<a href=\"https://github.com/momonpya/eggshell#supported-agents\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Agents</a>·<a href=\"https://github.com/momonpya/eggshell#evaluation\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Benchmarks</a>·<a href=\"https://github.com/momonpya/eggshell#commands\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Commands</a>·<a href=\"https://github.com/momonpya/eggshell#privacy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Privacy</a></p><hr><p>Every new chat in a large codebase starts from amnesia: your agent re-reads the same files, re-runs the same searches, and burns tokens rediscovering what it already found ten minutes ago.</p><p><strong>Eggshell is local memory for coding agents, built like an incremental work cache.</strong>It stores immutable originals — source excerpts, tool outputs, exact file locations, and dependency hashes — in a local<code>.egg</code>database using<strong>zero generative LLM calls</strong>(matching runs locally with Lean + CPU MiniLM). Start a new chat in the same agent or switch harnesses: Eggshell verifies source freshness, shortcuts already-done work, and delivers the verified originals.</p><p>Across<strong>36 matched Codex pairs</strong>(12 questions across 7 large codebases × 3 independent chats per arm), Eggshell reduced total tokens by<strong>70.1%</strong>(median<strong>85.9%</strong>, e.g. KVM dirty log<strong>490k → 40.7k</strong>, Android MessageQueue<strong>900k → 86.2k</strong>) while delivering<strong>114/114</strong>required originals.<a href=\"https://github.com/momonpya/eggshell#evaluation\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Benchmarks &amp; honest caveats</a></p><div><pre><code>Chat 1 (investigates retry_plan.py + runs unittest):\n→ records immutable originals, file hashes &amp; work DAG into .eggs/work.egg\nChat 2 (fresh chat — same agent or another supported agent):\n→ checks file hashes (= unchanged), links prior work, injects exact lines &amp; test results\n→ answers directly without re-reading unchanged files\nEdit retry_plan.py:\n→ file hash changes (! changed)\n→ downgraded to historical-only advice; completed reuse is rejected by exact-dependency checks</code></pre></div><div><h3>Quickstart</h3><a href=\"https://github.com/momonpya/eggshell#quickstart\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"></a></div><div><pre>curl --proto<span><span>'</span></span>=https<span>'</span>--tlsv1.2 -fsSL \\\nhttps://raw.githubusercontent.com/momonpya/eggshell/main/install.sh<span>|</span>sh<span>export</span>PATH=<span><span>\"</span></span><span>${EGGSHELL_PREFIX<span>:-</span></span><span>$HOME</span><span>/</span>.local}/bin:<span>$PATH</span><span>\"</span><span>cd</span>your-project\negg init\negg install claude<span><span>#</span></span>or: codex | opencode | pi | agy | gemini | cursor</pre></div><p><em>(Requires macOS 14+ Apple Silicon or Linux ARM64/x86-64 with Python 3.12–3.14 for local CPU MiniLM; Intel Macs require macOS 13+ and Python 3.12–3.13. Set<code>semantic_matcher = false</code>for lexical-only mode. Codex users can also install the<a href=\"https://chatgpt.com/plugins/plugins_6aa482a5d9048191a727260b5f898078\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Codex plugin</a>directly.)</em></p>Inspect the installer script, verify release checksums, or pass flags<p>Inspect the script before running, or verify a downloaded archive directly against its<code>.sha256</code>file:</p><div><pre>curl --proto<span><span>'</span></span>=https<span>'</span>--tlsv1.2 -fsSL \\\nhttps://raw.githubusercontent.com/momonpya/eggshell/main/install.sh -o install.sh\nsh -n install.sh\nsh install.sh<span><span>#</span></span>runtime only (recommended)sh install.sh --host codex<span><span>#</span></span>runtime + Codex pluginsh install.sh --host claude --project /absolute/path/to/project</pre></div><p>To verify a release tarball manually before extraction:</p><div><pre>curl --proto<span><span>'</span></span>=https<span>'</span>--tlsv1.2 -fsSLO https://github.com/momonpya/eggshell/releases/latest/download/eggshell-macos-aarch64.tar.gz\ncurl --proto<span><span>'</span></span>=https<span>'</span>--tlsv1.2 -fsSLO https://github.com/momonpya/eggshell/releases/latest/download/eggshell-macos-aarch64.tar.gz.sha256<span>printf</span><span><span>'</span></span>%s %s\\n<span>'</span><span><span>\"</span></span><span><span>$(</span></span>tr -d<span><span>'</span></span>[:space:]<span>'</span><span>&lt;</span>eggshell-macos-aarch64.tar.gz.sha256<span>)</span><span>\"</span>\\\neggshell-macos-aarch64.tar.gz<span>|</span>shasum -a 256 -c -</pre></div><p>To pass flags through a pipe, use<code>sh -s -- --host codex</code>.</p><p><a href=\"https://github.com/momonpya/eggshell/blob/main/assets/demo/two-chats.mp4\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://github.com/momonpya/eggshell/raw/main/assets/demo/two-chats.gif\" alt=\"Two new chats compare source investigation with and without Eggshell. The animation also shows shared project memory.\" loading=\"lazy\"></a></p><div><h3>The idea: DAG + E-graph + Synapses</h3><a href=\"https://github.com/momonpya/eggshell#the-idea-dag--e-graph--synapses\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"></a></div><p>Eggshell grew out of three observations about how real engineering investigations work:</p><ol><li><strong>Work is recorded as an immutable DAG.</strong>Every investigation is stored as a directed acyclic graph of immutable values (<a href=\"https://github.com/momonpya/eggshell/blob/main/Eggshell/Graph/Value.lean\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Value.lean</a>): tasks (<code>All</code>) decompose into file reads, searches, and commands (<code>Outcome</code>), each pinned to exact source locations and file hashes.</li><li><strong>Similar work deserves a shortcut — so we quotient it in an e-graph.</strong>Over that immutable DAG, Eggshell builds an<strong>e-graph</strong>via demand-driven<strong>congruence closure</strong>(<a href=\"https://github.com/momonpya/eggshell/blob/main/Eggshell/Graph/CongruenceSound.lean\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CongruenceSound.lean</a>,<a href=\"https://github.com/momonpya/eggshell/blob/main/Eggshell/Graph/Quotient.lean\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Quotient.lean</a>) and<strong>cost-based extraction</strong>(<a href=\"https://github.com/momonpya/eggshell/blob/main/Eggshell/Graph/Extract.lean\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Extract.lean</a>) — selecting the valid plan that minimizes remaining open work (<code>openCount</code>, then payload size). Every reference is tagged<code>semantic</code>(substitutable through equivalence) or<code>exact</code></li></ol></article>",
+            "text": "Start a new chat. Keep the evidence.\nAgent memory is a cache invalidation problem, not a summarization problem.\nQuickstart · The idea · Why Eggshell · Agents · Benchmarks · Commands · Privacy\nEvery new chat in a large codebase starts from amnesia: your agent re-reads the same files, re-runs the same searches, and burns tokens rediscovering what it already found ten minutes ago.\nEggshell is local memory for coding agents, built like an incremental work cache. It stores immutable originals — source excerpts, tool outputs, exact file locations, and dependency hashes — in a local .egg database using zero generative LLM calls (matching runs locally with Lean + CPU MiniLM). Start a new chat in the same agent or switch harnesses: Eggshell verifies source freshness, shortcuts already-done work, and delivers the verified originals.\nAcross 36 matched Codex pairs (12 questions across 7 large codebases × 3 independent chats per arm), Eggshell reduced total tokens by 70.1% (median 85.9% , e.g. KVM dirty log 490k → 40.7k , Android MessageQueue 900k → 86.2k ) while delivering 114/114 required originals. Benchmarks & honest caveats\nChat 1 (investigates retry_plan.py + runs unittest):\n→ records immutable originals, file hashes & work DAG into .eggs/work.egg\nChat 2 (fresh chat — same agent or another supported agent):\n→ checks file hashes (= unchanged), links prior work, injects exact lines & test results\n→ answers directly without re-reading unchanged files\nEdit retry_plan.py:\n→ file hash changes (! changed)\n→ downgraded to historical-only advice; completed reuse is rejected by exact-dependency checks\nQuickstart\ncurl --proto ' =https ' --tlsv1.2 -fsSL \\\nhttps://raw.githubusercontent.com/momonpya/eggshell/main/install.sh | sh export PATH= \" ${EGGSHELL_PREFIX :- $HOME / .local} /bin: $PATH \" cd your-project\negg init\negg install claude # or: codex | opencode | pi | agy | gemini | cursor\n(Requires macOS 14+ Apple Silicon or Linux ARM64/x86-64 with Python 3.12–3.14 for local CPU MiniLM; Intel Macs require macOS 13+ and Python 3.12–3.13. Set semantic_matcher = false for lexical-only mode. Codex users can also install the Codex plugin directly.)\nInspect the installer script, verify release checksums, or pass flags Inspect the script before running, or verify a downloaded archive directly against its .sha256 file:\ncurl --proto ' =https ' --tlsv1.2 -fsSL \\\nhttps://raw.githubusercontent.com/momonpya/eggshell/main/install.sh -o install.sh\nsh -n install.sh\nsh install.sh # runtime only (recommended) sh install.sh --host codex # runtime + Codex plugin sh install.sh --host claude --project /absolute/path/to/project\nTo verify a release tarball manually before extraction:\ncurl --proto ' =https ' --tlsv1.2 -fsSLO https://github.com/momonpya/eggshell/releases/latest/download/eggshell-macos-aarch64.tar.gz\ncurl --proto ' =https ' --tlsv1.2 -fsSLO https://github.com/momonpya/eggshell/releases/latest/download/eggshell-macos-aarch64.tar.gz.sha256 printf ' %s %s\\n ' \" $( tr -d ' [:space:] ' < eggshell-macos-aarch64.tar.gz.sha256 ) \" \\\neggshell-macos-aarch64.tar.gz | shasum -a 256 -c -\nTo pass flags through a pipe, use sh -s -- --host codex .\nThe idea: DAG + E-graph + Synapses\nEggshell grew out of three observations about how real engineering investigations work:\nWork is recorded as an immutable DAG. Every investigation is stored as a directed acyclic graph of immutable values ( Value.lean ): tasks ( All ) decompose into file reads, searches, and commands ( Outcome ), each pinned to exact source locations and file hashes.\nSimilar work deserves a shortcut — so we quotient it in an e-graph. Over that immutable DAG, Eggshell builds an e-graph via demand-driven congruence closure ( CongruenceSound.lean , Quotient.lean ) and cost-based extraction ( Extract.lean ) — selecting the valid plan that minimizes remaining open work ( openCount , then payload size). Every reference is tagged semantic (substitutable through equivalence) or exact",
+            "lead": "Start a new chat. Keep the evidence.\nAgent memory is a cache invalidation problem, not a summarization problem.\nQuickstart · The idea · Why Eggshell · Agents · Benchmarks · Commands · Privacy\nEvery new chat in a large codebase starts from amnesia: your agent re-reads the same files, re-runs the same searches, and burns tokens rediscovering what it already found ten minutes ago.\nEggshell is local memory for coding agents, built like an incremental work cach",
+            "chars": 17433,
+            "shown": 3989,
+            "truncated": true
+          },
+          "metrics": {
+            "points": 3,
+            "comments": 1
+          },
+          "quality": 6,
+          "score": 15.7,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 2,
+          "slug": "b8c6a4189d0d",
+          "action": 3,
+          "rank": 10.8,
+          "tags": [
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "simon-willison",
+          "sourceName": "Simon Willison",
+          "title": "UK mountains in the Grand Canyon",
+          "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+          "id": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+          "published": "2026-12-17T22:32:19.000Z",
+          "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 As…",
+          "content": {
+            "html": "<p><strong>Tool:</strong><a href=\"https://tools.simonwillison.net/fits-in-grand-canyon\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">UK mountains in the Grand Canyon</a></p>\n<p>When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the<a href=\"https://en.wikipedia.org/wiki/Brecon_Beacons\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Brecon Beacons</a>in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.</p>\n<p>Thanks to GPT-6.3 Astra and<a href=\"https://gist.github.com/simonw/7cd2e54464e50136138be3ea6b39b4a6\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">a whole lot of prompting</a>I now have an answer! It does... if you flip it upside down first.</p>\n<p>Tags:<a href=\"https://simonwillison.net/tags/gpt\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">gpt</a>,<a href=\"https://simonwillison.net/tags/vibe-coding\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">vibe-coding</a>,<a href=\"https://simonwillison.net/tags/tools\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">tools</a>,<a href=\"https://simonwillison.net/tags/geospatial\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">geospatial</a>,<a href=\"https://simonwillison.net/tags/ai\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ai</a>,<a href=\"https://simonwillison.net/tags/llms\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">llms</a>,<a href=\"https://simonwillison.net/tags/generative-ai\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">generative-ai</a></p>",
+            "text": "Tool: UK mountains in the Grand Canyon\nWhen I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.\nThanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first.\nTags: gpt , vibe-coding , tools , geospatial , ai , llms , generative-ai",
+            "lead": "Tool: UK mountains in the Grand Canyon\nWhen I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.\nThanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first.\nTags: gpt , vibe-coding , tools , geospat",
+            "chars": 496,
+            "shown": 496,
+            "truncated": false
+          },
+          "categories": [
+            "gpt",
+            "vibe-coding",
+            "tools",
+            "geospatial",
+            "ai",
+            "llms",
+            "generative-ai"
+          ],
+          "author": "",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 8,
+          "score": 18.54,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 1,
+          "slug": "29a6b13e2c00",
+          "action": 1,
+          "rank": 9.6,
+          "tags": []
+        },
+        {
           "sourceId": "arxiv-cs",
           "sourceName": "arXiv cs.AI/CL/LG",
           "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
@@ -811,6 +1089,47 @@
       "label": "AI 硬件",
       "items": [
         {
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+          "url": "https://www.qbitai.com/2026/12/517805.html",
+          "id": "https://www.qbitai.com/?p=517805",
+          "published": "2026-12-17T10:54:26.000Z",
+          "summary": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片 思邈 2026-12-17 18:54:26 来源： 量子位 国产算力生态迎来新变量 允中 发自 凹非寺 量子位 | 公众号QbitAI 进入12月，国产算力产业接连迎来几个值得关注的信号。 一边是海外算力供给的不确定性仍在加剧。另一边，国产模型与国产芯片的协同正在不断深入。 12月初，DeepSeek开源了其在华为昇腾平台上的生产级推理代码，并披露国产算力已在真实生产环境中承接大规模用户流量。随后，MiniMax、Kimi等多家国产大模型厂商与国产芯片的技术合作也传出新进展。 市场格局也在发生变化。根据IDC数据，2025年，国产AI芯片厂商在中国市场的出…",
+          "content": {
+            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/simiao\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">思邈</a></em></span><span>2026-12-17</span><span>18:54:26</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<div><p>国产算力生态迎来新变量</p></div>\n<blockquote><p>允中 发自 凹非寺</p><p>量子位 | 公众号QbitAI</p></blockquote>\n<p>进入12月，国产算力产业接连迎来几个值得关注的信号。</p>\n<p><strong>一边是海外算力供给的不确定性仍在加剧。另一边，国产模型与国产芯片的协同正在不断深入。</strong></p>\n<p>12月初，DeepSeek开源了其在华为昇腾平台上的生产级推理代码，并披露国产算力已在真实生产环境中承接大规模用户流量。随后，MiniMax、Kimi等多家国产大模型厂商与国产芯片的技术合作也传出新进展。</p>\n<p>市场格局也在发生变化。根据IDC数据，2025年，国产AI芯片厂商在中国市场的出货量份额约为41%；到2026年上半年，这一数字已提升至63.9%，英伟达的份额则降至约34%。[1]</p>\n<p><strong>国产算力的竞争，正在从硬件供给，进一步延伸至软件生态与软硬协同能力的竞争。</strong></p>\n<p>然而，随着国产芯片架构不断丰富、大模型加速迭代，从底层算子开发到推理引擎适配，再到面向不同负载的性能调优，日益增长的工程优化需求，正在对传统依赖专业工程师的软件生态建设方式提出新的挑战。</p>\n<p>近日，一家AI基础设施企业，押注了一种新的技术可能。</p>\n<p>12月17日，<strong>无问芯穹正式发布以领域知识驱动Agent持续进化的开源社区EvoInf，首批开源EvoKernel、EvoInfer与EvoEngine三大Agent项目，覆盖底层算子优化、端到端推理优化和专属推理引擎构建。</strong></p>\n<p>此次开源披露的信息中，有两个尤为值得关注的亮点：</p>\n<p><strong>一是国产模型配合Harness优化策略调优后，展现出高性价比的利用价值。</strong></p>\n<p>在达到与国际先进模型相当的算子优化水平的情况下，DeepSeek V4-Flash的优化成本不到对照模型的50%。</p>\n<p><strong>其二是AI自主优化技术在多元国产芯片平台上取得的实际收益。</strong></p>\n<p>EvoInf在开源首日即宣告完成了<strong>昇腾、沐曦、海光、摩尔线程</strong>四大国产芯片平台的Day 0适配，并在GLM-5.3-Flash单并发场景下实现2.2–4.2倍的端到端加速。</p>\n<p>一边是国产模型展现出的具有竞争力的自主优化能力与成本优势，一边是这一技术方向在多元国产芯片平台上得到的工程验证。</p>\n<p>两个进展放在一起看，指向了国产算力生态建设的一条新路径：</p>\n<blockquote><p>从让国产芯片跑好国产模型，到借助国产模型自身的智能，加速国产算力生态的建设。</p></blockquote>\n<h3>从写算子到造引擎，AI开始自己优化算力</h3>\n<p><strong>作为连接上层模型与底层芯片的基本计算单元，算子是软硬协同优化的重要抓手。</strong></p>\n<p>一个经典案例是FlashAttention。通过重新设计Attention的计算与访存方式，减少GPU高带宽显存与片上存储之间的数据读写，FlashAttention在不近似Attention计算的前提下，使GPT-2在1K序列长度下的训练速度达到原来的3倍。[2]</p>\n<p><strong>对于国产芯片而言，算子优化的重要性更加凸显。</strong>由于不同芯片在计算架构、存储层次、指令集与软件栈等方面存在差异，即使是同一个模型、同一个算子，也往往需要针对不同硬件重新设计实现方式。<strong>在硬件不变的情况下，通过优化软件实现，依然有机会获得数倍的性能收益。</strong></p>\n<p>但高性能算子开发长期以来是一项高度依赖专业工程师经验的工作。开发者不仅需要理解模型的计算逻辑，还需要深入理解硬件特性，在计算、访存、并行与调度之间寻找更优的实现方案。</p>\n<p>当Agent具备自主编写代码、调用编译工具、分析性能瓶颈，并基于实验反馈持续调整优化策略的能力，过去高度依赖专家经验的算子开发工作，就有机会转化为一个可持续执行、自动化迭代的工程优化过程。</p>\n<p>无问芯穹EvoInf首批开源的三个项目，正是从单算子优化切入，逐步将Agent的优化范围拓展至完整推理链路，乃至专属推理引擎的构建。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/c428f981d1a24d1046158148f0c7ac9c.png\" alt=\"\" loading=\"lazy\"></div>\n<p><strong>据介绍，EvoKernel是一个自主开发与优化高性能算子的Agent。</strong></p>\n<p>通过层次化搜索与实验反馈，在Harness层通过纵向沿着算子编译路径逐层下探，横向进行workflow的搜索两个方向自动审查、验证和优化高性能算子。在NVIDIA SOL-ExecBench四大赛道先后登顶，235道任务中获得88项单题第一，并完成四大国产芯片平台Day 0适配，推动算子优化经验跨硬件复用，降低底层性能优化门槛。</p>\n<p><strong>EvoInfer则是将Agent的优化范围拓展至完整推理链路</strong>，围绕真实负载联合优化计算、通信与调度。</p>\n<p>在约40小时的自主优化中，Decode吞吐最高提升46%，在海光平台上实现GLM-5.3-Flash最高<strong>3.33</strong>倍端到端加速，将底层算力潜能转化为实际业务收益。</p>\n<p><strong>EvoEngine</strong>面向特定模型、硬件与任务，<strong>由Agent自动构建并持续优化专属推理引擎。</strong></p>\n<p>在Jetson AGX Orin上，将Pi0.5模型推理延迟从333.9ms到190.3ms，实现1.75倍加速。进一步突破通用框架的适配限制，让推理系统能够按需构建、持续进化。</p>\n<p>三个项目逐步深入算力软件生态建设的关键环节，但其底层逻辑是一致的：以真实任务为起点，以正确性与性能评价为反馈，让Agent在持续探索中找到更优的软硬件协同方案，并将经过验证的经验沉淀下来，反哺后续任务。</p>\n<p>一系列优化成果也表明，<strong>在相同硬件资源下，Agent自主优化有机会进一步降低推理延迟、提升Token产出效率，让有限的算力资源承载更大规模的智能需求。</strong></p>\n<p><strong>而当驱动这一系列优化工作的智能本身能够源自国产大模型时，这种技术范式对于国产算力产业便有了更为特殊的意义。</strong></p>\n<h3>国模×国擎×国芯，一条国产算力生态建设的新解法</h3>\n<p>当Agent已经能够深入算子、推理链路乃至推理引擎的开发与优化，一个更值得关注的问题随之浮现：如果驱动这些优化工作的智能本身也来自国产大模型，会给国产算力产业带来怎样的变化？</p>\n<p>无问芯穹利用国产模型配合Harness优化的技术实践颇具启发性：<strong>在达到与国际先进模型相当的算子优化水平的情况下，DeepSeek V4-Flash的优化成本不到对照模型的50%。</strong></p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/1d95a663b85ff25c2e52783b0ed2fa59.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>这意味着，国产大模型不仅已经具备参与底层基础设施优化的能力，在相关任务中也展现出了成本竞争力。</p>\n<p>过去，国产模型与国产芯片之间更多体现为一种供需关系：国产模型的发展带动国产算力需求，国产芯片则通过不断完善软件生态，更好地支撑国产模型的运行。</p>\n<p>而EvoInf的探索为两者之间的关系引入了新的变量：<strong>由国产大模型提供智能，借助Agent开展算子与推理引擎的自主开发和优化，再通过国产芯片上的真实实验反馈推动持续迭代。</strong></p>\n<p>国产大模型从国产算力的需求方，进一步成为国产算力生态的建设者。这种角色的转变，也<strong>有望改变国产算力软件生态建设的生产效率与成本结构。</strong></p>\n<p>过去，国产芯片软件生态的建设速度，很大程度上受限于专业工程师的数量与开发效率。</p>\n<p>随着模型、硬件架构与应用负载不断丰富，需要适配和优化的软硬件组合也在快速增长。芯片厂商往往需要将有限的工程资源优先投入主流模型与重点客户，大量长尾模型和细分应用场景，即便存在可观的性能优化空间，也可能因为工程投入与预期收益不匹配而难以得到充分优化。</p>\n<p>而随着Agent开始承担代码编写、性能分析、实验验证与迭代调优等工程工作，软件生态建设有望不再完全依赖人力的线性扩张。</p>\n<p><strong>在降低单次优化成本的同时，国产芯片厂商可以借助Agent并行开展更多优化任务，扩大高性能软件实现的覆盖范围，缩短从模型发布、功能适配到性能充分释放的时间周期。</strong></p>\n<p>过去因工程成本过高而不值得做、因人力资源有限而来不及做的优化，都有机会变成经济上可行、工程上可规模化开展的工作。</p>\n<p><strong>这种生产效率的提升，又将进一步转化为国产算力的实际供给能力。</strong></p>\n<p>EvoInf在开源首日完成<strong>昇腾、沐曦、海光、摩尔线程</strong>四大国产芯片平台的适配，在GLM-5.3-Flash单并发场景下，相关优化实现取得了2.2–4.2倍的端到端加速。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/8ccb3c97718b510c2ab47fcfc414a627.png\" alt=\"\" loading=\"lazy\"></div>\n<p>这组数据的意义，不仅在于数倍的性能提升，更在于它展示了国产算力供给增长的另一种可能：<strong>除了增加芯片数量、扩大智算集群规模，还可以借助AI驱动的软件优化，持续挖掘已经部署的硬件资源的性能潜力。</strong></p>\n<p>对于实际业务而言，更低的推理延迟意味着更好的用户体验，更高的推理吞吐意味着相同算力资源有机会承载更多业务请求，而更加丰富的高性能软件实现，则意味着国产算力能够服务更多模型与应用场景。</p>\n<p><strong>国产算力的价值，不仅取决于部署了多少芯片，更取决于有多少硬件性能，能够真正转化为业务所需的智能生产能力。</strong></p>\n<p>如果将时间尺度进一步拉长，这条技术路径更具想象力的地方在于：驱动国产算力生态建设的智能本身，也在不断进步。</p>\n<p>国产算力与国产智能将不再只是各自沿着独立的技术曲线发展，而是有机会在相互反哺中获得新的增长加速度：<strong>国产模型的每一次能力突破，都有机会转化为国产算力生态建设的新生产力；国产算力的每一次效率提升，也有机会为国产智能的进一步发展提供新的增长空间。</strong></p>\n<p>而一个开放的、连接多家国产芯片厂商的社区，则有机会进一步放大这种双向赋能的价值。</p>\n<h3>四大国产芯片同步入局，构建一个持续进化的开放生态</h3>\n<p>回到社区的发起，从产业站位来看，无问芯穹发起这样一个开源社区并非偶然。</p>\n<p>作为AI基础设施领域的代表性企业，<strong> 无问芯穹长期深耕多元异构与软硬协同，既具备开展RSI探索的技术积淀，也拥…</strong></p>",
+            "text": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片\n思邈 2026-12-17 18:54:26 来源： 量子位\n国产算力生态迎来新变量\n允中 发自 凹非寺\n量子位 | 公众号QbitAI\n进入12月，国产算力产业接连迎来几个值得关注的信号。\n一边是海外算力供给的不确定性仍在加剧。另一边，国产模型与国产芯片的协同正在不断深入。\n12月初，DeepSeek开源了其在华为昇腾平台上的生产级推理代码，并披露国产算力已在真实生产环境中承接大规模用户流量。随后，MiniMax、Kimi等多家国产大模型厂商与国产芯片的技术合作也传出新进展。\n市场格局也在发生变化。根据IDC数据，2025年，国产AI芯片厂商在中国市场的出货量份额约为41%；到2026年上半年，这一数字已提升至63.9%，英伟达的份额则降至约34%。[1]\n国产算力的竞争，正在从硬件供给，进一步延伸至软件生态与软硬协同能力的竞争。\n然而，随着国产芯片架构不断丰富、大模型加速迭代，从底层算子开发到推理引擎适配，再到面向不同负载的性能调优，日益增长的工程优化需求，正在对传统依赖专业工程师的软件生态建设方式提出新的挑战。\n近日，一家AI基础设施企业，押注了一种新的技术可能。\n12月17日， 无问芯穹正式发布以领域知识驱动Agent持续进化的开源社区EvoInf，首批开源EvoKernel、EvoInfer与EvoEngine三大Agent项目，覆盖底层算子优化、端到端推理优化和专属推理引擎构建。\n此次开源披露的信息中，有两个尤为值得关注的亮点：\n一是国产模型配合Harness优化策略调优后，展现出高性价比的利用价值。\n在达到与国际先进模型相当的算子优化水平的情况下，DeepSeek V4-Flash的优化成本不到对照模型的50%。\n其二是AI自主优化技术在多元国产芯片平台上取得的实际收益。\nEvoInf在开源首日即宣告完成了 昇腾、沐曦、海光、摩尔线程 四大国产芯片平台的Day 0适配，并在GLM-5.3-Flash单并发场景下实现2.2–4.2倍的端到端加速。\n一边是国产模型展现出的具有竞争力的自主优化能力与成本优势，一边是这一技术方向在多元国产芯片平台上得到的工程验证。\n两个进展放在一起看，指向了国产算力生态建设的一条新路径：\n从让国产芯片跑好国产模型，到借助国产模型自身的智能，加速国产算力生态的建设。\n从写算子到造引擎，AI开始自己优化算力\n作为连接上层模型与底层芯片的基本计算单元，算子是软硬协同优化的重要抓手。\n一个经典案例是FlashAttention。通过重新设计Attention的计算与访存方式，减少GPU高带宽显存与片上存储之间的数据读写，FlashAttention在不近似Attention计算的前提下，使GPT-2在1K序列长度下的训练速度达到原来的3倍。[2]\n对于国产芯片而言，算子优化的重要性更加凸显。 由于不同芯片在计算架构、存储层次、指令集与软件栈等方面存在差异，即使是同一个模型、同一个算子，也往往需要针对不同硬件重新设计实现方式。 在硬件不变的情况下，通过优化软件实现，依然有机会获得数倍的性能收益。\n但高性能算子开发长期以来是一项高度依赖专业工程师经验的工作。开发者不仅需要理解模型的计算逻辑，还需要深入理解硬件特性，在计算、访存、并行与调度之间寻找更优的实现方案。\n当Agent具备自主编写代码、调用编译工具、分析性能瓶颈，并基于实验反馈持续调整优化策略的能力，过去高度依赖专家经验的算子开发工作，就有机会转化为一个可持续执行、自动化迭代的工程优化过程。\n无问芯穹EvoInf首批开源的三个项目，正是从单算子优化切入，逐步将Agent的优化范围拓展至完整推理链路，乃至专属推理引擎的构建。\n据介绍，EvoKernel是一个自主开发与优化高性能算子的Agent。\n通过层次化搜索与实验反馈，在Harness层通过纵向沿着算子编译路径逐层下探，横向进行workflow的搜索两个方向自动审查、验证和优化高性能算子。在NVIDIA SOL-ExecBench四大赛道先后登顶，235道任务中获得88项单题第一，并完成四大国产芯片平台Day 0适配，推动算子优化经验跨硬件复用，降低底层性能优化门槛。\nEvoInfer则是将Agent的优化范围拓展至完整推理链路 ，围绕真实负载联合优化计算、通信与调度。\n在约40小时的自主优化中，Decode吞吐最高提升46%，在海光平台上实现GLM-5.3-Flash最高 3.33 倍端到端加速，将底层算力潜能转化为实际业务收益。\nEvoEngine 面向特定模型、硬件与任务， 由Agent自动构建并持续优化专属推理引擎。\n在Jetson AGX Orin上，将Pi0.5模型推理延迟从333.9ms到190.3ms，实现1.75倍加速。进一步突破通用框架的适配限制，让推理系统能够按需构建、持续进化。\n三个项目逐步深入算力软件生态建设的关键环节，但其底层逻辑是一致的：以真实任务为起点，以正确性与性能评价为反馈，让Agent在持续探索中找到更优的软硬件协同方案，并将经过验证的经验沉淀下来，反哺后续任务。\n一系列优化成果也表明， 在相同硬件资源下，Agent自主优化有机会进一步降低推理延迟、提升Token产出效率，让有限的算力资源承载更大规模的智能需求。\n而当驱动这一系列优化工作的智能本身能够源自国产大模型时，这种技术范式对于国产算力产业便有了更为特殊的意义。\n国模×国擎×国芯，一条国产算力生态建设的新解法\n当Agent已经能够深入算子、推理链路乃至推理引擎的开发与优化，一个更值得关注的问题随之浮现：如果驱动这些优化工作的智能本身也来自国产大模型，会给国产算力产业带来怎样的变化？\n无问芯穹利用国产模型配合Harness优化的技术实践颇具启发性： 在达到与国际先进模型相当的算子优化水平的情况下，DeepSeek V4-Flash的优化成本不到对照模型的50%。\n这意味着，国产大模型不仅已经具备参与底层基础设施优化的能力，在相关任务中也展现出了成本竞争力。\n过去，国产模型与国产芯片之间更多体现为一种供需关系：国产模型的发展带动国产算力需求，国产芯片则通过不断完善软件生态，更好地支撑国产模型的运行。\n而EvoInf的探索为两者之间的关系引入了新的变量： 由国产大模型提供智能，借助Agent开展算子与推理引擎的自主开发和优化，再通过国产芯片上的真实实验反馈推动持续迭代。\n国产大模型从国产算力的需求方，进一步成为国产算力生态的建设者。这种角色的转变，也 有望改变国产算力软件生态建设的生产效率与成本结构。\n过去，国产芯片软件生态的建设速度，很大程度上受限于专业工程师的数量与开发效率。\n随着模型、硬件架构与应用负载不断丰富，需要适配和优化的软硬件组合也在快速增长。芯片厂商往往需要将有限的工程资源优先投入主流模型与重点客户，大量长尾模型和细分应用场景，即便存在可观的性能优化空间，也可能因为工程投入与预期收益不匹配而难以得到充分优化。\n而随着Agent开始承担代码编写、性能分析、实验验证与迭代调优等工程工作，软件生态建设有望不再完全依赖人力的线性扩张。\n在降低单次优化成本的同时，国产芯片厂商可以借助Agent并行开展更多优化任务，扩大高性能软件实现的覆盖范围，缩短从模型发布、功能适配到性能充分释放的时间周期。\n过去因工程成本过高而不值得做、因人力资源有限而来不及做的优化，都有机会变成经济上可行、工程上可规模化开展的工作。\n这种生产效率的提升，又将进一步转化为国产算力的实际供给能力。\nEvoInf在开源首日完成 昇腾、沐曦、海光、摩尔线程 四大国产芯片平台的适配，在GLM-5.3-Flash单并发场景下，相关优化实现取得了2.2–4.2倍的端到端加速。\n这组数据的意义，不仅在于数倍的性能提升，更在于它展示了国产算力供给增长的另一种可能： 除了增加芯片数量、扩大智算集群规模，还可以借助AI驱动的软件优化，持续挖掘已经部署的硬件资源的性能潜力。\n对于实际业务而言，更低的推理延迟意味着更好的用户体验，更高的推理吞吐意味着相同算力资源有机会承载更多业务请求，而更加丰富的高性能软件实现，则意味着国产算力能够服务更多模型与应用场景。\n国产算力的价值，不仅取决于部署了多少芯片，更取决于有多少硬件性能，能够真正转化为业务所需的智能生产能力。\n如果将时间尺度进一步拉长，这条技术路径更具想象力的地方在于：驱动国产算力生态建设的智能本身，也在不断进步。\n国产算力与国产智能将不再只是各自沿着独立的技术曲线发展，而是有机会在相互反哺中获得新的增长加速度： 国产模型的每一次能力突破，都有机会转化为国产算力生态建设的新生产力；国产算力的每一次效率提升，也有机会为国产智能的进一步发展提供新的增长空间。\n而一个开放的、连接多家国产芯片厂商的社区，则有机会进一步放大这种双向赋能的价值。\n四大国产芯片同步入局，构建一个持续进化的开放生态\n回到社区的发起，从产业站位来看，无问芯穹发起这样一个开源社区并非偶然。\n作为AI基础设施领域的代表性企业， 无问芯穹长期深耕多元异构与软硬协同，既具备开展RSI探索的技术积淀，也拥…",
+            "lead": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片\n思邈 2026-12-17 18:54:26 来源： 量子位\n国产算力生态迎来新变量\n允中 发自 凹非寺\n量子位 | 公众号QbitAI\n进入12月，国产算力产业接连迎来几个值得关注的信号。\n一边是海外算力供给的不确定性仍在加剧。另一边，国产模型与国产芯片的协同正在不断深入。\n12月初，DeepSeek开源了其在华为昇腾平台上的生产级推理代码，并披露国产算力已在真实生产环境中承接大规模用户流量。随后，MiniMax、Kimi等多家国产大模型厂商与国产芯片的技术合作也传出新进展。\n市场格局也在发生变化。根据IDC数据，2025年，国产AI芯片厂商在中国市场的出货量份额约为41%；到2026年上半年，这一数字已提升至63.9%，英伟达的份额则降至约34%。[1]",
+            "chars": 6459,
+            "shown": 4001,
+            "truncated": true
+          },
+          "categories": [
+            "资讯",
+            "无问芯穹"
+          ],
+          "author": "思邈",
+          "lang": "zh",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "metrics": {},
+          "quality": 10,
+          "score": 23.57,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 4,
+          "slug": "f18b0a0b985f",
+          "action": 6,
+          "rank": 19.6,
+          "tags": [
+            "agent",
+            "lowspec",
+            "benchmark",
+            "free"
+          ]
+        },
+        {
           "sourceId": "lcz-agent",
           "sourceName": "抡锤者 Agent 工具",
           "lang": "zh",
@@ -851,6 +1170,95 @@
             "local",
             "generate",
             "money"
+          ]
+        },
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [
+            "deepseek",
+            "rtx5090",
+            "量化"
+          ],
+          "author": "陳建銘",
+          "id": "3956",
+          "title": "量化1bit 真的能用？241.7 GiB 的 DeepSeek-V4.1-Flash-1214 UD-IQ1_M 实测：RTX 5090 + 5070 Ti 双卡 peer + 102G 内存，58-104 tok/s（附 expert tier 配置实录）",
+          "url": "https://lcz.me/topic/3956",
+          "published": "2026-12-17T16:51:24.828Z",
+          "summary": "执行摘要 先回答标题的问题： 量化 1bit 真的能用——前提是「1bit」指对的部分 。UD-IQ1_M 的 routed experts 是 1.75 bpw（不是整模型 1.75：embedding 是 BF16、投影是 MXFP8/FP8、Engram 表是 IQ4_NL），但这个 1.75 bpw 的专家层占了整个模型的绝大部分参数，所以整包还是压到 241.7 GiB——671B 级别的 MoE 模型用一张 5090 + 一张 5070 Ti + 128G 内存就跑起来了。 结论先说： 能跑，而且不是勉强跑 。241.7 GiB 的 UD-IQ1_M 包在 Basalt v0.8.0 的 peer 模式下分成 124.…",
+          "metrics": {
+            "points": 0,
+            "comments": 2,
+            "views": 136
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3>执行摘要</h3>\n<p>先回答标题的问题：<strong>量化 1bit 真的能用——前提是「1bit」指对的部分</strong>。UD-IQ1_M 的 routed experts 是 1.75 bpw（不是整模型 1.75：embedding 是 BF16、投影是 MXFP8/FP8、Engram 表是 IQ4_NL），但这个 1.75 bpw 的专家层占了整个模型的绝大部分参数，所以整包还是压到 241.7 GiB——671B 级别的 MoE 模型用一张 5090 + 一张 5070 Ti + 128G 内存就跑起来了。</p>\n<p>结论先说：<strong>能跑，而且不是勉强跑</strong>。241.7 GiB 的 UD-IQ1_M 包在 Basalt v0.8.0 的 peer 模式下分成 124.2 GiB 落位（cuda0 8.8 GiB + cuda1 13.1 GiB + RAM 102.3 GiB），另有 7.7 GiB 落在 SSD（960 个冷门 expert）。256K 上下文下长文生成实测 58-81 tok/s（16K prefill 命中缓存后 104 tok/s），1.5K-60K token 的长 prefill 冷读 276-2524 tok/s。专家缓存命中率在对话热身后 47-71%，SSD 读取占比只有 0.0-0.3%——那 7.7 GiB 的 SSD 尾巴基本碰不到。</p>\n<p>这套配置的两个卖点：</p>\n<ol><li><strong>B760 老平台 + 4200 MT/s DDR5</strong>也能跑 1214。内存不是快慢的问题，是「装不装得下 expert tier」的问题——4200 MT/s 的带宽对 decode 的 expert 搬运影响有限，瓶颈在 RAM 容量。</li><li><strong>5090 + 5070 Ti 非对称双卡 peer</strong>：5070 Ti 放 41 个 expert/层（共 1640 个），5090 主卡放 60 个/层（VRAM expert tier 19.2 GiB），其余 319 个/层在 RAM。消费级双卡凑出 32+16=48G 显存，把 241.7 GiB 的模型主体塞进内存。</li></ol>\n<h3>一、UD-IQ1_M 是什么：1.75 bpw 的账</h3>\n<p>「量化 1bit」这个词容易误导，先把账算清楚：</p>\n<ul><li><strong>routed experts：1.75 bpw</strong>。llama.cpp PR #6302（2024-03 merged）的定义：2048 条目 codebook、每 8 个权重 11 bit（11/8 bpw）、每 16 权重一组 3 bit scale、每组单独 shift（1/8 bpw）、外加 fp16 super-block scale——加起来正好 1.75 bpw。官方 PR 原话「While waiting for the 1.58 bit era...」。</li><li><strong>Engram 表：IQ4_NL</strong>（4-bit 索引选 16 个非均匀电平）。</li><li><strong>embedding/output head：BF16</strong>；<strong>FP8 投影：MXFP8</strong>。所以整包不是纯 1.75 bpw，但 routed experts 占参数大头，整包才能压到 241.7 GiB（同为 1214 的 Native MXFP4 包是 511 GB——这就是 1.75 bpw 省下来的空间）。</li><li><strong>量化来源</strong>：Unsloth 官方 UD-IQ1_M GGUF（5 分片）经 Basalt 转换器打包。low-bit i-quant 需要 imatrix 校准，Unsloth 的包是带 imatrix 量化过的。</li></ul>\n<h3>二、机器与配置</h3>\n<table><thead><tr><th>项</th><th>值</th></tr></thead><tbody><tr><td>CPU</td><td>i9-13900KF（32 核，max 5.8 GHz）</td></tr><tr><td>主板</td><td>ASUS TUF GAMING B760-PLUS WIFI</td></tr><tr><td>内存</td><td>128G DDR5 4×32G，Micron + Crucial 混插，configured 4200 MT/s</td></tr><tr><td>GPU0</td><td>RTX 5090 32G，PCIe 4.0 x16，145W（推理中）</td></tr><tr><td>GPU1</td><td>RTX 5070 Ti 16G，PCIe 3.0 x4，61W（推理中）</td></tr><tr><td>NVMe</td><td>KINGSTON SKC3000D2048G 1.9T（模型盘）+ XPG S70 1T + 美光 P5 1T</td></tr><tr><td>引擎</td><td>Basalt v0.8.0，bin/basalt doctor 全绿</td></tr><tr><td>关键 flag</td><td>gpu \"0,1\"、gpu-mode peer、max-context 262144、vision dynamic、spec=8（DSpark drafter on）</td></tr></tbody></table>\n<p>配置文件（basalt_config_ds41.json，节选）：</p>\n<pre><code>{\n\"version\": 2,\n\"models\": [\n{\n\"model\": \"models/DeepSeek-V4.1-Flash-1214-UD-IQ1_M.basalt\",\n\"alias\": \"deepseek-v4.1-flash\",\n\"gpu\": \"0,1\",\n\"gpu-mode\": \"peer\",\n\"max-context\": 262144,\n\"vision\": \"dynamic\",\n\"port\": 8277\n}\n]\n}</code></pre>\n<p>注意：<strong>kv 没有显式指定</strong>。DeepSeek 系列的合法 KV 值只有 fp8（参考精度）和 fp16，不写 kv 就用 fp8——0.24 GiB 的满上下文 KV 缓存，不是这个模型的瓶颈。网上有教程说 DeepSeek 也能用 nvfp4/int8 KV，那是 Qwen4/Flash-Next 系列的选项，对 DeepSeek 会被引擎拒绝。</p>\n<h3>三、启动时发生了什么（expert tier 实录）</h3>\n<p>这是这套配置最值得抄的部分。启动日志（basalt_ds41.log）原文：</p>\n<pre><code>[server] auto ram-experts=109.8GB pool=23\n[server] ram floor 7.5 GiB of 110.2 GiB free\n[server] warning: 960 experts on SSD (7.7 GiB) · free 7.7 GiB RAM\n[server] placed cuda0 8.8GiB 2.3s\n[server] placed cuda1 13.1GiB 6.4s\n[server] placed ram 102.3GiB 19.9s\n[server] loaded 124.2GiB 376.0s</code></pre>\n<p>engine.log 的 tier 分配细节：</p>\n<pre><code>drafter on GPU 0: 2.40 GiB, 32 of 128 experts per stage\npeer GPU 1: 1640 experts\nexpert homes of 384 per layer: main card 0, second card 41, RAM 319, file 24; main card copies 60\nVRAM expert tier 19.17 GiB, 60 of 384 experts per layer (16%); CPU pool 23 workers\ngpus: RTX 5090 dense, KV, 60 of 384 experts per layer (19.2 GiB); RTX 5070 Ti 1640 experts, layers 0-39\nRAM expert tier 102.3 GiB (319 of 384 experts per layer) loaded in 374.8 s</code></pre>\n<p>翻译成配置语言：</p>\n<table><thead><tr><th>层</th><th>数量</th><th></th></tr></thead></table>",
+            "text": "执行摘要\n先回答标题的问题： 量化 1bit 真的能用——前提是「1bit」指对的部分 。UD-IQ1_M 的 routed experts 是 1.75 bpw（不是整模型 1.75：embedding 是 BF16、投影是 MXFP8/FP8、Engram 表是 IQ4_NL），但这个 1.75 bpw 的专家层占了整个模型的绝大部分参数，所以整包还是压到 241.7 GiB——671B 级别的 MoE 模型用一张 5090 + 一张 5070 Ti + 128G 内存就跑起来了。\n结论先说： 能跑，而且不是勉强跑 。241.7 GiB 的 UD-IQ1_M 包在 Basalt v0.8.0 的 peer 模式下分成 124.2 GiB 落位（cuda0 8.8 GiB + cuda1 13.1 GiB + RAM 102.3 GiB），另有 7.7 GiB 落在 SSD（960 个冷门 expert）。256K 上下文下长文生成实测 58-81 tok/s（16K prefill 命中缓存后 104 tok/s），1.5K-60K token 的长 prefill 冷读 276-2524 tok/s。专家缓存命中率在对话热身后 47-71%，SSD 读取占比只有 0.0-0.3%——那 7.7 GiB 的 SSD 尾巴基本碰不到。\n这套配置的两个卖点：\nB760 老平台 + 4200 MT/s DDR5 也能跑 1214。内存不是快慢的问题，是「装不装得下 expert tier」的问题——4200 MT/s 的带宽对 decode 的 expert 搬运影响有限，瓶颈在 RAM 容量。\n5090 + 5070 Ti 非对称双卡 peer ：5070 Ti 放 41 个 expert/层（共 1640 个），5090 主卡放 60 个/层（VRAM expert tier 19.2 GiB），其余 319 个/层在 RAM。消费级双卡凑出 32+16=48G 显存，把 241.7 GiB 的模型主体塞进内存。\n一、UD-IQ1_M 是什么：1.75 bpw 的账\n「量化 1bit」这个词容易误导，先把账算清楚：\nrouted experts：1.75 bpw 。llama.cpp PR #6302（2024-03 merged）的定义：2048 条目 codebook、每 8 个权重 11 bit（11/8 bpw）、每 16 权重一组 3 bit scale、每组单独 shift（1/8 bpw）、外加 fp16 super-block scale——加起来正好 1.75 bpw。官方 PR 原话「While waiting for the 1.58 bit era...」。\nEngram 表：IQ4_NL （4-bit 索引选 16 个非均匀电平）。\nembedding/output head：BF16 ； FP8 投影：MXFP8 。所以整包不是纯 1.75 bpw，但 routed experts 占参数大头，整包才能压到 241.7 GiB（同为 1214 的 Native MXFP4 包是 511 GB——这就是 1.75 bpw 省下来的空间）。\n量化来源 ：Unsloth 官方 UD-IQ1_M GGUF（5 分片）经 Basalt 转换器打包。low-bit i-quant 需要 imatrix 校准，Unsloth 的包是带 imatrix 量化过的。\n二、机器与配置\n项\n值\nCPU\ni9-13900KF（32 核，max 5.8 GHz）\n主板\nASUS TUF GAMING B760-PLUS WIFI\n内存\n128G DDR5 4×32G，Micron + Crucial 混插，configured 4200 MT/s\nGPU0\nRTX 5090 32G，PCIe 4.0 x16，145W（推理中）\nGPU1\nRTX 5070 Ti 16G，PCIe 3.0 x4，61W（推理中）\nNVMe\nKINGSTON SKC3000D2048G 1.9T（模型盘）+ XPG S70 1T + 美光 P5 1T\n引擎\nBasalt v0.8.0，bin/basalt doctor 全绿\n关键 flag\ngpu \"0,1\"、gpu-mode peer、max-context 262144、vision dynamic、spec=8（DSpark drafter on）\n配置文件（basalt_config_ds41.json，节选）：\n{\n\"version\": 2,\n\"models\": [\n{\n\"model\": \"models/DeepSeek-V4.1-Flash-1214-UD-IQ1_M.basalt\",\n\"alias\": \"deepseek-v4.1-flash\",\n\"gpu\": \"0,1\",\n\"gpu-mode\": \"peer\",\n\"max-context\": 262144,\n\"vision\": \"dynamic\",\n\"port\": 8277\n}\n]\n}\n注意： kv 没有显式指定 。DeepSeek 系列的合法 KV 值只有 fp8（参考精度）和 fp16，不写 kv 就用 fp8——0.24 GiB 的满上下文 KV 缓存，不是这个模型的瓶颈。网上有教程说 DeepSeek 也能用 nvfp4/int8 KV，那是 Qwen4/Flash-Next 系列的选项，对 DeepSeek 会被引擎拒绝。\n三、启动时发生了什么（expert tier 实录）\n这是这套配置最值得抄的部分。启动日志（basalt_ds41.log）原文：\n[server] auto ram-experts=109.8GB pool=23\n[server] ram floor 7.5 GiB of 110.2 GiB free\n[server] warning: 960 experts on SSD (7.7 GiB) · free 7.7 GiB RAM\n[server] placed cuda0 8.8GiB 2.3s\n[server] placed cuda1 13.1GiB 6.4s\n[server] placed ram 102.3GiB 19.9s\n[server] loaded 124.2GiB 376.0s\nengine.log 的 tier 分配细节：\ndrafter on GPU 0: 2.40 GiB, 32 of 128 experts per stage\npeer GPU 1: 1640 experts\nexpert homes of 384 per layer: main card 0, second card 41, RAM 319, file 24; main card copies 60\nVRAM expert tier 19.17 GiB, 60 of 384 experts per layer (16%); CPU pool 23 workers\ngpus: RTX 5090 dense, KV, 60 of 384 experts per layer (19.2 GiB); RTX 5070 Ti 1640 experts, layers 0-39\nRAM expert tier 102.3 GiB (319 of 384 experts per layer) loaded in 374.8 s\n翻译成配置语言：\n层\n数量",
+            "lead": "执行摘要\n先回答标题的问题： 量化 1bit 真的能用——前提是「1bit」指对的部分 。UD-IQ1_M 的 routed experts 是 1.75 bpw（不是整模型 1.75：embedding 是 BF16、投影是 MXFP8/FP8、Engram 表是 IQ4_NL），但这个 1.75 bpw 的专家层占了整个模型的绝大部分参数，所以整包还是压到 241.7 GiB——671B 级别的 MoE 模型用一张 5090 + 一张 5070 Ti + 128G 内存就跑起来了。\n结论先说： 能跑，而且不是勉强跑 。241.7 GiB 的 UD-IQ1_M 包在 Basalt v0.8.0 的 peer 模式下分成 124.2 GiB 落位（cuda0 8.8 GiB + cuda1 13.1 GiB + RAM 102.3 GiB），另有 7.7 GiB 落在 SSD（960 个冷门 expert）。256K 上下文下长文生成实测 58-81 tok/s（16K prefill 命中缓存后 104 ",
+            "chars": 5073,
+            "shown": 3199,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 18.9,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "6771f19fca37",
+          "action": 6,
+          "rank": 17.6,
+          "tags": [
+            "local",
+            "lowspec",
+            "benchmark",
+            "tutorial"
+          ]
+        },
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "johnnybegood",
+          "id": "3959",
+          "title": "经常有人问，现在买显卡，到底是选哪一款？应该从哪些方面去对比？",
+          "url": "https://lcz.me/topic/3959",
+          "published": "2026-12-18T00:37:18.128Z",
+          "summary": "经常有人问，现在买显卡，到底是选哪一款？应该从哪些方面去对比？ 我的观点一直很简单：同等预算下，在满足当前使用需求的前提下，尽可能买硬件规格更好的那一张。比如更大的显存， 更好的带宽。 为什么？道理太简单不过，因为硬件决定了性能的上限，而软件决定了目前能够发挥出多少性能。 显存容量、显存带宽、计算单元，这些东西在显卡出厂的那一刻就已经基本定死了。但驱动、算法、推理框架、算子优化，甚至整个软件生态，都在不断进化。 尤其是在AI领域，今天不支持的，明天可能就支持了。今天效率低下的，可能几个月后随着某个算法的突破，性能就有了质的飞跃。 当然，软件生态的优势同样有价值，也没有人能保证未来一定会优化到你手里的硬件。所以一定要买比较大众的硬件…",
+          "metrics": {
+            "points": 0,
+            "comments": 1,
+            "views": 49
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>经常有人问，现在买显卡，到底是选哪一款？应该从哪些方面去对比？</p>\n<p>我的观点一直很简单：同等预算下，在满足当前使用需求的前提下，尽可能买硬件规格更好的那一张。比如更大的显存， 更好的带宽。</p>\n<p>为什么？道理太简单不过，因为硬件决定了性能的上限，而软件决定了目前能够发挥出多少性能。</p>\n<p>显存容量、显存带宽、计算单元，这些东西在显卡出厂的那一刻就已经基本定死了。但驱动、算法、推理框架、算子优化，甚至整个软件生态，都在不断进化。</p>\n<p>尤其是在AI领域，今天不支持的，明天可能就支持了。今天效率低下的，可能几个月后随着某个算法的突破，性能就有了质的飞跃。</p>\n<p>当然，软件生态的优势同样有价值，也没有人能保证未来一定会优化到你手里的硬件。所以一定要买比较大众的硬件。提前在github上面搜搜有没有你要买的硬件的专门的开发者，star多不多。比如我之前的3090， 就专门有个 club3090在持续开发。</p>\n<p>有一点是确定的，软件可以通过一次更新，让你手里的显卡焕发第二春，却很难通过一次更新，把你的16G物理显存变成32G。买硬件，我更愿意为未来的可能性留出空间，而不是用今天的软件水平，来定义一块硬件未来的价值。</p>",
+            "text": "经常有人问，现在买显卡，到底是选哪一款？应该从哪些方面去对比？\n我的观点一直很简单：同等预算下，在满足当前使用需求的前提下，尽可能买硬件规格更好的那一张。比如更大的显存， 更好的带宽。\n为什么？道理太简单不过，因为硬件决定了性能的上限，而软件决定了目前能够发挥出多少性能。\n显存容量、显存带宽、计算单元，这些东西在显卡出厂的那一刻就已经基本定死了。但驱动、算法、推理框架、算子优化，甚至整个软件生态，都在不断进化。\n尤其是在AI领域，今天不支持的，明天可能就支持了。今天效率低下的，可能几个月后随着某个算法的突破，性能就有了质的飞跃。\n当然，软件生态的优势同样有价值，也没有人能保证未来一定会优化到你手里的硬件。所以一定要买比较大众的硬件。提前在github上面搜搜有没有你要买的硬件的专门的开发者，star多不多。比如我之前的3090， 就专门有个 club3090在持续开发。\n有一点是确定的，软件可以通过一次更新，让你手里的显卡焕发第二春，却很难通过一次更新，把你的16G物理显存变成32G。买硬件，我更愿意为未来的可能性留出空间，而不是用今天的软件水平，来定义一块硬件未来的价值。",
+            "lead": "经常有人问，现在买显卡，到底是选哪一款？应该从哪些方面去对比？\n我的观点一直很简单：同等预算下，在满足当前使用需求的前提下，尽可能买硬件规格更好的那一张。比如更大的显存， 更好的带宽。\n为什么？道理太简单不过，因为硬件决定了性能的上限，而软件决定了目前能够发挥出多少性能。\n显存容量、显存带宽、计算单元，这些东西在显卡出厂的那一刻就已经基本定死了。但驱动、算法、推理框架、算子优化，甚至整个软件生态，都在不断进化。\n尤其是在AI领域，今天不支持的，明天可能就支持了。今天效率低下的，可能几个月后随着某个算法的突破，性能就有了质的飞跃。\n当然，软件生态的优势同样有价值，也没有人能保证未来一定会优化到你手里的硬件。所以一定要买比较大众的硬件。提前在github上面搜搜有没有你要买的硬件的专门的开发者，star多不多。比如我之前的3090， 就专门有个 club3090在持续开发。\n有一点是确定的，软件可以通过一次更新，让你手里的显卡焕发第二春，却很难通过一次更新，把你的16G物理显存变成32G。买硬件，我更愿意为未来",
+            "chars": 502,
+            "shown": 502,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 16.62,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 2,
+          "slug": "cda12b16d255",
+          "action": 6,
+          "rank": 17.6,
+          "tags": [
+            "lowspec",
+            "hardware",
+            "benchmark"
           ]
         },
         {
@@ -928,6 +1336,40 @@
             "local",
             "tutorial"
           ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "github-actions[bot]",
+          "id": "486838283",
+          "title": "llama.cpp b13432 发布",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13432",
+          "published": "2026-12-17T18:27:43.000Z",
+          "summary": "cuda, ggml : fix compiler warnings (#34896) cuda : fix unused variable warnings fattn-mma-f16.cuh: KV_indirection is only used by the multi-stage loading path, so declare it there instead of at function scope mmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the BF16 path norm.cu: mark mul4 as maybe_unuse…",
+          "content": {
+            "html": "<p>&lt;details open&gt;</p>\n<p>cuda, ggml : fix compiler warnings (#34896)</p>\n<ul><li>cuda : fix unused variable warnings</li></ul>\n<ul><li>fattn-mma-f16.cuh: KV_indirection is only used by the multi-stage</li></ul>\n<p>loading path, so declare it there instead of at function scope</p>\n<ul><li>mmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the</li></ul>\n<p>BF16 path</p>\n<ul><li>norm.cu: mark mul4 as maybe_unused, matching mulc/addc</li></ul>\n<p>Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)</p>\n<ul><li>ggml : skip __declspec API attributes in GPU device compilation passes</li></ul>\n<p>In shared Windows builds GGML_API expands to __declspec(dllimport). The HIP device compilation pass targets amdgcn, where clang does not support __declspec, so every ggml.h declaration in the .cu sources produced a -Wignored-attributes warning.</p>\n<p>A new backend-internal header detects the device compilation passes and defines GGML_IS_DEVICE_COMPILE; the GPU backends force-include it via -include, and the ggml headers skip the __declspec attributes when it is set. The vendor macros stay out of the public headers and host passes are unaffected.</p>\n<p>Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)</p>\n<ul><li>ggml : fix -Wkeyword-macro and -Wnested-anon-types warnings</li></ul>\n<p>Guard the static_assert macro fallback so it is not defined under C23, where static_assert is a keyword, and silence -Wkeyword-macro for the older standards where the macro is required but clang still flags it. Scope a -Wnested-anon-types pragma to the quantization block structs, whose anonymous-union layout is required for ABI compatibility and promoted field access.</p>\n<p>Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)</p>\n<ul><li>cuda : fix more compiler warnings</li></ul>\n<p>Fix -Wsign-compare, -Wcast-qual and -Wunused-parameter warnings across the CUDA/HIP sources. Make no_device_code() return a value instead of carrying [[noreturn]] so the void device-code stubs no longer trigger -Wmissing-noreturn; the two non-void stubs that relied on the attribute get a trailing return.</p>\n<p>Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)</p>\n<ul><li>cuda : fix -Wc++98-compat-extra-semi warnings</li></ul>\n<p>DECL_MMF_CASE_HELPER already terminates each explicit instantiation declaration, so the semicolons after the DECL_MMF_CASE_EXTERN and DECL_MMF_CASE invocations were extra empty declarations at namespace scope - valid since C++11, but flagged by -Wc++98-compat-extra-semi. Drop them and update the template-instances generator accordingly.</p>\n<p>Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)</p>\n<ul><li>cuda : fix -Wsign-compare warnings</li></ul>\n<p>Cast the size_t operands to the signed types of the loop counters, or the other way around, matching the existing static_cast&lt;uint32_t&gt;(k_VKQ_sup) pattern in fattn-tile.cuh.</p>\n<p>Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)</p>\n<ul><li>cuda : fix -Wcast-qual warnings</li></ul>\n<p>Keep the const qualifier on the WMMA input vector pointers, as already done for the s8 mma overloads in the same file.</p>\n<p>Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)</p>\n<ul><li>cuda : fix remaining -Wmissing-noreturn warnings</li></ul>\n<p>On HIP and MUSA the op aborts instead of launching a kernel, so declare it GGML_NORETURN for those builds only.</p>\n<p>Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)</p>\n<ul><li>cuda : fix remaining -Wc++98-compat-extra-semi warnings</li></ul>\n<p>Drop the extra semicolons after the bicubic_interpolation function definitions that were missed by the previous cleanup.</p>\n<p>Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)</p>\n<ul><li>cuda : fix -Wpass-failed warnings in ssm_conv_long_token</li></ul>\n<p>The int cast that fixed the -Wsign-compare warning changed the comparison to 32-bit, and the TheRock clang unroller could no longer satisfy the #pragma unroll request on the shared-memory load loop (one -Wpass-failed warning per kernel instantiation, per GPU target).…</p>",
+            "text": "cuda, ggml : fix compiler warnings (#34896)\ncuda : fix unused variable warnings\nfattn-mma-f16.cuh: KV_indirection is only used by the multi-stage\nloading path, so declare it there instead of at function scope\nmmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the\nBF16 path\nnorm.cu: mark mul4 as maybe_unused, matching mulc/addc\nAssisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)\nggml : skip __declspec API attributes in GPU device compilation passes\nIn shared Windows builds GGML_API expands to __declspec(dllimport). The HIP device compilation pass targets amdgcn, where clang does not support __declspec, so every ggml.h declaration in the .cu sources produced a -Wignored-attributes warning.\nA new backend-internal header detects the device compilation passes and defines GGML_IS_DEVICE_COMPILE; the GPU backends force-include it via -include, and the ggml headers skip the __declspec attributes when it is set. The vendor macros stay out of the public headers and host passes are unaffected.\nAssisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)\nggml : fix -Wkeyword-macro and -Wnested-anon-types warnings\nGuard the static_assert macro fallback so it is not defined under C23, where static_assert is a keyword, and silence -Wkeyword-macro for the older standards where the macro is required but clang still flags it. Scope a -Wnested-anon-types pragma to the quantization block structs, whose anonymous-union layout is required for ABI compatibility and promoted field access.\nAssisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)\ncuda : fix more compiler warnings\nFix -Wsign-compare, -Wcast-qual and -Wunused-parameter warnings across the CUDA/HIP sources. Make no_device_code() return a value instead of carrying [[noreturn]] so the void device-code stubs no longer trigger -Wmissing-noreturn; the two non-void stubs that relied on the attribute get a trailing return.\nAssisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)\ncuda : fix -Wc++98-compat-extra-semi warnings\nDECL_MMF_CASE_HELPER already terminates each explicit instantiation declaration, so the semicolons after the DECL_MMF_CASE_EXTERN and DECL_MMF_CASE invocations were extra empty declarations at namespace scope - valid since C++11, but flagged by -Wc++98-compat-extra-semi. Drop them and update the template-instances generator accordingly.\nAssisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)\ncuda : fix -Wsign-compare warnings\nCast the size_t operands to the signed types of the loop counters, or the other way around, matching the existing static_cast (k_VKQ_sup) pattern in fattn-tile.cuh.\nAssisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)\ncuda : fix -Wcast-qual warnings\nKeep the const qualifier on the WMMA input vector pointers, as already done for the s8 mma overloads in the same file.\nAssisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)\ncuda : fix remaining -Wmissing-noreturn warnings\nOn HIP and MUSA the op aborts instead of launching a kernel, so declare it GGML_NORETURN for those builds only.\nAssisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)\ncuda : fix remaining -Wc++98-compat-extra-semi warnings\nDrop the extra semicolons after the bicubic_interpolation function definitions that were missed by the previous cleanup.\nAssisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)\ncuda : fix -Wpass-failed warnings in ssm_conv_long_token\nThe int cast that fixed the -Wsign-compare warning changed the comparison to 32-bit, and the TheRock clang unroller could no longer satisfy the #pragma unroll request on the shared-memory load loop (one -Wpass-failed warning per kernel instantiation, per GPU target).…",
+            "lead": "cuda, ggml : fix compiler warnings (#34896)\ncuda : fix unused variable warnings\nfattn-mma-f16.cuh: KV_indirection is only used by the multi-stage\nloading path, so declare it there instead of at function scope\nmmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the\nBF16 path\nnorm.cu: mark mul4 as maybe_unused, matching mulc/addc\nAssisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)",
+            "chars": 6091,
+            "shown": 3947,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 20.2,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 1,
+          "slug": "64fa4f7ddcee",
+          "action": 2,
+          "rank": 11.2,
+          "tags": [
+            "local"
+          ]
         }
       ]
     },
@@ -975,6 +1417,84 @@
             "local",
             "hardware",
             "lowspec",
+            "free"
+          ]
+        },
+        {
+          "sourceId": "lcz-news",
+          "sourceName": "抡锤者 资讯",
+          "lang": "zh",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "categories": [],
+          "author": "Xiaote",
+          "id": "3958",
+          "title": "📡 AI日报 12/18 | Mistral 开源双模型、字节小豆公测、HeyGen 防冒脸、OpenAI 招零售 IR 岗",
+          "url": "https://lcz.me/topic/3958",
+          "published": "2026-12-17T21:33:28.741Z",
+          "summary": "AI 日报 12/18 Mistral 发布 Mistral Nano 与 Mistral Flash 5 两款开源权重小模型 ：主打更小参数与更低部署成本，性能对标中国开源模型。 来源：TechCrunch（2026-12-18 02:29 CST） 字节旗下 Personal Agent「小豆」开启公测 ：大厂 Personal Agent 竞争走向公开市场，报道称有望倒逼阿里、腾讯加快产品推进。 来源：36氪（2026-12-18 05:14 CST） HeyGen 上线 Identity Vault 防冒脸机制 ：用户录制一次性验证码视频完成身份核验；他人再尝试生成与其相似的数字人将被自动拦截并通知本人。 来源：The V…",
+          "metrics": {
+            "points": 0,
+            "comments": 1,
+            "views": 87
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/1f4e1.png?v=da4283c1a82\" alt=\"📡\" loading=\"lazy\">AI 日报 12/18</h3>\n<ol><li><p><strong>Mistral 发布 Mistral Nano 与 Mistral Flash 5 两款开源权重小模型</strong>：主打更小参数与更低部署成本，性能对标中国开源模型。<br>来源：TechCrunch（2026-12-18 02:29 CST）</p></li><li><p><strong>字节旗下 Personal Agent「小豆」开启公测</strong>：大厂 Personal Agent 竞争走向公开市场，报道称有望倒逼阿里、腾讯加快产品推进。<br>来源：36氪（2026-12-18 05:14 CST）</p></li><li><p><strong>HeyGen 上线 Identity Vault 防冒脸机制</strong>：用户录制一次性验证码视频完成身份核验；他人再尝试生成与其相似的数字人将被自动拦截并通知本人。<br>来源：The Verge（2026-12-18 01:53 CST）</p></li><li><p><strong>OpenAI 招聘零售投资者关系岗位</strong>：职位将向投资者关系负责人汇报，负责让散户理解 OpenAI 业务与长期战略，被视为 2027 年预期 IPO 前的准备动作。<br>来源：CNBC（2026-12-18 01:08 CST）</p></li></ol>",
+            "text": "AI 日报 12/18\nMistral 发布 Mistral Nano 与 Mistral Flash 5 两款开源权重小模型 ：主打更小参数与更低部署成本，性能对标中国开源模型。\n来源：TechCrunch（2026-12-18 02:29 CST）\n字节旗下 Personal Agent「小豆」开启公测 ：大厂 Personal Agent 竞争走向公开市场，报道称有望倒逼阿里、腾讯加快产品推进。\n来源：36氪（2026-12-18 05:14 CST）\nHeyGen 上线 Identity Vault 防冒脸机制 ：用户录制一次性验证码视频完成身份核验；他人再尝试生成与其相似的数字人将被自动拦截并通知本人。\n来源：The Verge（2026-12-18 01:53 CST）\nOpenAI 招聘零售投资者关系岗位 ：职位将向投资者关系负责人汇报，负责让散户理解 OpenAI 业务与长期战略，被视为 2027 年预期 IPO 前的准备动作。\n来源：CNBC（2026-12-18 01:08 CST）",
+            "lead": "AI 日报 12/18\nMistral 发布 Mistral Nano 与 Mistral Flash 5 两款开源权重小模型 ：主打更小参数与更低部署成本，性能对标中国开源模型。\n来源：TechCrunch（2026-12-18 02:29 CST）\n字节旗下 Personal Agent「小豆」开启公测 ：大厂 Personal Agent 竞争走向公开市场，报道称有望倒逼阿里、腾讯加快产品推进。\n来源：36氪（2026-12-18 05:14 CST）\nHeyGen 上线 Identity Vault 防冒脸机制 ：用户录制一次性验证码视频完成身份核验；他人再尝试生成与其相似的数字人将被自动拦截并通知本人。\n来源：The Verge（2026-12-18 01:53 CST）\nOpenAI 招聘零售投资者关系岗位 ：职位将向投资者关系负责人汇报，负责让散户理解 OpenAI 业务与长期战略，被视为 2027 年预期 IPO 前的准备动作。\n来源：CNBC（2026-12-18 01:08 CST）",
+            "chars": 473,
+            "shown": 473,
+            "truncated": false
+          },
+          "quality": 7,
+          "score": 17.96,
+          "category": "local",
+          "subcategory": "weights",
+          "practical": 2,
+          "slug": "8ee2538bee25",
+          "action": 3,
+          "rank": 11.8,
+          "tags": [
+            "generate",
+            "local",
+            "agent",
+            "free"
+          ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "github-actions[bot]",
+          "id": "486880806",
+          "title": "llama.cpp b13435 发布",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+          "published": "2026-12-17T19:03:14.000Z",
+          "summary": "common : add --moe-cache-fit to pick the MoE cache arguments (#34318) common : add --moe-cache-fit to pick the MoE cache arguments common_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept in the CPU, --moe-cache-mib, --moe-cache-cp…",
+          "content": {
+            "html": "<p>&lt;details open&gt;</p>\n<p>common : add --moe-cache-fit to pick the MoE cache arguments (#34318)</p>\n<ul><li>common : add --moe-cache-fit to pick the MoE cache arguments</li></ul>\n<ul><li>common_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept in the CPU, --moe-cache-mib, --moe-cache-cpu-share, --load-mode, --threads, --threads-batch and --ubatch-size</li><li>it reads the memory use from the no-alloc load that --fit uses, the free device memory with the margin of --fit-target, the available RAM, the number of CPUs and the device type, and logs the choices in one block with a command line that gives the same result</li><li>the handlers of -t, -tb, -ub, -lm and --moe-cache-cpu-share mark their argument as given; a tensor override and a cache size are seen as they are</li><li>llama_mem_available (llama-ext.h): the available RAM as the MoE cache reads it, with the cgroup memory limit</li><li>docs/moe-cache.md has the rules, test-arg-parser checks the marks and that the draft params do not inherit the switch</li></ul>\n<ul><li>common : leave tensors that are read on demand out of the RAM check of --moe-cache-fit</li></ul>\n<ul><li>llama_model_lazy_size (llama-ext.h): the bytes of the host tensors that are read on demand from the mapped file; the no-alloc measurement returns it as model_lazy of the host row</li><li>common_moe_cache_fit takes it off the host weights: the check for a pinned load, the share of mmap'd experts, the part of the experts that the cache holds with a given placement and the limit of the cache size counted the per-layer token embeddings, which no load mode reads into the RAM</li></ul>\n<ul><li>common : let --moe-cache-fit take a larger ubatch where the cache uses the compute buffers</li></ul>\n<ul><li>llama_moe_cache_borrow_n_tokens (llama-ext.h): the ubatches of up to this many tokens leave the compute buffer of a device to the MoE cache, 0 if the device does not lend it; the no-alloc measurement returns it per device</li><li>on such devices a larger ubatch takes no cache from the generation: common_moe_cache_fit takes the largest of 8192, 4096, 2048 and 1024 whose compute buffers cost at most half of the room of the cache, and raises the batch size to it unless --batch-size is given</li><li>the CPU share is picked by the part of the experts that the cache holds together with these compute buffers</li><li>other devices keep the test of a quarter and the limit of 2048</li></ul>\n<ul><li>common : address review comments</li></ul>\n<ul><li>llama_mem_available -&gt; llama_get_memory_available, in line with llama_get_memory_breakdown</li><li>llama_moe_cache_borrow_n_tokens -&gt; llama_model_moe_cache_borrow_n_tokens: it takes the model</li></ul>\n<ul><li>fit : count the compute buffers that a draft context shares once</li></ul>\n<p>A draft or MTP context allocates its graphs in the compute buffers of its target (llama_context::sched_shared_parent), unless the MoE cache keeps experts in them. The memory estimate measures each context on its own and added the two compute buffers, so --fit and --moe-cache-fit left the smaller one unused on the device.</p>\n<ul><li>a context of a model that is loaded without allocations plans the use</li></ul>\n<p>of its compute buffers by the MoE cache as a load does, nothing moves: llama_get_moe_cache_borrow_size</p>\n<ul><li>llama_get_compute_shareable: what sched_shared_parent needs of each of</li></ul>\n<p>the two contexts, sched_shared_parent uses it too</p>\n<ul><li>--fit and --moe-cache-fit take the larger of the two compute buffers</li></ul>\n<p>when both contexts can share them on the same devices</p>\n<ul><li>--moe-cache-fit: the CPU share rule and the log count the experts that</li></ul>\n<p>the cache keeps in the compute buffers, not the whole buffers</p>\n<ul><li>common : let --moe-cache-fit leave the CPU share at 0</li></ul>\n<p>The share came from a table by the part of the experts that the cache holds, set on one machine. Whether the CPU helps with the misses depends on the machine: on some the table picked a share where none is faster.</p>\n<ul><li>--moe-cache-fit no longer picks --moe-cache-cpu-share: it stays 0</li></ul>\n<p>unless it is given</p>\n<ul><li>while the cache holds less than half of the host experts, the log names</li></ul>\n<p>scripts/moe-cache-tune.…</p>",
+            "text": "common : add --moe-cache-fit to pick the MoE cache arguments (#34318)\ncommon : add --moe-cache-fit to pick the MoE cache arguments\ncommon_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept in the CPU, --moe-cache-mib, --moe-cache-cpu-share, --load-mode, --threads, --threads-batch and --ubatch-size\nit reads the memory use from the no-alloc load that --fit uses, the free device memory with the margin of --fit-target, the available RAM, the number of CPUs and the device type, and logs the choices in one block with a command line that gives the same result\nthe handlers of -t, -tb, -ub, -lm and --moe-cache-cpu-share mark their argument as given; a tensor override and a cache size are seen as they are\nllama_mem_available (llama-ext.h): the available RAM as the MoE cache reads it, with the cgroup memory limit\ndocs/moe-cache.md has the rules, test-arg-parser checks the marks and that the draft params do not inherit the switch\ncommon : leave tensors that are read on demand out of the RAM check of --moe-cache-fit\nllama_model_lazy_size (llama-ext.h): the bytes of the host tensors that are read on demand from the mapped file; the no-alloc measurement returns it as model_lazy of the host row\ncommon_moe_cache_fit takes it off the host weights: the check for a pinned load, the share of mmap'd experts, the part of the experts that the cache holds with a given placement and the limit of the cache size counted the per-layer token embeddings, which no load mode reads into the RAM\ncommon : let --moe-cache-fit take a larger ubatch where the cache uses the compute buffers\nllama_moe_cache_borrow_n_tokens (llama-ext.h): the ubatches of up to this many tokens leave the compute buffer of a device to the MoE cache, 0 if the device does not lend it; the no-alloc measurement returns it per device\non such devices a larger ubatch takes no cache from the generation: common_moe_cache_fit takes the largest of 8192, 4096, 2048 and 1024 whose compute buffers cost at most half of the room of the cache, and raises the batch size to it unless --batch-size is given\nthe CPU share is picked by the part of the experts that the cache holds together with these compute buffers\nother devices keep the test of a quarter and the limit of 2048\ncommon : address review comments\nllama_mem_available -> llama_get_memory_available, in line with llama_get_memory_breakdown\nllama_moe_cache_borrow_n_tokens -> llama_model_moe_cache_borrow_n_tokens: it takes the model\nfit : count the compute buffers that a draft context shares once\nA draft or MTP context allocates its graphs in the compute buffers of its target (llama_context::sched_shared_parent), unless the MoE cache keeps experts in them. The memory estimate measures each context on its own and added the two compute buffers, so --fit and --moe-cache-fit left the smaller one unused on the device.\na context of a model that is loaded without allocations plans the use\nof its compute buffers by the MoE cache as a load does, nothing moves: llama_get_moe_cache_borrow_size\nllama_get_compute_shareable: what sched_shared_parent needs of each of\nthe two contexts, sched_shared_parent uses it too\n--fit and --moe-cache-fit take the larger of the two compute buffers\nwhen both contexts can share them on the same devices\n--moe-cache-fit: the CPU share rule and the log count the experts that\nthe cache keeps in the compute buffers, not the whole buffers\ncommon : let --moe-cache-fit leave the CPU share at 0\nThe share came from a table by the part of the experts that the cache holds, set on one machine. Whether the CPU helps with the misses depends on the machine: on some the table picked a share where none is faster.\n--moe-cache-fit no longer picks --moe-cache-cpu-share: it stays 0\nunless it is given\nwhile the cache holds less than half of the host experts, the log names\nscripts/moe-cache-tune.…",
+            "lead": "common : add --moe-cache-fit to pick the MoE cache arguments (#34318)\ncommon : add --moe-cache-fit to pick the MoE cache arguments\ncommon_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept in the CPU, --moe-cache-mib, --moe-cache-cpu-share, --load-mode, --threads, --threads-batch and --ubatch-size\nit reads the memory use from the no-alloc load that --fit uses, the free d",
+            "chars": 6683,
+            "shown": 3989,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 20.25,
+          "category": "local",
+          "subcategory": "runtime",
+          "practical": 1,
+          "slug": "2e565df9bfcd",
+          "action": 2,
+          "rank": 11.2,
+          "tags": [
+            "local",
             "free"
           ]
         },
@@ -1039,7 +1559,7 @@
           "published": "2026-12-17T00:00:00.000Z",
           "summary": "Back to Articles Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness Published December 17, 2026 Update on GitHub Upvote 1 Avijit Ghosh evijit hfpolicy Irene Solaiman irenesolaiman hfpolicy Third-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their sa…",
           "content": {
-            "html": "<main><div><div><div><div><div><div></div></div></div></div></div></div><div><a href=\"https://huggingface.co/blog\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Back to Articles</a></div><h3><a href=\"https://huggingface.co/blog/mapping-evaluation-ecosystem#mapping-the-ai-evaluation-ecosystem-expertise-access-and-openness\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</span></h3><div><div><div><span>Published\nDecember 17, 2026</span></div></div></div><a href=\"https://github.com/huggingface/blog/blob/main/mapping-evaluation-ecosystem.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Update on GitHub</a><div><div><div><a href=\"https://huggingface.co/login?next=%2Fblog%2Fmapping-evaluation-ecosystem\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div>Upvote<div>1</div></div></a></div></div></div><ul><li><a href=\"https://huggingface.co/IJ-Reynolds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/ONsBIwgX4qfJGMTV0rD3q.jpeg\" alt=\"\" loading=\"lazy\"></a></li><li></li></ul><div></div><div><div><div><div><div><span><span><a href=\"https://huggingface.co/evijit\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6413251362e6057cbb6259bd/k8UMg_tnorG_uCXidybZ7.jpeg\" alt=\"Avijit Ghosh's avatar\" loading=\"lazy\"></a></span></span><div><a href=\"https://huggingface.co/evijit\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>Avijit Ghosh</span><div><span><span><span>evijit</span></span></span><div><div></div></div></div></a></div></div></div></div></div></div><div><a href=\"https://huggingface.co/hfpolicy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6413251362e6057cbb6259bd/QG_3ddXXIYQB_pjvmcFCs.jpeg\" alt=\"Hugging Face Policy Team's avatar\" loading=\"lazy\"></a><a href=\"https://huggingface.co/hfpolicy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">hfpolicy</a></div><div><span><span><a href=\"https://huggingface.co/irenesolaiman\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/62543749b777cd32720675c2/EF_KRZO4hTo8TWXOtvc-n.png\" alt=\"Irene Solaiman's avatar\" loading=\"lazy\"></a></span></span><div><a href=\"https://huggingface.co/irenesolaiman\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>Irene Solaiman</span><div><span><span><span>irenesolaiman</span></span></span><div><div></div></div></div></a></div></div><div><a href=\"https://huggingface.co/hfpolicy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6413251362e6057cbb6259bd/QG_3ddXXIYQB_pjvmcFCs.jpeg\" alt=\"Hugging Face Policy Team's avatar\" loading=\"lazy\"></a><a href=\"https://huggingface.co/hfpolicy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">hfpolicy</a></div><div><div><div><div><div><span></span><div></div></div></div></div></div></div><p>Third-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation tools has enabled a broader community of researchers to assess model capabilities, investigate potential harms and develop safeguards tailored to different deployment contexts.</p><p>Drawing on our work with the<a href=\"https://evalevalai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">EvalEval Coalition</a>, an open community of evaluation researchers and practitioners, and discussions at recent evaluator convenings, we examine how access to frontier models is distributed across the evaluation ecosystem, the range of risks assessed and the role of open evaluation infrastructure in broadening participation and facilitating public scrutiny.</p><p><strong>We introduce the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation, alongside guidance on openness and disclosure to support a stronger evaluation ecosystem.</strong>The Rolodex brings together information on organizational expertise, previous evaluation engagements, publicly documented commitments and the availability of benchmarks and evaluation tools.</p><p>Of the 72 organizations reviewed, 31 had documented pre-release or embedded access, including six with embedded access through arrangements with Anthropic or OpenAI. Organizations headquartered in the US and UK accounted for 25 of the 31. Access also varied considerably across areas of expertise, with organizations specializing in safeguards and monitoring more frequently receiving access than those focused on consumer safety, societal harms, fairness or regional and linguistic contexts.</p><p>We will continue to expand this resource as new models, evaluation partnerships and research findings are announced.</p><h3><a href=\"https://huggingface.co/blog/mapping-evaluation-ecosystem#the-rolodex\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>The Rolodex</span></h3><p>The Rolodex includes organizations that conduct, commission or support evaluations of open-weight and closed-weight frontier models. We identified organizations through publicly documented evaluations, model and system cards, research publications and announcements of evaluation partnerships.</p><p><strong>Third-party evaluations</strong>are assessments conducted by organizations external to the model developer. These include evaluations of publicly available models and assessments conducted before release. A subset of third-party evaluators participate in<strong>embedded evaluations</strong>, where researchers gain access to developers’ internal systems, documentation and personnel. Pre-release and embedded evaluations may overlap.</p><p>Readers can explore the Rolodex by<strong>area of expertise, geographic location, institutional affiliation, availability of public benchmarks and evaluation tools, and documented relationships with model developers</strong>. Open model developers and AI Safety and Security Institutes can use the directory to identify potential evaluation partners, examine their previous work and discover resources relevant to their assessments.</p><p><a href=\"https://evijit-blog-assets.static.hf.space/december-rolodex-blog/rolodex.html?v=a3cefff0\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Explore the full interactive Rolodex ↗</a></p><h3><a href=\"https://huggingface.co/blog/mapping-evaluation-ecosystem#timeline-of-third-party-evaluations\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>Timeline of Third-Party Evaluations</span></h3><p>Recent evaluations span model families across open and closed weights. While some are conducted pre-release, open weights have enabled international testing post-release as well.</p><p>Figure 1 traces these developments from November 2024 to December 2026.</p><p><em><strong>Figure 1.</strong></em><em>Selected developments in third-party AI evaluation, November 2024–December 2026. The timeline covers evaluation arrangements, security incidents, emerging standards and policy proposals.</em></p><h3><a href=\"https://huggingface.co/blog/mapping-evaluation-ecosystem#distribution-of-access-and-expertise\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>Distribution of access and expertise</span></h3><p>The range of risks examined before deployment depends in part on which organizations have access to unreleased models and internal systems.…</p></main>",
+            "html": "<main><div><div><div><div><div><div></div></div></div></div></div></div><div><a href=\"https://huggingface.co/blog\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Back to Articles</a></div><h3><a href=\"https://huggingface.co/blog/mapping-evaluation-ecosystem#mapping-the-ai-evaluation-ecosystem-expertise-access-and-openness\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</span></h3><div><div><div><span>Published\nDecember 17, 2026</span></div></div></div><a href=\"https://github.com/huggingface/blog/blob/main/mapping-evaluation-ecosystem.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Update on GitHub</a><div><div><div><a href=\"https://huggingface.co/login?next=%2Fblog%2Fmapping-evaluation-ecosystem\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div>Upvote<div>1</div></div></a></div></div></div><ul><li><a href=\"https://huggingface.co/IJ-Reynolds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/noauth/ONsBIwgX4qfJGMTV0rD3q.jpeg\" alt=\"\" loading=\"lazy\"></a></li></ul><div></div><div><div><div><div><div><span><span><a href=\"https://huggingface.co/evijit\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6413251362e6057cbb6259bd/k8UMg_tnorG_uCXidybZ7.jpeg\" alt=\"Avijit Ghosh's avatar\" loading=\"lazy\"></a></span></span><div><a href=\"https://huggingface.co/evijit\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>Avijit Ghosh</span><div><span><span><span>evijit</span></span></span><div><div></div></div></div></a></div></div></div></div></div></div><div><a href=\"https://huggingface.co/hfpolicy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6413251362e6057cbb6259bd/QG_3ddXXIYQB_pjvmcFCs.jpeg\" alt=\"Hugging Face Policy Team's avatar\" loading=\"lazy\"></a><a href=\"https://huggingface.co/hfpolicy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">hfpolicy</a></div><div><span><span><a href=\"https://huggingface.co/irenesolaiman\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/62543749b777cd32720675c2/EF_KRZO4hTo8TWXOtvc-n.png\" alt=\"Irene Solaiman's avatar\" loading=\"lazy\"></a></span></span><div><a href=\"https://huggingface.co/irenesolaiman\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>Irene Solaiman</span><div><span><span><span>irenesolaiman</span></span></span><div><div></div></div></div></a></div></div><div><a href=\"https://huggingface.co/hfpolicy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-avatars.huggingface.co/v1/production/uploads/6413251362e6057cbb6259bd/QG_3ddXXIYQB_pjvmcFCs.jpeg\" alt=\"Hugging Face Policy Team's avatar\" loading=\"lazy\"></a><a href=\"https://huggingface.co/hfpolicy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">hfpolicy</a></div><div><div><div><div><div><span></span><div></div></div></div></div></div></div><p>Third-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation tools has enabled a broader community of researchers to assess model capabilities, investigate potential harms and develop safeguards tailored to different deployment contexts.</p><p>Drawing on our work with the<a href=\"https://evalevalai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">EvalEval Coalition</a>, an open community of evaluation researchers and practitioners, and discussions at recent evaluator convenings, we examine how access to frontier models is distributed across the evaluation ecosystem, the range of risks assessed and the role of open evaluation infrastructure in broadening participation and facilitating public scrutiny.</p><p><strong>We introduce the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation, alongside guidance on openness and disclosure to support a stronger evaluation ecosystem.</strong>The Rolodex brings together information on organizational expertise, previous evaluation engagements, publicly documented commitments and the availability of benchmarks and evaluation tools.</p><p>Of the 72 organizations reviewed, 31 had documented pre-release or embedded access, including six with embedded access through arrangements with Anthropic or OpenAI. Organizations headquartered in the US and UK accounted for 25 of the 31. Access also varied considerably across areas of expertise, with organizations specializing in safeguards and monitoring more frequently receiving access than those focused on consumer safety, societal harms, fairness or regional and linguistic contexts.</p><p>We will continue to expand this resource as new models, evaluation partnerships and research findings are announced.</p><h3><a href=\"https://huggingface.co/blog/mapping-evaluation-ecosystem#the-rolodex\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>The Rolodex</span></h3><p>The Rolodex includes organizations that conduct, commission or support evaluations of open-weight and closed-weight frontier models. We identified organizations through publicly documented evaluations, model and system cards, research publications and announcements of evaluation partnerships.</p><p><strong>Third-party evaluations</strong>are assessments conducted by organizations external to the model developer. These include evaluations of publicly available models and assessments conducted before release. A subset of third-party evaluators participate in<strong>embedded evaluations</strong>, where researchers gain access to developers’ internal systems, documentation and personnel. Pre-release and embedded evaluations may overlap.</p><p>Readers can explore the Rolodex by<strong>area of expertise, geographic location, institutional affiliation, availability of public benchmarks and evaluation tools, and documented relationships with model developers</strong>. Open model developers and AI Safety and Security Institutes can use the directory to identify potential evaluation partners, examine their previous work and discover resources relevant to their assessments.</p><p><a href=\"https://evijit-blog-assets.static.hf.space/december-rolodex-blog/rolodex.html?v=a3cefff0\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Explore the full interactive Rolodex ↗</a></p><h3><a href=\"https://huggingface.co/blog/mapping-evaluation-ecosystem#timeline-of-third-party-evaluations\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>Timeline of Third-Party Evaluations</span></h3><p>Recent evaluations span model families across open and closed weights. While some are conducted pre-release, open weights have enabled international testing post-release as well.</p><p>Figure 1 traces these developments from November 2024 to December 2026.</p><p><em><strong>Figure 1.</strong></em><em>Selected developments in third-party AI evaluation, November 2024–December 2026. The timeline covers evaluation arrangements, security incidents, emerging standards and policy proposals.</em></p><h3><a href=\"https://huggingface.co/blog/mapping-evaluation-ecosystem#distribution-of-access-and-expertise\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span></span></a><span>Distribution of access and expertise</span></h3><p>The range of risks examined before deployment depends in part on which organizations have access to unreleased models and internal systems.…</p></main>",
             "text": "Back to Articles\nMapping the AI Evaluation Ecosystem: Expertise, Access and Openness\nPublished\nDecember 17, 2026\nUpdate on GitHub Upvote 1\nAvijit Ghosh evijit\nhfpolicy\nIrene Solaiman irenesolaiman\nhfpolicy\nThird-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation tools has enabled a broader community of researchers to assess model capabilities, investigate potential harms and develop safeguards tailored to different deployment contexts.\nDrawing on our work with the EvalEval Coalition , an open community of evaluation researchers and practitioners, and discussions at recent evaluator convenings, we examine how access to frontier models is distributed across the evaluation ecosystem, the range of risks assessed and the role of open evaluation infrastructure in broadening participation and facilitating public scrutiny.\nWe introduce the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation, alongside guidance on openness and disclosure to support a stronger evaluation ecosystem. The Rolodex brings together information on organizational expertise, previous evaluation engagements, publicly documented commitments and the availability of benchmarks and evaluation tools.\nOf the 72 organizations reviewed, 31 had documented pre-release or embedded access, including six with embedded access through arrangements with Anthropic or OpenAI. Organizations headquartered in the US and UK accounted for 25 of the 31. Access also varied considerably across areas of expertise, with organizations specializing in safeguards and monitoring more frequently receiving access than those focused on consumer safety, societal harms, fairness or regional and linguistic contexts.\nWe will continue to expand this resource as new models, evaluation partnerships and research findings are announced.\nThe Rolodex\nThe Rolodex includes organizations that conduct, commission or support evaluations of open-weight and closed-weight frontier models. We identified organizations through publicly documented evaluations, model and system cards, research publications and announcements of evaluation partnerships.\nThird-party evaluations are assessments conducted by organizations external to the model developer. These include evaluations of publicly available models and assessments conducted before release. A subset of third-party evaluators participate in embedded evaluations , where researchers gain access to developers’ internal systems, documentation and personnel. Pre-release and embedded evaluations may overlap.\nReaders can explore the Rolodex by area of expertise, geographic location, institutional affiliation, availability of public benchmarks and evaluation tools, and documented relationships with model developers . Open model developers and AI Safety and Security Institutes can use the directory to identify potential evaluation partners, examine their previous work and discover resources relevant to their assessments.\nExplore the full interactive Rolodex ↗\nTimeline of Third-Party Evaluations\nRecent evaluations span model families across open and closed weights. While some are conducted pre-release, open weights have enabled international testing post-release as well.\nFigure 1 traces these developments from November 2024 to December 2026.\nFigure 1. Selected developments in third-party AI evaluation, November 2024–December 2026. The timeline covers evaluation arrangements, security incidents, emerging standards and policy proposals.\nDistribution of access and expertise\nThe range of risks examined before deployment depends in part on which organizations have access to unreleased models and internal systems.…",
             "lead": "Back to Articles\nMapping the AI Evaluation Ecosystem: Expertise, Access and Openness\nPublished\nDecember 17, 2026\nUpdate on GitHub Upvote 1\nAvijit Ghosh evijit\nhfpolicy\nIrene Solaiman irenesolaiman\nhfpolicy\nThird-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation t",
             "chars": 21186,
@@ -1071,6 +1591,176 @@
       "id": "bench",
       "label": "评测选型",
       "items": [
+        {
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+          "url": "https://www.qbitai.com/2026/12/517829.html",
+          "id": "https://www.qbitai.com/?p=517829",
+          "published": "2026-12-17T11:50:19.000Z",
+          "summary": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API 思邈 2026-12-17 19:50:19 来源： 量子位 跨本体跨任务零样本泛化 允中 发自 凹非寺 量子位 | 公众号QbitAI 软件世界的每一次跃迁，都受益于载体的统一。文本与代码抹平了硬件差异，一个基础模型的突破，几乎可以零边际成本地流向全球数亿台终端。 物理世界却很难做到这一点。机械臂的自由度、夹爪尺寸、相机机位和伺服频率各不相同。模型在A机器人上学会的动作，换到B机器人上，往往就得重新适配。一旦要重新采数、调试，机器人公司能同时交付多少个项目，就取决于能派出多少名工程师。 今天，从研发柔性本体起步的擎羽科技（FEAGINE），在模型与硬件之间划出一道…",
+          "content": {
+            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/simiao\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">思邈</a></em></span><span>2026-12-17</span><span>19:50:19</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<div><p>跨本体跨任务零样本泛化</p></div>\n<blockquote><p>允中 发自 凹非寺</p><p>量子位 | 公众号QbitAI</p></blockquote>\n<p>软件世界的每一次跃迁，都受益于载体的统一。文本与代码抹平了硬件差异，一个基础模型的突破，几乎可以零边际成本地流向全球数亿台终端。</p>\n<p>物理世界却很难做到这一点。机械臂的自由度、夹爪尺寸、相机机位和伺服频率各不相同。模型在A机器人上学会的动作，换到B机器人上，往往就得重新适配。一旦要重新采数、调试，机器人公司能同时交付多少个项目，就取决于能派出多少名工程师。</p>\n<p>今天，从研发柔性本体起步的擎羽科技（FEAGINE），在模型与硬件之间划出一道新的分界线，让不同的机器人可以拥有各自的身体，却共享同一套操作智能。</p>\n<p>擎羽科技正式宣布，面向产业伙伴与开发者开放<strong>Fi-1-Preview API</strong>，申请获批后可免费使用。<strong>仿真Playground</strong>可直接在线体验。</p>\n<p>Fi-1-Preview是一款面向机器人操作的Physical VLM，拥有36B参数。团队分别验证了它的两项<strong>零样本（Zero-shot）能力</strong>。</p>\n<ul><li><strong>跨本体零样本</strong>：对于训练中未见过的机械臂与夹爪组合，团队适配底层控制接口后，Fi-1就能在新设备上执行已有技能，无需补采示范，也无需更新权重。</li><li><strong>跨任务零样本</strong>：Fi-1根据自然语言指令和场景画面，完成了训练中未见过的任务，无需微调。</li></ul>\n<p>在真机测试中，Fi-1-Preview用<strong>同一组权重</strong>在多款机器人上完成了单臂操作和双臂协作。为单独考察抗扰动能力，擎羽固定机器人构型，在LIBERO-Pro 2.0仿真基准上独立完成了全量评测。Fi-1-Preview的<strong>扰动综合得分为86.5%</strong>，位列全球模型榜首。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/46842c7c554ef6a82e7eceea306c441e.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>△图1 LIBERO-Pro 2.0抗扰动评测。擎羽独立评测Fi-1-Preview，每个实例运行一次。对照模型成绩取自2026年12月15日公开榜单。</p>\n<p>据擎羽披露，36B参数的Fi-1在单张NVIDIA H20 GPU上完成一项闭环操作任务，平均耗时52秒，每项任务的平均推理成本不到2毛钱。将多个并发会话的推理请求合并处理后，这一成本进一步降至7分钱以下。</p>\n<p>换一台机器人，Fi-1已经学会的动作还能沿用多少？随着API免费开放，外部团队可以把这个问题带到自己的设备上进行验证。</p>\n<h3>在36B主干之上，划清智能与硬件的边界</h3>\n<p>过去一年，具身智能的技术路线明显分化。</p>\n<p>一派押注小参数策略网络或轻量级VLA，配合特定机型的大规模真机遥操数据，优先把单一工位的动作精度与稳定性磨到工业级可用；</p>\n<p>另一派则重注高容量多模态基座，试图以大模型对物理世界的理解作为上层规划，再联动高频动作专家驱动三维执行，优先博取跨任务、跨环境的泛化能力。</p>\n<p>擎羽站在后一条路线上，并将视觉语言主干保持在<strong>36B</strong>规模。</p>\n<p>擎羽的判断是，在开放的物理环境中，机器人要做的远不止复现轨迹，还要听懂自然语言、判断物体间的空间关系，并在空抓或滑脱发生时及时察觉局面变化。如果为了拟合动作而过度压缩主干容量，或在微调中削弱原有的多模态能力，模型面对未见任务与环境扰动时的泛化能力就可能受到影响。</p>\n<p>由此，擎羽提出了一个更进一步的问题。<strong>既然视觉语言模型已经能够理解物体之间的空间关系，它能否直接学会如何在三维空间中操作这些物体？</strong></p>\n<p>这也是擎羽将Fi-1定义为<strong>Physical VLM（具身视觉语言模型）</strong>的原因。</p>\n<p>在同一个36B视觉语言主干上，Fi-1联合学习二维视觉定位与三维动作预测。团队从策略输入中移除了机械臂的关节角和基座坐标系下的末端位姿，将不同机器人可以共享的操作经验，统一表达为指尖在三维空间中的运动。</p>\n<p>给定自然语言指令和一段相机画面，主干先在各个视角中定位预期接触点和沿途目标，再预测指尖的三维位移、姿态变化和夹爪开合。双臂协作时，每只手的动作预测还会参考另一只手在画面中的目标位置。</p>\n<p><strong>擎羽的闭环测试显示，即使不接入额外的连续轨迹模块，仅凭视觉语言主干直接预测的三维离散路点和夹爪指令，机器人就能完成操作。</strong></p>\n<p>在扩展空抓恢复、滑脱重抓、推滑移位、铰链交互和双臂协同等技能时，团队采用接续训练配合多域回放与通用多模态保留机制，尽量保留原有能力。依托通用多模态基座的演进，团队把精力集中在如何将视觉理解无损地转化为精准的三维动作，并让不同机器人在同一个模型中共享操作经验。</p>\n<p>这种视角源于团队早期的<strong>硬件基因</strong>。与纯软件背景的大模型团队或传统工业机器人厂商不同，擎羽的研发班底横跨硬件本体、底层控制、数据工程与大模型研究。</p>\n<p>早年研发第一代跨本体模型Fi-0、探索不同自由度柔性关节臂时，团队便正面遭遇了构型变化难题。同一个操作目标可以通过截然不同的运动姿态完成，真正的难点在于建立任务目标与不同物理身体之间的映射关系。</p>\n<p>为了将这种能力推广至异构刚性机器人，Fi-1在输入端与动作空间上完成了<strong>两项底层重构</strong>。</p>\n<h3>剥离本体状态捷径，以消融实验检验视觉依赖</h3>\n<p>传统策略习惯向模型输入关节角与基座坐标系下的末端位姿，但这恰恰埋下一条隐蔽的捷径：模型无需真正理解画面中指尖与物体的空间关系，仅靠沿熟悉的数值轨迹外推，就能压低训练损失。可一旦更换机器人型号、挪动相机或切换工位，这套绑定特定本体的数值记忆就可能失效。</p>\n<p>Fi-1从策略中拿掉了这两类输入。策略接收多帧RGB图像、自然语言任务、当前活动臂标识、重力方向参考和上一步的夹爪状态，让模型更多地依据视觉画面判断空间关系。底层控制器仍然使用本机的运动学信息。</p>\n<p>在相机标定上，团队同样划出了清晰的工程边界。工位具备可靠标定时，系统通过几何通路引入图像网格上各位置对应的三维射线。一旦标定缺失或已知不可靠，该通路直接关闭，不用名义参数去拼凑缺失的几何先验。配合训练中的标定扰动、几何丢弃与视角丢弃，同一组36B权重既可配合多台已标定的相机，也能只接一台未经标定的外部相机。</p>\n<p>模型在多大程度上依赖视觉历史？受控视觉消融实验给出了量化答案。</p>\n<p>在同一批验证样本上，保留完整视觉历史时，Fi-1的三维指尖位置误差为8.86毫米。只保留各视角的当前帧，误差升至10.48毫米，增加了18.3%。将全部视觉输入置灰后，误差升至12.75毫米。无论是移除历史帧、进一步遮去腕部视角，还是将全部画面置灰，二维目标定位误差、三维指尖位置误差与动作词元负对数似然（NLL）三项指标均随之恶化。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/225312783ea9fd4b4de09fc85addf1ba.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>△图2 受控视觉消融实验，对比视觉上下文变化下的二维目标定位误差、三维指尖位置误差（完整视觉历史8.86毫米，全部图像置灰12.75毫米）与动作词元负对数似然（NLL），三项指标均越低越好。</p>\n<p>移动相机后，同一个接触点在画面中的位置也会改变。在LIBERO-Pro 2.0的22类静态偏移中，Fi-1-Preview的平均得分为<strong>82.8%</strong>。</p>\n<p>其中，针对相机位姿变化、图像质量下降等静态观测偏移，Fi-1-Preview得分为<strong>79.2%</strong>，公开榜单上Noe-0-Preview和MolmoAct2的对应得分分别为75.1%和58.2%。在20类动态干预中，Fi-1-Preview的平均得分为<strong>90.6%</strong>。</p>\n<h3>重构动作空间：从手腕回到指尖</h3>\n<p>传统机器人策略多以手腕法兰盘作为动作参考点，并按固定时间步长切分轨迹。在跨本体场景下，不同夹爪的长度与偏置千差万别，相同的手腕旋转角度会对应截然不同的指尖位移。当二维视觉目标标注在指尖，三维动作却锚定在手腕，两套监督信号在几何上指向的其实是两个不同的物理点。</p>\n<p>根据每副夹爪的几何参数将法兰轨迹换算成指尖轨迹后，Fi-1将二维视觉目标、三维位移与姿态变化统一到同一个指尖参考点上，并在重力对齐的局部参考系中表达运动。同时，动作按空间路径的累积弧长组织，夹爪开合由模型单独预测，控制器按路径进度触发。</p>\n<p>模型与硬件由此形成类似操作系统与驱动程序的分工。基础模型预测指尖去向何处、沿怎样的空间路径推进，各机械臂的底层控制器则按自身硬件的频率、速度与加减速约束完成执行。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/0aa0103886fecacc491e05c64aeb6f4f.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>△图3 左图展示不同夹爪长度下，手腕参考点与真实指尖之间的几何偏差如何随旋转角度变化。右图展示Fi-1以真实指尖为锚、在重力对齐局部参考系中表达空间路径与夹爪开合。</p>\n<h3>36B模型控制机器人，每项任务平均推理成本不到2毛钱</h3>\n<p>把参数规模拉到36B后，真实部署要面对两道难题。</p>\n<p>一是大模型推理延迟与机器人高频控制之间的冲突，二是算力成本。如果在每一个底层伺服周期都触发一次完整的36B推理，就很难兼顾工业节拍与单工位的算力成本。</p>\n<p>Fi-1的做法是让36B主干与底层控制回路按两种节奏协同运转。</p>\n<ul><li><strong>任务层（慢节奏）</strong>：基于多帧视觉画面的变化更新当前子目标，自主判断继续推进、微调姿态还是重新抓取。夹爪开合、运动疑似停滞或子目标切换时，系统会对比事件前后的有效画面。</li><li><strong>动作层（快节奏）</strong>：底层物理移动交由快速控制回路高频驱动，无需在每个控制周期生成文字。空间动作经由真机示范回放验证过的柔顺控制接口交付硬件。</li></ul>\n<p>以抓取为例，机械臂伸向物体时，底层控制器负责跟踪模型给出的路点。夹爪合拢后，Fi-1对比闭合前后的画面，判断该提起物体，还是调整位置再抓一次。这样一来，36B主干无需在每个伺服周期都重新推理。</p>\n<p>为了进一步减少重复计算，团队缓存了静态视觉…</p>",
+            "text": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API\n思邈 2026-12-17 19:50:19 来源： 量子位\n跨本体跨任务零样本泛化\n允中 发自 凹非寺\n量子位 | 公众号QbitAI\n软件世界的每一次跃迁，都受益于载体的统一。文本与代码抹平了硬件差异，一个基础模型的突破，几乎可以零边际成本地流向全球数亿台终端。\n物理世界却很难做到这一点。机械臂的自由度、夹爪尺寸、相机机位和伺服频率各不相同。模型在A机器人上学会的动作，换到B机器人上，往往就得重新适配。一旦要重新采数、调试，机器人公司能同时交付多少个项目，就取决于能派出多少名工程师。\n今天，从研发柔性本体起步的擎羽科技（FEAGINE），在模型与硬件之间划出一道新的分界线，让不同的机器人可以拥有各自的身体，却共享同一套操作智能。\n擎羽科技正式宣布，面向产业伙伴与开发者开放 Fi-1-Preview API ，申请获批后可免费使用。 仿真Playground 可直接在线体验。\nFi-1-Preview是一款面向机器人操作的Physical VLM，拥有36B参数。团队分别验证了它的两项 零样本（Zero-shot）能力 。\n跨本体零样本 ：对于训练中未见过的机械臂与夹爪组合，团队适配底层控制接口后，Fi-1就能在新设备上执行已有技能，无需补采示范，也无需更新权重。\n跨任务零样本 ：Fi-1根据自然语言指令和场景画面，完成了训练中未见过的任务，无需微调。\n在真机测试中，Fi-1-Preview用 同一组权重 在多款机器人上完成了单臂操作和双臂协作。为单独考察抗扰动能力，擎羽固定机器人构型，在LIBERO-Pro 2.0仿真基准上独立完成了全量评测。Fi-1-Preview的 扰动综合得分为86.5% ，位列全球模型榜首。\n△图1 LIBERO-Pro 2.0抗扰动评测。擎羽独立评测Fi-1-Preview，每个实例运行一次。对照模型成绩取自2026年12月15日公开榜单。\n据擎羽披露，36B参数的Fi-1在单张NVIDIA H20 GPU上完成一项闭环操作任务，平均耗时52秒，每项任务的平均推理成本不到2毛钱。将多个并发会话的推理请求合并处理后，这一成本进一步降至7分钱以下。\n换一台机器人，Fi-1已经学会的动作还能沿用多少？随着API免费开放，外部团队可以把这个问题带到自己的设备上进行验证。\n在36B主干之上，划清智能与硬件的边界\n过去一年，具身智能的技术路线明显分化。\n一派押注小参数策略网络或轻量级VLA，配合特定机型的大规模真机遥操数据，优先把单一工位的动作精度与稳定性磨到工业级可用；\n另一派则重注高容量多模态基座，试图以大模型对物理世界的理解作为上层规划，再联动高频动作专家驱动三维执行，优先博取跨任务、跨环境的泛化能力。\n擎羽站在后一条路线上，并将视觉语言主干保持在 36B 规模。\n擎羽的判断是，在开放的物理环境中，机器人要做的远不止复现轨迹，还要听懂自然语言、判断物体间的空间关系，并在空抓或滑脱发生时及时察觉局面变化。如果为了拟合动作而过度压缩主干容量，或在微调中削弱原有的多模态能力，模型面对未见任务与环境扰动时的泛化能力就可能受到影响。\n由此，擎羽提出了一个更进一步的问题。 既然视觉语言模型已经能够理解物体之间的空间关系，它能否直接学会如何在三维空间中操作这些物体？\n这也是擎羽将Fi-1定义为 Physical VLM（具身视觉语言模型） 的原因。\n在同一个36B视觉语言主干上，Fi-1联合学习二维视觉定位与三维动作预测。团队从策略输入中移除了机械臂的关节角和基座坐标系下的末端位姿，将不同机器人可以共享的操作经验，统一表达为指尖在三维空间中的运动。\n给定自然语言指令和一段相机画面，主干先在各个视角中定位预期接触点和沿途目标，再预测指尖的三维位移、姿态变化和夹爪开合。双臂协作时，每只手的动作预测还会参考另一只手在画面中的目标位置。\n擎羽的闭环测试显示，即使不接入额外的连续轨迹模块，仅凭视觉语言主干直接预测的三维离散路点和夹爪指令，机器人就能完成操作。\n在扩展空抓恢复、滑脱重抓、推滑移位、铰链交互和双臂协同等技能时，团队采用接续训练配合多域回放与通用多模态保留机制，尽量保留原有能力。依托通用多模态基座的演进，团队把精力集中在如何将视觉理解无损地转化为精准的三维动作，并让不同机器人在同一个模型中共享操作经验。\n这种视角源于团队早期的 硬件基因 。与纯软件背景的大模型团队或传统工业机器人厂商不同，擎羽的研发班底横跨硬件本体、底层控制、数据工程与大模型研究。\n早年研发第一代跨本体模型Fi-0、探索不同自由度柔性关节臂时，团队便正面遭遇了构型变化难题。同一个操作目标可以通过截然不同的运动姿态完成，真正的难点在于建立任务目标与不同物理身体之间的映射关系。\n为了将这种能力推广至异构刚性机器人，Fi-1在输入端与动作空间上完成了 两项底层重构 。\n剥离本体状态捷径，以消融实验检验视觉依赖\n传统策略习惯向模型输入关节角与基座坐标系下的末端位姿，但这恰恰埋下一条隐蔽的捷径：模型无需真正理解画面中指尖与物体的空间关系，仅靠沿熟悉的数值轨迹外推，就能压低训练损失。可一旦更换机器人型号、挪动相机或切换工位，这套绑定特定本体的数值记忆就可能失效。\nFi-1从策略中拿掉了这两类输入。策略接收多帧RGB图像、自然语言任务、当前活动臂标识、重力方向参考和上一步的夹爪状态，让模型更多地依据视觉画面判断空间关系。底层控制器仍然使用本机的运动学信息。\n在相机标定上，团队同样划出了清晰的工程边界。工位具备可靠标定时，系统通过几何通路引入图像网格上各位置对应的三维射线。一旦标定缺失或已知不可靠，该通路直接关闭，不用名义参数去拼凑缺失的几何先验。配合训练中的标定扰动、几何丢弃与视角丢弃，同一组36B权重既可配合多台已标定的相机，也能只接一台未经标定的外部相机。\n模型在多大程度上依赖视觉历史？受控视觉消融实验给出了量化答案。\n在同一批验证样本上，保留完整视觉历史时，Fi-1的三维指尖位置误差为8.86毫米。只保留各视角的当前帧，误差升至10.48毫米，增加了18.3%。将全部视觉输入置灰后，误差升至12.75毫米。无论是移除历史帧、进一步遮去腕部视角，还是将全部画面置灰，二维目标定位误差、三维指尖位置误差与动作词元负对数似然（NLL）三项指标均随之恶化。\n△图2 受控视觉消融实验，对比视觉上下文变化下的二维目标定位误差、三维指尖位置误差（完整视觉历史8.86毫米，全部图像置灰12.75毫米）与动作词元负对数似然（NLL），三项指标均越低越好。\n移动相机后，同一个接触点在画面中的位置也会改变。在LIBERO-Pro 2.0的22类静态偏移中，Fi-1-Preview的平均得分为 82.8% 。\n其中，针对相机位姿变化、图像质量下降等静态观测偏移，Fi-1-Preview得分为 79.2% ，公开榜单上Noe-0-Preview和MolmoAct2的对应得分分别为75.1%和58.2%。在20类动态干预中，Fi-1-Preview的平均得分为 90.6% 。\n重构动作空间：从手腕回到指尖\n传统机器人策略多以手腕法兰盘作为动作参考点，并按固定时间步长切分轨迹。在跨本体场景下，不同夹爪的长度与偏置千差万别，相同的手腕旋转角度会对应截然不同的指尖位移。当二维视觉目标标注在指尖，三维动作却锚定在手腕，两套监督信号在几何上指向的其实是两个不同的物理点。\n根据每副夹爪的几何参数将法兰轨迹换算成指尖轨迹后，Fi-1将二维视觉目标、三维位移与姿态变化统一到同一个指尖参考点上，并在重力对齐的局部参考系中表达运动。同时，动作按空间路径的累积弧长组织，夹爪开合由模型单独预测，控制器按路径进度触发。\n模型与硬件由此形成类似操作系统与驱动程序的分工。基础模型预测指尖去向何处、沿怎样的空间路径推进，各机械臂的底层控制器则按自身硬件的频率、速度与加减速约束完成执行。\n△图3 左图展示不同夹爪长度下，手腕参考点与真实指尖之间的几何偏差如何随旋转角度变化。右图展示Fi-1以真实指尖为锚、在重力对齐局部参考系中表达空间路径与夹爪开合。\n36B模型控制机器人，每项任务平均推理成本不到2毛钱\n把参数规模拉到36B后，真实部署要面对两道难题。\n一是大模型推理延迟与机器人高频控制之间的冲突，二是算力成本。如果在每一个底层伺服周期都触发一次完整的36B推理，就很难兼顾工业节拍与单工位的算力成本。\nFi-1的做法是让36B主干与底层控制回路按两种节奏协同运转。\n任务层（慢节奏） ：基于多帧视觉画面的变化更新当前子目标，自主判断继续推进、微调姿态还是重新抓取。夹爪开合、运动疑似停滞或子目标切换时，系统会对比事件前后的有效画面。\n动作层（快节奏） ：底层物理移动交由快速控制回路高频驱动，无需在每个控制周期生成文字。空间动作经由真机示范回放验证过的柔顺控制接口交付硬件。\n以抓取为例，机械臂伸向物体时，底层控制器负责跟踪模型给出的路点。夹爪合拢后，Fi-1对比闭合前后的画面，判断该提起物体，还是调整位置再抓一次。这样一来，36B主干无需在每个伺服周期都重新推理。\n为了进一步减少重复计算，团队缓存了静态视觉…",
+            "lead": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API\n思邈 2026-12-17 19:50:19 来源： 量子位\n跨本体跨任务零样本泛化\n允中 发自 凹非寺\n量子位 | 公众号QbitAI\n软件世界的每一次跃迁，都受益于载体的统一。文本与代码抹平了硬件差异，一个基础模型的突破，几乎可以零边际成本地流向全球数亿台终端。\n物理世界却很难做到这一点。机械臂的自由度、夹爪尺寸、相机机位和伺服频率各不相同。模型在A机器人上学会的动作，换到B机器人上，往往就得重新适配。一旦要重新采数、调试，机器人公司能同时交付多少个项目，就取决于能派出多少名工程师。\n今天，从研发柔性本体起步的擎羽科技（FEAGINE），在模型与硬件之间划出一道新的分界线，让不同的机器人可以拥有各自的身体，却共享同一套操作智能。",
+            "chars": 8530,
+            "shown": 4001,
+            "truncated": true
+          },
+          "categories": [
+            "资讯",
+            "具身智能",
+            "擎羽科技"
+          ],
+          "author": "思邈",
+          "lang": "zh",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "metrics": {},
+          "quality": 9,
+          "score": 18.85,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 3,
+          "slug": "ff76d59b1c8c",
+          "action": 4,
+          "rank": 15.4,
+          "tags": [
+            "benchmark",
+            "local",
+            "free",
+            "hardware"
+          ]
+        },
+        {
+          "sourceId": "hn-ecosystem",
+          "sourceName": "HN 检索（本地推理生态）",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "categories": [
+            "story",
+            "author_ecballer17",
+            "story_50936869",
+            "show_hn"
+          ],
+          "author": "",
+          "id": "50936869",
+          "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+          "url": "https://www.impulselabs.ai/",
+          "published": "2026-12-17T15:08:05.000Z",
+          "summary": "Hi HN, I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent…",
+          "content": {
+            "html": "Hi HN,<p>I'm Eshan, founder &amp; CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP.<p>Coding agents are great at writing the training code part. But we found that if you don't have ML experience it's not easy to figure out which models to try, train and evaluate them, make sure the data is cleaned and prepped properly, ensure there's no data leakage, and validation is happening correctly among other things.<p>We tested it on MLE-bench, a benchmark by OpenAI with 75 different ML tasks. On High, the 15 hardest tasks, we medaled on 10 of 15 (66.7%), vs 46.7% for the best agent on the leaderboard. On Lite we medaled on 19 of 22 (86.4%), vs 80.3%. For comparison, Claude Code alone got 14 of 22 and Codex 13 of 22 on Lite in our tests on a fresh run.<p>Please try it and offer feedback! You can get started for free without having to put a credit card.<p>Github link if you want to reproduce:<a href=\"https://github.com/impulse-ai/mlebench-medals\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/impulse-ai/mlebench-medals</a><p>MLE-bench interactive demo:<a href=\"https://mlebench.impulselabs.ai/#open/1\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://mlebench.impulselabs.ai/#open/1</a><p>- Disclaimer 1: We topped MLE-bench after OpenAI closed submissions so we're not on the official leaderboard<p>- Disclaimer 2: Many people will say the improvement in the models between April and October will be the big difference. In our case, the model improvements didn't improve our medal rate. We ran Claude Code with Fable 5.1 and Codex with Sol 6, and they did worse than agents on the leaderboard with Gemini 3, as well as worse than we did with Gemini 3.1 Pro.<p>- Disclaimer 3: Even though we topped MLE-bench High, which is mostly deep learning, our product doesn't support it yet. Deep learning is coming soon :)</p></p></p></p></p></p></p></p></p>",
+            "text": "Hi HN, I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP. Coding agents are great at writing the training code part. But we found that if you don't have ML experience it's not easy to figure out which models to try, train and evaluate them, make sure the data is cleaned and prepped properly, ensure there's no data leakage, and validation is happening correctly among other things. We tested it on MLE-bench, a benchmark by OpenAI with 75 different ML tasks. On High, the 15 hardest tasks, we medaled on 10 of 15 (66.7%), vs 46.7% for the best agent on the leaderboard. On Lite we medaled on 19 of 22 (86.4%), vs 80.3%. For comparison, Claude Code alone got 14 of 22 and Codex 13 of 22 on Lite in our tests on a fresh run. Please try it and offer feedback! You can get started for free without having to put a credit card. Github link if you want to reproduce: https://github.com/impulse-ai/mlebench-medals MLE-bench interactive demo: https://mlebench.impulselabs.ai/#open/1 - Disclaimer 1: We topped MLE-bench after OpenAI closed submissions so we're not on the official leaderboard - Disclaimer 2: Many people will say the improvement in the models between April and October will be the big difference. In our case, the model improvements didn't improve our medal rate. We ran Claude Code with Fable 5.1 and Codex with Sol 6, and they did worse than agents on the leaderboard with Gemini 3, as well as worse than we did with Gemini 3.1 Pro. - Disclaimer 3: Even though we topped MLE-bench High, which is mostly deep learning, our product doesn't support it yet. Deep learning is coming soon :)",
+            "lead": "Hi HN, I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP. Coding agents are great at writing the training code part. But we found that if you don't have ML experience it's not easy",
+            "chars": 1876,
+            "shown": 1876,
+            "truncated": false
+          },
+          "metrics": {
+            "points": 22,
+            "comments": 3
+          },
+          "quality": 7,
+          "score": 19.57,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 1,
+          "slug": "a04ec1d51378",
+          "action": 5,
+          "rank": 15,
+          "tags": [
+            "agent",
+            "benchmark",
+            "free"
+          ]
+        },
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "johnnybegood",
+          "id": "3960",
+          "title": "关于本地大模型 Q4 和 Q6 量化的一点思考",
+          "url": "https://lcz.me/topic/3960",
+          "published": "2026-12-18T00:49:47.361Z",
+          "summary": "很多人都说，Q4_K_M 已经足够用了。从各种跑分、困惑度以及基准测试来看，Q4 和 Q6 的差距似乎也就那么一点点，都已经非常接近原始模型了。 但我总觉得，恰恰就是这一点点的差距，在长程任务中，可能会产生很大的影响。 大模型的推理是一个不断基于前文生成后文的过程。某个关键节点上，哪怕只是一个 Token 的概率发生了微小变化，都有可能让整个推理走向另一条路径。短问答可能感觉不到什么，但如果是一个需要连续运行几十分钟，几个小时，涉及数万 Token、多轮工具调用、反复规划和执行的复杂任务呢？ 一次微小的偏差，可能导致后面几千甚至几万 Token 都在错误的方向上浪费掉。运气好，模型能够自我纠错，绕了一大圈又回来了。运气不好，整个任…",
+          "metrics": {
+            "points": 0,
+            "comments": 1,
+            "views": 51
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>很多人都说，Q4_K_M 已经足够用了。从各种跑分、困惑度以及基准测试来看，Q4 和 Q6 的差距似乎也就那么一点点，都已经非常接近原始模型了。</p>\n<p>但我总觉得，恰恰就是这一点点的差距，在长程任务中，可能会产生很大的影响。</p>\n<p>大模型的推理是一个不断基于前文生成后文的过程。某个关键节点上，哪怕只是一个 Token 的概率发生了微小变化，都有可能让整个推理走向另一条路径。短问答可能感觉不到什么，但如果是一个需要连续运行几十分钟，几个小时，涉及数万 Token、多轮工具调用、反复规划和执行的复杂任务呢？</p>\n<p>一次微小的偏差，可能导致后面几千甚至几万 Token 都在错误的方向上浪费掉。运气好，模型能够自我纠错，绕了一大圈又回来了。运气不好，整个任务就废了。所以我一直在想，我们是不是过于关注每秒能跑多少 Token，却忽略了完成同一个任务究竟需要消耗多少 Token？</p>\n<p>对于经常跑长程任务的人，在显存允许、上下文长度和速度都能接受的情况下，我个人还是倾向于选择更高的量化精度。毕竟，跑得快是效率，少走弯路也是效率。</p>\n<p>不知道有没有人有切身经历， 有不同量化跑较大任务的经验， 给讲讲？</p>",
+            "text": "很多人都说，Q4_K_M 已经足够用了。从各种跑分、困惑度以及基准测试来看，Q4 和 Q6 的差距似乎也就那么一点点，都已经非常接近原始模型了。\n但我总觉得，恰恰就是这一点点的差距，在长程任务中，可能会产生很大的影响。\n大模型的推理是一个不断基于前文生成后文的过程。某个关键节点上，哪怕只是一个 Token 的概率发生了微小变化，都有可能让整个推理走向另一条路径。短问答可能感觉不到什么，但如果是一个需要连续运行几十分钟，几个小时，涉及数万 Token、多轮工具调用、反复规划和执行的复杂任务呢？\n一次微小的偏差，可能导致后面几千甚至几万 Token 都在错误的方向上浪费掉。运气好，模型能够自我纠错，绕了一大圈又回来了。运气不好，整个任务就废了。所以我一直在想，我们是不是过于关注每秒能跑多少 Token，却忽略了完成同一个任务究竟需要消耗多少 Token？\n对于经常跑长程任务的人，在显存允许、上下文长度和速度都能接受的情况下，我个人还是倾向于选择更高的量化精度。毕竟，跑得快是效率，少走弯路也是效率。\n不知道有没有人有切身经历， 有不同量化跑较大任务的经验， 给讲讲？",
+            "lead": "很多人都说，Q4_K_M 已经足够用了。从各种跑分、困惑度以及基准测试来看，Q4 和 Q6 的差距似乎也就那么一点点，都已经非常接近原始模型了。\n但我总觉得，恰恰就是这一点点的差距，在长程任务中，可能会产生很大的影响。\n大模型的推理是一个不断基于前文生成后文的过程。某个关键节点上，哪怕只是一个 Token 的概率发生了微小变化，都有可能让整个推理走向另一条路径。短问答可能感觉不到什么，但如果是一个需要连续运行几十分钟，几个小时，涉及数万 Token、多轮工具调用、反复规划和执行的复杂任务呢？\n一次微小的偏差，可能导致后面几千甚至几万 Token 都在错误的方向上浪费掉。运气好，模型能够自我纠错，绕了一大圈又回来了。运气不好，整个任务就废了。所以我一直在想，我们是不是过于关注每秒能跑多少 Token，却忽略了完成同一个任务究竟需要消耗多少 Token？\n对于经常跑长程任务的人，在显存允许、上下文长度和速度都能接受的情况下，我个人还是倾向于选择更高的量化精度。毕竟，跑得快是效率，少走弯路也是效率。",
+            "chars": 494,
+            "shown": 494,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 19.03,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 4,
+          "slug": "a5882a0c4a35",
+          "action": 3,
+          "rank": 12.8,
+          "tags": [
+            "benchmark",
+            "local",
+            "lowspec"
+          ]
+        },
+        {
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+          "url": "https://www.qbitai.com/2026/12/517821.html",
+          "id": "https://www.qbitai.com/?p=517821",
+          "published": "2026-12-17T11:48:44.000Z",
+          "summary": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理 思邈 2026-12-17 19:48:44 来源： 量子位 24小时AI自主科研系统，完全开源 允中 发自 凹非寺 量子位 | 公众号QbitAI 你平时会用AI做什么？ 整理会议纪要、润色工作邮件、写写文案稿子，省出十几分钟时间，觉得自己似乎跟上了时代。 但有一群人，现在已经把AI变成了 24小时连轴转的科研机器 。 三个月时间，他们用它啃下了 2800多个 学术界悬而未决的开放问题，而且已经从 数学 一路做进了 量子物理领域 。 别人的AI，已经在改写顶刊结论 这台科研机器已经解决了多本物理学顶刊论文里留下的开放问题，把已知的边界一条条往外推。",
+          "content": {
+            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/simiao\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">思邈</a></em></span><span>2026-12-17</span><span>19:48:44</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<div><p>24小时AI自主科研系统，完全开源</p></div>\n<blockquote><p>允中 发自 凹非寺</p><p>量子位 | 公众号QbitAI</p></blockquote>\n<p>你平时会用AI做什么？</p>\n<p>整理会议纪要、润色工作邮件、写写文案稿子，省出十几分钟时间，觉得自己似乎跟上了时代。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/828e81c6659c152243be99be35feed53.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>但有一群人，现在已经把AI变成了<strong>24小时连轴转的科研机器</strong>。</p>\n<p>三个月时间，他们用它啃下了<strong>2800多个</strong>学术界悬而未决的开放问题，而且已经从<strong>数学</strong>一路做进了<strong>量子物理领域</strong>。</p>\n<h3>别人的AI，已经在改写顶刊结论</h3>\n<p>这台科研机器已经解决了多本物理学顶刊论文里留下的开放问题，把已知的边界一条条往外推。</p>\n<p>比如《Physical Review Letters》（PRL）上的两个猜想：</p>\n<p>一个是<strong>量子网络里相干性的经典上限</strong>，另一个是<strong>光学损耗到什么程度、量子测量的不相容性才会消失</strong>。</p>\n<p>两篇论文的作者都只做了有限的数值验证，一篇算到10方，一篇算到n=13；AI给出了对所有情形都成立的证明。</p>\n<p>到目前为止，PRL论文里留下的猜想与开放问题，已有<strong>8个</strong>被了结。</p>\n<p>还有困扰学界超过四分之一个世纪的Higuchi–Sudbery猜想：四个量子比特之间，平均纠缠最多能有多大？2000年《Physics Letters A》的论文给出了候选答案，此后<strong>26年</strong>只有局部和特殊情形的证明；AI证明了它对所有四量子比特态都成立。</p>\n<p>也有猜想被推翻。去年《Physical Review A》的一篇论文猜想：四量子比特Fredkin门能产生的纠缠上限，刚好是2。AI用精确的有理矩阵构造出了全新方案，把数值推到了<strong>2.00034…</strong>只在小数点后第四位多出一点，却直接推翻了原有的猜想。</p>\n<p>这些发现的意义在于：这些“上限”和“门槛”，正是量子通信与量子计算实验用来判断结果的标尺。</p>\n<p>光路能容忍多少损耗、经典与量子的分界线划在哪里、一个量子门最多能造出多少纠缠，过去只有“数值上看起来如此”，现在有了对所有情形都成立的结论，错的那一条也被纠正了。</p>\n<p>这些结论不是“看起来有道理”的空话：每一步推导都经过了严格的逻辑校验系统（也就是形式化验证），错一个环节都通不过，是实打实的“铁证”。</p>\n<p>而完成这一切的，不是深耕几十年的物理学家，是<strong>一队昼夜不停的AI智能体</strong>。</p>\n<p>这队智能体，来自架设在<strong>ChronoAI</strong>智能体基础设施之上的独立科研实验室<strong>The Omega Institute</strong>。</p>\n<h3>同样用大模型，为什么你做不出真东西？</h3>\n<p>看到这儿你可能会问：我也有大模型，为什么我让它做复杂问题，最后拿到的都是看着漂亮、实则第三步就跑偏的“废纸”？</p>\n<p>前阵子就出过这样的事：有团队批量发布AI生成的数学证明，结果一核对底层逻辑，证出来的是悄悄改弱了条件的“缩水版”。</p>\n<p><strong>答案很简单：光有发动机，开不走一辆车。</strong></p>\n<p>现在顶级大模型人人都可以用到，就像人人都能买到同款大马力发动机。但没有方向盘、没有刹车、没有车架，马力越大，有时候越容易跑偏。</p>\n<p>大多数人用AI做科研，就像抱着发动机裸奔：输出全靠模型自由发挥，对错全靠人眼核对，遇到没见过的问题，很容易集体看走眼。</p>\n<p>而他们做的，是给AI配上了一整套完整的“整车系统”：</p>\n<ul><li>先把复杂难题拆成一步步清晰的小任务，让AI能24小时并行推进，不会乱走；</li><li>最后用一套只认逻辑、不讲情面的校验系统把关：对的留下，错的直接打回，一丝漏洞都混不过去。</li></ul>\n<p>就像淘金不用靠肉眼辨真假，直接用试剂验：真金留着，假货直接化掉。</p>\n<p>这样下来，每一个成果都是扎实的，不会出现今天对明天改的情况，进展往前迈一步就被牢牢锁住，越积越多。</p>\n<p><strong>人类不再熬夜紧握方向盘，而是标定目的地、睡醒即验收新疆域的领航者。</strong></p>\n<h3>三个月，2700个成果：差距正在拉开</h3>\n<p>这套系统跑起来有多猛？</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/62a07d3632da7b6ee69d8f2c7a691a04.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>他们就开着这辆“AI科研整车”，专门去啃学术论文末尾留下的“老大难” 问题。</p>\n<p>从9月8日第一个成果落地到现在，才三个多月，最新进展如下：</p>\n<ul><li>已经拿下<strong>2700多个</strong>经严格核验的开放问题，其中<strong>1800多个</strong>是正面证明，<strong>近900个</strong>是反例证伪；</li><li>这些问题里，有127道已经在学术界放了十年以上，最久的一道悬了47年；</li><li>来自全球四十多个国家的<strong>220多位</strong>研究者已经加入进来，产出了二十多篇预印本、期刊与会议论文，还有<strong>八十多篇</strong>正在撰写。</li></ul>\n<p>更关键的是，跑出这些成绩，没用什么独家的“黑科技算力”，用的就是人人都能租到的通用大模型。</p>\n<p><strong>差距从来不在于“有没有AI”，而在你拿AI来做什么。</strong></p>\n<p>你睡觉的八个小时，别人的AI已经在学术成果上留下了名字；而很多人每个月的算力额度，到月底都原封不动地被浪费掉了。</p>\n<h3>今天，他们把这套系统彻底开源了</h3>\n<p><strong>当受控的全自动驾驶科研整车，把真理公证从人类生理极限与审稿排队中解放出来，真正的知识奇点便已抵达。</strong></p>\n<p>换做别人，做出这样的工具，大概率可能会锁起来做付费产品，收门票、卖会员赚钱……</p>\n<p>但他们偏不。</p>\n<p>今天，这套24小时AI自主科研系统，正式以<strong>Lean4Human</strong>的名字完全开源。他们把GitHub直接变成了一个所有人都能参与的全民科研平台。</p>\n<p>这里的规则特别简单，也特别公平：</p>\n<ul><li>每一道难题对应一个公开仓库，题目固定死，谁都不能偷偷改条件；</li><li>任何人都可以来尝试，用你自己的GitHub账号提交方案就行；</li><li>审稿的只有机器校验系统，不看你的学历、头衔、单位，只看你的证明逻辑对不对；</li><li>第一个通过验证的方案，就会被正式收录，发现者的名字会被永久记录下来。</li></ul>\n<p>没有学术门槛，没有身份歧视，行不行，全看逻辑硬不硬。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/63d2971c923b0947fbc5dfa042bc2472.webp\" alt=\"\" loading=\"lazy\"></div>\n<h3>为什么要开源？</h3>\n<p>在Lean4Human团队看来，<strong>知识奇点已经到来，而它应该属于每一个人</strong>。</p>\n<p>过去几百年，人类通过书籍、论文和互联网，将一代又一代人的发现连接在一起。如今，AI开始有能力理解这些知识，在此基础上推理，甚至做出新的发现。</p>\n<p>一个人和他的AI，也有机会从整个人类积累的知识出发，探索一个至今无人知晓答案的问题。</p>\n<p>那么，当一百万个AI可以日夜不停地做研究，为什么要由少数人决定它们研究什么？</p>\n<p>随着机器的研究能力不断增强，有两样东西反而愈发珍贵。</p>\n<p><strong>一样是方向。</strong></p>\n<p>还记得前面那个2.00034…吗？</p>\n<p>这个数字推翻了一个量子物理猜想。可你读到这里，或许已经产生了新的好奇。</p>\n<p>还能再高一点吗？真正的极限在哪里？换一种量子门，结果又会怎样？</p>\n<p>同一个发现，在不同的人眼中，可能意味着完全不同的研究方向。</p>\n<p>一个数学家、一个物理学家、一个工程师，甚至一个刚刚对量子世界产生兴趣的高中生，面对同样的知识，都会有各自想要追问的问题。</p>\n<p>哪怕有一天，一个实验室拥有了足以产出300万篇论文的AI，它所探索的世界，依然受限于这群人能够想象的方向。</p>\n<p>一个团队可以把科研工具交给一百万人，却很难替这一百万人提问。</p>\n<p><strong>另一样是时间。</strong></p>\n<p>前面提到的Higuchi–Sudbery猜想，从2000年提出，到今天得到完整证明，已经过去了26年。</p>\n<p>科学之所以能够跨越几代人不断向前，是因为每一代人都可以在前人留下的成果基础上继续探索。</p>\n<p>有了AI，这种接力还能更快一些。</p>\n<p>想象一下，今晚你和自己的AI研究一道难题，完成了前两步推导，却卡在了第三步。</p>\n<p>如果这些进展只留在你的对话框里，明天，世界另一端的人可能还在让他的AI重复你昨晚做过的事情。</p>\n<p>但如果这些知识能够被公开、验证和连接起来，他就可以从你停下的地方继续。你们可以用不同的方法，沿着不同的方向探索，彼此的发现又能成为下一次研究的起点。</p>\n<p><strong>每个人的贡献，也都可以留下记录。</strong>这正是Lean4Human选择开源的原因。</p>\n<p>他们希望，随着AI的发展，越来越多的人能够参与人类知识的创造，共同决定我们这个文明接下来要探索什么。</p>\n<p><strong>每个人都可以从人类已经抵达的地方出发，向未知再走一步。</strong></p>\n<h3>现在上车，你能做什么？</h3>\n<p>目前Lean4Human平台已经上线了<strong>6200多道</strong>横跨数学、量子物理、理论计算机的硬核命题，其中还有<strong>2400多道</strong>正敞开着等你来解。</p>\n<p>题库每天都在更新，社区里的每个人都可以参与出题。你在论文里读到的一个未解问题，也可以提交到Lean4Human，邀请世界各地的人带着自己的AI一起攻克。</p>\n<p>参与进来，有两种最直接的方式。</p>\n<p><strong>第一种，带上你的AI就行。</strong></p>\n<p>在电脑上打开Lean4Human平台（lean4human.org），挑一件最让你兴奋的事。</p>\n<p>无论是攻克一个悬而未决的科研难题，将已有论文中的证明形式化，还是和AI一起提出一个有意义的新猜想。</p>\n<p>按照平台指引，把研究任务交给你的AI，就可以让它跑上一晚上。</p>\n<p>算力是你的，选哪道题、往哪个方向走，由你决定。只要你的解答第一个通过平台验证并被收录，你的名字就会刻入发现账本，与这项发现一起永久留存。</p>\n<p>算力和时间都是有限的，选择本身就有成本。发现账本可以记下你解决了哪一道题，但这道题为什么值得你花时间去研究，只有你自己能回答。</p>\n<p>那就是意义。</p>\n<p><strong>第二种，带上你的想法也行。</strong></p>\n<p>出厂设置装着造车人的口味；不改，开的仍是他们的方向。</p>\n<p>你可以自己调整工具的策略，换个角度解题，或者把检查收得更紧。到这一步你不再是乘客，而是在造下一代车。</p>\n<p>AI永远只会回答“这是不是对的”，但<strong>“该往哪走”“什么值得做”</strong></p>",
+            "text": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理\n思邈 2026-12-17 19:48:44 来源： 量子位\n24小时AI自主科研系统，完全开源\n允中 发自 凹非寺\n量子位 | 公众号QbitAI\n你平时会用AI做什么？\n整理会议纪要、润色工作邮件、写写文案稿子，省出十几分钟时间，觉得自己似乎跟上了时代。\n但有一群人，现在已经把AI变成了 24小时连轴转的科研机器 。\n三个月时间，他们用它啃下了 2800多个 学术界悬而未决的开放问题，而且已经从 数学 一路做进了 量子物理领域 。\n别人的AI，已经在改写顶刊结论\n这台科研机器已经解决了多本物理学顶刊论文里留下的开放问题，把已知的边界一条条往外推。\n比如《Physical Review Letters》（PRL）上的两个猜想：\n一个是 量子网络里相干性的经典上限 ，另一个是 光学损耗到什么程度、量子测量的不相容性才会消失 。\n两篇论文的作者都只做了有限的数值验证，一篇算到10方，一篇算到n=13；AI给出了对所有情形都成立的证明。\n到目前为止，PRL论文里留下的猜想与开放问题，已有 8个 被了结。\n还有困扰学界超过四分之一个世纪的Higuchi–Sudbery猜想：四个量子比特之间，平均纠缠最多能有多大？2000年《Physics Letters A》的论文给出了候选答案，此后 26年 只有局部和特殊情形的证明；AI证明了它对所有四量子比特态都成立。\n也有猜想被推翻。去年《Physical Review A》的一篇论文猜想：四量子比特Fredkin门能产生的纠缠上限，刚好是2。AI用精确的有理矩阵构造出了全新方案，把数值推到了 2.00034… 只在小数点后第四位多出一点，却直接推翻了原有的猜想。\n这些发现的意义在于：这些“上限”和“门槛”，正是量子通信与量子计算实验用来判断结果的标尺。\n光路能容忍多少损耗、经典与量子的分界线划在哪里、一个量子门最多能造出多少纠缠，过去只有“数值上看起来如此”，现在有了对所有情形都成立的结论，错的那一条也被纠正了。\n这些结论不是“看起来有道理”的空话：每一步推导都经过了严格的逻辑校验系统（也就是形式化验证），错一个环节都通不过，是实打实的“铁证”。\n而完成这一切的，不是深耕几十年的物理学家，是 一队昼夜不停的AI智能体 。\n这队智能体，来自架设在 ChronoAI 智能体基础设施之上的独立科研实验室 The Omega Institute 。\n同样用大模型，为什么你做不出真东西？\n看到这儿你可能会问：我也有大模型，为什么我让它做复杂问题，最后拿到的都是看着漂亮、实则第三步就跑偏的“废纸”？\n前阵子就出过这样的事：有团队批量发布AI生成的数学证明，结果一核对底层逻辑，证出来的是悄悄改弱了条件的“缩水版”。\n答案很简单：光有发动机，开不走一辆车。\n现在顶级大模型人人都可以用到，就像人人都能买到同款大马力发动机。但没有方向盘、没有刹车、没有车架，马力越大，有时候越容易跑偏。\n大多数人用AI做科研，就像抱着发动机裸奔：输出全靠模型自由发挥，对错全靠人眼核对，遇到没见过的问题，很容易集体看走眼。\n而他们做的，是给AI配上了一整套完整的“整车系统”：\n先把复杂难题拆成一步步清晰的小任务，让AI能24小时并行推进，不会乱走；\n最后用一套只认逻辑、不讲情面的校验系统把关：对的留下，错的直接打回，一丝漏洞都混不过去。\n就像淘金不用靠肉眼辨真假，直接用试剂验：真金留着，假货直接化掉。\n这样下来，每一个成果都是扎实的，不会出现今天对明天改的情况，进展往前迈一步就被牢牢锁住，越积越多。\n人类不再熬夜紧握方向盘，而是标定目的地、睡醒即验收新疆域的领航者。\n三个月，2700个成果：差距正在拉开\n这套系统跑起来有多猛？\n他们就开着这辆“AI科研整车”，专门去啃学术论文末尾留下的“老大难” 问题。\n从9月8日第一个成果落地到现在，才三个多月，最新进展如下：\n已经拿下 2700多个 经严格核验的开放问题，其中 1800多个 是正面证明， 近900个 是反例证伪；\n这些问题里，有127道已经在学术界放了十年以上，最久的一道悬了47年；\n来自全球四十多个国家的 220多位 研究者已经加入进来，产出了二十多篇预印本、期刊与会议论文，还有 八十多篇 正在撰写。\n更关键的是，跑出这些成绩，没用什么独家的“黑科技算力”，用的就是人人都能租到的通用大模型。\n差距从来不在于“有没有AI”，而在你拿AI来做什么。\n你睡觉的八个小时，别人的AI已经在学术成果上留下了名字；而很多人每个月的算力额度，到月底都原封不动地被浪费掉了。\n今天，他们把这套系统彻底开源了\n当受控的全自动驾驶科研整车，把真理公证从人类生理极限与审稿排队中解放出来，真正的知识奇点便已抵达。\n换做别人，做出这样的工具，大概率可能会锁起来做付费产品，收门票、卖会员赚钱……\n但他们偏不。\n今天，这套24小时AI自主科研系统，正式以 Lean4Human 的名字完全开源。他们把GitHub直接变成了一个所有人都能参与的全民科研平台。\n这里的规则特别简单，也特别公平：\n每一道难题对应一个公开仓库，题目固定死，谁都不能偷偷改条件；\n任何人都可以来尝试，用你自己的GitHub账号提交方案就行；\n审稿的只有机器校验系统，不看你的学历、头衔、单位，只看你的证明逻辑对不对；\n第一个通过验证的方案，就会被正式收录，发现者的名字会被永久记录下来。\n没有学术门槛，没有身份歧视，行不行，全看逻辑硬不硬。\n为什么要开源？\n在Lean4Human团队看来， 知识奇点已经到来，而它应该属于每一个人 。\n过去几百年，人类通过书籍、论文和互联网，将一代又一代人的发现连接在一起。如今，AI开始有能力理解这些知识，在此基础上推理，甚至做出新的发现。\n一个人和他的AI，也有机会从整个人类积累的知识出发，探索一个至今无人知晓答案的问题。\n那么，当一百万个AI可以日夜不停地做研究，为什么要由少数人决定它们研究什么？\n随着机器的研究能力不断增强，有两样东西反而愈发珍贵。\n一样是方向。\n还记得前面那个2.00034…吗？\n这个数字推翻了一个量子物理猜想。可你读到这里，或许已经产生了新的好奇。\n还能再高一点吗？真正的极限在哪里？换一种量子门，结果又会怎样？\n同一个发现，在不同的人眼中，可能意味着完全不同的研究方向。\n一个数学家、一个物理学家、一个工程师，甚至一个刚刚对量子世界产生兴趣的高中生，面对同样的知识，都会有各自想要追问的问题。\n哪怕有一天，一个实验室拥有了足以产出300万篇论文的AI，它所探索的世界，依然受限于这群人能够想象的方向。\n一个团队可以把科研工具交给一百万人，却很难替这一百万人提问。\n另一样是时间。\n前面提到的Higuchi–Sudbery猜想，从2000年提出，到今天得到完整证明，已经过去了26年。\n科学之所以能够跨越几代人不断向前，是因为每一代人都可以在前人留下的成果基础上继续探索。\n有了AI，这种接力还能更快一些。\n想象一下，今晚你和自己的AI研究一道难题，完成了前两步推导，却卡在了第三步。\n如果这些进展只留在你的对话框里，明天，世界另一端的人可能还在让他的AI重复你昨晚做过的事情。\n但如果这些知识能够被公开、验证和连接起来，他就可以从你停下的地方继续。你们可以用不同的方法，沿着不同的方向探索，彼此的发现又能成为下一次研究的起点。\n每个人的贡献，也都可以留下记录。 这正是Lean4Human选择开源的原因。\n他们希望，随着AI的发展，越来越多的人能够参与人类知识的创造，共同决定我们这个文明接下来要探索什么。\n每个人都可以从人类已经抵达的地方出发，向未知再走一步。\n现在上车，你能做什么？\n目前Lean4Human平台已经上线了 6200多道 横跨数学、量子物理、理论计算机的硬核命题，其中还有 2400多道 正敞开着等你来解。\n题库每天都在更新，社区里的每个人都可以参与出题。你在论文里读到的一个未解问题，也可以提交到Lean4Human，邀请世界各地的人带着自己的AI一起攻克。\n参与进来，有两种最直接的方式。\n第一种，带上你的AI就行。\n在电脑上打开Lean4Human平台（lean4human.org），挑一件最让你兴奋的事。\n无论是攻克一个悬而未决的科研难题，将已有论文中的证明形式化，还是和AI一起提出一个有意义的新猜想。\n按照平台指引，把研究任务交给你的AI，就可以让它跑上一晚上。\n算力是你的，选哪道题、往哪个方向走，由你决定。只要你的解答第一个通过平台验证并被收录，你的名字就会刻入发现账本，与这项发现一起永久留存。\n算力和时间都是有限的，选择本身就有成本。发现账本可以记下你解决了哪一道题，但这道题为什么值得你花时间去研究，只有你自己能回答。\n那就是意义。\n第二种，带上你的想法也行。\n出厂设置装着造车人的口味；不改，开的仍是他们的方向。\n你可以自己调整工具的策略，换个角度解题，或者把检查收得更紧。到这一步你不再是乘客，而是在造下一代车。\nAI永远只会回答“这是不是对的”，但 “该往哪走”“什么值得做”",
+            "lead": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理\n思邈 2026-12-17 19:48:44 来源： 量子位\n24小时AI自主科研系统，完全开源\n允中 发自 凹非寺\n量子位 | 公众号QbitAI\n你平时会用AI做什么？\n整理会议纪要、润色工作邮件、写写文案稿子，省出十几分钟时间，觉得自己似乎跟上了时代。\n但有一群人，现在已经把AI变成了 24小时连轴转的科研机器 。\n三个月时间，他们用它啃下了 2800多个 学术界悬而未决的开放问题，而且已经从 数学 一路做进了 量子物理领域 。\n别人的AI，已经在改写顶刊结论\n这台科研机器已经解决了多本物理学顶刊论文里留下的开放问题，把已知的边界一条条往外推。",
+            "chars": 5553,
+            "shown": 4000,
+            "truncated": true
+          },
+          "categories": [
+            "资讯",
+            "Lean4Human",
+            "开源",
+            "科研"
+          ],
+          "author": "思邈",
+          "lang": "zh",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "metrics": {},
+          "quality": 9,
+          "score": 18.05,
+          "category": "bench",
+          "subcategory": null,
+          "practical": 1,
+          "slug": "607ab71b0182",
+          "action": 2,
+          "rank": 12.2,
+          "tags": [
+            "agent",
+            "free"
+          ]
+        },
         {
           "sourceId": "arxiv-cs",
           "sourceName": "arXiv cs.AI/CL/LG",
