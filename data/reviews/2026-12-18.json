@@ -1,8 +1,8 @@
 {
   "day": "2026-12-18",
-  "reviewedAt": "2026-12-17T16:50:20.286Z",
+  "reviewedAt": "2026-12-18T01:44:49.363Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,15 +15,14 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 24,
+  "total": 41,
   "blocked": [
-    "f7ab23b48e50",
     "49d867b9dd09",
+    "d2aa08076f3d",
     "88fe5b801ec3",
-    "2a85a3defbc8",
-    "9de747921a12"
+    "8fae465004a8"
   ],
-  "survivors": 19,
+  "survivors": 37,
   "items": [
     {
       "slug": "501ab40c8c3c",
@@ -46,7 +45,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "内容有实测数据或有复现步骤"
+        "reason": "分享多模型协作方法"
       },
       "blocked": []
     },
@@ -71,12 +70,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "只有新闻转述，既没有数据也没有步骤"
+        "verdict": "pass",
+        "reason": "开源个人助手"
       },
-      "blocked": [
-        "模型复核不通过（只有新闻转述，既没有数据也没有步骤）"
-      ]
+      "blocked": []
     },
     {
       "slug": "49d867b9dd09",
@@ -98,10 +95,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "只有新闻转述，既没有数据也没有步骤"
+        "reason": "新闻转述，没有实践内容"
       },
       "blocked": [
-        "模型复核不通过（只有新闻转述，既没有数据也没有步骤）"
+        "模型复核不通过（新闻转述，没有实践内容）"
       ]
     },
     {
@@ -122,7 +119,32 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "内容有实测数据或有复现步骤"
+        "reason": "使用AI辅助淘宝店经营"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "826ff95d406e",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "free",
+        "local"
+      ],
+      "bodyChars": 18828,
+      "excerpt": "Back to Articles Adding segmentation and text-free pointing to vLLM for Molmo 3 Enterprise Article Published December 17, 2026 Upvote 3 Christopher Clark chrisc36 allenai Kyle Wiggers Ai2Comms allenai 📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin A few weeks ago we released Molmo 3 , an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks. I will leave the details of Molmo 3 to the original…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "关于vLLM和Molmo 3的技术文章"
       },
       "blocked": []
     },
@@ -146,7 +168,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容有实测数据或有复现步骤"
+        "reason": "Gmail扩展工具"
       },
       "blocked": []
     },
@@ -170,9 +192,34 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容有实测数据或有复现步骤"
+        "reason": "正文中介绍了使用LLM对医疗报告进行自动注释，并使用prediction-powered inference (PPI)来校正偏差的方法。"
       },
       "blocked": []
+    },
+    {
+      "slug": "d2aa08076f3d",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [],
+      "bodyChars": 638,
+      "excerpt": "New LG software aims to make it easier for people to view a chatbot alongside other content, like a spreadsheet or game. Today, LG announced AIbyMe for Windows 11. The app’s primary purpose is making it easy for people to connect with OpenAI's ChatGPT or Google's Gemini and view the selected chatbot’s responses on a supported LG monitor. Chatbot responses display in a dedicated section of the monitor that LG calls SideStage. AIbyMe will be available next year on three gaming monitors: the LG UltraGear evo GX9 (45GX950C), LG UltraFine evo (40U990C), and the 44G900C (full product name not discl…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "该条目主要是新闻报道，没有提供实践性内容或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（该条目主要是新闻报道，没有提供实践性内容或步骤。）"
+      ]
     },
     {
       "slug": "88fe5b801ec3",
@@ -195,10 +242,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "内容是软件更新新闻，缺乏实践性内容。"
+        "reason": "该条目主要是关于 Typora 2.0 测试版下载的新闻报道，没有提供实践性内容或步骤。"
       },
       "blocked": [
-        "模型复核不通过（内容是软件更新新闻，缺乏实践性内容。）"
+        "模型复核不通过（该条目主要是关于 Typora 2.0 测试版下载的新闻报道，没有提供实践性内容或步骤。）"
       ]
     },
     {
@@ -221,8 +268,80 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "内容涉及具体的模型部署和性能测试，具有实践性。"
+        "reason": "正文中提供了DeepSeek V4.1 Flash 1214的部署配置和性能测试结果。"
       },
+      "blocked": []
+    },
+    {
+      "slug": "8fae465004a8",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 12263,
+      "excerpt": "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work. If you missed the event, here’s what we covered: GitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose. We also partnered with Microsoft AI for Good Lab and announced new energy savings from Copilot Fusion : 58% lower cost than Opus 5.5 Max with Claude Code and 41% lower energy. Software factories in GitHub Copilot build a team’s standards, checks, and reviews into workflows that agen…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "GitHub Blog",
+      "domain": "blog.github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "该条目主要是关于 GitHub Copilot Fusion 的新闻报道，没有提供实践性内容或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（该条目主要是关于 GitHub Copilot Fusion 的新闻报道，没有提供实践性内容或步骤。）"
+      ]
+    },
+    {
+      "slug": "f9fa87b860fe",
+      "title": "ollama v0.40.24-rc1 发布",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 1302,
+      "excerpt": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798 More reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587 Qwen models…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "正文中介绍了ollama v0.40.24-rc1的更新内容，包括支持 MolmoWeb2 等特性。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "3ac0533e6de7",
+      "title": "re2-pyodide v1.1.20261208",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 900,
+      "excerpt": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I shipped my own wheel to PyPI under the name re2-pyodide to close that gap. I'm hoping re2 ships one itself soon, so I can retire this one. For the moment though, you can get a package to install my version f…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -244,10 +363,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容是一篇研究论文，提供了具体的方法和算法，具有实践性。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -269,13 +385,49 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "内容是访谈记录，缺乏实践性内容。"
-      },
-      "blocked": [
-        "模型复核不通过（内容是访谈记录，缺乏实践性内容。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b8c6a4189d0d",
+      "title": "Eggshell – Agent memory as an incremental work cache, zero LLM calls (Lean 4)",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 17433,
+      "excerpt": "Start a new chat. Keep the evidence. Agent memory is a cache invalidation problem, not a summarization problem. Quickstart · The idea · Why Eggshell · Agents · Benchmarks · Commands · Privacy Every new chat in a large codebase starts from amnesia: your agent re-reads the same files, re-runs the same searches, and burns tokens rediscovering what it already found ten minutes ago. Eggshell is local memory for coding agents, built like an incremental work cache. It stores immutable originals — source excerpts, tool outputs, exact file locations, and dependency hashes — in a local .egg database us…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Hacker News Search",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "29a6b13e2c00",
+      "title": "UK mountains in the Grand Canyon",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [],
+      "bodyChars": 496,
+      "excerpt": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Tags: gpt , vibe-coding , tools , geospatial , ai , llms , generative-ai",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "9de747921a12",
@@ -296,13 +448,30 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "内容是研究论文，但缺乏具体的实践步骤和数据。"
-      },
-      "blocked": [
-        "模型复核不通过（内容是研究论文，但缺乏具体的实践步骤和数据。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f18b0a0b985f",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "agent",
+        "lowspec",
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 6459,
+      "excerpt": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片 思邈 2026-12-17 18:54:26 来源： 量子位 国产算力生态迎来新变量 允中 发自 凹非寺 量子位 | 公众号QbitAI 进入12月，国产算力产业接连迎来几个值得关注的信号。 一边是海外算力供给的不确定性仍在加剧。另一边，国产模型与国产芯片的协同正在不断深入。 12月初，DeepSeek开源了其在华为昇腾平台上的生产级推理代码，并披露国产算力已在真实生产环境中承接大规模用户流量。随后，MiniMax、Kimi等多家国产大模型厂商与国产芯片的技术合作也传出新进展。 市场格局也在发生变化。根据IDC数据，2025年，国产AI芯片厂商在中国市场的出货量份额约为41%；到2026年上半年，这一数字已提升至63.9%，英伟达的份额则降至约34%。[1] 国产算力的竞争，正在从硬件供给，进一步延伸至软件生态与软硬协同能力的竞争。 然而，随着国产芯片架构不断丰富、大模型加速迭代，从底层算子开发到推理引擎适配，再到面向不同负载的性能调优，日益增长的工程优化需求，正在对传统依赖专业工程师的软件生态建设方式提出新的挑战。 近日，一家AI基础设施企业，押注了一种新的技术可能。 12月17日， 无问芯穹正式发布以领域知识驱动Agent持续进化的开源社区EvoInf，首批开源EvoKernel、EvoInfer与Ev…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "b1a2e6bb7047",
@@ -323,10 +492,50 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容涉及具体的硬件配置和模型部署，具有实践性。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "6771f19fca37",
+      "title": "量化1bit 真的能用？241.7 GiB 的 DeepSeek-V4.1-Flash-1214 UD-IQ1_M 实测：RTX 5090 + 5070 Ti 双卡 peer + 102G 内存，58-104 tok/s（附 expert tier 配置实录）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 5073,
+      "excerpt": "执行摘要 先回答标题的问题： 量化 1bit 真的能用——前提是「1bit」指对的部分 。UD-IQ1_M 的 routed experts 是 1.75 bpw（不是整模型 1.75：embedding 是 BF16、投影是 MXFP8/FP8、Engram 表是 IQ4_NL），但这个 1.75 bpw 的专家层占了整个模型的绝大部分参数，所以整包还是压到 241.7 GiB——671B 级别的 MoE 模型用一张 5090 + 一张 5070 Ti + 128G 内存就跑起来了。 结论先说： 能跑，而且不是勉强跑 。241.7 GiB 的 UD-IQ1_M 包在 Basalt v0.8.0 的 peer 模式下分成 124.2 GiB 落位（cuda0 8.8 GiB + cuda1 13.1 GiB + RAM 102.3 GiB），另有 7.7 GiB 落在 SSD（960 个冷门 expert）。256K 上下文下长文生成实测 58-81 tok/s（16K prefill 命中缓存后 104 tok/s），1.5K-60K token 的长 prefill 冷读 276-2524 tok/s。专家缓存命中率在对话热身后 47-71%，SSD 读取占比只有 0.0-0.3%——那 7.7 GiB 的 SSD 尾巴基本碰不到。 这套配置的两个卖点： B760 老平台 +…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cda12b16d255",
+      "title": "经常有人问，现在买显卡，到底是选哪一款？应该从哪些方面去对比？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "hardware",
+        "benchmark"
+      ],
+      "bodyChars": 502,
+      "excerpt": "经常有人问，现在买显卡，到底是选哪一款？应该从哪些方面去对比？ 我的观点一直很简单：同等预算下，在满足当前使用需求的前提下，尽可能买硬件规格更好的那一张。比如更大的显存， 更好的带宽。 为什么？道理太简单不过，因为硬件决定了性能的上限，而软件决定了目前能够发挥出多少性能。 显存容量、显存带宽、计算单元，这些东西在显卡出厂的那一刻就已经基本定死了。但驱动、算法、推理框架、算子优化，甚至整个软件生态，都在不断进化。 尤其是在AI领域，今天不支持的，明天可能就支持了。今天效率低下的，可能几个月后随着某个算法的突破，性能就有了质的飞跃。 当然，软件生态的优势同样有价值，也没有人能保证未来一定会优化到你手里的硬件。所以一定要买比较大众的硬件。提前在github上面搜搜有没有你要买的硬件的专门的开发者，star多不多。比如我之前的3090， 就专门有个 club3090在持续开发。 有一点是确定的，软件可以通过一次更新，让你手里的显卡焕发第二春，却很难通过一次更新，把你的16G物理显存变成32G。买硬件，我更愿意为未来的可能性留出空间，而不是用今天的软件水平，来定义一块硬件未来的价值。",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -372,6 +581,27 @@
       "blocked": []
     },
     {
+      "slug": "64fa4f7ddcee",
+      "title": "llama.cpp b13432 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 6091,
+      "excerpt": "cuda, ggml : fix compiler warnings (#34896) cuda : fix unused variable warnings fattn-mma-f16.cuh: KV_indirection is only used by the multi-stage loading path, so declare it there instead of at function scope mmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the BF16 path norm.cu: mark mul4 as maybe_unused, matching mulc/addc Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB) ggml : skip __declspec API attributes in GPU device compilation passes In shared Windows builds GGML_API expands to __declspec(dllimport). The HIP device compilation pass targ…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "55867721c097",
       "title": "DeepSeek4.1-1216-BF16,本地 64GVRAM+256GRAM+2TSSD部署过程折腾~~~~",
       "category": "local",
@@ -390,6 +620,50 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8ee2538bee25",
+      "title": "📡 AI日报 12/18 | Mistral 开源双模型、字节小豆公测、HeyGen 防冒脸、OpenAI 招零售 IR 岗",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "generate",
+        "local",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 473,
+      "excerpt": "AI 日报 12/18 Mistral 发布 Mistral Nano 与 Mistral Flash 5 两款开源权重小模型 ：主打更小参数与更低部署成本，性能对标中国开源模型。 来源：TechCrunch（2026-12-18 02:29 CST） 字节旗下 Personal Agent「小豆」开启公测 ：大厂 Personal Agent 竞争走向公开市场，报道称有望倒逼阿里、腾讯加快产品推进。 来源：36氪（2026-12-18 05:14 CST） HeyGen 上线 Identity Vault 防冒脸机制 ：用户录制一次性验证码视频完成身份核验；他人再尝试生成与其相似的数字人将被自动拦截并通知本人。 来源：The Verge（2026-12-18 01:53 CST） OpenAI 招聘零售投资者关系岗位 ：职位将向投资者关系负责人汇报，负责让散户理解 OpenAI 业务与长期战略，被视为 2027 年预期 IPO 前的准备动作。 来源：CNBC（2026-12-18 01:08 CST）",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2e565df9bfcd",
+      "title": "llama.cpp b13435 发布",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local",
+        "free"
+      ],
+      "bodyChars": 6683,
+      "excerpt": "common : add --moe-cache-fit to pick the MoE cache arguments (#34318) common : add --moe-cache-fit to pick the MoE cache arguments common_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept in the CPU, --moe-cache-mib, --moe-cache-cpu-share, --load-mode, --threads, --threads-batch and --ubatch-size it reads the memory use from the no-alloc load that --fit uses, the free device memory with the margin of --fit-target, the available RAM, the number of CPUs and the device type, and logs the choices in one block…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
       "agent": null,
       "blocked": []
     },
@@ -432,6 +706,92 @@
       "warnings": [
         "标题未翻译"
       ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ff76d59b1c8c",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "local",
+        "free",
+        "hardware"
+      ],
+      "bodyChars": 8530,
+      "excerpt": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API 思邈 2026-12-17 19:50:19 来源： 量子位 跨本体跨任务零样本泛化 允中 发自 凹非寺 量子位 | 公众号QbitAI 软件世界的每一次跃迁，都受益于载体的统一。文本与代码抹平了硬件差异，一个基础模型的突破，几乎可以零边际成本地流向全球数亿台终端。 物理世界却很难做到这一点。机械臂的自由度、夹爪尺寸、相机机位和伺服频率各不相同。模型在A机器人上学会的动作，换到B机器人上，往往就得重新适配。一旦要重新采数、调试，机器人公司能同时交付多少个项目，就取决于能派出多少名工程师。 今天，从研发柔性本体起步的擎羽科技（FEAGINE），在模型与硬件之间划出一道新的分界线，让不同的机器人可以拥有各自的身体，却共享同一套操作智能。 擎羽科技正式宣布，面向产业伙伴与开发者开放 Fi-1-Preview API ，申请获批后可免费使用。 仿真Playground 可直接在线体验。 Fi-1-Preview是一款面向机器人操作的Physical VLM，拥有36B参数。团队分别验证了它的两项 零样本（Zero-shot）能力 。 跨本体零样本 ：对于训练中未见过的机械臂与夹爪组合，团队适配底层控制接口后，Fi-1就能在新设备上执行已有技能，无需补采示范，也无需更新权重。 跨任务零样本 ：Fi-1根据自然语言指令和场景画…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a04ec1d51378",
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "agent",
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 1876,
+      "excerpt": "Hi HN, I'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP. Coding agents are great at writing the training code part. But we found that if you don't have ML experience it's not easy to figure out which models to try, train and evaluate them, make sure the data is cleaned and prepped properly, ensure there's no data lea…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "HN 检索（本地推理生态）",
+      "domain": "impulselabs.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a5882a0c4a35",
+      "title": "关于本地大模型 Q4 和 Q6 量化的一点思考",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 494,
+      "excerpt": "很多人都说，Q4_K_M 已经足够用了。从各种跑分、困惑度以及基准测试来看，Q4 和 Q6 的差距似乎也就那么一点点，都已经非常接近原始模型了。 但我总觉得，恰恰就是这一点点的差距，在长程任务中，可能会产生很大的影响。 大模型的推理是一个不断基于前文生成后文的过程。某个关键节点上，哪怕只是一个 Token 的概率发生了微小变化，都有可能让整个推理走向另一条路径。短问答可能感觉不到什么，但如果是一个需要连续运行几十分钟，几个小时，涉及数万 Token、多轮工具调用、反复规划和执行的复杂任务呢？ 一次微小的偏差，可能导致后面几千甚至几万 Token 都在错误的方向上浪费掉。运气好，模型能够自我纠错，绕了一大圈又回来了。运气不好，整个任务就废了。所以我一直在想，我们是不是过于关注每秒能跑多少 Token，却忽略了完成同一个任务究竟需要消耗多少 Token？ 对于经常跑长程任务的人，在显存允许、上下文长度和速度都能接受的情况下，我个人还是倾向于选择更高的量化精度。毕竟，跑得快是效率，少走弯路也是效率。 不知道有没有人有切身经历， 有不同量化跑较大任务的经验， 给讲讲？",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "607ab71b0182",
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "category": "bench",
+      "subcategory": null,
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 5553,
+      "excerpt": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理 思邈 2026-12-17 19:48:44 来源： 量子位 24小时AI自主科研系统，完全开源 允中 发自 凹非寺 量子位 | 公众号QbitAI 你平时会用AI做什么？ 整理会议纪要、润色工作邮件、写写文案稿子，省出十几分钟时间，觉得自己似乎跟上了时代。 但有一群人，现在已经把AI变成了 24小时连轴转的科研机器 。 三个月时间，他们用它啃下了 2800多个 学术界悬而未决的开放问题，而且已经从 数学 一路做进了 量子物理领域 。 别人的AI，已经在改写顶刊结论 这台科研机器已经解决了多本物理学顶刊论文里留下的开放问题，把已知的边界一条条往外推。 比如《Physical Review Letters》（PRL）上的两个猜想： 一个是 量子网络里相干性的经典上限 ，另一个是 光学损耗到什么程度、量子测量的不相容性才会消失 。 两篇论文的作者都只做了有限的数值验证，一篇算到10方，一篇算到n=13；AI给出了对所有情形都成立的证明。 到目前为止，PRL论文里留下的猜想与开放问题，已有 8个 被了结。 还有困扰学界超过四分之一个世纪的Higuchi–Sudbery猜想：四个量子比特之间，平均纠缠最多能有多大？2000年《Physics Letters A》的论文给出了候选答案，此后 26年 只有局部和特殊情形的证…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
       "agent": null,
       "blocked": []
     },
