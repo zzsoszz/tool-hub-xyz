@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2026-12-18T16:28:31.286Z",
+  "collectedAt": "2026-12-19T01:36:07.920Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -111,6 +111,16 @@
           "created": 1794009477
         },
         {
+          "name": "NVIDIA: Nemotron 3.5 Lightning",
+          "id": "nvidia/nemotron-3.5-lightning",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+          "context": 262144,
+          "promptPerMillion": 0.02,
+          "completionPerMillion": 0.096,
+          "free": false,
+          "created": 1786452751
+        },
+        {
           "name": "inclusionAI: Ling 3.0 Flash",
           "id": "inclusionai/ling-3.0-flash",
           "url": "https://openrouter.ai/inclusionai/ling-3.0-flash",
@@ -159,16 +169,6 @@
           "completionPerMillion": 0.136,
           "free": false,
           "created": 1754414231
-        },
-        {
-          "name": "NVIDIA: Nemotron 3.5 Lightning",
-          "id": "nvidia/nemotron-3.5-lightning",
-          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-          "context": 1048576,
-          "promptPerMillion": 0.03,
-          "completionPerMillion": 0.15,
-          "free": false,
-          "created": 1786452751
         },
         {
           "name": "Upstage: Solar Mini 4.5",
@@ -421,8 +421,8 @@
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "1d064d2681297e0529a80a448ddaae379c594ed815d6496fe395f6f8f086a6f2",
-      "bytes": 952634
+      "sha256": "28b1552b5b02154169696caa57417af8fb3bce6c932c36ef46ada894e1823ee1",
+      "bytes": 955344
     }
   ]
 }
