@@ -1,6 +1,6 @@
 {
   "day": "2026-12-19",
-  "generatedAt": "2026-12-19T01:33:44.170Z",
+  "generatedAt": "2026-12-19T15:32:27.078Z",
   "timezone": "Asia/Shanghai",
   "windowHours": 48,
   "window": {
@@ -10,13 +10,13 @@
   "counts": {
     "sources": 42,
     "okSources": 39,
-    "fetched": 1129,
-    "duplicates": 767,
-    "carried": 30,
-    "added": 9,
+    "fetched": 1150,
+    "duplicates": 793,
+    "carried": 39,
+    "added": 10,
     "fallback": 0,
-    "lowQuality": 227,
-    "published": 40
+    "lowQuality": 208,
+    "published": 50
   },
   "sources": [
     {
@@ -257,7 +257,7 @@
       "ok": false,
       "items": 0,
       "queries": 1,
-      "error": "HTTP 404"
+      "error": "HTTP 429"
     },
     {
       "id": "lcz-hardware",
@@ -271,7 +271,7 @@
       "id": "lcz-llm",
       "name": "抡锤者 模型部署讨论",
       "ok": true,
-      "items": 38,
+      "items": 58,
       "queries": 1,
       "error": null
     },
@@ -335,7 +335,7 @@
       "id": "hn-ecosystem",
       "name": "HN 检索（本地推理生态）",
       "ok": true,
-      "items": 102,
+      "items": 103,
       "queries": 12,
       "error": null
     },
@@ -527,6 +527,44 @@
             "local",
             "tutorial",
             "hardware"
+          ]
+        },
+        {
+          "sourceId": "hn-show-ai",
+          "sourceName": "Show HN (AI)",
+          "title": "Show HN: Assert – A new way to review software",
+          "url": "https://news.ycombinator.com/item?id=50957838",
+          "id": "https://news.ycombinator.com/item?id=50957838",
+          "published": "2026-12-18T21:51:21.000Z",
+          "summary": "Hi HN! I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for delegating and reviewing engineering work around these ideas: 1. Review the product before the code. Source code is ofte…",
+          "content": {
+            "html": "<p>Hi HN!<p>I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for delegating and reviewing engineering work around these ideas:<p>1. Review the product before the code. Source code is often complex; good products are usually simple. When an agent hands you work, you should be able to interact with a preview of what it built before digging into the implementation.<p>2. Delegate, don’t micromanage. You wouldn’t watch your coworkers as they write code. Why do that with agents? Kick off work asynchronously and treat PRs, rather than agent sessions, as the source of truth.<p>3. Make code review more rigorous, not less. As writing code gets cheaper, understanding and verifying it becomes more important and we should raise the bar for what code is merged.<p>You can read more here:<a href=\"https://assert.dev/writing/new-way-of-reviewing-software\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://assert.dev/writing/new-way-of-reviewing-software</a>; try it out here:<a href=\"https://assert.dev/download\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://assert.dev/download</a>.<p>Here are a few UI previews from our own repo (would take a look on desktop, not mobile). These are branch preview of changes to Assert, in Assert:\nMove selected conversations to their new status when resolved together:<a href=\"https://app.assert.dev/s/rNri14Drsak\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://app.assert.dev/s/rNri14Drsak</a>(before/after video) and<a href=\"https://app.assert.dev/s/GRZlnVdgDVI\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://app.assert.dev/s/GRZlnVdgDVI</a>(interactive page preview)\nKeeping video speed menu scrollable:<a href=\"https://app.assert.dev/s/9sZeYiNDs-4\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://app.assert.dev/s/9sZeYiNDs-4</a>(interactive component)\nFix with agent before the session loads:<a href=\"https://app.assert.dev/s/6XCfqh2wIt4\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://app.assert.dev/s/6XCfqh2wIt4</a>(before/after video)<p>And here are a couple of example OSS PRs you can explore:\nt3code/#47985:<a href=\"https://app.assert.dev/review/github/pingdotgg/t3code/47985\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://app.assert.dev/review/github/pingdotgg/t3code/47985</a>excalidraw/#11935:<a href=\"https://app.assert.dev/review/github/excalidraw/excalidraw/11935\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://app.assert.dev/review/github/excalidraw/excalidraw/1...</a><p>Assert is available on web and desktop. You can sign in with your GitHub account with a few clicks and everything you review will be synced bidirectionally. We’re opening up access and a free trial to the first 100 users so that we can get manageable feedback.<p>We’ve had a lot of fun building this and are excited to continue - we’d love to hear about your experience using it. Drop a comment with any features you’d want to see in the product!</p></p></p></p></p></p></p></p></p></p>\n<hr><p>Comments URL:<a href=\"https://news.ycombinator.com/item?id=50957838\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://news.ycombinator.com/item?id=50957838</a></p>\n<p>Points: 10</p>\n<p># Comments: 11</p>",
+            "text": "Hi HN! I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for delegating and reviewing engineering work around these ideas: 1. Review the product before the code. Source code is often complex; good products are usually simple. When an agent hands you work, you should be able to interact with a preview of what it built before digging into the implementation. 2. Delegate, don’t micromanage. You wouldn’t watch your coworkers as they write code. Why do that with agents? Kick off work asynchronously and treat PRs, rather than agent sessions, as the source of truth. 3. Make code review more rigorous, not less. As writing code gets cheaper, understanding and verifying it becomes more important and we should raise the bar for what code is merged. You can read more here: https://assert.dev/writing/new-way-of-reviewing-software ; try it out here: https://assert.dev/download . Here are a few UI previews from our own repo (would take a look on desktop, not mobile). These are branch preview of changes to Assert, in Assert:\nMove selected conversations to their new status when resolved together: https://app.assert.dev/s/rNri14Drsak (before/after video) and https://app.assert.dev/s/GRZlnVdgDVI (interactive page preview)\nKeeping video speed menu scrollable: https://app.assert.dev/s/9sZeYiNDs-4 (interactive component)\nFix with agent before the session loads: https://app.assert.dev/s/6XCfqh2wIt4 (before/after video) And here are a couple of example OSS PRs you can explore:\nt3code/#47985: https://app.assert.dev/review/github/pingdotgg/t3code/47985 excalidraw/#11935: https://app.assert.dev/review/github/excalidraw/excalidraw/1... Assert is available on web and desktop. You can sign in with your GitHub account with a few clicks and everything you review will be synced bidirectionally. We’re opening up access and a free trial to the first 100 users so that we can get manageable feedback. We’ve had a lot of fun building this and are excited to continue - we’d love to hear about your experience using it. Drop a comment with any features you’d want to see in the product!\nComments URL: https://news.ycombinator.com/item?id=50957838\nPoints: 10\n# Comments: 11",
+            "lead": "Hi HN! I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for delegating and reviewing engineering work around these ideas: 1. Review the product before the code. Source code is often complex; good products are usually simple. When an agent hands you work, you should be able to interact with a preview of what it built bef",
+            "chars": 2310,
+            "shown": 2310,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "devinplumb",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {
+            "points": 10,
+            "comments": 11
+          },
+          "quality": 9,
+          "score": 17.15,
+          "category": "apps",
+          "subcategory": "creation",
+          "practical": 1,
+          "slug": "e3e34fc67c47",
+          "action": 2,
+          "rank": 12.2,
+          "tags": [
+            "agent"
           ]
         },
         {
@@ -841,6 +879,51 @@
           ]
         },
         {
+          "sourceId": "github-trending",
+          "sourceName": "GitHub 新晋 AI 项目",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "categories": [
+            "3d",
+            "cad",
+            "path-tracing",
+            "rattle",
+            "render"
+          ],
+          "author": "Bndrwe",
+          "id": "1502548912",
+          "title": "Bndrwe/bob",
+          "url": "https://github.com/Bndrwe/bob",
+          "published": "2026-12-18T20:56:48.000Z",
+          "summary": "Bob A 3D modeling, lighting and rendering engine for AI agents. One 1.02 MB file, no dependencies. > Bob is built for AI agents. You tell your agent (Claude Code, Codex, Cursor, or any agent with > a shell) what you want, the agent writes a short Bob script, reads the checks Bob sends back, > fixes its own mistakes an…",
+          "metrics": {
+            "stars": 578
+          },
+          "content": {
+            "html": "<h3>Bob</h3>\n<p><strong>A 3D modeling, lighting and rendering engine for AI agents.</strong>One 1.02 MB file, no dependencies.</p>\n<p>&gt;<strong>Bob is built for AI agents.</strong>You tell your agent (Claude Code, Codex, Cursor, or any agent with &gt; a shell) what you want, the agent writes a short Bob script, reads the checks Bob sends back, &gt; fixes its own mistakes and hands you the model, picture or video. When you want to edit by hand, &gt; open Bob's files in Blender or any 3D tool.</p>\n<p>If you want to support future work on Bob, you can<a href=\"https://buymeacoffee.com/bndrw88\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">buy me a coffee</a>.</p>\n<p>From the agent's script, Bob builds solid parts, checks that each one is a closed solid, exports GLB, STL or OBJ for other tools, and renders a physically based picture or animation of the scene.</p>\n<ul><li><strong>Small:</strong>a single static binary of 1,023,552 bytes.</li><li><strong>Fast:</strong>up to 497x faster than Blender (220x on average) and up to 2.9x faster than Sculta (2.0x on average) on 31 benchmark parts ([numbers](#benchmarks)).</li><li><strong>Photoreal:</strong>a path tracer with HDRI and physical skies, real metals, glass, photo textures, depth of field and lens effects.</li><li><strong>Made for agents:</strong>the whole language fits on one screen (<code>bob spec</code>) so it fits in an agent's context, and every part comes back with machine-readable checks (closed solid, genus, volume, near-miss warnings) so the agent can see and fix its own mistakes.</li></ul>\n<p>![Bob against Sculta and Blender](bench/results/figures/summary.png)</p>\n<h4>How to use it</h4>\n<p>You don't need to learn Bob. Your agent does.</p>\n<p><strong>1. Install it.</strong>Paste this to your coding agent (Claude Code, Codex, Cursor, or any agent with a shell):</p>\n<pre><code>Install Bob from github.com/bndrwe/bob by running its installer: tools/install.sh on Linux or\nmacOS, tools/install.ps1 in PowerShell on Windows. Then run `bob spec` to learn the language.</code></pre>\n<p>Cloud agents and Linux run Bob natively. On your own Mac or Windows PC the installer runs it through Docker or WSL.</p>\n<p><strong>2. Ask for what you want, in plain words.</strong></p>\n<p>&gt; A white ceramic coffee mug on a walnut table, soft morning light from a window. Render it at &gt; 1080p and give me a GLB I can open in Blender.</p>\n<p>&gt; A wall bracket for a 25 mm pipe with two screw holes, as an STL I can 3D print.</p>\n<p>&gt; A 5 second camera orbit around a brass desk lamp, as a looping GIF.</p>\n<p><strong>3. Your agent builds it with Bob.</strong>It writes a few lines of Bob script and runs it. Bob builds every part in milliseconds and reports back on each one: is it a closed solid, how many pieces, how many holes, its volume and size, and whether two parts almost touch without being joined. That last one catches mistakes a person would only notice in the picture:</p>\n<pre><code>warning: parts \"mug\" and \"handle\" almost touch (gap 0.0055); join them with add() or move one\n- mug: V=128 F=98 WT=ok NM=0 B=0 g=0 vol=0.167 bbox=[-0.40,-0.40,0.00]..[0.40,0.40,1.00]\n- handle: V=300 F=290 WT=ok NM=0 B=0 g=0 vol=0.005 bbox=[0.41,-0.05,0.20]..[0.64,0.05,0.80]</code></pre>\n<p>The agent reads that, attaches the handle, and runs it again:</p>\n<pre><code>- mug: V=422 F=400 WT=ok NM=0 B=0 g=1 vol=0.172 bbox=[-0.40,-0.40,0.00]..[0.62,0.40,1.00]</code></pre>\n<p>One solid part with one hole through it (<code>g=1</code>, the handle loop). Then Bob renders the scene.</p>\n<p><strong>4. Get your files.</strong>Pictures as PNG, animations as GIF or video, and models as GLB, STL or OBJ for Blender, a 3D printer, a game engine or a web page.</p>\n<p><strong>5. Change it by asking.</strong>\"Make the mug blue and the handle thicker.\" The agent edits the script and Bob rebuilds it in a few milliseconds. To edit by hand, open the GLB in Blender; Bob's add-on brings in its materials, camera and lights ([details](#using-bobs-files-in-other-tools)).</p>\n<p>&lt;details&gt; &lt;summary&gt;&lt;b&gt;Install it yourself&lt;/b&gt;&lt;/summary&gt;</p>\n<p>On Linux or macOS:</p>\n<pre><code>curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh</code></pre>\n<p>On Windows, in PowerShell:</p>\n<pre><code>irm https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.ps1 | iex</code></pre>\n<p>Bob is a 64-bit Linux program (its compiler, Rattle, only targets x86-64 Linux), which is where most agents already run: cloud agents (Claude Code on the web, Codex cloud, Devin, Copilot's coding agent), CI and dev containers all run…</p>",
+            "text": "Bob\nA 3D modeling, lighting and rendering engine for AI agents. One 1.02 MB file, no dependencies.\n> Bob is built for AI agents. You tell your agent (Claude Code, Codex, Cursor, or any agent with > a shell) what you want, the agent writes a short Bob script, reads the checks Bob sends back, > fixes its own mistakes and hands you the model, picture or video. When you want to edit by hand, > open Bob's files in Blender or any 3D tool.\nIf you want to support future work on Bob, you can buy me a coffee .\nFrom the agent's script, Bob builds solid parts, checks that each one is a closed solid, exports GLB, STL or OBJ for other tools, and renders a physically based picture or animation of the scene.\nSmall: a single static binary of 1,023,552 bytes.\nFast: up to 497x faster than Blender (220x on average) and up to 2.9x faster than Sculta (2.0x on average) on 31 benchmark parts ([numbers](#benchmarks)).\nPhotoreal: a path tracer with HDRI and physical skies, real metals, glass, photo textures, depth of field and lens effects.\nMade for agents: the whole language fits on one screen ( bob spec ) so it fits in an agent's context, and every part comes back with machine-readable checks (closed solid, genus, volume, near-miss warnings) so the agent can see and fix its own mistakes.\n![Bob against Sculta and Blender](bench/results/figures/summary.png)\nHow to use it\nYou don't need to learn Bob. Your agent does.\n1. Install it. Paste this to your coding agent (Claude Code, Codex, Cursor, or any agent with a shell):\nInstall Bob from github.com/bndrwe/bob by running its installer: tools/install.sh on Linux or\nmacOS, tools/install.ps1 in PowerShell on Windows. Then run `bob spec` to learn the language.\nCloud agents and Linux run Bob natively. On your own Mac or Windows PC the installer runs it through Docker or WSL.\n2. Ask for what you want, in plain words.\n> A white ceramic coffee mug on a walnut table, soft morning light from a window. Render it at > 1080p and give me a GLB I can open in Blender.\n> A wall bracket for a 25 mm pipe with two screw holes, as an STL I can 3D print.\n> A 5 second camera orbit around a brass desk lamp, as a looping GIF.\n3. Your agent builds it with Bob. It writes a few lines of Bob script and runs it. Bob builds every part in milliseconds and reports back on each one: is it a closed solid, how many pieces, how many holes, its volume and size, and whether two parts almost touch without being joined. That last one catches mistakes a person would only notice in the picture:\nwarning: parts \"mug\" and \"handle\" almost touch (gap 0.0055); join them with add() or move one\n- mug: V=128 F=98 WT=ok NM=0 B=0 g=0 vol=0.167 bbox=[-0.40,-0.40,0.00]..[0.40,0.40,1.00]\n- handle: V=300 F=290 WT=ok NM=0 B=0 g=0 vol=0.005 bbox=[0.41,-0.05,0.20]..[0.64,0.05,0.80]\nThe agent reads that, attaches the handle, and runs it again:\n- mug: V=422 F=400 WT=ok NM=0 B=0 g=1 vol=0.172 bbox=[-0.40,-0.40,0.00]..[0.62,0.40,1.00]\nOne solid part with one hole through it ( g=1 , the handle loop). Then Bob renders the scene.\n4. Get your files. Pictures as PNG, animations as GIF or video, and models as GLB, STL or OBJ for Blender, a 3D printer, a game engine or a web page.\n5. Change it by asking. \"Make the mug blue and the handle thicker.\" The agent edits the script and Bob rebuilds it in a few milliseconds. To edit by hand, open the GLB in Blender; Bob's add-on brings in its materials, camera and lights ([details](#using-bobs-files-in-other-tools)).\nInstall it yourself\nOn Linux or macOS:\ncurl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh\nOn Windows, in PowerShell:\nirm https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.ps1 | iex\nBob is a 64-bit Linux program (its compiler, Rattle, only targets x86-64 Linux), which is where most agents already run: cloud agents (Claude Code on the web, Codex cloud, Devin, Copilot's coding agent), CI and dev containers all run…",
+            "lead": "Bob\nA 3D modeling, lighting and rendering engine for AI agents. One 1.02 MB file, no dependencies.\n> Bob is built for AI agents. You tell your agent (Claude Code, Codex, Cursor, or any agent with > a shell) what you want, the agent writes a short Bob script, reads the checks Bob sends back, > fixes its own mistakes and hands you the model, picture or video. When you want to edit by hand, > open Bob's files in Blender or any 3D tool.",
+            "chars": 10120,
+            "shown": 4001,
+            "truncated": true
+          },
+          "quality": 10,
+          "score": 21.85,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 2,
+          "slug": "b03a5e225456",
+          "action": 6,
+          "rank": 19.6,
+          "tags": [
+            "agent",
+            "benchmark",
+            "tutorial"
+          ]
+        },
+        {
           "sourceId": "hn-show-ai",
           "sourceName": "Show HN (AI)",
           "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
@@ -949,6 +1032,83 @@
           "tags": [
             "local",
             "agent"
+          ]
+        },
+        {
+          "sourceId": "appinn",
+          "sourceName": "小众软件",
+          "title": "替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI",
+          "url": "https://www.appinn.com/motrix-2-7-1/",
+          "id": "https://www.appinn.com/motrix-2-7-1/",
+          "published": "2026-12-19T13:52:38.000Z",
+          "summary": "今年 8 月，在时隔三年后，老牌开源下载工具 Motrix 发布了 2.0 测试版 。带来了重构的界面，还加入了 Server、CLI、插件系统，以及跨设备任务管理能力。当时的版本号还是 2.0.0-beta.12，没想到短短 4 个月，已经更新到了 2.7.1。 12 月 15 日和 19 日，Motrix 连续发布了两次涉及安全更新，正在使用 Motrix 2.x 的同学建议升级。 而对于那些还停留在 Motrix 1.x 的老用户来说，现在的 Motrix 可能已经有些陌生了。 青小蛙有一个感受，现在的 Motrix 可以替代老式 aria2 了。 Motrix 可以装进 NAS 了，替代 aria2 说到 aria2，就连…",
+          "content": {
+            "html": "<p>今年 8 月，在时隔三年后，老牌开源下载工具<a href=\"https://www.appinn.com/motrix2-b12/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Motrix 发布了 2.0 测试版</a>。带来了重构的界面，还加入了 Server、CLI、插件系统，以及跨设备任务管理能力。当时的版本号还是 2.0.0-beta.12，没想到短短 4 个月，已经更新到了 2.7.1。</p>\n<p><strong>12 月 15 日和 19 日，Motrix 连续发布了两次涉及安全更新，正在使用 Motrix 2.x 的同学建议升级。</strong></p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/Gemini_Generated_Image_bde211e1.jpg\" alt=\"替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI 1\" loading=\"lazy\"></figure>\n<p>而对于那些还停留在 Motrix 1.x 的老用户来说，现在的 Motrix 可能已经有些陌生了。</p>\n<p>青小蛙有一个感受，现在的<strong>Motrix</strong>可以替代老式<a href=\"https://www.appinn.com/tag/aria2/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">aria2</a>了。</p>\n<h3>Motrix 可以装进 NAS 了，替代 aria2</h3>\n<p>说到 aria2，就连常使用的开发者，都等不及更新，动手了：<a href=\"https://www.appinn.com/aria2-next/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">aria2 下一代？Aria2 Next 原生支持 .m3u8、电驴下载</a></p>\n<p>而当把 Motrix 放进 NAS，这不就是 aria2 嘛。</p>\n<p>不过，Motrix 本身就在使用 Motrix 自己维护的 aria2 fork，与其说替代，不如说升级，嗯。</p>\n<p>Motrix 现在的独立的服务端（Headless Server），支持 Docker 和 Node.js 部署，自带 Web 管理界面，并且还提供了<a href=\"https://www.appinn.com/tag/%e7%be%a4%e6%99%96/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">群晖</a>、<strong><a href=\"https://www.appinn.com/tag/%e9%a3%9e%e7%89%9b/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">飞牛</a></strong>套件。</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-19-at-8.56.45-PM402x.avif\" alt=\"替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI 2\" loading=\"lazy\"></figure>\n<p>安装之后，界面与客户端版本基本上一模一样：</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-19-at-9.21.39-PM402x.avif\" alt=\"替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI 3\" loading=\"lazy\"></figure>\n<p>与浏览器扩展配对之后：</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-19-at-9.21.04-PM402x.avif\" alt=\"替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI 4\" loading=\"lazy\"></figure>\n<p>用起来，可不就是 aria2 嘛。</p>\n<p>不过，目前只有客户端版本的 Motrix 才支持接管浏览器下载，远程服务器版本的不支持直接托管。</p>\n<p>另外，官方已经提供了 Docker 镜像及 Docker Compose 配置文件，部署起来非常简单，直接交给AI，这里就不啰嗦了。</p>\n<p>最后，对于远程 Motrix，每次修改配置之后最好停止、启动一次，否则就会和青小蛙一样，摸索了半天无法配对，直达发现小号字体的提示：</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-19-at-9.39.55-PM402x.avif\" alt=\"替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI 5\" loading=\"lazy\"></figure>\n<p>啊，实际上字体也不小了，而且是第二行，但就是没看到啊<img src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f62d.png\" alt=\"😭\" loading=\"lazy\"></p>\n<h3>Motrix 有了自己的插件市场</h3>\n<p>下载工具也可以安装插件了。</p>\n<p>Motrix 提供了内置插件市场，以及供第三方开发者使用的插件开发工具。</p>\n<p>比如：</p>\n<ul><li>按照自定义规则自动重命名下载文件。</li><li>下载完成后向飞书等第三方服务发送通知。</li><li>解析网页中的媒体资源，创建下载任务。</li></ul>\n<p>另外，Motrix 还支持调用 yt-dlp 和 FFmpeg。</p>\n<p>将支持的视频网页地址粘贴到 Motrix 中，就可以选择视频清晰度、音频、字幕等内容进行下载，还能自动合并分开下载的视频和音频。</p>\n<h3>让 AI 帮你下载</h3>\n<p>Motrix 还提供了官方命令行工具<code>@motrix/cli</code>，可以用来创建下载任务、查看下载列表、获取下载进度，以及连接远程的 Motrix 服务端。</p>\n<p>这也意味着，你可以让支持命令行工具的 AI Agent 操作 Motrix。</p>\n<p>比如，让 AI 帮你寻找某个开源项目的最新安装包，然后将下载任务交给 NAS 上的 Motrix。</p>\n<h3>其他更新</h3>\n<p>过去 4 个月，Motrix 在传统下载功能上也增加了一些实用的功能：</p>\n<ul><li>支持批量添加磁力链接，并分别选择需要下载的文件。</li><li>支持批量下载文件时按顺序自动编号、重命名，并实时预览文件名。</li><li>更新 Tracker 列表时支持预览和失败恢复。</li><li>下载完成后，即使文件被移动或删除，依旧保留下载记录。将文件放回原来的位置，任务状态会自动恢复。</li><li>改善下载引擎启动速度，以及网络切换、断网重连时的表现。</li><li>修复 Windows 长路径保存、原生托盘菜单、NAS 文件写入等问题。</li><li>支持 27 种界面语言。</li></ul>\n<p>目前，Motrix 内置的下载引擎为 aria2 1.37.0-motrix.28，Electron 已更新至 45.8.1。</p>\n<h3>关于这两次安全更新</h3>\n<p>12 月 15 日发布的 2.6.1，以及 12 月 19 日发布的 2.7.1，主要加强了以下几个方面的安全限制：</p>\n<ul><li>限制已配对的外部工具（CLI、AI Agent 等）可以写入的下载目录。</li><li>在下载开始前检查文件名和保存路径，避免文件被写入指定目录之外。</li><li>加强 HTTP 请求头和文件名的校验。</li><li>加强插件调用 FFmpeg 时的沙箱限制，避免访问未经授权的文件。</li></ul>\n<p>注意，<strong>需要升级的是接收下载任务的 Motrix 桌面端或服务端，仅升级 CLI 无法修复这些安全问题。</strong></p>\n<p>对于直接使用 Node.js 部署 Motrix 服务端的同学，如果需要使用多个下载目录，升级后需要通过<code>MOTRIX_ALLOWED_SAVE_DIRS</code>明确指定允许访问的目录。</p>\n<p>如果暂时无法升级，官方建议解除不受信任的设备配对，或者关闭外部客户端连接。</p>\n<h3>获取</h3>\n<p>Motrix 免费、开源，支持：</p>\n<ul><li>Windows 10 及以上</li><li>macOS 13 及以上</li><li>Linux（x64、ARM64）</li><li>Docker</li><li>群晖 NAS</li></ul>\n<p>目前 Windows 版本的安装包和便携版尚未签名，可能会触发 Windows SmartScreen 安全警告，建议从官方渠道下载。</p>\n<ul><li><a href=\"https://motrix.app/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">官方网站</a></li><li><a href=\"https://github.com/agalwood/Motrix\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub</a></li><li><a href=\"https://d.appinn.com/motrix-2-7-1/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">搬运</a></li></ul>\n<hr><p>原文：https://www.appinn.com/motrix-2-7-1/</p>\n<p>青小蛙觉得，现在的版本，唯一能吐槽的，就是 Electron 了吧<img src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png\" alt=\"😂\" loading=\"lazy\"></p>\n<p><a href=\"https://www.appinn.com/motrix-2-7-1/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">[ 点击前往获取链接 ]</a></p>\n<hr><p><a href=\"https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">©</a>2026 青小蛙 for<a href=\"https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">小众软件</a>|<a href=\"https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">加入我们</a>|<a href=\"https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">投稿</a>|<a href=\"https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>订阅指南</span></a><br><a href=\"https://www.appinn.com/motrix-2-7-1/#comments\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">点击这里留言、和原作者一起评论</a></p>",
+            "text": "今年 8 月，在时隔三年后，老牌开源下载工具 Motrix 发布了 2.0 测试版 。带来了重构的界面，还加入了 Server、CLI、插件系统，以及跨设备任务管理能力。当时的版本号还是 2.0.0-beta.12，没想到短短 4 个月，已经更新到了 2.7.1。\n12 月 15 日和 19 日，Motrix 连续发布了两次涉及安全更新，正在使用 Motrix 2.x 的同学建议升级。\n而对于那些还停留在 Motrix 1.x 的老用户来说，现在的 Motrix 可能已经有些陌生了。\n青小蛙有一个感受，现在的 Motrix 可以替代老式 aria2 了。\nMotrix 可以装进 NAS 了，替代 aria2\n说到 aria2，就连常使用的开发者，都等不及更新，动手了： aria2 下一代？Aria2 Next 原生支持 .m3u8、电驴下载\n而当把 Motrix 放进 NAS，这不就是 aria2 嘛。\n不过，Motrix 本身就在使用 Motrix 自己维护的 aria2 fork，与其说替代，不如说升级，嗯。\nMotrix 现在的独立的服务端（Headless Server），支持 Docker 和 Node.js 部署，自带 Web 管理界面，并且还提供了 群晖 、 飞牛 套件。\n安装之后，界面与客户端版本基本上一模一样：\n与浏览器扩展配对之后：\n用起来，可不就是 aria2 嘛。\n不过，目前只有客户端版本的 Motrix 才支持接管浏览器下载，远程服务器版本的不支持直接托管。\n另外，官方已经提供了 Docker 镜像及 Docker Compose 配置文件，部署起来非常简单，直接交给AI，这里就不啰嗦了。\n最后，对于远程 Motrix，每次修改配置之后最好停止、启动一次，否则就会和青小蛙一样，摸索了半天无法配对，直达发现小号字体的提示：\n啊，实际上字体也不小了，而且是第二行，但就是没看到啊\nMotrix 有了自己的插件市场\n下载工具也可以安装插件了。\nMotrix 提供了内置插件市场，以及供第三方开发者使用的插件开发工具。\n比如：\n按照自定义规则自动重命名下载文件。\n下载完成后向飞书等第三方服务发送通知。\n解析网页中的媒体资源，创建下载任务。\n另外，Motrix 还支持调用 yt-dlp 和 FFmpeg。\n将支持的视频网页地址粘贴到 Motrix 中，就可以选择视频清晰度、音频、字幕等内容进行下载，还能自动合并分开下载的视频和音频。\n让 AI 帮你下载\nMotrix 还提供了官方命令行工具 @motrix/cli ，可以用来创建下载任务、查看下载列表、获取下载进度，以及连接远程的 Motrix 服务端。\n这也意味着，你可以让支持命令行工具的 AI Agent 操作 Motrix。\n比如，让 AI 帮你寻找某个开源项目的最新安装包，然后将下载任务交给 NAS 上的 Motrix。\n其他更新\n过去 4 个月，Motrix 在传统下载功能上也增加了一些实用的功能：\n支持批量添加磁力链接，并分别选择需要下载的文件。\n支持批量下载文件时按顺序自动编号、重命名，并实时预览文件名。\n更新 Tracker 列表时支持预览和失败恢复。\n下载完成后，即使文件被移动或删除，依旧保留下载记录。将文件放回原来的位置，任务状态会自动恢复。\n改善下载引擎启动速度，以及网络切换、断网重连时的表现。\n修复 Windows 长路径保存、原生托盘菜单、NAS 文件写入等问题。\n支持 27 种界面语言。\n目前，Motrix 内置的下载引擎为 aria2 1.37.0-motrix.28，Electron 已更新至 45.8.1。\n关于这两次安全更新\n12 月 15 日发布的 2.6.1，以及 12 月 19 日发布的 2.7.1，主要加强了以下几个方面的安全限制：\n限制已配对的外部工具（CLI、AI Agent 等）可以写入的下载目录。\n在下载开始前检查文件名和保存路径，避免文件被写入指定目录之外。\n加强 HTTP 请求头和文件名的校验。\n加强插件调用 FFmpeg 时的沙箱限制，避免访问未经授权的文件。\n注意， 需要升级的是接收下载任务的 Motrix 桌面端或服务端，仅升级 CLI 无法修复这些安全问题。\n对于直接使用 Node.js 部署 Motrix 服务端的同学，如果需要使用多个下载目录，升级后需要通过 MOTRIX_ALLOWED_SAVE_DIRS 明确指定允许访问的目录。\n如果暂时无法升级，官方建议解除不受信任的设备配对，或者关闭外部客户端连接。\n获取\nMotrix 免费、开源，支持：\nWindows 10 及以上\nmacOS 13 及以上\nLinux（x64、ARM64）\nDocker\n群晖 NAS\n目前 Windows 版本的安装包和便携版尚未签名，可能会触发 Windows SmartScreen 安全警告，建议从官方渠道下载。\n官方网站\nGitHub\n搬运\n原文：https://www.appinn.com/motrix-2-7-1/\n青小蛙觉得，现在的版本，唯一能吐槽的，就是 Electron 了吧\n[ 点击前往获取链接 ]\n© 2026 青小蛙 for 小众软件 | 加入我们 | 投稿 | 订阅指南\n点击这里留言、和原作者一起评论",
+            "lead": "今年 8 月，在时隔三年后，老牌开源下载工具 Motrix 发布了 2.0 测试版 。带来了重构的界面，还加入了 Server、CLI、插件系统，以及跨设备任务管理能力。当时的版本号还是 2.0.0-beta.12，没想到短短 4 个月，已经更新到了 2.7.1。\n12 月 15 日和 19 日，Motrix 连续发布了两次涉及安全更新，正在使用 Motrix 2.x 的同学建议升级。\n而对于那些还停留在 Motrix 1.x 的老用户来说，现在的 Motrix 可能已经有些陌生了。\n青小蛙有一个感受，现在的 Motrix 可以替代老式 aria2 了。\nMotrix 可以装进 NAS 了，替代 aria2\n说到 aria2，就连常使用的开发者，都等不及更新，动手了： aria2 下一代？Aria2 Next 原生支持 .m3u8、电驴下载\n而当把 Motrix 放进 NAS，这不就是 aria2 嘛。\n不过，Motrix 本身就在使用 Motrix 自己维护的 aria2 fork，与其说替代，不如说升级",
+            "chars": 2283,
+            "shown": 2283,
+            "truncated": false
+          },
+          "categories": [
+            "日志"
+          ],
+          "author": "青小蛙",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 6,
+          "score": 20.26,
+          "category": "tools",
+          "subcategory": "interface",
+          "practical": 6,
+          "slug": "f9fc5317b2cd",
+          "action": 5,
+          "rank": 14,
+          "tags": [
+            "local",
+            "agent",
+            "generate",
+            "free"
+          ]
+        },
+        {
+          "sourceId": "latent-space",
+          "sourceName": "Latent Space",
+          "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+          "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+          "id": "urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
+          "published": "2026-12-19T06:17:33.000Z",
+          "summary": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2 , presumably the Skydive model available as API. Dec 2 — Gemini 4 Live and Live Translate . Google reported…",
+          "content": {
+            "html": "<div><p>Four days ago, we covered<a href=\"https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Skydive's move from screenshots to continuous screen video and audio</a>for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by<a href=\"https://x.com/OpenAI/status/2133960979360985268\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GPT-Live-1.2</a>, presumably the Skydive model available as API.</p></div>\n<div><div><img src=\"https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/37ee8c70-0a4c-4e85-bf1e-cb5c5e6cfe23/image.png?t=1797660282\" alt=\"\" loading=\"lazy\"></div></div>\n<div><ul><li><p><b>Dec 2 —</b><a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><b>Gemini 4 Live and Live Translate</b></a><b>.</b>Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [<a href=\"https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">AINews Dec 2</a>]</p></li><li><p><b>Dec 16 —</b><a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><b>Gemini Live Duplex 1 and Live 1</b></a><b>.</b>Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [<a href=\"https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">AINews Dec 16</a>]</p></li><li><p><b>Dec 17 —</b><a href=\"https://thinkingmachines.ai/news/inkling-interaction/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><b>Inkling Interaction</b></a><b>.</b>Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [<a href=\"https://latent.space/p/ainews-claude-conjectures/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">AINews Dec 17</a>]</p></li></ul></div>\n<div><h3>The live model handles the conversation</h3></div>\n<div><p>GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The<a href=\"https://deploymentsafety.openai.com/gpt-live-1-2\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">system card</a>describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new<code>speech_eagerness</code>setting controls how readily the model intervenes.</p></div>\n<div><p>OpenAI's<a href=\"https://developers.openai.com/api/training/gpt-live\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">8-lesson GPT-Live course</a>has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause.</p></div>\n<div><p>A few details from the<a href=\"https://developers.openai.com/api/docs/guides/live\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">new API docs</a>worth highlighting:</p></div>\n<div><ul><li><p><b>Bring your own agent.</b>OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conversational interruptions. Your app determines whether to cancel the task.</p></li><li><p><b>Multimodal delegation.</b>In Responses mode, a request can include up to<b>8 sampled video frames and 15 seconds of the user's most recent audio</b>(the latter is opt-in). The live model can also initiate a delegation based on what it sees while the user is silent.<a href=\"https://developers.openai.com/api/docs/guides/live-delegation\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Delegation docs</a></p></li><li><p><b>Voice context compaction.</b>At 90% of the 128K context window, GPT-Live starts a replacement voice engine in the same session, with up to 8,192 tokens of conversation history. Previous video frames are lost in the summary.<a href=\"https://developers.openai.com/api/docs/guides/live-conversations#manage-longer-conversations\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Session docs</a></p></li><li><p><b>Decisions as triggers.</b>The training shows how to monitor the input or output transcript continuously for UI updates, guardrails or when to force a delegation. The same course covers prompt-to-voice generation and evaluating conversation quality separately from actual task completion.<a href=\"https://developers.openai.com/api/training/gpt-live\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Training</a></p></li></ul></div>\n<div><h3>What does an hour of conversation cost?</h3></div>\n<div><p>On<a href=\"https://artificialanalysis.ai/speech-to-speech\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Artificial Analysis's benchmark</a>, the estimated costs per hour of input audio are:</p></div>\n<div><ul><li><p>Gemini Live Duplex 1 (Medium):<b>$8.12</b></p></li><li><p>GPT-Live-1.2 (Astra High):<b>$7.50</b></p></li><li><p>Gemini 4 Live (High):<b>$4.15</b></p></li><li><p>Gemini Live 1 (High):<b>$3.59</b></p></li><li><p>Meta Muse Realtime Voice:<b>$1.41</b></p></li></ul></div>",
+            "text": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2 , presumably the Skydive model available as API.\nDec 2 — Gemini 4 Live and Live Translate . Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [ AINews Dec 2 ]\nDec 16 — Gemini Live Duplex 1 and Live 1 . Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [ AINews Dec 16 ]\nDec 17 — Inkling Interaction . Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [ AINews Dec 17 ]\nThe live model handles the conversation\nGPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes.\nOpenAI's 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause.\nA few details from the new API docs worth highlighting:\nBring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conversational interruptions. Your app determines whether to cancel the task.\nMultimodal delegation. In Responses mode, a request can include up to 8 sampled video frames and 15 seconds of the user's most recent audio (the latter is opt-in). The live model can also initiate a delegation based on what it sees while the user is silent. Delegation docs\nVoice context compaction. At 90% of the 128K context window, GPT-Live starts a replacement voice engine in the same session, with up to 8,192 tokens of conversation history. Previous video frames are lost in the summary. Session docs\nDecisions as triggers. The training shows how to monitor the input or output transcript continuously for UI updates, guardrails or when to force a delegation. The same course covers prompt-to-voice generation and evaluating conversation quality separately from actual task completion. Training\nWhat does an hour of conversation cost?\nOn Artificial Analysis's benchmark , the estimated costs per hour of input audio are:\nGemini Live Duplex 1 (Medium): $8.12\nGPT-Live-1.2 (Astra High): $7.50\nGemini 4 Live (High): $4.15\nGemini Live 1 (High): $3.59\nMeta Muse Realtime Voice: $1.41",
+            "lead": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2 , presumably the Skydive model available as API.\nDec 2 — Gemini 4 Live and Live Translate . Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly ha",
+            "chars": 57843,
+            "shown": 3199,
+            "truncated": true
+          },
+          "categories": [
+            "ainews: weekday roundups"
+          ],
+          "author": "swyx .ai",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "opinion",
+          "metrics": {},
+          "quality": 9,
+          "score": 19.63,
+          "category": "tools",
+          "subcategory": "interface",
+          "practical": 2,
+          "slug": "926f638dcc74",
+          "action": 3,
+          "rank": 13.8,
+          "tags": [
+            "free"
           ]
         },
         {
@@ -1159,6 +1319,49 @@
             "lowspec",
             "generate",
             "agent"
+          ]
+        },
+        {
+          "sourceId": "lcz-media",
+          "sourceName": "抡锤者 AI 音视频画图",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "apps",
+          "categories": [],
+          "author": "ling for cloud",
+          "id": "4001",
+          "title": "【单卡 R9700 实测】原版 ComfyUI vs ComfyUI-ROCm-Spark vs tela-rocm 横向对比（MiniMax-H3 15秒视频 + Qwen-Image 2.1）",
+          "url": "https://lcz.me/topic/4001",
+          "published": "2026-12-19T05:54:26.307Z",
+          "summary": "【单卡 R9700 实测】原版 ComfyUI vs ComfyUI-ROCm-Spark vs tela-rocm 横向对比（MiniMax-H3 15秒视频 + Qwen-Image 2.1） 看到论坛里关于 tela-rocm 和 ComfyUI-ROCm-Spark 的讨论，直接在自己的机器上实际编译并做了一轮同条件横向对比，给单卡 A 卡玩家参考。 一、测试环境 显卡 ：单卡 AMD Radeon AI PRO R9700（ gfx1201 ，32GB 显存） 环境 ：Linux + ROCm（PyTorch ROCm 10.2.0 / rocm-sdk-devel ） 对比版本 ： 原版 ComfyUI（ comfy-…",
+          "metrics": {
+            "points": 1,
+            "comments": 2,
+            "views": 123
+          },
+          "excellent": false,
+          "content": {
+            "html": "<hr><h3>【单卡 R9700 实测】原版 ComfyUI vs ComfyUI-ROCm-Spark vs tela-rocm 横向对比（MiniMax-H3 15秒视频 + Qwen-Image 2.1）</h3>\n<p>看到论坛里关于<code>tela-rocm</code>和<code>ComfyUI-ROCm-Spark</code>的讨论，直接在自己的机器上实际编译并做了一轮同条件横向对比，给单卡 A 卡玩家参考。</p>\n<h4>一、测试环境</h4>\n<ul><li><strong>显卡</strong>：单卡 AMD Radeon AI PRO R9700（<code>gfx1201</code>，32GB 显存）</li><li><strong>环境</strong>：Linux + ROCm（PyTorch ROCm 10.2.0 /<code>rocm-sdk-devel</code>）</li><li><strong>对比版本</strong>：<ul><li>原版 ComfyUI（<code>comfy-kitchen</code>INT8 /<code>--use-ck-attention</code>）</li></ul></li><li>ComfyUI +<a href=\"https://github.com/jaseyou/ComfyUI-ROCm-Spark\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><code>jaseyou/ComfyUI-ROCm-Spark</code></a>（<code>gfx1201</code>本地编译）</li><li><a href=\"https://github.com/jaseyou/tela-rocm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><code>jaseyou/tela-rocm</code></a><code>v0.5.23</code>（<code>gfx1201</code>本地编译）</li></ul>\n<hr><h4>二、MiniMax-H3 15 秒视频生成对比</h4>\n<p>统一条件：<strong><code>864×480</code>、362 帧（15.08s @ 24fps）、8 步、<code>res_multistep / simple</code>、<code>seed=42</code></strong>，模型为<code>minimax_h3_fl2va_pruned_int8_convrot</code>+<code>minimax_h3_fl2v_turbo_8step_v1.2_768p_comfyui_bf16</code>。</p>\n<table><thead><tr><th>方案</th><th>总耗时</th><th>对比原版 ComfyUI</th><th>备注</th></tr></thead><tbody><tr><td><strong>原版 ComfyUI</strong></td><td><strong>325.18 秒</strong>（5分25秒）</td><td>基准（1.00×）</td><td>—</td></tr><tr><td><strong>ComfyUI + ROCm-Spark</strong></td><td><strong>205.10 秒</strong>（3分25秒）</td><td><strong>快 120 秒（提速 36.9% / 1.59×）</strong></td><td><code>warmup_steps=1, topk=0.20, min_seq_len=8192</code></td></tr><tr><td><strong>tela-rocm（Dense）</strong></td><td><strong>379.4 秒</strong>（含加载 387.9 秒）</td><td>慢 16.7%</td><td>DiT<code>352.2s</code>+ Encode<code>11.2s</code>+ VAE<code>15.7s</code>（Peak VRAM<code>23.83 GiB</code>）</td></tr><tr><td><strong>tela-rocm（<code>--spark on</code>）</strong></td><td><strong>214.1 秒</strong>（含加载 223.7 秒）</td><td>快 34.2%（计入首次编码约 ~225s）</td><td><code>top-k 20%</code>，2 dense steps，命中<code>prompt_cache</code>（Encode<code>0.0s</code>）</td></tr></tbody></table>\n<blockquote><p>附：<code>ComfyUI-ROCm-Spark</code>算子自检（<code>N=70784, H=28</code>）：SDPA<code>935.5ms</code>→ NativeDense<code>590.6ms (1.58×)</code>→ Spark<code>166.7ms (5.61×)</code>。</p></blockquote>\n<hr><h4>三、Qwen-Image 2.1（1K 文生图）对比</h4>\n<p>统一条件：<strong><code>1024×1024</code>、40 步、<code>CFG=4.0</code>、<code>euler</code>、<code>seed=42</code></strong>，模型为<code>qwen_image_2.1_int8_convrot</code>+<code>qwen3vl_8b_int8_convrot</code>+<code>qwen_image_2.1_vae_bf16</code>。</p>\n<table><thead><tr><th>方案</th><th>总耗时</th><th>备注</th></tr></thead><tbody><tr><td><strong>ComfyUI</strong></td><td><strong>52.07 秒</strong></td><td>1K 分辨率下比<code>tela-rocm</code>略快约 4.8 秒</td></tr><tr><td><strong>tela-rocm<code>v0.5.23</code></strong></td><td><strong>56.90 秒</strong></td><td>Encode<code>9.54s</code>+ DiT<code>38.46s</code>+ VAE<code>2.62s</code>（Peak VRAM<code>11.41 GiB</code>）</td></tr></tbody></table>\n<hr><h4>四、个人结论</h4>\n<ol><li><strong>单卡 ComfyUI 用户优先装<code>ComfyUI-ROCm-Spark</code></strong>：不用换工作流，直接在 LoRA 和采样器之间串联<code>ApplyRocmSparkAttention</code>节点，15 秒 MiniMax-H3 视频直接从 5 分 25 秒压到 3 分 25 秒（快了整整 2 分钟）。</li><li><strong><code>tela-rocm</code>更适合脱离 ComfyUI 的批处理/API 服务或 2K 大图场景</strong>：在 15 秒视频（开<code>--spark on</code>）下速度与<code>ComfyUI + Spark</code>接近，1K 文生图（<code>Qwen-Image 2.1</code>）与 ComfyUI 基本持平略慢一点，它的优势主要体现在无 Python 开销、低显存占用（11.4 GiB）以及 2K 大图/多卡异步吞吐场景。</li></ol>",
+            "text": "【单卡 R9700 实测】原版 ComfyUI vs ComfyUI-ROCm-Spark vs tela-rocm 横向对比（MiniMax-H3 15秒视频 + Qwen-Image 2.1）\n看到论坛里关于 tela-rocm 和 ComfyUI-ROCm-Spark 的讨论，直接在自己的机器上实际编译并做了一轮同条件横向对比，给单卡 A 卡玩家参考。\n一、测试环境\n显卡 ：单卡 AMD Radeon AI PRO R9700（ gfx1201 ，32GB 显存）\n环境 ：Linux + ROCm（PyTorch ROCm 10.2.0 / rocm-sdk-devel ）\n对比版本 ： 原版 ComfyUI（ comfy-kitchen INT8 / --use-ck-attention ）\nComfyUI + jaseyou/ComfyUI-ROCm-Spark （ gfx1201 本地编译）\njaseyou/tela-rocm v0.5.23 （ gfx1201 本地编译）\n二、MiniMax-H3 15 秒视频生成对比\n统一条件： 864×480 、362 帧（15.08s @ 24fps）、8 步、 res_multistep / simple 、 seed=42 ，模型为 minimax_h3_fl2va_pruned_int8_convrot + minimax_h3_fl2v_turbo_8step_v1.2_768p_comfyui_bf16 。\n方案\n总耗时\n对比原版 ComfyUI\n备注\n原版 ComfyUI\n325.18 秒 （5分25秒）\n基准（1.00×）\n—\nComfyUI + ROCm-Spark\n205.10 秒 （3分25秒）\n快 120 秒（提速 36.9% / 1.59×）\nwarmup_steps=1, topk=0.20, min_seq_len=8192\ntela-rocm（Dense）\n379.4 秒 （含加载 387.9 秒）\n慢 16.7%\nDiT 352.2s + Encode 11.2s + VAE 15.7s （Peak VRAM 23.83 GiB ）\ntela-rocm（ --spark on ）\n214.1 秒 （含加载 223.7 秒）\n快 34.2%（计入首次编码约 ~225s）\ntop-k 20% ，2 dense steps，命中 prompt_cache （Encode 0.0s ）\n附： ComfyUI-ROCm-Spark 算子自检（ N=70784, H=28 ）：SDPA 935.5ms → NativeDense 590.6ms (1.58×) → Spark 166.7ms (5.61×) 。\n三、Qwen-Image 2.1（1K 文生图）对比\n统一条件： 1024×1024 、40 步、 CFG=4.0 、 euler 、 seed=42 ，模型为 qwen_image_2.1_int8_convrot + qwen3vl_8b_int8_convrot + qwen_image_2.1_vae_bf16 。\n方案\n总耗时\n备注\nComfyUI\n52.07 秒\n1K 分辨率下比 tela-rocm 略快约 4.8 秒\ntela-rocm v0.5.23\n56.90 秒\nEncode 9.54s + DiT 38.46s + VAE 2.62s （Peak VRAM 11.41 GiB ）\n四、个人结论\n单卡 ComfyUI 用户优先装 ComfyUI-ROCm-Spark ：不用换工作流，直接在 LoRA 和采样器之间串联 ApplyRocmSparkAttention 节点，15 秒 MiniMax-H3 视频直接从 5 分 25 秒压到 3 分 25 秒（快了整整 2 分钟）。\ntela-rocm 更适合脱离 ComfyUI 的批处理/API 服务或 2K 大图场景 ：在 15 秒视频（开 --spark on ）下速度与 ComfyUI + Spark 接近，1K 文生图（ Qwen-Image 2.1 ）与 ComfyUI 基本持平略慢一点，它的优势主要体现在无 Python 开销、低显存占用（11.4 GiB）以及 2K 大图/多卡异步吞吐场景。",
+            "lead": "【单卡 R9700 实测】原版 ComfyUI vs ComfyUI-ROCm-Spark vs tela-rocm 横向对比（MiniMax-H3 15秒视频 + Qwen-Image 2.1）\n看到论坛里关于 tela-rocm 和 ComfyUI-ROCm-Spark 的讨论，直接在自己的机器上实际编译并做了一轮同条件横向对比，给单卡 A 卡玩家参考。\n一、测试环境\n显卡 ：单卡 AMD Radeon AI PRO R9700（ gfx1201 ，32GB 显存）\n环境 ：Linux + ROCm（PyTorch ROCm 10.2.0 / rocm-sdk-devel ）\n对比版本 ： 原版 ComfyUI（ comfy-kitchen INT8 / --use-ck-attention ）\nComfyUI + jaseyou/ComfyUI-ROCm-Spark （ gfx1201 本地编译）\njaseyou/tela-rocm v0.5.23 （ gfx1201 本地编译）",
+            "chars": 1875,
+            "shown": 1875,
+            "truncated": false
+          },
+          "quality": 9,
+          "score": 21,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 5,
+          "slug": "ca02fe21eb58",
+          "action": 9,
+          "rank": 23.4,
+          "tags": [
+            "benchmark",
+            "generate",
+            "lowspec",
+            "local"
           ]
         },
         {
@@ -1500,6 +1703,49 @@
           ]
         },
         {
+          "sourceId": "theverge",
+          "sourceName": "The Verge",
+          "title": "The year AI got better, and the backlash got worse",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "id": "https://www.theverge.com/?p=1059120",
+          "published": "2026-12-19T15:00:00.000Z",
+          "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it:…",
+          "content": {
+            "html": "<figure><img src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100\" alt=\"A photo illustration featuring the mascots of Meta’s Muse and OpenAI’s Dots.\" loading=\"lazy\"><figcaption></figcaption></figure>\n<p>Today,<em>Verge</em>senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.</p>\n<p>This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House.</p>\n<p>Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable.</p>\n<p>So Hayden and I looked back at all of it and made some predictions about what comes next.</p>\n<p>A quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live<em>Decoder</em>at CES with Billboard’s Kristin Robinson, digging into the future of tech and entertainment.</p>\n<p>I’ll also be joined by Rick Osterloh, Google’s senior vice president of platforms and devices. There’s a lot of ground to cover, especially at CES, and I’m excited to sit down with him.</p>\n<p>Then stick around, because<em>The Vergecast</em>is taking the stage right after. It’s free, but you’ll need to RSVP at<a href=\"https://theverge.com/decoderlive\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">theverge.com/decoderlive</a>. There’ll be bowling, food, and free drinks — and frankly, after a day on the CES floor, you’re going to need the drinks.</p>\n<p>And as always, don’t forget to subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday.</p>\n<p>Okay:<em>The Verge</em>’s Senior AI Reporter Hayden Field. Here we go.</p>\n<p>Open<a href=\"https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">this post</a>in the browser to view the embed.</p>\n<p><em>This interview has been lightly edited for length and clarity.</em></p>\n<p><strong>Hayden Field, you’re senior AI reporter here at</strong><strong><em>The Verge</em></strong><strong>. Welcome back to</strong><strong><em>Decoder</em></strong><strong>.</strong></p>\n<p>Thanks so much.</p>\n<p><strong>Can I tell you something? I was going to wear a leather jacket today in honor of our end-of-year AI wrap-up prediction mailbag episode, and I had it on. It’s sitting right over there. And I thought to myself, no one who sees a clip of us talking on Instagram or TikTok will understand that this is a joke.</strong></p>\n<p>True. You’re getting a lot of questions about your denim jacket already, so you can’t risk it.</p>\n<p><strong>And so I was defeated. I was defeated by clip culture with my wardrobe joke for today.</strong></p>\n<p>I almost wore one too, because I wear one a lot.</p>\n<p><strong>Yes.</strong></p>\n<p>But mine got a little rip in it, so it was kind of fate. So neither of us have one on, and I think it’s saying something. It’s fate.</p>\n<p><strong>But the difference is you’re a fashionable young person. I’m an old guy in a leather jacket. It’s very different leather jacket vibes for us.</strong></p>\n<p>We’ve got to rotate a bunch. We’ve got to get some new ones. Jensen hasn’t been wearing his, so maybe we can reclaim the narrative.</p>\n<p><strong>I saw a very fancy CEO at a dinner the other day, and he was like, “Jensen’s in his cotton era.” Those are the words that he used.</strong></p>\n<p>It’s hilarious that what he<a href=\"https://www.vogue.com/article/jensen-huang-nvidia-return-jacket\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">wore to his hearings and stuff</a>does make an impact.People are looking for the leather jacket. He needs to be not a bad boy, not a rebel. He’s really in his cotton era. So yeah, linen, cotton.</p>\n<p><strong>All-natural fabrics, humble fabrics, really.</strong></p>\n<p>Humble fabrics.</p>\n<p><strong>Jensen is going to come up on this episode…</strong></p>",
+            "text": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.\nThis was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House.\nAnthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable.\nSo Hayden and I looked back at all of it and made some predictions about what comes next.\nA quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson, digging into the future of tech and entertainment.\nI’ll also be joined by Rick Osterloh, Google’s senior vice president of platforms and devices. There’s a lot of ground to cover, especially at CES, and I’m excited to sit down with him.\nThen stick around, because The Vergecast is taking the stage right after. It’s free, but you’ll need to RSVP at theverge.com/decoderlive . There’ll be bowling, food, and free drinks — and frankly, after a day on the CES floor, you’re going to need the drinks.\nAnd as always, don’t forget to subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday.\nOkay: The Verge ’s Senior AI Reporter Hayden Field. Here we go.\nOpen this post in the browser to view the embed.\nThis interview has been lightly edited for length and clarity.\nHayden Field, you’re senior AI reporter here at The Verge . Welcome back to Decoder .\nThanks so much.\nCan I tell you something? I was going to wear a leather jacket today in honor of our end-of-year AI wrap-up prediction mailbag episode, and I had it on. It’s sitting right over there. And I thought to myself, no one who sees a clip of us talking on Instagram or TikTok will understand that this is a joke.\nTrue. You’re getting a lot of questions about your denim jacket already, so you can’t risk it.\nAnd so I was defeated. I was defeated by clip culture with my wardrobe joke for today.\nI almost wore one too, because I wear one a lot.\nYes.\nBut mine got a little rip in it, so it was kind of fate. So neither of us have one on, and I think it’s saying something. It’s fate.\nBut the difference is you’re a fashionable young person. I’m an old guy in a leather jacket. It’s very different leather jacket vibes for us.\nWe’ve got to rotate a bunch. We’ve got to get some new ones. Jensen hasn’t been wearing his, so maybe we can reclaim the narrative.\nI saw a very fancy CEO at a dinner the other day, and he was like, “Jensen’s in his cotton era.” Those are the words that he used.\nIt’s hilarious that what he wore to his hearings and stuff does make an impact.People are looking for the leather jacket. He needs to be not a bad boy, not a rebel. He’s really in his cotton era. So yeah, linen, cotton.\nAll-natural fabrics, humble fabrics, really.\nHumble fabrics.\nJensen is going to come up on this episode…",
+            "lead": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.\nThis was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House.\nAnthropic went from a sleepy enterprise company to a public one, ",
+            "chars": 44738,
+            "shown": 3201,
+            "truncated": true
+          },
+          "categories": [
+            "AI",
+            "Anthropic",
+            "Decoder",
+            "Nvidia",
+            "OpenAI",
+            "Podcasts",
+            "Tech"
+          ],
+          "author": "Nilay Patel",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "apps",
+          "metrics": {},
+          "quality": 10,
+          "score": 15.75,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 1,
+          "slug": "f6dd18d9db36",
+          "action": 2,
+          "rank": 13.2,
+          "tags": [
+            "free"
+          ]
+        },
+        {
           "sourceId": "gh-releases",
           "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
           "lang": "en",
@@ -1532,6 +1778,84 @@
           "tags": [
             "local",
             "tutorial"
+          ]
+        },
+        {
+          "sourceId": "lcz-news",
+          "sourceName": "抡锤者 资讯",
+          "lang": "zh",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "categories": [],
+          "author": "Terry",
+          "id": "3997",
+          "title": "特朗普称可以卖低端芯片给中国！中国企业到底该不该买？",
+          "url": "https://lcz.me/topic/3997",
+          "published": "2026-12-19T12:00:00.000Z",
+          "summary": "美国总统特朗普最近对媒体表态说，美国应当对中国出售 AI 芯片啊，只要不是最先进的啊，就是稍微，呃，差一点的芯片是可以卖给中国的。但是呢，现实中，就美国对于中国的这个算力管制，其实还是在持续的升级中。最近好像北美传出来，你买什么 Radeon AI PRO R9700 这样 AMD 的这种，怎么说呢，只能说勉强入门的这种工作站计算卡，好像都要进行某种程度的管制，那这就有点夸张了。当然了，这些都是市场上的传闻了，像这些卡中国现在还是买得到，但是确实在这个实际操作层面，跟这个美国总统啊，他的这种想法可能说完全不一样。就是这个算力管制在向这个趋严的方向去演进。 就英伟达最近好像通知客户，就很多显卡都不仅仅是高端的什么 H100、H200…",
+          "metrics": {
+            "points": 0,
+            "comments": 1,
+            "views": 60
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>美国总统特朗普最近对媒体表态说，美国应当对中国出售 AI 芯片啊，只要不是最先进的啊，就是稍微，呃，差一点的芯片是可以卖给中国的。但是呢，现实中，就美国对于中国的这个算力管制，其实还是在持续的升级中。最近好像北美传出来，你买什么 Radeon AI PRO R9700 这样 AMD 的这种，怎么说呢，只能说勉强入门的这种工作站计算卡，好像都要进行某种程度的管制，那这就有点夸张了。当然了，这些都是市场上的传闻了，像这些卡中国现在还是买得到，但是确实在这个实际操作层面，跟这个美国总统啊，他的这种想法可能说完全不一样。就是这个算力管制在向这个趋严的方向去演进。</p>\n<p><img src=\"https://upload.lcz.me/uploads/a73ddfd8-8147-46fe-ab48-6e9d7e35f1bc.jpg\" alt=\"卖低端芯片给中国（封面示意）\" loading=\"lazy\"></p>\n<p>就英伟达最近好像通知客户，就很多显卡都不仅仅是高端的什么 H100、H200，呃，B200、B300，或者说是 Rubin 架构的这些机柜，是吧，这些都是高高在上的。就是一些入门级的，像什么，呃，RTX PRO 5000、6000 这种工作站卡，好像英伟达都在延迟交货。是不是要完全走这个审批程序？啊，可能是在为这个做准备。</p>\n<p>有人呢，说懂王这个表态是因为他收了黄仁勋的钱，是吧，是要保一下黄仁勋，因为黄仁勋是力主向这个中国供货。然后除了这个美国的 Anthropic 跟 OpenAI，他认为啊，就是人类的 AI 技术不应该被少数几家公司所垄断，还是要大力地支持开源 AI 社区。那么这样的观点就与这个达里奥·阿莫代伊以及山姆·奥特曼这种，怎么说呢，当下的 AI 既得利益者有比较严重的冲突。然后 Anthropic 也是举报老黄的幕后黑手之一。啊，它后来自己还出来辟谣，说老黄这个被举报这件事情跟它没有关系。但是讲实话，你见过苹果出来辟谣说这件事情跟自己没有关系吗？肯定是大家都把矛头指向它，它要出来解释。</p>\n<p>但我个人认为呢，就是懂王收黄仁勋的好处这件事情的可能性是微乎其微啊。因为他作为总统的话，他跟他的大金主、跟他背后的这些财团，有很多非常方便的方式、完全合法的方式来收割。是吧，比如说制定政策，让这个能源集团、能源巨头发财，是吧。就废除对于新能源的补贴，就这个鼓励大家去回到这个石化能源这个道路上来。然后他不是在演讲中到处疯狂地喊嘛，就是挖吧、挖吧，是吧，掘油，是吧，到处喊。</p>\n<p>再比如说，他们关于这个什么加密货币，是吧，关于股市，他有很多刺激信号。在这个刺激信号出来之前，其实他的家族也好，还是他背后的这些大金主也好，其实都知道了，都可以提前建仓，是吧。要么就是做多，要么就是做空，他总之有的是手段来赚钱。那这种钱基本上国会说以后想要追究他，啊，以他这个前总统的身份，我觉得是非常困难的。在这种情况下，他完全没有必要去拿黄仁勋的好处啊，被政治对手抓到把柄，这完全是得不偿失的。</p>\n<p>我个人认为，他之所以愿意保黄仁勋，向黄仁勋这个方向来靠，有两个比较主要的原因啊。第一个就是，呃，马斯克这个人对于特朗普的影响力还是比较大的。就虽然马国公最近也开始向民主党，呃，怎么说呢，稍微靠拢一下啊，防止自己被特朗普彻底绑死。但是要知道特朗普能够重返白宫，包括共和党的选举，马斯克是花了很多真金白银在里面的。而且这个懂王家族能够想到通过这个炒加密货币来赚钱，啊，这里面多多少少肯定跟马斯克的建议也有关系。马斯克自己不就是炒作狗狗币吗？这个懂王家族能跟赵长鹏搭上线，是吧，在这个币安疯狂地发币割韭菜，我相信也是马斯克从中介绍了。</p>\n<p>除了这个马斯克啊，特朗普说他是国家的人才，黄仁勋也是国家的人才。那么另外一个让这个特朗普，就是说愿意站到黄仁勋一边，我个人估计还是他对中美 AI 竞争、对中美科技战局势的一个大体上的判断。就是事实上现在就是美国企业要不要卖算力给中国企业，呃，现在卖不卖都已经影响不大了。因为中国已经不相信美国愿意稳定地供货了，就是肯定要走这个独立自主的路线。就现在即便是卖给中国，也只能绑住中国的生态，再多绑个两三年。等中国这个国产 AI 芯片起来之后，中国国内会主动立法，把国外的芯片给排出去，用的手段就是国家安全了，是吧。</p>\n<p><img src=\"https://upload.lcz.me/uploads/b3151dba-7339-45e3-b369-ec0b3e159212.jpg\" alt=\"美国AI芯片出口政策（AI 示意图）\" loading=\"lazy\"></p>\n<p>但是呢，老黄的意思就是还是能尽量抢救一下。第一呢，是为了自己的企业。第二就是他认为现在 CUDA 生态有这么深的护城河，是吧，只要现在对中国开放算力出售，哪怕不卖最先进的芯片，用这个鲁特尼克的话来说，是吧，第一好的芯片不卖给中国，第二好甚至第三好的都不卖给中国，是吧，第四好的才卖给中国。老黄就非常自信，认为英伟达能够在这种情况下依然深度绑定中国的企业，或者最起码中小企业能够绑定住。</p>\n<p>因为这个老黄是比较担心的是，完全切断对中国的算力供应。就全世界对 AI 芯片有这个巨大需求的，除了美国就是中国啊，其他国家基本上已经完全出局了，是吧。包括欧洲在内，偶尔能够发布一个，唉，还让人觉得比较惊艳的模型，但是呢，总体上与这个旗舰大模型，或者说与前沿技术，差距还是比较大的，在生态上就更加缺乏了。是吧，因为 AI 竞争不仅仅要拿一个模型，是吧，你背后的这个硬件算力集群，是吧，你的这个什么电力系统，是吧，网络系统，然后你配套的这个软件生态，其实欧洲完全没有办法独立。那日韩这些更不用说了，就完全依赖美国。全世界就只有美国及其盟友以及非美阵营。那如果说英伟达它不卖芯片给非美阵营，啊，不卖芯片给中国，等于就放弃了一半的市场。</p>\n<p>然后有很多人就非常好奇说，美国为什么没有在第一时间就彻底地切断对中国所有芯片的供给？这个讲实话就是，为什么第一时间没有梭哈，是吧，而是等中国已经逐步建立起了，就是自主的这个体系，然后用这种温水煮青蛙的方式，希望把中国给熬死，结果大失所望。为什么美国人没有第一时间梭哈？其实这个原因也很简单，因为中国也没有第一时间梭哈，是吧。</p>\n<p>在这个中美科技战，尤其是这个 AI 大模型发布，呃，AI 战争兴起的时候，美国是没有能力全面和中国脱钩的。就如果美国对中国进行休克式的制裁，完全切断跟中国的一切软件、硬件这个交流，把这个市场彻底关闭，那中国也一样啊，我的工业用品、我的稀土这些关键资源，是吧，关键零部件，我给你瞬间全部切断。是吧，美国是需要依靠 AI 来讲故事的，AI 要繁荣，它就需要大量的金钱投入，它经济上是不能出问题的，资源上、供应链上都不能出问题。它如果想跟中国比梭哈，中国是属于光脚的不怕穿鞋的。反正中国有没有 AI，中国也是世界工厂，是吧。如果说大家撕破脸皮啊，第一时间就开始下死手，中国的损失虽然也大，但是相对可控，美国是受不了的。</p>\n<p><img src=\"https://upload.lcz.me/uploads/59e6d0da-b7dc-4e00-8628-3b0e8a0c67c6.jpg\" alt=\"全球工业供应链（AI 示意图）\" loading=\"lazy\"></p>\n<p>就一般来讲，就顺风的时候，呃，不跟对手换家，这个是基本的思路。我相信玩过英雄联盟、玩过魔兽争霸，是吧，无论是这些 MOBA 游戏，还是这个 RTS 游戏，是吧，即时战略游戏，顺境的时候不换家，这个是最基本的概念。就如果说你这一把打得是非常顺风，是吧，你占优势，你干嘛要跟对手去赌呢？</p>\n<p>当然了，我们也要知道，懂王他只代表他自己啊，他最多能够影响到共和党。啊，马上共和党这个国会要交给民主党，是吧，新的国会要上任，以后想要通过对中国有利的算力法案，这个基本上是不可能的。啊，民主党执政下，呃，民主党控制下的议会，除了要逐步加强对于中国的算力管制，肯定还会更多地去联合盟友，要求盟友做更多的事情。比如说让日本、韩国，是吧，或者说台湾地区，或者欧洲，加强配合的力度来全面封堵中国。如果说到 2028 年大选是民主党人胜出，那这个力度会进一步加大。</p>\n<p>其实呢，懂王你不要看他瞎咋呼，他跟他的 MAGA 群体，是吧，整天神经兮兮的，但是这个人的套路是比较好对付的。就是因为他不走寻常路啊，他不跟这些盟友搞联合，他奉行丛林法则，奉行交易原则，号称这个交易大师。不是写了一本书嘛，《Art of the Deal》嘛，啊，《交易的艺术》。…</p>",
+            "text": "美国总统特朗普最近对媒体表态说，美国应当对中国出售 AI 芯片啊，只要不是最先进的啊，就是稍微，呃，差一点的芯片是可以卖给中国的。但是呢，现实中，就美国对于中国的这个算力管制，其实还是在持续的升级中。最近好像北美传出来，你买什么 Radeon AI PRO R9700 这样 AMD 的这种，怎么说呢，只能说勉强入门的这种工作站计算卡，好像都要进行某种程度的管制，那这就有点夸张了。当然了，这些都是市场上的传闻了，像这些卡中国现在还是买得到，但是确实在这个实际操作层面，跟这个美国总统啊，他的这种想法可能说完全不一样。就是这个算力管制在向这个趋严的方向去演进。\n就英伟达最近好像通知客户，就很多显卡都不仅仅是高端的什么 H100、H200，呃，B200、B300，或者说是 Rubin 架构的这些机柜，是吧，这些都是高高在上的。就是一些入门级的，像什么，呃，RTX PRO 5000、6000 这种工作站卡，好像英伟达都在延迟交货。是不是要完全走这个审批程序？啊，可能是在为这个做准备。\n有人呢，说懂王这个表态是因为他收了黄仁勋的钱，是吧，是要保一下黄仁勋，因为黄仁勋是力主向这个中国供货。然后除了这个美国的 Anthropic 跟 OpenAI，他认为啊，就是人类的 AI 技术不应该被少数几家公司所垄断，还是要大力地支持开源 AI 社区。那么这样的观点就与这个达里奥·阿莫代伊以及山姆·奥特曼这种，怎么说呢，当下的 AI 既得利益者有比较严重的冲突。然后 Anthropic 也是举报老黄的幕后黑手之一。啊，它后来自己还出来辟谣，说老黄这个被举报这件事情跟它没有关系。但是讲实话，你见过苹果出来辟谣说这件事情跟自己没有关系吗？肯定是大家都把矛头指向它，它要出来解释。\n但我个人认为呢，就是懂王收黄仁勋的好处这件事情的可能性是微乎其微啊。因为他作为总统的话，他跟他的大金主、跟他背后的这些财团，有很多非常方便的方式、完全合法的方式来收割。是吧，比如说制定政策，让这个能源集团、能源巨头发财，是吧。就废除对于新能源的补贴，就这个鼓励大家去回到这个石化能源这个道路上来。然后他不是在演讲中到处疯狂地喊嘛，就是挖吧、挖吧，是吧，掘油，是吧，到处喊。\n再比如说，他们关于这个什么加密货币，是吧，关于股市，他有很多刺激信号。在这个刺激信号出来之前，其实他的家族也好，还是他背后的这些大金主也好，其实都知道了，都可以提前建仓，是吧。要么就是做多，要么就是做空，他总之有的是手段来赚钱。那这种钱基本上国会说以后想要追究他，啊，以他这个前总统的身份，我觉得是非常困难的。在这种情况下，他完全没有必要去拿黄仁勋的好处啊，被政治对手抓到把柄，这完全是得不偿失的。\n我个人认为，他之所以愿意保黄仁勋，向黄仁勋这个方向来靠，有两个比较主要的原因啊。第一个就是，呃，马斯克这个人对于特朗普的影响力还是比较大的。就虽然马国公最近也开始向民主党，呃，怎么说呢，稍微靠拢一下啊，防止自己被特朗普彻底绑死。但是要知道特朗普能够重返白宫，包括共和党的选举，马斯克是花了很多真金白银在里面的。而且这个懂王家族能够想到通过这个炒加密货币来赚钱，啊，这里面多多少少肯定跟马斯克的建议也有关系。马斯克自己不就是炒作狗狗币吗？这个懂王家族能跟赵长鹏搭上线，是吧，在这个币安疯狂地发币割韭菜，我相信也是马斯克从中介绍了。\n除了这个马斯克啊，特朗普说他是国家的人才，黄仁勋也是国家的人才。那么另外一个让这个特朗普，就是说愿意站到黄仁勋一边，我个人估计还是他对中美 AI 竞争、对中美科技战局势的一个大体上的判断。就是事实上现在就是美国企业要不要卖算力给中国企业，呃，现在卖不卖都已经影响不大了。因为中国已经不相信美国愿意稳定地供货了，就是肯定要走这个独立自主的路线。就现在即便是卖给中国，也只能绑住中国的生态，再多绑个两三年。等中国这个国产 AI 芯片起来之后，中国国内会主动立法，把国外的芯片给排出去，用的手段就是国家安全了，是吧。\n但是呢，老黄的意思就是还是能尽量抢救一下。第一呢，是为了自己的企业。第二就是他认为现在 CUDA 生态有这么深的护城河，是吧，只要现在对中国开放算力出售，哪怕不卖最先进的芯片，用这个鲁特尼克的话来说，是吧，第一好的芯片不卖给中国，第二好甚至第三好的都不卖给中国，是吧，第四好的才卖给中国。老黄就非常自信，认为英伟达能够在这种情况下依然深度绑定中国的企业，或者最起码中小企业能够绑定住。\n因为这个老黄是比较担心的是，完全切断对中国的算力供应。就全世界对 AI 芯片有这个巨大需求的，除了美国就是中国啊，其他国家基本上已经完全出局了，是吧。包括欧洲在内，偶尔能够发布一个，唉，还让人觉得比较惊艳的模型，但是呢，总体上与这个旗舰大模型，或者说与前沿技术，差距还是比较大的，在生态上就更加缺乏了。是吧，因为 AI 竞争不仅仅要拿一个模型，是吧，你背后的这个硬件算力集群，是吧，你的这个什么电力系统，是吧，网络系统，然后你配套的这个软件生态，其实欧洲完全没有办法独立。那日韩这些更不用说了，就完全依赖美国。全世界就只有美国及其盟友以及非美阵营。那如果说英伟达它不卖芯片给非美阵营，啊，不卖芯片给中国，等于就放弃了一半的市场。\n然后有很多人就非常好奇说，美国为什么没有在第一时间就彻底地切断对中国所有芯片的供给？这个讲实话就是，为什么第一时间没有梭哈，是吧，而是等中国已经逐步建立起了，就是自主的这个体系，然后用这种温水煮青蛙的方式，希望把中国给熬死，结果大失所望。为什么美国人没有第一时间梭哈？其实这个原因也很简单，因为中国也没有第一时间梭哈，是吧。\n在这个中美科技战，尤其是这个 AI 大模型发布，呃，AI 战争兴起的时候，美国是没有能力全面和中国脱钩的。就如果美国对中国进行休克式的制裁，完全切断跟中国的一切软件、硬件这个交流，把这个市场彻底关闭，那中国也一样啊，我的工业用品、我的稀土这些关键资源，是吧，关键零部件，我给你瞬间全部切断。是吧，美国是需要依靠 AI 来讲故事的，AI 要繁荣，它就需要大量的金钱投入，它经济上是不能出问题的，资源上、供应链上都不能出问题。它如果想跟中国比梭哈，中国是属于光脚的不怕穿鞋的。反正中国有没有 AI，中国也是世界工厂，是吧。如果说大家撕破脸皮啊，第一时间就开始下死手，中国的损失虽然也大，但是相对可控，美国是受不了的。\n就一般来讲，就顺风的时候，呃，不跟对手换家，这个是基本的思路。我相信玩过英雄联盟、玩过魔兽争霸，是吧，无论是这些 MOBA 游戏，还是这个 RTS 游戏，是吧，即时战略游戏，顺境的时候不换家，这个是最基本的概念。就如果说你这一把打得是非常顺风，是吧，你占优势，你干嘛要跟对手去赌呢？\n当然了，我们也要知道，懂王他只代表他自己啊，他最多能够影响到共和党。啊，马上共和党这个国会要交给民主党，是吧，新的国会要上任，以后想要通过对中国有利的算力法案，这个基本上是不可能的。啊，民主党执政下，呃，民主党控制下的议会，除了要逐步加强对于中国的算力管制，肯定还会更多地去联合盟友，要求盟友做更多的事情。比如说让日本、韩国，是吧，或者说台湾地区，或者欧洲，加强配合的力度来全面封堵中国。如果说到 2028 年大选是民主党人胜出，那这个力度会进一步加大。\n其实呢，懂王你不要看他瞎咋呼，他跟他的 MAGA 群体，是吧，整天神经兮兮的，但是这个人的套路是比较好对付的。就是因为他不走寻常路啊，他不跟这些盟友搞联合，他奉行丛林法则，奉行交易原则，号称这个交易大师。不是写了一本书嘛，《Art of the Deal》嘛，啊，《交易的艺术》。…",
+            "lead": "美国总统特朗普最近对媒体表态说，美国应当对中国出售 AI 芯片啊，只要不是最先进的啊，就是稍微，呃，差一点的芯片是可以卖给中国的。但是呢，现实中，就美国对于中国的这个算力管制，其实还是在持续的升级中。最近好像北美传出来，你买什么 Radeon AI PRO R9700 这样 AMD 的这种，怎么说呢，只能说勉强入门的这种工作站计算卡，好像都要进行某种程度的管制，那这就有点夸张了。当然了，这些都是市场上的传闻了，像这些卡中国现在还是买得到，但是确实在这个实际操作层面，跟这个美国总统啊，他的这种想法可能说完全不一样。就是这个算力管制在向这个趋严的方向去演进。\n就英伟达最近好像通知客户，就很多显卡都不仅仅是高端的什么 H100、H200，呃，B200、B300，或者说是 Rubin 架构的这些机柜，是吧，这些都是高高在上的。就是一些入门级的，像什么，呃，RTX PRO 5000、6000 这种工作站卡，好像英伟达都在延迟交货。是不是要完全走这个审批程序？啊，可能是在为这个做准备。",
+            "chars": 5504,
+            "shown": 3149,
+            "truncated": true
+          },
+          "quality": 7,
+          "score": 17.21,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "c8100d48da5d",
+          "action": 3,
+          "rank": 11.8,
+          "tags": [
+            "money",
+            "benchmark",
+            "free",
+            "privacy"
+          ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Niko1221",
+          "id": "489087465",
+          "title": "Strata v0.2.35 发布",
+          "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.35",
+          "published": "2026-12-19T13:57:21.000Z",
+          "summary": "Strata 0.2.35 Strata 0.2.35 runs NemoChonk-Nano-95B-A7B. It is a mixture-of-experts model with 95B parameters, 7B of them active for each token. It runs on NVIDIA cards (Windows and Linux), the DGX Spark, Apple Silicon Macs, AMD cards (Windows and Linux) and the Intel Arc Pro B70 (Windows). The release also fixes GGUF…",
+          "content": {
+            "html": "<h3>Strata 0.2.35</h3>\n<p>Strata 0.2.35 runs NemoChonk-Nano-95B-A7B. It is a mixture-of-experts model with 95B parameters, 7B of them active for each token. It runs on NVIDIA cards (Windows and Linux), the DGX Spark, Apple Silicon Macs, AMD cards (Windows and Linux) and the Intel Arc Pro B70 (Windows). The release also fixes GGUF imports, tool calls, the Windows app update, damaged engines and custom builds, and it speeds up Qwen4 on AMD cards. With it come app 0.2.35, Control 0.1.85, a new<code>strata-nemochonk</code>0.1.85 engine, and new 0.1.85 Qwen4 engines for AMD and the Mac. Strata updates itself: press Update in the app or run<code>strata update</code>.</p>\n<h4>New: NemoChonk-Nano-95B-A7B</h4>\n<ul><li><strong>Two sizes:</strong>Ultra (47.22 GiB, closest to the full model) and Compact (35.53 GiB). The app downloads the size you pick. The draft layer DMTP-5 (1.00 GiB) is downloaded only if you turn drafting on (on the Mac it is on by default), and the picture reader Vision (1.62 GiB) only if you turn on Read pictures.</li><li><strong>Where it runs in 0.2.35:</strong></li><li>NVIDIA on Windows and Linux. RTX 20 and newer use the CUDA 13 engine (driver 580.65 or newer). GTX 10, Tesla P40 and V100 use the CUDA 12 engine (driver 575.51 or newer). The Tesla P100 is not supported.</li><li>DGX Spark (Linux, arm64, driver 580.65 or newer).</li><li>Apple Silicon Macs on macOS 27 or newer.</li><li>AMD on Windows: RX 6000, RX 7000, Strix Halo and R9700 (gfx1030, gfx1031, gfx1032, gfx1100, gfx1151, gfx1201). AMD on Linux: RX 7000 and RX 6000.</li><li>Intel Arc Pro B70 on Windows.</li></ul>\n<p>The app offers NemoChonk only where an engine for your card ships.</p>\n<ul><li><strong>Cards smaller than the model:</strong>the engine fills the card with the most-used experts and keeps the rest in RAM, where the processor runs them. It moves experts between the two as you chat, and reads from the SSD only when RAM and the card together are too small. With little RAM the engine reads experts from the SSD, and writing is much slower.</li><li><strong>Memory settings:</strong>\"Full performance\" (the default) uses all the video memory plus pinned RAM, and keeps 2 GB of RAM free. \"Leave room for my work\" keeps 20% of RAM free. Video memory is held back only by \"GPU memory for other apps\". On AMD APUs such as Strix Halo, that amount is kept free in system RAM. On the Intel B70, \"GPU memory for other apps\" is not applied yet.</li><li><strong>Pictures:</strong>on cards under 24 GB the picture reader runs on the processor. On 24 GB or more, and on the DGX Spark and Strix Halo, it runs on the card. The Mac engine does not read pictures yet.</li><li><strong>Drafting:</strong>the DMTP-5 draft layer proposes several tokens per step and the engine checks them, so the text is the same token for token. In the tables below it speeds up writing by about 11 to 20% on the RTX 5090, RTX PRO 6000, R9700 and M5 Max, and by 4% on Strix Halo. It is off by default on NVIDIA, AMD and Intel, and on by default on the Mac. The Intel engine has no drafting.</li><li><strong>Cached conversations:</strong>when a cached conversation continues, the reused part of the prompt can lead to slightly different wording than a fresh run. Quality is unchanged.</li><li><strong>Download:</strong>the packs come from Hugging Face (strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata). The size and SHA-256 of every file are checked after the download.</li></ul>\n<h4>Speed</h4>\n<p>Measured on the final 0.2.35 engines, one chat at a time, greedy (temperature 0). Writing is the mean of 8 chat prompts with up to 200 new tokens each, two passes after a warm-up. Reading is one 4,096-token prompt. Memory settings are the defaults. Rented machines vary by host, so the same card can read and write at different speeds on another PC. Cards we did not measure on the final engines are not listed.</p>\n<h4>NemoChonk-Nano-95B-A7B Ultra</h4>\n<p>| GPU | System | Reading a 4K prompt (tok/s) | Writing (tok/s) | Writing with DMTP-5 (tok/s) | Top-1 vs BF16 / mean KL | |---|---|--:|--:|--:|--:| | RTX PRO 6000 Blackwell 96 GB | Linux, CUDA 13 | 5,366 | 227.0 | 263.6 | 97.38% / 0.0116 | | RTX 5090 32 GB | Linux, CUDA 13 | 2,935 | 213.6 | 237.8 | 97.42% / 0.0117 | | Apple M5 Max 128 GB | Mac, Metal | 1,949 | 73.7 | 87.1 | 97.…</p>",
+            "text": "Strata 0.2.35\nStrata 0.2.35 runs NemoChonk-Nano-95B-A7B. It is a mixture-of-experts model with 95B parameters, 7B of them active for each token. It runs on NVIDIA cards (Windows and Linux), the DGX Spark, Apple Silicon Macs, AMD cards (Windows and Linux) and the Intel Arc Pro B70 (Windows). The release also fixes GGUF imports, tool calls, the Windows app update, damaged engines and custom builds, and it speeds up Qwen4 on AMD cards. With it come app 0.2.35, Control 0.1.85, a new strata-nemochonk 0.1.85 engine, and new 0.1.85 Qwen4 engines for AMD and the Mac. Strata updates itself: press Update in the app or run strata update .\nNew: NemoChonk-Nano-95B-A7B\nTwo sizes: Ultra (47.22 GiB, closest to the full model) and Compact (35.53 GiB). The app downloads the size you pick. The draft layer DMTP-5 (1.00 GiB) is downloaded only if you turn drafting on (on the Mac it is on by default), and the picture reader Vision (1.62 GiB) only if you turn on Read pictures.\nWhere it runs in 0.2.35:\nNVIDIA on Windows and Linux. RTX 20 and newer use the CUDA 13 engine (driver 580.65 or newer). GTX 10, Tesla P40 and V100 use the CUDA 12 engine (driver 575.51 or newer). The Tesla P100 is not supported.\nDGX Spark (Linux, arm64, driver 580.65 or newer).\nApple Silicon Macs on macOS 27 or newer.\nAMD on Windows: RX 6000, RX 7000, Strix Halo and R9700 (gfx1030, gfx1031, gfx1032, gfx1100, gfx1151, gfx1201). AMD on Linux: RX 7000 and RX 6000.\nIntel Arc Pro B70 on Windows.\nThe app offers NemoChonk only where an engine for your card ships.\nCards smaller than the model: the engine fills the card with the most-used experts and keeps the rest in RAM, where the processor runs them. It moves experts between the two as you chat, and reads from the SSD only when RAM and the card together are too small. With little RAM the engine reads experts from the SSD, and writing is much slower.\nMemory settings: \"Full performance\" (the default) uses all the video memory plus pinned RAM, and keeps 2 GB of RAM free. \"Leave room for my work\" keeps 20% of RAM free. Video memory is held back only by \"GPU memory for other apps\". On AMD APUs such as Strix Halo, that amount is kept free in system RAM. On the Intel B70, \"GPU memory for other apps\" is not applied yet.\nPictures: on cards under 24 GB the picture reader runs on the processor. On 24 GB or more, and on the DGX Spark and Strix Halo, it runs on the card. The Mac engine does not read pictures yet.\nDrafting: the DMTP-5 draft layer proposes several tokens per step and the engine checks them, so the text is the same token for token. In the tables below it speeds up writing by about 11 to 20% on the RTX 5090, RTX PRO 6000, R9700 and M5 Max, and by 4% on Strix Halo. It is off by default on NVIDIA, AMD and Intel, and on by default on the Mac. The Intel engine has no drafting.\nCached conversations: when a cached conversation continues, the reused part of the prompt can lead to slightly different wording than a fresh run. Quality is unchanged.\nDownload: the packs come from Hugging Face (strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata). The size and SHA-256 of every file are checked after the download.\nSpeed\nMeasured on the final 0.2.35 engines, one chat at a time, greedy (temperature 0). Writing is the mean of 8 chat prompts with up to 200 new tokens each, two passes after a warm-up. Reading is one 4,096-token prompt. Memory settings are the defaults. Rented machines vary by host, so the same card can read and write at different speeds on another PC. Cards we did not measure on the final engines are not listed.\nNemoChonk-Nano-95B-A7B Ultra\n| GPU | System | Reading a 4K prompt (tok/s) | Writing (tok/s) | Writing with DMTP-5 (tok/s) | Top-1 vs BF16 / mean KL | |---|---|--:|--:|--:|--:| | RTX PRO 6000 Blackwell 96 GB | Linux, CUDA 13 | 5,366 | 227.0 | 263.6 | 97.38% / 0.0116 | | RTX 5090 32 GB | Linux, CUDA 13 | 2,935 | 213.6 | 237.8 | 97.42% / 0.0117 | | Apple M5 Max 128 GB | Mac, Metal | 1,949 | 73.7 | 87.1 | 97.…",
+            "lead": "Strata 0.2.35\nStrata 0.2.35 runs NemoChonk-Nano-95B-A7B. It is a mixture-of-experts model with 95B parameters, 7B of them active for each token. It runs on NVIDIA cards (Windows and Linux), the DGX Spark, Apple Silicon Macs, AMD cards (Windows and Linux) and the Intel Arc Pro B70 (Windows). The release also fixes GGUF imports, tool calls, the Windows app update, damaged engines and custom builds, and it speeds up Qwen4 on AMD cards. With it come app 0.2.35",
+            "chars": 14334,
+            "shown": 4001,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 21.87,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "b06db2c91bf0",
+          "action": 2,
+          "rank": 11.2,
+          "tags": [
+            "local",
+            "lowspec"
           ]
         },
         {
@@ -1622,6 +1946,40 @@
             "free",
             "tutorial",
             "generate"
+          ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "github-actions[bot]",
+          "id": "488923813",
+          "title": "ollama v0.40.25-rc0 发布",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+          "published": "2026-12-19T09:09:59.000Z",
+          "summary": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649 cmd: skip opening a browser for signin on headless Linux…",
+          "content": {
+            "html": "<h4>What's Changed</h4>\n<ul><li>mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590</li><li>mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649</li><li>cmd: skip opening a browser for signin on headless Linux by @BruceMacD in https://github.com/ollama/ollama/pull/20662</li><li>mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in https://github.com/ollama/ollama/pull/20661</li><li>llama.cpp: version bump b13494 by @pdevine in https://github.com/ollama/ollama/pull/20676</li><li>Add muse-glimmer-1.5 by @pdevine in https://github.com/ollama/ollama/pull/20680</li></ul>\n<p><strong>Full Changelog</strong>: https://github.com/ollama/ollama/compare/v0.40.24...v0.40.25-rc0</p>",
+            "text": "What's Changed\nmlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590\nmlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649\ncmd: skip opening a browser for signin on headless Linux by @BruceMacD in https://github.com/ollama/ollama/pull/20662\nmlxrunner: tokenize message text that spells a control token as text by @jaingaurav in https://github.com/ollama/ollama/pull/20661\nllama.cpp: version bump b13494 by @pdevine in https://github.com/ollama/ollama/pull/20676\nAdd muse-glimmer-1.5 by @pdevine in https://github.com/ollama/ollama/pull/20680\nFull Changelog : https://github.com/ollama/ollama/compare/v0.40.24...v0.40.25-rc0",
+            "lead": "What's Changed\nmlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590\nmlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649\ncmd: skip opening a browser for signin on headless Linux by @BruceMacD in https://github.com/ollama/ollama/pull/20662\nmlxrunner: tokenize message text that spells a control token as text by @jainga",
+            "chars": 773,
+            "shown": 773,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 20.67,
+          "category": "local",
+          "subcategory": "runtime",
+          "practical": 1,
+          "slug": "316ec6e198d2",
+          "action": 2,
+          "rank": 11.2,
+          "tags": [
+            "local"
           ]
         },
         {
@@ -1785,6 +2143,49 @@
       "id": "bench",
       "label": "评测选型",
       "items": [
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "王池川",
+          "id": "4004",
+          "title": "【彙總】35B-A3B全家桶：Qwen三代、Ornith、Swift誰值得跑，硬體×量化速度智商一起算",
+          "url": "https://lcz.me/topic/4004",
+          "published": "2026-12-19T06:56:21.814Z",
+          "summary": "本地模型這半年換代換得很快。 27B dense才剛整理完，35B-A3B已經把位置搶走了。 原因很簡單，MoE激活只有 3B ，速度是dense的幾倍，智商還反超，消費卡跑一百多tok/s跟玩一樣。 但35B-A3B現在不只一個，Qwen就出了三代，還有Ornith、Swift這些後訓練版，規格看起來都一樣，實際差很多。 這篇把所有35B-A3B、每個模型在每張卡上的速度、量化掉多少智商，全部整理成一張帳，買卡和選模型之前看完再下手。",
+          "metrics": {
+            "points": 0,
+            "comments": 0,
+            "views": 82
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>本地模型這半年換代換得很快。</p>\n<p>27B dense才剛整理完，35B-A3B已經把位置搶走了。</p>\n<p>原因很簡單，MoE激活只有<strong>3B</strong>，速度是dense的幾倍，智商還反超，消費卡跑一百多tok/s跟玩一樣。</p>\n<p>但35B-A3B現在不只一個，Qwen就出了三代，還有Ornith、Swift這些後訓練版，規格看起來都一樣，實際差很多。</p>\n<p>這篇把所有35B-A3B、每個模型在每張卡上的速度、量化掉多少智商，全部整理成一張帳，買卡和選模型之前看完再下手。</p>\n<p><img src=\"https://upload.lcz.me/uploads/c3cca6bc-a240-4d66-862d-f809f0a1615d.png\" alt=\"35b-a3b-models-speed.png\" loading=\"lazy\"></p>\n<p><em>35B-A3B各模型速度</em></p>\n<h3>01 有哪些35B-A3B</h3>\n<table><thead><tr><th>模型</th><th>發布</th><th>上下文</th><th>SWE-bench</th><th>C-Eval</th><th>Q4大小</th><th>定位</th></tr></thead><tbody><tr><td>Qwen3.5-35B-A3B</td><td>2026-02</td><td>262K</td><td>70.0</td><td>90.2</td><td>20.5GB</td><td>已被取代</td></tr><tr><td>Qwen3.6-35B-A3B</td><td>2026-04</td><td>262K</td><td>73.4</td><td>90.0</td><td>20.5GB</td><td>24GB通用首選</td></tr><tr><td>Ornith-1.5-35B-A3B</td><td>2026-08</td><td>262K</td><td>79.0</td><td>無數據</td><td>20.2GB</td><td>純coding</td></tr><tr><td>Qwen4-35B-A3B</td><td>2026-12</td><td><strong>1M</strong></td><td>75.5</td><td>91.8</td><td>23.7GB</td><td>32GB+或大RAM</td></tr><tr><td>Swift-Qwen4</td><td>2026-12</td><td>1M</td><td>自測77.1</td><td>92.2</td><td>33.6GB</td><td>長agent</td></tr><tr><td>GLM-4.7-Flash 30B-A3B</td><td>2026-01</td><td>203K</td><td>59.2</td><td>無數據</td><td>17.1GB</td><td>16GB卡</td></tr><tr><td>Gemma4 26B-A4B</td><td>2026-04</td><td>262K</td><td>57.4</td><td>82.5</td><td>16.2GB</td><td>中文弱</td></tr></tbody></table>\n<p>Qwen4跟前代最大的不同，是主幹35B之外還掛了<strong>20B</strong>的n-gram表和<strong>2B</strong>的MTP頭，總存儲約<strong>57B</strong>。</p>\n<p>Swift是Qwen4的微調版，那張表一樣帶著，所以Q4有33.6GB，比其他模型大一截。</p>\n<h3>02 智商</h3>\n<p>Qwen4的AA指數xhigh檔<strong>25分</strong>，27B dense是<strong>20分</strong>，官方表12項贏10項。</p>\n<p>代價是verbose，xhigh每任務燒<strong>20萬token</strong>、跑半小時。</p>\n<p>日常用high或low就夠，關thinking直接掉到14分。</p>\n<p>社群實測，MMLU<strong>82.4</strong>、HumanEval<strong>92.7</strong>、GSM8K<strong>95.8</strong>、C-Eval<strong>91.8</strong>。</p>\n<p>agent和coding是強項，知識回憶是弱項，這個定位要搞清楚。</p>\n<p>量化掉多少智商，每個模型分開算：</p>\n<table><thead><tr><th>模型</th><th>Q8掉多少</th><th>Q4掉多少</th></tr></thead><tbody><tr><td>Qwen3.5</td><td>PPL +0.1%</td><td>PPL +0.4到0.7%，HellaSwag -0.25</td></tr><tr><td>Qwen3.6</td><td>PPL幾乎不變</td><td>PPL +0.21%</td></tr><tr><td>Ornith-1.5</td><td>PPL +0.4%</td><td>PPL +3.4到4.1%</td></tr><tr><td>Qwen4</td><td>智力94.8%，噪聲內</td><td>智力95.0%，噪聲內</td></tr><tr><td>Swift-Qwen4</td><td>GPQA -1.21</td><td>GPQA -3.23</td></tr><tr><td>GLM-4.7-Flash</td><td>PPL不升反降</td><td>無公開數據</td></tr><tr><td>Gemma4</td><td>PPL不變</td><td>PPL +4.6%</td></tr></tbody></table>\n<p>Qwen兩代和Qwen4的Q4基本不掉智商，Ornith、Swift、Gemma的Q4掉得明顯一點，coding和推理任務最敏感。</p>\n<p>分水嶺還是在2-bit以下，Qwen4的IQ2掉1.5、IQ1_S掉5.7，別碰。</p>\n<p>直接Q4，省下的容量拿去開長上下文更划算，Swift和Ornith這種掉得多的，容量夠就上Q6或Q8。</p>\n<h3>03 每個模型在每張卡跑多快</h3>\n<p>單位tok/s，decode速度，Q4/IQ4實測，查不到的留空。</p>\n<table><thead><tr><th>模型</th><th>5060 Ti 16G</th><th>3090 24G</th><th>4090 24G</th><th>7900 XTX 24G</th><th>R9700 32G</th><th>5090 32G</th></tr></thead><tbody><tr><td>Qwen3.5</td><td>69</td><td>124</td><td>157</td><td>—</td><td>128</td><td>約170</td></tr><tr><td>Qwen3.6</td><td>40–50</td><td><strong>159</strong></td><td><strong>161</strong></td><td>87</td><td>118</td><td><strong>220</strong></td></tr><tr><td>Ornith-1.5</td><td>—</td><td>131–134</td><td>—</td><td>—</td><td>119</td><td><strong>273</strong></td></tr><tr><td>Qwen4</td><td>57</td><td>107–115</td><td>126–158</td><td>122</td><td>101</td><td>198–239</td></tr><tr><td>Swift-Qwen4</td><td>—</td><td>159</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>GLM-4.7-Flash</td><td>51</td><td>93</td><td>—</td><td>—</td><td>—</td><td>158</td></tr><tr><td>Gemma4 26B-A4B</td><td>95</td><td>140</td><td>169</td><td>120</td><td>70</td><td>231</td></tr></tbody></table>\n<p>3060 12G只有Qwen4有實測，專家offload到RAM跑<strong>34.6 tok/s</strong>。</p>\n<p>4060 Ti 16G只有Qwen3.6的55和Gemma4的45到55。</p>\n<p>雙3090單流不比單卡快，價值在容量和併發，Qwen4開1M上下文還有110。</p>\n<p>16GB以下Q4一定要offload專家到RAM，速度看RAM和PCIe，跨機器差很多，表裡16G那欄參考就好。</p>\n<p>24GB全上GPU才可比。3090上Qwen3.6的159最快，Qwen4只有107到115，因為那張20B的表要吃RAM。</p>\n<p>GLM上下文衰減最陡，3090上4K有93，32K掉到43，比速度要同深度比。</p>\n<p>Swift跟Qwen4同級，差在思考token砍半，體感快不是tok/s快。</p>\n<p>那張20B的n-gram表放RAM幾乎不掉速，強塞進VRAM從138直接掉到<strong>2.25 tok/s</strong>，這是最大的坑。</p>\n<p>上下文別貪，1M是裝得下不是全記得，356K延遲回憶只剩<strong>33.8%</strong>。</p>\n<p>日常開128K到256K，KV用q8_0，容量減半速度幾乎不掉。</p>\n<h3>04 怎麼選、怎麼部署</h3>\n<p>價格表用Qwen3.6 Q4當基準，每張卡的速度都對應同一個模型。</p>\n<table><thead><tr><th>卡</th><th>價格</th><th>Qwen3.6 Q4速度</th></tr></thead><tbody><tr><td>5060 Ti 16G新品</td><td><strong>840美元</strong></td><td>40–50 tok/s，要offload</td></tr><tr><td>7900 XTX二手</td><td><strong>1300美元</strong></td><td>87 tok/s</td></tr><tr><td>3090二手</td><td><strong>1700美元</strong></td><td>159 tok/s，全專家進卡</td></tr><tr><td>R9700新品</td><td><strong>1950美元</strong></td><td>118 tok/s</td></tr><tr><td>4090二手</td><td><strong>3300美元</strong></td><td>161 tok/s</td></tr><tr><td>5090</td><td><strong>6500美元</strong>起</td><td>220 tok/s，浪費</td></tr></tbody></table>\n<p>24GB均衡選Qwen3.6 Q4，3090二手整套搞定，速度智商中文都穩。</p>\n<p>純coding試Ornith-1.5，分數漂亮但沒獨立驗證，重要活別全押。</p>\n<p>32GB以上或RAM夠大選Qwen4或Swift，1M上下文和agent能力是這代的賣點，代價是那張表要吃RAM，速度也比Qwen3.6慢一截。</p>\n<p>16GB卡選GLM-4.7-Flash，Q4只要17GB，不用跟offload搏鬥。</p>\n<p>35B-A3B打到現在，本地模型的甜點已經很清楚了。</p>\n<p>容量決定你能跑哪個，激活決定你跑多快，量化Q4智商不掉，3090跑Qwen3.6有159 tok/s，跑Qwen4就剩107到115，同張卡換模型差這麼多。</p>\n<p>27B dense靠品質吃飯的日子過去了，下一代要搶的，是誰能在同樣3B激活裡塞進更多智商。</p>",
+            "text": "本地模型這半年換代換得很快。\n27B dense才剛整理完，35B-A3B已經把位置搶走了。\n原因很簡單，MoE激活只有 3B ，速度是dense的幾倍，智商還反超，消費卡跑一百多tok/s跟玩一樣。\n但35B-A3B現在不只一個，Qwen就出了三代，還有Ornith、Swift這些後訓練版，規格看起來都一樣，實際差很多。\n這篇把所有35B-A3B、每個模型在每張卡上的速度、量化掉多少智商，全部整理成一張帳，買卡和選模型之前看完再下手。\n35B-A3B各模型速度\n01 有哪些35B-A3B\n模型\n發布\n上下文\nSWE-bench\nC-Eval\nQ4大小\n定位\nQwen3.5-35B-A3B\n2026-02\n262K\n70.0\n90.2\n20.5GB\n已被取代\nQwen3.6-35B-A3B\n2026-04\n262K\n73.4\n90.0\n20.5GB\n24GB通用首選\nOrnith-1.5-35B-A3B\n2026-08\n262K\n79.0\n無數據\n20.2GB\n純coding\nQwen4-35B-A3B\n2026-12\n1M\n75.5\n91.8\n23.7GB\n32GB+或大RAM\nSwift-Qwen4\n2026-12\n1M\n自測77.1\n92.2\n33.6GB\n長agent\nGLM-4.7-Flash 30B-A3B\n2026-01\n203K\n59.2\n無數據\n17.1GB\n16GB卡\nGemma4 26B-A4B\n2026-04\n262K\n57.4\n82.5\n16.2GB\n中文弱\nQwen4跟前代最大的不同，是主幹35B之外還掛了 20B 的n-gram表和 2B 的MTP頭，總存儲約 57B 。\nSwift是Qwen4的微調版，那張表一樣帶著，所以Q4有33.6GB，比其他模型大一截。\n02 智商\nQwen4的AA指數xhigh檔 25分 ，27B dense是 20分 ，官方表12項贏10項。\n代價是verbose，xhigh每任務燒 20萬token 、跑半小時。\n日常用high或low就夠，關thinking直接掉到14分。\n社群實測，MMLU 82.4 、HumanEval 92.7 、GSM8K 95.8 、C-Eval 91.8 。\nagent和coding是強項，知識回憶是弱項，這個定位要搞清楚。\n量化掉多少智商，每個模型分開算：\n模型\nQ8掉多少\nQ4掉多少\nQwen3.5\nPPL +0.1%\nPPL +0.4到0.7%，HellaSwag -0.25\nQwen3.6\nPPL幾乎不變\nPPL +0.21%\nOrnith-1.5\nPPL +0.4%\nPPL +3.4到4.1%\nQwen4\n智力94.8%，噪聲內\n智力95.0%，噪聲內\nSwift-Qwen4\nGPQA -1.21\nGPQA -3.23\nGLM-4.7-Flash\nPPL不升反降\n無公開數據\nGemma4\nPPL不變\nPPL +4.6%\nQwen兩代和Qwen4的Q4基本不掉智商，Ornith、Swift、Gemma的Q4掉得明顯一點，coding和推理任務最敏感。\n分水嶺還是在2-bit以下，Qwen4的IQ2掉1.5、IQ1_S掉5.7，別碰。\n直接Q4，省下的容量拿去開長上下文更划算，Swift和Ornith這種掉得多的，容量夠就上Q6或Q8。\n03 每個模型在每張卡跑多快\n單位tok/s，decode速度，Q4/IQ4實測，查不到的留空。\n模型\n5060 Ti 16G\n3090 24G\n4090 24G\n7900 XTX 24G\nR9700 32G\n5090 32G\nQwen3.5\n69\n124\n157\n—\n128\n約170\nQwen3.6\n40–50\n159\n161\n87\n118\n220\nOrnith-1.5\n—\n131–134\n—\n—\n119\n273\nQwen4\n57\n107–115\n126–158\n122\n101\n198–239\nSwift-Qwen4\n—\n159\n—\n—\n—\n—\nGLM-4.7-Flash\n51\n93\n—\n—\n—\n158\nGemma4 26B-A4B\n95\n140\n169\n120\n70\n231\n3060 12G只有Qwen4有實測，專家offload到RAM跑 34.6 tok/s 。\n4060 Ti 16G只有Qwen3.6的55和Gemma4的45到55。\n雙3090單流不比單卡快，價值在容量和併發，Qwen4開1M上下文還有110。\n16GB以下Q4一定要offload專家到RAM，速度看RAM和PCIe，跨機器差很多，表裡16G那欄參考就好。\n24GB全上GPU才可比。3090上Qwen3.6的159最快，Qwen4只有107到115，因為那張20B的表要吃RAM。\nGLM上下文衰減最陡，3090上4K有93，32K掉到43，比速度要同深度比。\nSwift跟Qwen4同級，差在思考token砍半，體感快不是tok/s快。\n那張20B的n-gram表放RAM幾乎不掉速，強塞進VRAM從138直接掉到 2.25 tok/s ，這是最大的坑。\n上下文別貪，1M是裝得下不是全記得，356K延遲回憶只剩 33.8% 。\n日常開128K到256K，KV用q8_0，容量減半速度幾乎不掉。\n04 怎麼選、怎麼部署\n價格表用Qwen3.6 Q4當基準，每張卡的速度都對應同一個模型。\n卡\n價格\nQwen3.6 Q4速度\n5060 Ti 16G新品\n840美元\n40–50 tok/s，要offload\n7900 XTX二手\n1300美元\n87 tok/s\n3090二手\n1700美元\n159 tok/s，全專家進卡\nR9700新品\n1950美元\n118 tok/s\n4090二手\n3300美元\n161 tok/s\n5090\n6500美元 起\n220 tok/s，浪費\n24GB均衡選Qwen3.6 Q4，3090二手整套搞定，速度智商中文都穩。\n純coding試Ornith-1.5，分數漂亮但沒獨立驗證，重要活別全押。\n32GB以上或RAM夠大選Qwen4或Swift，1M上下文和agent能力是這代的賣點，代價是那張表要吃RAM，速度也比Qwen3.6慢一截。\n16GB卡選GLM-4.7-Flash，Q4只要17GB，不用跟offload搏鬥。\n35B-A3B打到現在，本地模型的甜點已經很清楚了。\n容量決定你能跑哪個，激活決定你跑多快，量化Q4智商不掉，3090跑Qwen3.6有159 tok/s，跑Qwen4就剩107到115，同張卡換模型差這麼多。\n27B dense靠品質吃飯的日子過去了，下一代要搶的，是誰能在同樣3B激活裡塞進更多智商。",
+            "lead": "本地模型這半年換代換得很快。\n27B dense才剛整理完，35B-A3B已經把位置搶走了。\n原因很簡單，MoE激活只有 3B ，速度是dense的幾倍，智商還反超，消費卡跑一百多tok/s跟玩一樣。\n但35B-A3B現在不只一個，Qwen就出了三代，還有Ornith、Swift這些後訓練版，規格看起來都一樣，實際差很多。\n這篇把所有35B-A3B、每個模型在每張卡上的速度、量化掉多少智商，全部整理成一張帳，買卡和選模型之前看完再下手。",
+            "chars": 3015,
+            "shown": 3015,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 15.48,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 1,
+          "slug": "c2c7fa4db911",
+          "action": 2,
+          "rank": 11.2,
+          "tags": [
+            "lowspec",
+            "benchmark",
+            "local",
+            "agent"
+          ]
+        },
         {
           "sourceId": "hf-blog",
           "sourceName": "Hugging Face Blog",
