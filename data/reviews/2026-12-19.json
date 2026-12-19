@@ -1,6 +1,6 @@
 {
   "day": "2026-12-19",
-  "reviewedAt": "2026-12-19T01:36:55.977Z",
+  "reviewedAt": "2026-12-19T15:35:12.330Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
   "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
@@ -15,17 +15,19 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 40,
+  "total": 50,
   "blocked": [
     "469c985eef92",
     "6d07214f3f27",
+    "e3e34fc67c47",
     "df503fdbfb19",
     "3eee4245e263",
     "fa6d13538bef",
     "2d0d35efc3ad",
-    "15e57f1dd019"
+    "15e57f1dd019",
+    "4aabc3705b83"
   ],
-  "survivors": 33,
+  "survivors": 41,
   "items": [
     {
       "slug": "d8ad8dee8df9",
@@ -48,7 +50,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "实测数据比较不同显卡跑 MiniMax-H3 视频的性能。"
+        "reason": "内容有实测数据和详细对比。"
       },
       "blocked": []
     },
@@ -73,10 +75,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "缺少实践性内容，只有软件模板和文档的介绍。"
+        "reason": "内容主要是项目文档，没有实践性内容。"
       },
       "blocked": [
-        "模型复核不通过（缺少实践性内容，只有软件模板和文档的介绍。）"
+        "模型复核不通过（内容主要是项目文档，没有实践性内容。）"
       ]
     },
     {
@@ -97,7 +99,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "新增 Qwen-image2.1 和 Krea 2 支持，并提供了跑分对比数据。"
+        "reason": "内容有具体的实验数据和对比。"
       },
       "blocked": []
     },
@@ -122,10 +124,36 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "提问贴，没有实践性内容。"
+        "reason": "内容是新手求助，缺乏实践性内容和具体步骤。"
       },
       "blocked": [
-        "模型复核不通过（提问贴，没有实践性内容。）"
+        "模型复核不通过（内容是新手求助，缺乏实践性内容和具体步骤。）"
+      ]
+    },
+    {
+      "slug": "e3e34fc67c47",
+      "title": "Show HN: Assert – A new way to review software",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 2310,
+      "excerpt": "Hi HN! I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for delegating and reviewing engineering work around these ideas: 1. Review the product before the code. Source code is often complex; good products are usually simple. When an agent hands you work, you should be able to interact with a preview of what it built before digging into the implementation. 2. Delegate, don’t micromanage. You wouldn’t watch your coworkers as they write code. Why do that with…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容是新产品介绍，没有实践性内容和具体步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容是新产品介绍，没有实践性内容和具体步骤。）"
       ]
     },
     {
@@ -147,10 +175,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "没有实践性内容，只是发布了一个非常简单的 Datasette 插件。"
+        "reason": "内容是插件发布公告，没有实践性内容和具体步骤。"
       },
       "blocked": [
-        "模型复核不通过（没有实践性内容，只是发布了一个非常简单的 Datasette 插件。）"
+        "模型复核不通过（内容是插件发布公告，没有实践性内容和具体步骤。）"
       ]
     },
     {
@@ -172,10 +200,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "论文分享，没有实践性内容。"
+        "reason": "内容是论文摘要，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（论文分享，没有实践性内容。）"
+        "模型复核不通过（内容是论文摘要，没有实测数据或步骤。）"
       ]
     },
     {
@@ -197,10 +225,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "新闻转述，没有实测数据或步骤。"
+        "reason": "内容是软件发布公告，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+        "模型复核不通过（内容是软件发布公告，没有实测数据或步骤。）"
       ]
     },
     {
@@ -222,10 +250,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "新闻转述，没有实测数据或步骤。"
+        "reason": "内容是软件介绍，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+        "模型复核不通过（内容是软件介绍，没有实测数据或步骤。）"
       ]
     },
     {
@@ -247,10 +275,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "新闻转述，没有实测数据或步骤。"
+        "reason": "内容是软件介绍，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+        "模型复核不通过（内容是软件介绍，没有实测数据或步骤。）"
       ]
     },
     {
@@ -272,10 +300,12 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "pass",
-        "reason": "提供了具体的技术细节和对比数据。"
+        "verdict": "fail",
+        "reason": "内容是软件介绍，没有实测数据或步骤。"
       },
-      "blocked": []
+      "blocked": [
+        "模型复核不通过（内容是软件介绍，没有实测数据或步骤。）"
+      ]
     },
     {
       "slug": "51af04181793",
@@ -298,7 +328,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "提供了具体的硬件改造和软件配置步骤。"
+        "reason": "内容是实践经验分享，有实测数据和步骤。"
       },
       "blocked": []
     },
@@ -321,10 +351,30 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "提供了具体的实验步骤和对比数据。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b03a5e225456",
+      "title": "Bndrwe/bob",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 10120,
+      "excerpt": "Bob A 3D modeling, lighting and rendering engine for AI agents. One 1.02 MB file, no dependencies. > Bob is built for AI agents. You tell your agent (Claude Code, Codex, Cursor, or any agent with > a shell) what you want, the agent writes a short Bob script, reads the checks Bob sends back, > fixes its own mistakes and hands you the model, picture or video. When you want to edit by hand, > open Bob's files in Blender or any 3D tool. If you want to support future work on Bob, you can buy me a coffee . From the agent's script, Bob builds solid parts, checks that each one is a closed solid, expo…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -387,6 +437,49 @@
       "practical": 2,
       "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
       "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f9fc5317b2cd",
+      "title": "替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "local",
+        "agent",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 2283,
+      "excerpt": "今年 8 月，在时隔三年后，老牌开源下载工具 Motrix 发布了 2.0 测试版 。带来了重构的界面，还加入了 Server、CLI、插件系统，以及跨设备任务管理能力。当时的版本号还是 2.0.0-beta.12，没想到短短 4 个月，已经更新到了 2.7.1。 12 月 15 日和 19 日，Motrix 连续发布了两次涉及安全更新，正在使用 Motrix 2.x 的同学建议升级。 而对于那些还停留在 Motrix 1.x 的老用户来说，现在的 Motrix 可能已经有些陌生了。 青小蛙有一个感受，现在的 Motrix 可以替代老式 aria2 了。 Motrix 可以装进 NAS 了，替代 aria2 说到 aria2，就连常使用的开发者，都等不及更新，动手了： aria2 下一代？Aria2 Next 原生支持 .m3u8、电驴下载 而当把 Motrix 放进 NAS，这不就是 aria2 嘛。 不过，Motrix 本身就在使用 Motrix 自己维护的 aria2 fork，与其说替代，不如说升级，嗯。 Motrix 现在的独立的服务端（Headless Server），支持 Docker 和 Node.js 部署，自带 Web 管理界面，并且还提供了 群晖 、 飞牛 套件。 安装之后，界面与客户端版本基本上一模一样： 与浏览器扩展配对之后： 用起来，可不就是 aria…",
+      "quality": 6,
+      "practical": 6,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "926f638dcc74",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 57843,
+      "excerpt": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2 , presumably the Skydive model available as API. Dec 2 — Gemini 4 Live and Live Translate . Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [ AINews Dec 2 ] Dec 16 — Gemini Live Duplex 1 and Live 1 . Google’s first full-duplex audiovisual model…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
       "hard": [],
       "warnings": [
         "标题未翻译"
@@ -492,6 +585,28 @@
       "quality": 8,
       "practical": 7,
       "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ca02fe21eb58",
+      "title": "【单卡 R9700 实测】原版 ComfyUI vs ComfyUI-ROCm-Spark vs tela-rocm 横向对比（MiniMax-H3 15秒视频 + Qwen-Image 2.1）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "generate",
+        "lowspec",
+        "local"
+      ],
+      "bodyChars": 1875,
+      "excerpt": "【单卡 R9700 实测】原版 ComfyUI vs ComfyUI-ROCm-Spark vs tela-rocm 横向对比（MiniMax-H3 15秒视频 + Qwen-Image 2.1） 看到论坛里关于 tela-rocm 和 ComfyUI-ROCm-Spark 的讨论，直接在自己的机器上实际编译并做了一轮同条件横向对比，给单卡 A 卡玩家参考。 一、测试环境 显卡 ：单卡 AMD Radeon AI PRO R9700（ gfx1201 ，32GB 显存） 环境 ：Linux + ROCm（PyTorch ROCm 10.2.0 / rocm-sdk-devel ） 对比版本 ： 原版 ComfyUI（ comfy-kitchen INT8 / --use-ck-attention ） ComfyUI + jaseyou/ComfyUI-ROCm-Spark （ gfx1201 本地编译） jaseyou/tela-rocm v0.5.23 （ gfx1201 本地编译） 二、MiniMax-H3 15 秒视频生成对比 统一条件： 864×480 、362 帧（15.08s @ 24fps）、8 步、 res_multistep / simple 、 seed=42 ，模型为 minimax_h3_fl2va_pruned_int8_convrot + minima…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "抡锤者 AI 音视频画图",
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
@@ -674,6 +789,27 @@
       "blocked": []
     },
     {
+      "slug": "f6dd18d9db36",
+      "title": "The year AI got better, and the backlash got worse",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 44738,
+      "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledg…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "e01fff46bc68",
       "title": "llama.cpp b13489 发布",
       "category": "hardware",
@@ -686,6 +822,50 @@
       "excerpt": "model : support Glimmer 1.5 vision and video (mtmd + converter) (#35153) Adds the muse-glimmer-1.5 projector type: row-major ij position encoding for images, and video support with exact pt=2 temporal patch embedding (v.patch_embd.weight and v.patch_embd.weight.1) plus pre-shuffle average pooling for video_compression_ratio, along with the matching GGUF converter updates. Requires an mmproj GGUF with clip.vision.projector_type = muse-glimmer-1.5. Co-authored-by: Ali Sol Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCF…",
       "quality": 8,
       "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c8100d48da5d",
+      "title": "特朗普称可以卖低端芯片给中国！中国企业到底该不该买？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "money",
+        "benchmark",
+        "free",
+        "privacy"
+      ],
+      "bodyChars": 5504,
+      "excerpt": "美国总统特朗普最近对媒体表态说，美国应当对中国出售 AI 芯片啊，只要不是最先进的啊，就是稍微，呃，差一点的芯片是可以卖给中国的。但是呢，现实中，就美国对于中国的这个算力管制，其实还是在持续的升级中。最近好像北美传出来，你买什么 Radeon AI PRO R9700 这样 AMD 的这种，怎么说呢，只能说勉强入门的这种工作站计算卡，好像都要进行某种程度的管制，那这就有点夸张了。当然了，这些都是市场上的传闻了，像这些卡中国现在还是买得到，但是确实在这个实际操作层面，跟这个美国总统啊，他的这种想法可能说完全不一样。就是这个算力管制在向这个趋严的方向去演进。 就英伟达最近好像通知客户，就很多显卡都不仅仅是高端的什么 H100、H200，呃，B200、B300，或者说是 Rubin 架构的这些机柜，是吧，这些都是高高在上的。就是一些入门级的，像什么，呃，RTX PRO 5000、6000 这种工作站卡，好像英伟达都在延迟交货。是不是要完全走这个审批程序？啊，可能是在为这个做准备。 有人呢，说懂王这个表态是因为他收了黄仁勋的钱，是吧，是要保一下黄仁勋，因为黄仁勋是力主向这个中国供货。然后除了这个美国的 Anthropic 跟 OpenAI，他认为啊，就是人类的 AI 技术不应该被少数几家公司所垄断，还是要大力地支持开源 AI 社区。那么这样的观点就与这个达里奥·阿莫代伊以及山姆·奥特曼这…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b06db2c91bf0",
+      "title": "Strata v0.2.35 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 14334,
+      "excerpt": "Strata 0.2.35 Strata 0.2.35 runs NemoChonk-Nano-95B-A7B. It is a mixture-of-experts model with 95B parameters, 7B of them active for each token. It runs on NVIDIA cards (Windows and Linux), the DGX Spark, Apple Silicon Macs, AMD cards (Windows and Linux) and the Intel Arc Pro B70 (Windows). The release also fixes GGUF imports, tool calls, the Windows app update, damaged engines and custom builds, and it speeds up Qwen4 on AMD cards. With it come app 0.2.35, Control 0.1.85, a new strata-nemochonk 0.1.85 engine, and new 0.1.85 Qwen4 engines for AMD and the Mac. Strata updates itself: press Upda…",
+      "quality": 8,
+      "practical": 3,
       "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
       "domain": "github.com",
       "hard": [],
@@ -735,6 +915,27 @@
       "domain": "appinn.com",
       "hard": [],
       "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "316ec6e198d2",
+      "title": "ollama v0.40.25-rc0 发布",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 773,
+      "excerpt": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in https://github.com/ollama/ollama/pull/20662 mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in https://github.com/ollama/ollama/pull/20661 llama.cpp: version bump b13494 by @pdevine in https://github.com/ollama/ollama/pull/206…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
       "agent": null,
       "blocked": []
     },
@@ -818,6 +1019,28 @@
       "warnings": [
         "标题未翻译"
       ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c2c7fa4db911",
+      "title": "【彙總】35B-A3B全家桶：Qwen三代、Ornith、Swift誰值得跑，硬體×量化速度智商一起算",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "local",
+        "agent"
+      ],
+      "bodyChars": 3015,
+      "excerpt": "本地模型這半年換代換得很快。 27B dense才剛整理完，35B-A3B已經把位置搶走了。 原因很簡單，MoE激活只有 3B ，速度是dense的幾倍，智商還反超，消費卡跑一百多tok/s跟玩一樣。 但35B-A3B現在不只一個，Qwen就出了三代，還有Ornith、Swift這些後訓練版，規格看起來都一樣，實際差很多。 這篇把所有35B-A3B、每個模型在每張卡上的速度、量化掉多少智商，全部整理成一張帳，買卡和選模型之前看完再下手。 35B-A3B各模型速度 01 有哪些35B-A3B 模型 發布 上下文 SWE-bench C-Eval Q4大小 定位 Qwen3.5-35B-A3B 2026-02 262K 70.0 90.2 20.5GB 已被取代 Qwen3.6-35B-A3B 2026-04 262K 73.4 90.0 20.5GB 24GB通用首選 Ornith-1.5-35B-A3B 2026-08 262K 79.0 無數據 20.2GB 純coding Qwen4-35B-A3B 2026-12 1M 75.5 91.8 23.7GB 32GB+或大RAM Swift-Qwen4 2026-12 1M 自測77.1 92.2 33.6GB 長agent GLM-4.7-Flash 30B-A3B 2026-01 203K 59.2 無數據 17.1GB 1…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
       "agent": null,
       "blocked": []
     },
