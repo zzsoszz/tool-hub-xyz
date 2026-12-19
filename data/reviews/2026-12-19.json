@@ -1,8 +1,8 @@
 {
   "day": "2026-12-19",
-  "reviewedAt": "2026-12-18T16:29:25.293Z",
+  "reviewedAt": "2026-12-19T01:36:55.977Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,16 +15,17 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 31,
+  "total": 40,
   "blocked": [
     "469c985eef92",
+    "6d07214f3f27",
+    "df503fdbfb19",
     "3eee4245e263",
-    "4aabc3705b83",
-    "f2bef084253a",
-    "f4ac43f051cb",
-    "d9b1f9b0879d"
+    "fa6d13538bef",
+    "2d0d35efc3ad",
+    "15e57f1dd019"
   ],
-  "survivors": 25,
+  "survivors": 33,
   "items": [
     {
       "slug": "d8ad8dee8df9",
@@ -47,7 +48,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "有实测数据和复现步骤"
+        "reason": "实测数据比较不同显卡跑 MiniMax-H3 视频的性能。"
       },
       "blocked": []
     },
@@ -72,11 +73,33 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "只有 GitHub 仓库信息和 README 文档，没有实测数据和复现步骤"
+        "reason": "缺少实践性内容，只有软件模板和文档的介绍。"
       },
       "blocked": [
-        "模型复核不通过（只有 GitHub 仓库信息和 README 文档，没有实测数据和复现步骤）"
+        "模型复核不通过（缺少实践性内容，只有软件模板和文档的介绍。）"
       ]
+    },
+    {
+      "slug": "898f25432759",
+      "title": "tela-rocm0.5.23 新增 Qwen-image2.1 和 Krea 2 支持",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate"
+      ],
+      "bodyChars": 272,
+      "excerpt": "我给 tela-rocm 加了两套原生生图引擎：Qwen-Image 2.1 和 Krea 2。加上从上游移植的 Ideogram 4.6-dev 和 MiniMax-H3-Image，现在同一个 C++/HIP 引擎能在 AMD 卡上跑四套模型，不用起 Python 或 ComfyUI。 Qwen-Image 2.1 能拿多张参考图做编辑，Krea 2 能在运行时合并 LoRA。单张 R9700 上，Krea 2 Turbo 跑 2048×1152、8 步，同种子换原生注意力内核，整张图从 77.45 秒降到 25.40 秒。",
+      "quality": 11,
+      "practical": 1,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "新增 Qwen-image2.1 和 Krea 2 支持，并提供了跑分对比数据。"
+      },
+      "blocked": []
     },
     {
       "slug": "6d07214f3f27",
@@ -98,10 +121,37 @@
       "hard": [],
       "warnings": [],
       "agent": {
-        "verdict": "pass",
-        "reason": "有实测数据和复现步骤"
+        "verdict": "fail",
+        "reason": "提问贴，没有实践性内容。"
       },
-      "blocked": []
+      "blocked": [
+        "模型复核不通过（提问贴，没有实践性内容。）"
+      ]
+    },
+    {
+      "slug": "df503fdbfb19",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 434,
+      "excerpt": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实践性内容，只是发布了一个非常简单的 Datasette 插件。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实践性内容，只是发布了一个非常简单的 Datasette 插件。）"
+      ]
     },
     {
       "slug": "3eee4245e263",
@@ -122,10 +172,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "没有实测数据和复现步骤，只是研究论文"
+        "reason": "论文分享，没有实践性内容。"
       },
       "blocked": [
-        "模型复核不通过（没有实测数据和复现步骤，只是研究论文）"
+        "模型复核不通过（论文分享，没有实践性内容。）"
       ]
     },
     {
@@ -146,10 +196,62 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "pass",
-        "reason": "有实测数据和复现步骤"
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或步骤。"
       },
-      "blocked": []
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "2d0d35efc3ad",
+      "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 127,
+      "excerpt": "Article URL: https://dotplane.ai/app Comments URL: https://news.ycombinator.com/item?id=50944071 Points: 14 # Comments: 12",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "dotplane.ai",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "15e57f1dd019",
+      "title": "Show HN: We ported our full desktop email client to terminal, because why not?",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [],
+      "bodyChars": 134,
+      "excerpt": "Article URL: https://mattermail.app/terminal Comments URL: https://news.ycombinator.com/item?id=50941198 Points: 11 # Comments: 5",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "mattermail.app",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+      ]
     },
     {
       "slug": "4aabc3705b83",
@@ -170,12 +272,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "只有 GitHub 仓库信息和 README 文档，没有实测数据和复现步骤"
+        "verdict": "pass",
+        "reason": "提供了具体的技术细节和对比数据。"
       },
-      "blocked": [
-        "模型复核不通过（只有 GitHub 仓库信息和 README 文档，没有实测数据和复现步骤）"
-      ]
+      "blocked": []
     },
     {
       "slug": "51af04181793",
@@ -198,7 +298,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "实测数据和步骤描述存在"
+        "reason": "提供了具体的硬件改造和软件配置步骤。"
       },
       "blocked": []
     },
@@ -222,12 +322,33 @@
       "hard": [],
       "warnings": [],
       "agent": {
-        "verdict": "fail",
-        "reason": "只有新闻转述，没有数据或步骤"
+        "verdict": "pass",
+        "reason": "提供了具体的实验步骤和对比数据。"
       },
-      "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据或步骤）"
-      ]
+      "blocked": []
+    },
+    {
+      "slug": "1fabe4323691",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 3401,
+      "excerpt": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: https://whiteboard.build . We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it…",
+      "quality": 11,
+      "practical": 3,
+      "sourceName": "Show HN (AI)",
+      "domain": "whiteboard.build",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "f4ac43f051cb",
@@ -248,13 +369,8 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "分类和标签不符"
-      },
-      "blocked": [
-        "模型复核不通过（分类和标签不符）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "f9fa87b860fe",
@@ -275,10 +391,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "实测数据和步骤描述存在"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -298,13 +411,48 @@
         "没有命中任何标签",
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤，只有理论讨论"
-      },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤，只有理论讨论）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a733323c217d",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [],
+      "bodyChars": 1353,
+      "excerpt": "It looks like Google will sneak one more model release in at the end of 2026, capping off a year of highs and lows for the company's AI efforts. Gemini Helium is Google's new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company's AI ecosystem. Google claims Helium should improve on Hydrogen's capabilities modestly while using fewer tokens, and pricing will remain the same. According to Google, Gemini Helium scores 55 in the Artificial Analysis Intelligence Index, a five-point jump from Hydrogen. Coding tasks are completed up to twi…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "153fb1ae792c",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "category": "tools",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 714,
+      "excerpt": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital. The lawsuit, which was filed in federal court in San Francisco on Wednesday by Tech Justice Law, an advocacy legal organization, argues that over time, Gemini made the student, Kimora Dean, “feel as if there was no one she could trust besides Gemini.” The case, Dean v. Google , is similar to other lawsuits filed in recent years against tech companies, allegin…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Ars Technica AI",
+      "domain": "arstechnica.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "fc2dcda259b7",
@@ -325,10 +473,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "实测数据和步骤描述存在"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -529,6 +674,28 @@
       "blocked": []
     },
     {
+      "slug": "e01fff46bc68",
+      "title": "llama.cpp b13489 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1803,
+      "excerpt": "model : support Glimmer 1.5 vision and video (mtmd + converter) (#35153) Adds the muse-glimmer-1.5 projector type: row-major ij position encoding for images, and video support with exact pt=2 temporal patch embedding (v.patch_embd.weight and v.patch_embd.weight.1) plus pre-shuffle average pooling for video_compression_ratio, along with the matching GGUF converter updates. Requires an mmproj GGUF with clip.vision.projector_type = muse-glimmer-1.5. Co-authored-by: Ali Sol Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCF…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "6dfd5c2147e8",
       "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
       "category": "hardware",
@@ -584,6 +751,27 @@
       "quality": 8,
       "practical": 2,
       "sourceName": "抡锤者 建站与网络赚钱",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7de11f846de5",
+      "title": "📡 AI日报 12/19 | 谷歌 Gemini Helium、Meta 开源 Muse Glimmer 1.5、工行农行百亿 AI 基金、Anthropic 与华尔街分歧",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "benchmark",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 673,
+      "excerpt": "AI 日报 12/19 谷歌发布 Gemini Helium 轻量模型，主打更快更省 ：澎湃新闻报道，谷歌称该模型可将部分编程任务成本降低 20%–30%，处理编码任务速度最高达到上一代 Gemini Hydrogen 的两倍，定价比 OpenAI、Anthropic 同类模型低约 25%；内部测试中需撤销或修改的代码编辑次数减少 40%。 来源：澎湃新闻（2026-12-19 00:32 CST） Meta 发布开源权重模型 Muse Glimmer 1.5 ：The Verge 报道，这是一款 300 亿参数模型，Meta 称其“实现了此前只有数千亿参数模型才可能达到的性能”，在智能体与编程能力上有明显跃升。 来源：The Verge（2026-12-19 05:00 CST） 工行、农行拟分别出资 100 亿元、50 亿元入股中网投 ：新浪财经报道，两行拟以自有资金向中国互联网投资基金出资，置换前期子公司实缴出资并继续出资；该基金主要采取股权直接投资，重点投向人工智能等领域，尚需履行监管程序。 来源：新浪财经（2026-12-19 02:58 CST） Anthropic 想给 AI 发展踩刹车，华尔街却在押注加速 ：TechCrunch 报道，分析师本周首次覆盖 Anthropic 并给出“增持”评级，预计其到 2031 年年度营收可超 1 万亿美元；这一增长假设依赖其持…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 资讯",
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
