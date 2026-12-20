@@ -1,8 +1,8 @@
 {
   "day": "2026-12-20",
-  "reviewedAt": "2026-12-20T01:23:26.215Z",
+  "reviewedAt": "2026-12-20T15:47:47.868Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 11 条，解析到 11 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct → @cf/meta/llama-3.1-8b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,17 +15,114 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 11,
+  "total": 26,
   "blocked": [
+    "fefd47cb7691",
     "43cc082456ff",
-    "5eaa50dbb4ca",
-    "6c95fbde6582",
-    "e1a89047db4b",
-    "0b52a690ab5a",
-    "d3aca5da8c0c"
+    "5eaa50dbb4ca"
   ],
-  "survivors": 5,
+  "survivors": 23,
   "items": [
+    {
+      "slug": "fefd47cb7691",
+      "title": "修改了很长时间总算能拿得出手之【单段突破15秒限制|多段落分镜|数字人MV工作流】",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "tutorial",
+        "agent",
+        "benchmark"
+      ],
+      "bodyChars": 4447,
+      "excerpt": "在 YouTube 打开视频 看到@ljy1005 兄弟的帖子，豆包小姐姐一镜到底一首歌，总算找到了B站大神AICG肥猫的开源项目突破H3 的15秒限制的方法。现在把修改好的工作流发出来装个波伊，这个工作流的优点就是灵活切分段落，每个段落既可以对口型也可以单独进行氛围表演，而且每段可以用一个镜头并且超过H3限制的15秒并且几乎没有拼接的痕迹和画质劣化。最后段落会和原版的音频合成，帧数对齐。 H3MV发布包_20261220.zip 【开源分享】MiniMax H3 长音频 MV 数字人工作流：整首歌自动分段、一段一个镜头、逐段可重做，附《梁子霸总MV》全流程复盘 懒得看长文的：直接看第 3 节「三步上手」。工作流 + 插件包在帖子末尾。 1. 这套东西是干嘛的 一句话： 丢一首完整 3 分钟的歌进去，它自己切成 9 段、自动给每段出片、最后拼成整条 MV。 和常见的「15 秒生成一次 + 手动拼」不一样的地方在于，它是 控制台式 的： 以前 现在 手动切片 → 手写提示词 → 一段段点生成 → 手动拼接 上传整首歌 → 拖切点 → 写导演简报 → 一键整曲出片 某段崩了整条重来 只重跑那一段，其余不动 镜头风格各段各的 每段可单独写提示词/运镜，也可以统一模板 提示词英文写不明白 中文简报 → 自动扩写成英文成品提示词 画布上只有一个核心节点（ MiniMax H3 · MV G…",
+      "quality": 10,
+      "practical": 8,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容与标签不符，文中没有提供任何实践性内容，只有新闻转述。"
+      },
+      "blocked": [
+        "模型复核不通过（内容与标签不符，文中没有提供任何实践性内容，只有新闻转述。）"
+      ]
+    },
+    {
+      "slug": "b3da4875fff0",
+      "title": "單R9700 + Radiance 2.11.0 + StillDeadcode/mistral-5-nano-iq8r-rtn 效能報告",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 7486,
+      "excerpt": "Prefill / Decode 完整效能測試報告 目標端點 ： http://192.168.1.241:8080 （OpenAI 相容 API） 模型 ： mistral-5-nano （ radiance 2.11.0 引擎，vLLM 系） 測試日期 ：2026-12-20 測試腳本 ： /tmp/opencode/bench_full.py （原始數據： /tmp/opencode/results.jsonl 、 metrics_runs.jsonl ） 1. 摘要 項目 結果 Prefill 穩態吞吐 ~6,900 tok/s （prompt ≥ 8k tokens 時） Prefill 短 prompt 效率 2k tokens 僅 ~2,180 tok/s（固定開銷主導） Decode 單流 ~190 tok/s ，TPOT ~5.1 ms Decode 雙流（2 併發） 每流 ~142 tok/s， 總吞吐 ~251–255 tok/s Decode 4 併發 總吞吐仍 ~250 tok/s（無增益），且後 2 個請求排隊 ~4 s 伺服器併發上限 total_slots: 2 （硬限制，非頻寬瓶頸） 投機解碼 啟用中，每步 3.4–7.4 tokens，接受率 57–95% 結論 ：這台機器的最佳併發就是 2 。Prefill 與 decode 都在 2 併發時…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文中提供了详细的测试报告和数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "d8bb5bc31996",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1226,
+      "excerpt": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter \"Focus mode\" and browse normally. It's free, still suuuper early and currently only available o…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "Show HN (AI)",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文中提供了详细的实验过程和结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "b14cbf34d04c",
+      "title": "Running an LLM on the Apollo Guidance Computer",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 9297,
+      "excerpt": "I trained an LLM that runs on the Apollo Guidance Computer (AGC), which is the computer that flew the Apollo missions to the Moon. Apollo-81K-Instruct has 81,415 parameters. It's a genuine GPT with a tokenizer, four transformer layers and a sampler. Ask it very simple questions about space like: \"how do rockets fly?\", \"is Mars red?\", or \"who made you?\". This terminal is wired to an emulated AGC running here in your browser. You can toggle it to run at real 1969-era speed and experience 14 sec per token (more on why it's slow later). The demo starts in fast mode (×128). Yes, It's an LLM Okay,…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "Hacker News Search",
+      "domain": "healeycodes.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文中提供了详细的实验过程和结果。"
+      },
+      "blocked": []
+    },
     {
       "slug": "43cc082456ff",
       "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
@@ -44,11 +141,59 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "新闻转述，没有数据或步骤"
+        "reason": "内容与标签不符，文中没有提供任何实践性内容，只有新闻转述。"
       },
       "blocked": [
-        "模型复核不通过（新闻转述，没有数据或步骤）"
+        "模型复核不通过（内容与标签不符，文中没有提供任何实践性内容，只有新闻转述。）"
       ]
+    },
+    {
+      "slug": "5ba1dce7a90d",
+      "title": "把 Crimson 的单流速度移植进 Radiance",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 7337,
+      "excerpt": "生产环境和最初的对比 生产环境是 Radiance 2.9.0，跑 Qwen4-35B-A3B 的 IQ4R-V4（Radiance 的 4 位 IQR 量化），配置是 327K 上下文、5 并发、投机解码深度 5（每次验证 5 个草稿 token）且自适应。Crimson 0.2.0 跑的是 UD-IQ4_XS（Crimson 的 4 位量化），它在这张 RX 7900 XTX 上单流逐 token 生成更快，但上下文长度和并发数不够：当时只能按 262144 上下文、2 并发运行，达不到 Radiance 生产的 327680 / 5。 所以这个项目的目标不是把生产切到 Crimson，而是把 Crimson 在单流逐 token 生成上的实现、指令和数据流做法移植进 Radiance，同时保留 Radiance 的上下文、并发能力和 IQR 权重。Crimson 只作为速度参照。 同一张卡上的早期对比： 上下文 Radiance 2.9.0 Crimson 参照 4K 204 tok/s 291 tok/s 16K 175 tok/s 306 tok/s 250K 169.5 tok/s 252.5 tok/s 这里的 tok/s 是逐 token 生成阶段每秒产出的 token 数，不含读提示词阶段。 图 1：模型结构、运行测量和项目阶段（ SVG 源文件 ）。B、C 是…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文中提供了详细的实验过程和结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "24c901f7f28b",
+      "title": "「大家都在用清华、中科大源」：重庆邮电大学开源镜像站面临停摆，出口带宽已被限制至 100Mbps",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "free",
+        "benchmark",
+        "agent",
+        "money"
+      ],
+      "bodyChars": 2532,
+      "excerpt": "重庆邮电大学开源软件镜像站 近日发布了一则紧急求助公告：由于学校相关部门对镜像站的实际价值产生质疑，其出口带宽已被限制至 100Mbps，并面临彻底停摆的风险。 镜像站维护团队正在向校内外用户征集能够证明镜像站价值的材料，以争取学校继续提供资源支持。 这是目前重邮开源镜像站首页的公告： 「大家都在用清华、中科大源」 据镜像站维护团队发布的公告，在与学校相关部门沟通资源支持时，对方提出了这样的质疑： 大家都在用清华、中科大源，没听说过用重邮源的。 以及，维护一个开源镜像站，对学校有什么意义？ 目前，重邮开源镜像站的出口带宽已被明确限制在 100Mbps。如果短期内无法提供足够有说服力的支撑材料，镜像站可能彻底停止服务。 对于一个面向公众提供软件下载服务的镜像站来说，100Mbps 意味着什么？ 理论上，整个镜像站的出口下载速度只有 12.5MB/s。如果同时有 100 人下载，平均每人的下载速度只有 125KB/s，还不到 1Mbps。 维护镜像站对学校有什么意义 对于一所以信息通信技术为特色的高校来说，维护一个面向公众的开源软件镜像站，本身就是一种技术实践。 学生能够在真实的生产环境中接触服务器管理、网络调度、存储架构、自动化运维和故障处理。并且还能参与到世界级开源项目的建设，这些经验，很难通过普通的课堂实验获得。 衡量一个高校开源镜像站的价值，也不应该只看它的用户数量能否超过清…",
+      "quality": 8,
+      "practical": 6,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤 |"
+      },
+      "blocked": []
     },
     {
       "slug": "5eaa50dbb4ca",
@@ -70,11 +215,84 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "标签与内容不符"
+        "reason": "只有新闻转述，没有数据和步骤 |"
       },
       "blocked": [
-        "模型复核不通过（标签与内容不符）"
+        "模型复核不通过（只有新闻转述，没有数据和步骤 |）"
       ]
+    },
+    {
+      "slug": "80cc3ab97a5b",
+      "title": "想請教 使用agent 剪影片 模型的問題",
+      "category": "tools",
+      "subcategory": null,
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 173,
+      "excerpt": "最近使用minimax生成了一些每段12秒左右的長類真人劇片段 幾乎都是文戲 就已經耗費許多精力 問過ai回答有些模糊 如果想使用agent來將這些片段合在一起 需求要合理性的剪掉一些起始跟結束的重複片段 加上我收集的配樂及音效檔案庫 來完成5到10分鐘的完整影片 這樣能用qwen的本地模型完成 還是得用線上的模型 或是剪映才能完成呢？",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤 |"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "9f26a7e30c11",
+      "title": "# 单卡 RTX 4070 Ti SUPER 16G + 160G DDR4 实测部署 DeepSeek-V4.1-Flash-1214 UD-IQ1_M：从内存混插排障、12 组 Basalt 消融到智商评测（稳态 22–24.7 t/s，12.7K Prefill 1,020 t/s）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 6472,
+      "excerpt": "最近看到论坛里两个很棒的帖子： tid=4011 ：双路 RTX 5080 + 9700X + 96G/144G DDR5 跑 DeepSeek-V4.1-Flash-1214-UD-IQ1_M.basalt （ 40–50 / 50–60 tok/s ，64K Prefill 732–821 tok/s ） tid=3956 ：RTX 5090 + 5070 Ti 双卡 peer + 13900KF + 128G DDR5 跑同款 UD-IQ1_M （ 58–81 tok/s ，热缓存峰值 104 tok/s ） 手头正好有一台单卡 16G 工作站，想验证下： 不换卡、不上双卡，单卡 4070 Ti SUPER + 老平台 Xeon DDR4 到底能把 243 GiB 的 DeepSeek-V4.1-Flash-1214-UD-IQ1_M 压榨到什么水平？ 折腾了两天，把 内存扩容排障 → 12 组参数消融 → 客观质量评测 → 最终最佳配置 完整记录下来供大家抄作业 / 避坑。 一、测试平台 部件 规格 主机 Dell Precision T7820 Tower GPU 单卡 NVIDIA GeForce RTX 4070 Ti SUPER 16GB（ sm_89 ，功耗墙 220W ） CPU Intel Xeon Gold 6149 （16C/32T，支持 avx2 /…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤 |"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "625189e3c984",
+      "title": "双路 X99 + 双7900 XTX：从 Strata TP2 输出乱码到源码修复，Qwen4-35B-A3B 60K 上下文及 Tool Calling 验证通过",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 2271,
+      "excerpt": "一、先感谢社区大佬 前段时间拜读了 Ben Lee 大佬的帖子： 《7900 XTX 的可能性探索｜双卡篇（二）续：Strata-rdna3 发威》 https://lcz.me/topic/3742 大佬不仅分享了令人惊艳的性能成绩，还整理了完整的复现资料包、配置及测试脚本。 受此启发，我也尝试在自己的老旧双路 X99 平台上复现这套方案，希望进一步挖掘手上两张7900 XTX的算力，为本地 Coding Agent 建立推理后端。 同时也感谢 nicejunjie 和 Strata 项目开发者的工作。 二、我的硬件环境 主板：X99-F8D PLUS CPU：双 E5-2696 v4 内存：DDR3 128GB 显卡：RX 7900 XTX 24GB × 2 ROCm：7.1.1 Strata-rdna3：5e057d5dc 模型：Qwen4-35B-A3B UD-Q4_K_M 双卡模式：TP2 我的平台与原帖的现代 DDR5 平台差异比较大，DFlash2 Pack 也不是完全相同的制品，因此这次不属于严格的同条件性能复现。 三、复现过程中遇到了两个问题 第一个问题是启用 GR_RDNA 优化后，模型虽然能够正常加载和高速生成，但输出内容出现乱码，甚至简单算术都无法正确回答。 第二个问题是在多轮工具调用及结果回灌过程中，DFlash2 draft-head split 超时…",
+      "quality": 7,
+      "practical": 6,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤 |"
+      },
+      "blocked": []
     },
     {
       "slug": "b53209f0e4d2",
@@ -97,7 +315,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "有实测数据和复现步骤"
+        "reason": "有实测数据和复现步骤 |"
       },
       "blocked": []
     },
@@ -120,13 +338,30 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "分类明显不对"
-      },
-      "blocked": [
-        "模型复核不通过（分类明显不对）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "78dc3a1dc5ff",
+      "title": "llama.cpp b13547 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 2013,
+      "excerpt": "CUDA: add __launch_bounds__ to rms_norm_f32 (#34667) CUDA: add __launch_bounds__ to rms_norm_f32 rms_norm_f32 is launched with up to 1024 threads per block, but without __launch_bounds__ the compiler does not limit register usage. On sm_50 some 1024-thread instantiations use 72 registers/thread (72 * 1024 = 73728 > 65536 registers per SM), so the launch fails with \"too many resources requested for launch\". Hit on a Tesla M10 (sm_50) running gpt-oss-20b playing with an EAGLE-3 draft, which goes through the fused rms_norm path. CUDA: add __launch_bounds__ to all norm kernels Use __launch_bounds…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "e6c4bb4f95c1",
@@ -147,10 +382,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "有实测数据和复现步骤"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -172,10 +404,73 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "有实测数据和复现步骤"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5a2a2a386b8b",
+      "title": "R9700 32G 跑 Muse-Glimmer-30B＋Mistral5-Nano-95B-A7B 值不值",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "local",
+        "hardware"
+      ],
+      "bodyChars": 2230,
+      "excerpt": "R9700 32G 跑 Muse-Glimmer-30B＋Mistral5-Nano-95B-A7B 值不值 这两天开源圈冒出来两个「密度比我们现役模型大」的新大脑，手痒，都部署测了一遍。先说结论： 都不值得折腾，但过程挺有意思 。 昨天刚在 https://lcz.me/topic/4010 测了 NemoChonk-Nano-95B-A7B（MXFP4），今天这两个是社区更新的后续——Muse-Glimmer 是 dense 30B，Mistral5-Nano 是 95B-A7B MoE。 主机配置 项 值 GPU Radeon AI PRO R9700（gfx1201，32G，PCIe 4.0 x16） CPU i3-14100F（4C/8T） 内存 61 GiB DDR4-2400（4×16G 双通道） 主板 B760M（DDR4） 家用主机双通道 DDR4 的瓶颈在哪 咱这账本早就算过： DDR4-2400 双通道理论带宽 ~38.4 GB/s，实际可用 ~30 GB/s 。对比： PCIe 4.0 x16 ：~32 GB/s（跟 DDR4 双通道几乎持平） PCIe 5.0 x16 ：~64 GB/s（翻倍） DDR5-4800 双通道 ：~76.8 GB/s（翻倍） 这意味着什么？当模型走 expert_tiered 路线、专家驻 host pool 时， 数据从内…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ca6f77a78969",
+      "title": "Muse Glimmer 1.5 30B 实测：4090D 48G 与 7900 XTX 双机部署，不错但没惊喜！",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "benchmark",
+        "local",
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 3896,
+      "excerpt": "这两天新模型是层出不穷啊，刚刚测完 Gemini Helium 这个在线模型，啊，也非常不错了。然后又测了 Mistral 5 这个新的模型啊，它的 Nano 95B A7B 模型表现也是中规中矩吧。 那么今天看到论坛又有人说啊，怎么不去测 Meta 的 Muse Glimmer 1.5 30B 这个模型？讲实话啊，就是 Meta 的模型我不太想去碰。因为国外的开源模型，就是每隔一段时间都会出来，包括谷歌也好、Meta 也好，还是欧洲的这个什么 Mistral 也好，就牛逼吹得都是震天响。啊，但是你测完之后，它确实都有可圈可点的地方，但是不会给你带来任何的惊喜，是吧。然后等它们发布一段时间，这个阿里巴巴就更新了 Qwen 家族，然后这些模型又被吊起来打，基本上循环就是这样。 但是呢，既然观众老爷有需求，是吧，咱就是吃这个开口饭的。废话不多说，直接开干。就直接让这个什么 Gemini Helium，让它去配置。我有两个环境配置啊，就是因为我的这个 5070 Ti 的主机被占用了，我要用来做 H3 视频，就在这个 7900 XTX 跟 4090D 两台主机上配环境。7900 XTX 是搭配的 E5-2696 v3，然后 128G DDR3 1866 的条子。这个 4090D 48G 搭配的是 E5-2666 v3、64G 的双通道 DDR3 1866 的条子。啊，7900 XTX 是…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7b04e24cd356",
+      "title": "新人报道，感谢论坛！我也有自己的本地AI啦！",
+      "category": "local",
+      "subcategory": "selfhost",
+      "tags": [
+        "local",
+        "generate",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 242,
+      "excerpt": "前段时间小弟学论坛大神，组建了一台7900XTX+128GB电脑，从此也加入了7900XTX神卡阵营。本人属于小白，全靠agent帮我配置环境，最近tela Rocm出来后，也学着大神部署成功，发现5秒480*864视频缩短到了182秒，相比comfyui大幅缩减，简直太爽啦！ 但是一台设备要不只能跑本地模型要不只能用来跑comfyui，本来有计划再购置一张5060TI-16G显卡组一套视频设备，现在还有必要吗？还是再组同样配置的7900XTX比较划算。求论坛大神指点小弟！",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -197,13 +492,8 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "内容与标签不符，标签重复。"
-      },
-      "blocked": [
-        "模型复核不通过（内容与标签不符，标签重复。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "316ec6e198d2",
@@ -223,10 +513,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "无"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -247,13 +534,53 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "内容与标签不符。"
-      },
-      "blocked": [
-        "模型复核不通过（内容与标签不符。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "251af5df4da9",
+      "title": "多所高校开始允许访问 Google、Gmail、维基百科、YouTube",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "tutorial",
+        "money",
+        "privacy"
+      ],
+      "bodyChars": 827,
+      "excerpt": "从2026年5、6月份起，陆续有高校发布《关于开通国际学术资源访问专用通道的通知》： 以上两张图是 AI 整理，青小蛙逐一访问了一下，基本属于通稿，区别不大。 具体为： 师生在校园网（教育网）环境下完成实名认证，只需通过统一入口进入： https://scholar.edu.cn 该网站普通公网用户无法访问，教育网可以理解为独立于电信、移动、联通的另外一张公网，专供大学范围内使用。 用户需要下载专用浏览器（或部分高校支持的夸克浏览器），即可合规访问白名单内的指定站点： 这些工具使用了加密的 DNS 进行解析： https://doh.scholar.work/dns-query ，证书链为 Scholar Service ← Scholar Root CA v1 。 目前已有开发者发布： 校园网学术通道加速 · dsh-scholar-access ，可以方便的让 DeepSeek Harness 自己加速。 涵盖 Gmail、GitHub、Hugging Face、Docker Hub、XDA Forums 等科研与开发常用平台，同时也包括此前受限的 Google（及 Google 学术）、Gmail、维基百科，甚至还包含 YouTube。 另外从社交媒体反馈来看，还支持 chatgpt 与 claude，但在访问 claude 时依旧出现了问题 最后，感兴趣的同学可以看这个链…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5ec00e1abaa3",
+      "title": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "benchmark",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 97340,
+      "excerpt": "全球AI中转站排行榜 对比全球中转站的价格与综合性价比 价格单位：美元／百万Token 关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · AI API中转平台推荐 · AI中转站哪家好 · AI中转站怎么选 · AI中转站性价比排行 · AI中转站价格对比 · AI中转站倍率对比 · AI中转站折扣对比 · AI中转站实测 · AI中转站口碑对比 · AI中转站模型真实性对比 · AI中转站缓存命中率对比 · 低价AI API推荐 · 多模型API聚合平台 · 大模型API价格对比 · OpenAI兼容API中转 · OpenAI API国内接入…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "d14db1cd6e55",
@@ -273,10 +600,7 @@
       "domain": "qbitai.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "无"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -295,13 +619,8 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "内容与标签不符。"
-      },
-      "blocked": [
-        "模型复核不通过（内容与标签不符。）"
-      ]
+      "agent": null,
+      "blocked": []
     }
   ]
 }
