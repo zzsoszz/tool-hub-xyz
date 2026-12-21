@@ -1,0 +1,530 @@
+{
+  "day": "2026-12-22",
+  "reviewedAt": "2026-12-21T19:56:22.931Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 21,
+  "blocked": [
+    "d61a1cc8bf5a",
+    "97a170f07505",
+    "493da4e4ff9a",
+    "26dbcd4005db",
+    "37a800548fc0"
+  ],
+  "survivors": 16,
+  "items": [
+    {
+      "slug": "619b383cc9e8",
+      "title": "xuan v0.2.0 更新：上帖 RV2V 问题已解决、全功能正常可用，附 10–15 秒 544p/1088p 同口径提速对比（最高 1.79×）",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "benchmark",
+        "generate",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 4672,
+      "excerpt": "GitHub 开源仓库（Apache-2.0， v0.2.0 已推送）： https://github.com/yixuzang01-design/xuan 先报个总进度： 上一帖里卡住的最后一个 RV2V 左半幅死黑/乱码问题已经彻底查明并修复， xuan 的 Tier-1 全部 6 种视频模式（T2VA、Ref2VA、Two-Pass 任意 32 倍数画幅 2× 潜空间二采、FL2VA、RV2V、外部配音对口型）现已全部正常可用 ；同时把大家在楼里最关心的 10–15 秒长片同口径测速 和 画面偏暗排查 全部实测闭环，一并合入 v0.2.0 。 免责声明：以下全部数据均为本机单卡（Ryzen 7 9700X / 64GB DDR5-6000 / R9700 32GB 严格锁 210W 静音功耗墙 / Ubuntu 26.04 / ROCm 10.2.0 / Swap = 0 ）串行实测，不建议跨平台外推。 一、 xuan v0.2 vs ComfyUI 0.49.0 Spark ：100% 同口径长时长速度对比（回应 @LIU JY ） 为保证绝对公平，所有档位锁定 完全一致 的环境与采样配置：同一套 34.04 GB 未剪枝 minimax_h3_ref2va_int8_convrot + qwen3vl_32b_minimax_h3_int8_convrot + mini…",
+      "quality": 13,
+      "practical": 4,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "e95666ac68e8",
+      "title": "用一张 32GB AMD 显卡跑本地 AI 短剧，ComfyUI + MiniMax H3 Ref2VA 实战",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "local",
+        "hardware"
+      ],
+      "bodyChars": 689,
+      "excerpt": "老樣子先上影片效果 在 YouTube 打开视频 用本地 ComfyUI 做了一部 58 秒的 AI 短剧，最难拍的是猫的三步路 最近用一张 32GB 的 AMD R9700，在本地 ComfyUI 上做了部竖屏短剧《黑白无常嚟收猫》。全片没人开口，只用六句字幕。拍完以后，有三个经验想分享。 先试拍最容易看反的动作 剧本写的是“老猫冲过去拦住黑白无常”，生成出来却像在门口迎宾。 后来我让猫压低身体，耳朵向后，盯着铁链走两步就停住。接着，老板伸手把猫护在身后，鬼差却指向老板。把这三镜连起来，关掉声音、遮住字幕，就能看出观众会在哪里误会，又会在哪一刻明白过来。 参考图管长相，动作管年龄 我用 MiniMax H3 Image 做角色和场景参考图，再用 H3 Ref2VA 配合 ROCm Spark 分镜生成。阿福已经十九岁了，哪怕口鼻全白，只要它轻快地跳下椅子，看着还是年轻。 后来写提示词，我会先想它怎么起身、走多快、在哪里停。拍老板焦急找猫也一样。把机位放到桌底，让他一把拉开椅子，单膝跪下，探头往里看，比反复写“非常焦急”管用。 剪辑时，把画面和声音分开检查 片头老板敲两下桌子，猫就过来。原本片尾也敲两下，等猫回应。剪出来才发现，观众这时已经急着找猫了。我把等待的镜头和敲击声一起删掉，让老板醒来就去翻桌底、找水吧。 最后闭眼听了一遍，发现雨声铺满全片，很像持续的底噪。把雨声和风声降…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "d61a1cc8bf5a",
+      "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "money",
+        "local",
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 626,
+      "excerpt": "Idyoma 是一款语言交换应用。比如你想学英语，恰好有一位英国人想学中文，那么你们就可以互相当老师，聊聊天，顺便练习口语。 12 月 21 日至 22 日，原价 99.99 美元的终身高级会员限时免费。青小蛙已经领到了。 语言交换界的 Tinder 有网友这样形容 Idyoma，因为它采用了左右滑动卡片的方式寻找语伴。开发者也认可这个说法。 （原帖） 有用户分享过自己的学习方法，平时用 Duolingo 学习，再通过 Tandem、HelloTalk 和 Idyoma 找母语者练习对话。 （原帖） 如今 Idyoma 也加入了一位名叫 Maya 的 AI 老师，随时陪你练习口语。 用户评价 目前 Idyoma 在中美两区 App Store 的评分均为 4.2 分。 有用户喜欢它的 AI 对话功能，认为可以先和 AI 聊天，等有了信心再去找真人交流。也有用户反馈语伴匹配不够精准，以及中文用户学习英语时遇到的课程本地化问题。 （国区评价） 、 （美区评价） 本次限免的终身会员包括不限次数的课程、AI 语音陪练，以及不限次数地联系附近的语伴。 活动持续至 12 月 22 日，全球 175 个地区适用，直接在 App 内领取即可，无需兑换码。 App Store 下载 [ 点击前往获取链接 ] © 2026 青小蛙 for 小众软件 | 加入我们 | 投稿 | 订阅指南 点击这里留言…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有数据和步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（没有数据和步骤。）"
+      ]
+    },
+    {
+      "slug": "20b20903fef2",
+      "title": "Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1893,
+      "excerpt": "In drafter-free speculative decoding, n-gram frequencies can rank continuations from the prompt, prior output or a datastore correctly yet misallocate the draft budget. We prove that a continuous, strictly increasing map of edge scores preserves best-first allocation on all trees if and only if it is a power map. Even perfect sibling rankings can lose a factor of $K$ in expected accepted draft tokens. Errors in conditional acceptance probabilities along root paths bound this loss. To correct miscalibration across sources and depths, we introduce CalTree-LR, a 29-parameter model that predicts…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "52111f12c606",
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark",
+        "agent",
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 7103,
+      "excerpt": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了 鹭羽 2026-12-22 02:26:18 来源： 量子位 聚焦物理世界感知和本体控制 鹭羽 发自 凹非寺 量子位 | 公众号 QbitAI 讲真，这几天GPT-6.3 Astra对多模态的冲击也太强了。 一众新玩法随之走红，比如最近刷屏的 「笔杆轨迹还原」 。 哪怕笔尖和纸面完全处于视野盲区，仅凭笔杆末端的细微晃动，模型就能推断出人究竟写了什么。 不过，看到这儿，我们倒是冒出了一个更大胆的想法—— 刚才是人写，AI猜。 那要是把笔递给AI，让它亲自动手呢？ 巧了，最近国内一家大模型厂商，还真晒出了一段这样的真机演示。 视频链接：https://mp.weixin.qq.com/s/84zo6zSi-7wKJto2d-6YCQ 这一次，握笔的是机械臂。 在背后指挥它的，则是紫东太初刚刚发布并开源的多模态具身基座模型 ZDTaichu5.1-4B 。 更让人意外的是，这颗能直接指挥机器人干活的「大脑」， 只有4B参数 。 要知道，从看懂物理世界，到真正上手干活，中间可隔着好几道坎： 既要看懂眼前的环境，又要自己拆解任务、规划动作，还得时刻盯着执行结果。万一哪一步出了岔子，要能自己发现、自己纠正，再接着往下干。 如今，紫东太初把空间理解、长程自主决策、真机控制和自主纠错这些能力，统统装进了一个 端侧可承载 的4B模型里。…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "1a68445ada67",
+      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark",
+        "agent",
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 9955,
+      "excerpt": "AI圈爆火的Coding Video，LibTV100积分一条无限玩 梦瑶 2026-12-21 18:55:33 来源： 量子位 不懂专业编程，也能用代码拍出商业级广告和CG感大片 梦瑶 发自 凹非寺 量子位 | 公众号 QbitAI 我猜哈，估计连AI大神卡帕西都没想到—— 自己带火的Vibe XXXing，居然还能在多模态圈迎来第二春？？？ 前几天GPT-6.3 Astra一出，全网直接上演 万物皆可代码成片 大型现场～ 有人用代码复刻《清明上河图》，有人复活了消失60年的古建筑，还有人直接手搓起了电影级行星发动机…… 是的，继Vibe Coding之后，AI圈又集体上头了，这回流行的是 Coding Video ，俗称代码拍大片！！！ 这事儿嘛，当然也少不了我～ 大家瞧我Coding Video出的AI设计网站高端商业广告—— 从核心功能演示，到各种炫酷的动态视觉交互，50秒一口气全安排上了，而且生成耗时只用了7分钟啊啊啊！ 原文链接： https://mp.weixin.qq.com/s/wh1cKAV7ZNO8KMUOTAqPmA 顺道呢，我还把量子位日常选题也一并Coding Video化了～ 从技术突破到论文解读，我把复杂技术统统做成可视化大片，硬是把日常科技新闻拍出了高成本科普片的质感？？ 原文链接： https://mp.weixin.qq.com/s/wh1…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "97a170f07505",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 7539,
+      "excerpt": "You change one sentence in a snippet that other documentation pages reuse. Your pull request shows one changed file. Which documentation pages do you review to see the snippet in context? Laura Coursen ( @lecoursen ), a technical writer at GitHub, built a Copilot skill to find and open the pages she needs to check. Laura still does the review. I like the line Laura drew. She handed off the setup and kept the judgment. Try asking yourself: What do I want Copilot to get ready for me? An agent skill is a folder with a SKILL.md file that tells Copilot when and how to do a task. You can share that…",
+      "quality": 6,
+      "practical": 4,
+      "sourceName": "GitHub Blog",
+      "domain": "blog.github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "493da4e4ff9a",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1475,
+      "excerpt": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF$^2$T), a reflection-guided self-training method that improve…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "26dbcd4005db",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 54351,
+      "excerpt": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder , Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the namesake of the Decoder program. Nilay, thank you for joining us right before the holidays to talk all things Decoder from our fun audience here. Nilay Patel: It took me like four years to figure out how to say “big ideas and other problems.” It looks great on paper. It’s…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "aab10d229a12",
+      "title": "从 580 元老矿卡开始：我的双 V100 本地 AI 折腾记",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "free",
+        "local"
+      ],
+      "bodyChars": 7510,
+      "excerpt": "折腾周期：2026 年 8 月至 12 月 TL;DR 这篇文章记录一台双 V100 本地 AI 主机从下单、装机、翻车到最终定型的全过程。 折腾周期 ：2026 年 8 月至 12 月 起点 ：闲鱼 580 多元的 Tesla V100 SXM2 16GB 最终配置 ：双 V100 16GB、华南金牌 X99-TF、E5-2686 v4、128GB DDR3 ECC、双头 360 水冷 总投入 ：¥6,161.03 卡间方案 ：没有买 NVLink 底板，采用主板 PCIe 方案 最终结果 ：跑通双卡本地大模型和长上下文测试，Qwen4 测试达到 1M token 级别 最后结论 ：这套方案可以折腾，但不建议只为了省钱照抄 【AI 辅助整理说明】 本文的硬件采购、装机踩坑、实测数据和实拍图均来自本人提供的原始记录与口述；正文结构、行文表达与排版由 AI 协助完成，核心数据已人工核对。 一、故事开始是一张 580 元的 V100 2026 年 8 月中旬，最开始刷视频，看到大家在本地跑千问的 27B，还有千问 3.5-35B-A3B 那样的 MoE 模型，我就心痒痒，想自己也在家里搞一套。 当时有两个设想：一个是做个人助理，什么都问它；另一个更具体——搭配我手头的 RTX 3070，跑小米开源的全屋智能方案 Miloco，用米家摄像机当眼睛，让它替我看着家、控制设备、主动问询，再…",
+      "quality": 8,
+      "practical": 9,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "blocked": []
+    },
+    {
+      "slug": "c8a055180587",
+      "title": "【实测】不装 Linux！Windows 原生编译 Tela，不对称双 A 卡实战（7900XTX 超白金 + 7900XT 极地白金）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "tutorial",
+        "generate",
+        "lowspec"
+      ],
+      "bodyChars": 3434,
+      "excerpt": "【实测】不装 Linux！Windows 原生编译 Tela，跑通不对称双 A 卡（7900XTX 超白金 + 7900XT 极地白金）独立调度：5 秒视频 43 秒、8K 出图 209 秒 先说清楚三件事，避免误会： 我们用的是自己编译的 Tela，原生 Windows 可执行文件（tela.exe），不跑 Linux、不跑 WSL、也不套 ComfyUI。 编译工具链是 MSVC 14.44 + ROCm 10.2（TheRock 的 Windows 版 pip 包）+ CMake/Ninja，产物就是一个 32MB 左右的 tela.exe，直接加载 .safetensors 权重出图/出视频。 两张卡：蓝宝石 RX 7900 XTX 超白金（24GB，接第二槽，走延长线，独立 850W 副电源供电）+ 蓝宝石 RX 7900 XT 极地白金（20GB，主槽，接显示器）。 两张都是 RDNA3 gfx1100，同一份 exe 通用。 我们放弃了双卡 TP，走的是程序调度的双卡独立生成：每张卡一个独立进程（HIP_VISIBLE_DEVICES=0/1），不需要 P2P，也不需要主板拆分之外的任何特殊设置（双卡插上主板自动 x8/x8）。 一、tela 是什么 tela 是 sfumato-ai 开源的推理引擎，C++20 + 手写 GPU kernel（CUDA/HIP），…",
+      "quality": 9,
+      "practical": 8,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "blocked": []
+    },
+    {
+      "slug": "f5a59f622ecf",
+      "title": "【实测】从 256GB 怒升 512GB 内存！EPYC 74F3 + RTX PRO 5000 72G 跑无损 MXFP4 DeepSeek-V4.1-Flash-1214：128K 零衰减 83–90 t/s、双并发 92.9 t/s、热缓存 1.6s",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "lowspec",
+        "local"
+      ],
+      "bodyChars": 6895,
+      "excerpt": "TL;DR 核心结论一眼看懂 维度 实测结果 备注 256G → 512G 进化 代码 40.8 → 82.6 t/s （ 翻倍 ）/ 64K 解码 32.8 → 83.0 t/s 256G 时专家溢出 24.5G 到 SSD + Engram 走盘；升 512G + Basalt v0.10.0 后全程 ssd=0.0% 权重与分层 官方无损 Native MXFP4 （ 468.5 GiB ） 显存 52G + n-gram table 188.8G + ram 218.5–226.9G ，实测全程 ssd=0.0% 短上下文解码 中文 71.7 / 代码 74.2–82.6 / JSON 84.6 tok/s 冷前缀 temp=0 ， Thinking ON 128K 长上下文 Prefill 2,326 tok/s / 冷解码 83.4 t/s / 热解码 90.3 t/s 2K → 128K 零衰减；热缓存命中 TTFT 1.6s （36.8× 加速） 大海捞针（NIAH） 32K / 64K / 128K 6 位随机审计码 3/3 全中 100% 精确召回，长文未糊 双并发（C2） 单路均 46.5 / 总纯解码 92.9 tok/s 独立随机前缀 0% 缓存复用，全程 ssd=0.0% 满载硬件快照 峰值 278.6 W / 69°C / 风扇 53% 显存峰值 6…",
+      "quality": 12,
+      "practical": 6,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "blocked": []
+    },
+    {
+      "slug": "1475ec099523",
+      "title": "**魔改 Z370 + 洋垃圾 E5 + 5060 Ti 16G：一台“不服老”的本地 AI 工作站** 还有一个意想不到的惊喜分享",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "benchmark",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 3188,
+      "excerpt": "魔改 Z370 + 洋垃圾 E5 + 5060 Ti 16G：一台“不服老”的本地 AI 工作站 一、起点：一台 2017 年的老机器 最开始就是一套很普通的配置：微星 Z370 GAMING PLUS，Xeon E-2136（6 核 12 线程，魔改 BIOS 支持），加上一张 GTX 1060 6GB。跑 Qwen4 之前，先用 Strata 的 Compact 包在 1060 上硬试了一把，能跑，但速度大概 17 tok/s 左右，属于“能对话但等得难受”的状态。 于是开始折腾。 二、显卡：600 欧收的二手 5060 Ti 16GB 考虑过双 7900 XT 40GB、考虑过改 22GB 的 2080 Ti，最后在德国二手市场蹲到一张 Palit RTX 5060 Ti 16GB ，600 欧拿下。成色很好，三风扇，16GB GDDR7。 为什么不继续加钱上 5070 Ti？因为回头看， 16GB 是本地 35B MoE 的实用起点，5060 Ti 已经跨过了门槛 ；而 5070 Ti 同样 16GB，贵出一大截，对“能不能跑”没有质变。 **配图：显卡上机照（ Palit 三风扇 **! 三、平台：魔改 Z370 还能再战 CPU 没换，还是 E-2136。这里有个小坑： 魔改 BIOS 是 dsanke 的 1.B2 版本，日期 2023 年 1 月 ，用来支持 Xe…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d29667fbb2ec",
+      "title": "双 7900 XTX 跑 Qwen4，Strata 和 Radiance 折腾了两天，最后一张卡跑一份",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "benchmark",
+        "lowspec"
+      ],
+      "bodyChars": 2361,
+      "excerpt": "第二张 7900 XTX 装回去，先看了一眼 PCIe，果然两张都变成了 3.0 ×8。P2P 也没通。折腾两天下来，最让我纠结的倒是这么一组数。 同样让它写 Python，双卡合起来跑，一条能到 382 tok/s。换成同时来四条，合起来只有 758。干脆拆开，一张卡各跑一份，四条加起来反倒有 1055。 所以现在就这么用了。 Radiance 双副本，256K，D3，每张卡接 4 路。 512K 也跑通了，后面说为啥又调了回来。 先交代下这台老机器 微星 MPG Z490 GAMING CARBON WIFI，Intel 10 核 20 线程，系统里名字就叫 CPU 0000，最高 4GHz。Ubuntu 26.04.1，系统能看到 91 GiB 内存，模型放在西数 1T NVMe 上。两张 24G 的 7900 XTX，一张蓝宝石白金，一张涡轮，日常功耗上限分别是 272W 和 231W。 顺带说说涡轮。升完 VBIOS 以后，风扇最低转速能调了，恢复默认风扇曲线以后，空闲也见到过 0 转。之前有一轮跑完等了 40 多秒还在 1960 转附近。对我来说这个比多跑几 token 实在。 涡轮也没拖多少后腿。拿这次 Radiance 512K D3 单路来说，白金和涡轮跑中文分别是 199 和 192，写代码是 271 和 261，差了不到 4%。这是两张卡各自限功耗以后的成绩…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7072c31ed58b",
+      "title": "原来应该发在这里。。。Strata-Tunnel v0.7.0` 之后，Win11 + Linux 12GB 双机又跑通了哪些新玩意？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 1585,
+      "excerpt": "刚发现前几天发的 Strata-Tunnel v0.7.0 （Win11 + Linux 一根网线双机方案）视频被不少朋友转发了，播放和点赞都在涨，非常感谢大家的支持！ 在 YouTube 打开视频 距离 12 月 15 日发版已经过去一周，这段时间我顺着这套 Win11（RTX 5070 12GB + 64GB DDR5）+ 无头 Ubuntu（RTX 3060 12GB + 32GB RAM）5GbE 直连双机 继续往下折腾，把最近几天的新模型实测和架构新发现集中更新一下： 一、v0.7.0 原有基线回顾（12 月 15 日） 还没看过上期视频的朋友，简单回顾一下目前仓库里已经打包好的三套开箱即用方案（单一入口按需切换，自动清显存防撞端口）： DeepSeek-V4.1-Flash-1214 + Project Maya（Win + Linux 双机 · UD-IQ1_M ） ：专家落高速 NVMe、Engram 分盘挂载，峰值 ~27 tok/s ，正常思考稳在 20+ tok/s 。 Qwen3.8-Flash-Next + 原版 Strata v0.2.28 POSIX 移植（Win + Linux 双机 · UD-Q4_K_XL + Vision） ： 完全 0 落盘 ，附带 :8765 双机网页监控。 Qwen4-35B-A3B + PolyStrata（Linux…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f07719b68ead",
+      "title": "群里大神看看我这情况机器如何升级？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "generate",
+        "tutorial"
+      ],
+      "bodyChars": 509,
+      "excerpt": "追随群里大神们的思路，现阶段办公室配置电脑7900xtx+华南x99+128G内存（4 32g)DDR3 1866+1T m.2(，hermes配置deepseek 和qwen3.8 flsh Net unsloth q4混搭跑comfyui+量化研究+个人助理，另一台家用机amd 5600 +华硕b550tuf +16 4 ddr4 3200 64g内存+5060ti 16g +1.t m.2+ssd双系统(win11+ubuntu)，hermes配置deepseek 和qwen3.8 flsh Net unsloth q3混搭跑量化和个人事务，另一台家庭游戏机，amd9700x+16 2 ddr5 6000频率内存，华硕b850tuf +7700xt 12g显卡+1tm.2硬盘,一台迷你主机5600h+256g m.2, ddr4 3200 （8 2g=16g）,一个淘宝垃圾佬j1900 自己购置8t硬盘 安卓飞牛组成家庭nas，未来打算youtube做一些行情方面的短视频，量化研究，孩子学习辅助，个人办公事务处理，是否需要另购5060ti 16g 并更换x570主板，或者更换其他显卡提升算力。",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a095bdda62ef",
+      "title": "【H3视频分享】呀拉索 · 春雷唤醒冰川 | 高原民族风 AI 音乐 MV 5080显卡 tela生成效果",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 730,
+      "excerpt": "在 YouTube 打开视频 《冰川融雪》MV 制作过程 目标与约束：为 227 秒全曲制作 56 个镜头的 MV，基础 768p、24 fps；角色全程沿用同一张定妆参考图，要求具备实拍质感，无跳变、无缓慢变形；每镜不少于 3 秒，人物要有表演、镜头要有运镜，唱歌镜需对口型；GPU 只在本机空闲时使用，若另一任务正在占用则立即让出。 旧版问题：v6 只有 15 种参考图，单张最多复用 9 次，布局和动作重复严重；远景镜头后段容易被推成脸部特写。 第七版做法 补图：按新分镜用本机出图工具生成 18 张参考图，其中 15 张入片，新增骑马、涉溪、日出山脊、银河湖畔、经幡、牧场、雨霁彩虹、花海和多个特写场景。 重排：参考图由 15 种扩到 29 种，单图最多用 4 次，并做到相邻镜不重复；同时重写 56 镜的动作、机位与提示词。 补检查：发现漂移分为硬切、缓慢推近、以及“中段推近、结尾回落”三种；其中“中段推近、结尾回落”对帧差检测不敏感。于是给宽镜增加画面占比检查（首段、末段、滑动窗口最大值，共三项），任一项异常就换种子重渲；宽镜再多渲一段，只取前段。 返工：全片渲染后，有 5 个镜头复核不达标；弃用两张构图中景偏多的图，另补两张真正的大远景，逐镜换种子重渲；回看抽帧时又发现 1 个镜头在暗中慢推，也一并重做。 结果：56 镜全部通过，42 镜一次过、14 镜返工，共 121 次渲…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d7059b4f779d",
+      "title": "vunokfertoas/ai-stocks",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1509,
+      "excerpt": "⬆️ Open the AI Stocks website AI Stocks AI stocks ranker: score NVIDIA, AMD, Microsoft and other AI names on growth, momentum and valuation from a bundled snapshot. --- What it does Ranks AI-related US names on growth/momentum/valuation Explainable factor scores Bundled snapshot, offline CSV Quick start git clone https://github.com/vunokfertoas/ai-stocks cd ai-stocks pip install -r requirements.txt python -m ai_stocks rank Sample output NVDA 82.4 growth | AVGO 74.1 growth | MSFT 71.3 quality | AMD 66.8 momentum Markets & indices Covers AI-related US stocks on the Nasdaq and NYSE; add tickers…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "acc552ba9bb5",
+      "title": "llama.cpp b13580 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1377,
+      "excerpt": "chat : token aware muse glimmer/spark parser (#35283) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdra…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "479fd9eebe5f",
+      "title": "Strata v0.2.37 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec"
+      ],
+      "bodyChars": 32375,
+      "excerpt": "Strata 0.2.37 Run powerful AI on your own computer. Chat, code and work with images, locally. Strata 0.2.37 is a landmark performance, long-context, concurrency, and stability release for Qwen4-35B-A3B across NVIDIA CUDA (Blackwell through Pascal + DGX Spark), AMD HIP (RDNA4, RDNA3, RDNA3.5 Strix Halo, RDNA2), Intel Arc SYCL (Battlemage B70 & B580), and Apple Silicon (Metal 4 & M1–M5). It brings App 0.2.37 , Control 0.1.89 , and Qwen4-35B-A3B engine 0.1.89 , integrating 340 community pull requests from 178 contributors alongside flagship out-of-the-box whole-PC optimizations verified across 1…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "37a800548fc0",
+      "title": "【提示詞挑戰】 活火山岛 3D 动画",
+      "category": "bench",
+      "subcategory": null,
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 728,
+      "excerpt": "DSH+DeepSeek 4.1 Flase 1218 思考模式中 29分钟。 使用 Three.js 通过 CDN 加载，以单个 HTML 文件呈现的高质量、逼真 3D 动画： 一座活跃的火山岛在暮色中喷发，炽热的熔岩河流沿着参差不齐的黑色玄武岩悬崖倾泻而下， 直入狂风暴雨的海洋。画面中应展现一座高耸的白炽火山口，喷出炽热的熔岩弹，并喷出翻涌 的深色火山灰柱，柱内被噼啪作响的紫橙色火山闪电从内部照亮。分叉的熔融岩浆流带着不断 变化的冷却硬壳，沿山坡流下，从海崖上倾泻，冲入漆黑的翻涌海浪，激起巨大的逆光发光蒸 汽云、飘散的火红余烬，以及映照在水面上的明亮橙色倒影。加入体积光、逼真的熔岩自发光 着色器、海浪泡沫，以及平滑自动的直升机式电影运镜，从掠过火山口过渡到熔岩与海洋交汇 的悬崖边戏剧性特写，并加入轨道控制器。 volcanic-isle-dusk.html 欢迎本地模型Mistral 95B, Muse Glimmer 1.5 30B ，Qwen4-35B以及各种在线模型都来挑战一下。 12月25日12点活动截止！ 不限Harness, 不限模型。 发文格式： Harness+主模型（API）+思考等级+完成时间 本地模型请追加主模型精度+下文长度+硬件配置+框架等 网页预览图 可以显示的网页HTML附件。 冠军额外奖励10分，亚军额外奖励6分，季军额外奖励4分。 另外为了公…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [
+        "内容过少（摘要 39 字，要求至少 40 字）"
+      ],
+      "warnings": [],
+      "agent": null,
+      "blocked": [
+        "内容过少（摘要 39 字，要求至少 40 字）"
+      ]
+    }
+  ]
+}
