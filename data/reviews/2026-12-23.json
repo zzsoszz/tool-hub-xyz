@@ -1,0 +1,751 @@
+{
+  "day": "2026-12-23",
+  "reviewedAt": "2026-12-22T17:41:10.821Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 32,
+  "blocked": [
+    "433340226511",
+    "0e34f6c3c447",
+    "bac4de3ce5d3",
+    "a929dddfebf2"
+  ],
+  "survivors": 28,
+  "items": [
+    {
+      "slug": "7a4331823c37",
+      "title": "PycKamil/skyfall",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "local",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 23595,
+      "excerpt": "Skyfall A local-first computer-use agent for macOS. Tell your Mac what to do. Skyfall reads the screen, plans locally, and shows you the next action. Download for macOS Alpha · Apple silicon · macOS 27 or later · downloads a 3.2 GB model during setup Build it · How it works · See the app · Local models · Benchmarks > [!WARNING] > Skyfall is alpha software. It runs on nightly builds of > LiteRT-LM and its Apple Core AI > support, not on a stable release. Expect bugs, wrong actions and breaking > changes. Live mode clicks and types for real, so stay in preview mode for > anything you can't affo…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实践性内容，有实测数据或复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "433340226511",
+      "title": "sglang v1.0.1 发布",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 97796,
+      "excerpt": "Highlights *2256 PRs from 485 contributors.* New models | Model | Type | Cookbook | |---|---|---| | Qwen4-35B-A3B | LLM / VLM | link | | Mistral-Large-4 | LLM / VLM | link | | Inkling-2-Small | LLM / VLM | link | | Inkling-2-Mini | LLM / VLM | link | | Hy4 | LLM / VLM | link | | Hy4-flash | LLM / VLM | link | | Amazon Ergo | LLM / VLM | link | | Step-5-Preview | LLM / VLM | link | | GigaChat4 | LLM / VLM | link | | Ling-3.2 (flash, air) | LLM / VLM | link | | MiniCPM5-15B-A2.5B | LLM / VLM | | | ZAYA1.5 | LLM / VLM | link | | Nemotron 3.5 Parse | LLM / VLM | link | | Nemotron 3.5 Decision | L…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据或步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据或步骤）"
+      ]
+    },
+    {
+      "slug": "0e34f6c3c447",
+      "title": "I though AI could build anything and I was happy to be wrong",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [],
+      "bodyChars": 2727,
+      "excerpt": "I work at an tech entreprise and we are about to start piloting a new product. The idea is pretty simple, knowledge is spread out around docs, slack, support tickets, etc. and we build a product to centralize all the information and keep your documentation up to date. While I can't really go into the in depth details of how it works, we have a entity system with a pretty deep retrieval algorithm. I was having a conversation with one of the team lead about weather or not it was something anyone could just prompt into existence we both thought the answer was not but when I came by home I decide…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据或步骤"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据或步骤）"
+      ]
+    },
+    {
+      "slug": "00522898ec5c",
+      "title": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 1732,
+      "excerpt": "Spatially-varying imaging operators arise naturally in many computational imaging systems, including miniaturized microscopes, metalenses, and atmospheric turbulence, where the point spread function (PSF) varies across the field of view. Accurately modeling such operators is critical for high-quality image reconstruction, yet the full operator is prohibitively expensive to store and apply explicitly. Existing approaches approximate operators using a large number of masked convolutions or (nonlinear) deep networks. We propose learning a compressed hierarchical matrix (H-matrix) representation…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实践性内容，有实测数据或复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "236a86a8a7b7",
+      "title": "Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [],
+      "bodyChars": 1714,
+      "excerpt": "Intelligent end devices, such as robots, vehicles, and drones, increasingly require latency-sensitive and computation-intensive large language model (LLM) inference services. Token offloading enables collaborative inference between end devices and edge servers across both prefill and decode. During prefill, prompt tokens are partitioned into chunks and routed to suitable nodes for processing and KV cache construction. During decode, speculative decoding allows device-side small models to generate draft tokens, which are offloaded to an edge-side target model for parallel verification. However…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实践性内容，有实测数据或复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "07ee33e4bb59",
+      "title": "【App】用 Rust 写了个局域网共享 USB 的工具，YubiKey、U 盘、打印机不用来回拔了",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "tutorial",
+        "free",
+        "privacy"
+      ],
+      "bodyChars": 1257,
+      "excerpt": "PortRipple，我用 Rust 写的一个小工具：USB 设备插在一台电脑上，局域网里别的电脑也能用。 我平时 Linux、Windows、Mac 换着用。YubiKey 插在这台，那台要登录就得拔过去，U 盘也是。麻烦不说，接口也经不起这么折腾。 我自己是这么用的：YubiKey 一直插在 Mac 上，Linux 这边网页要验证，伸手摸一下 Mac 上的 key 就行。 为什么用 Rust 三个系统一套 Rust 代码，界面、命令行、MCP 都在同一个程序里，连测试一起一万三千多行。界面用 egui，没有 Electron。 安装包 Windows 2.7 MB，Mac 4.5 MB，Ubuntu 的 AppImage 5.2 MB。体积主要靠编译选项压： opt-level = \"z\" 、 lto = \"fat\" 、 panic = \"abort\" ，再 strip 掉符号。 让 agent 帮你装 共享的那台要开 SSH，懒得自己弄，就把这段话丢给 Claude Code 或者 Codex： 帮我在这台电脑上装这个软件的最新版，先看 README： https://github.com/medking82/PortRipple 再帮我开 SSH，只给局域网用。 要 sudo 或者改系统设置的时候先问我。 最后把 PortRipple 的 MCP 加进你的配置， 告诉我怎…",
+      "quality": 8,
+      "practical": 6,
+      "sourceName": "抡锤者 建站与网络赚钱",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实践性内容，有实测数据或复现步骤"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "bac4de3ce5d3",
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "agent",
+        "free",
+        "benchmark"
+      ],
+      "bodyChars": 1729,
+      "excerpt": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展 聪慧 2026-12-22 20:54:47 来源： 量子位 12月22日，Physical AI 基础设施平台公司厘清智能发布 Litchi World 白皮书，介绍其面向机器人训练与评估的多尺度物理仿真平台。Litchi World 由编程智能体（Coding Agent）参与构建训练环境、扩展物理机制，以人的观察与反馈确定建模方向，通过真实测量校准模型，并以独立的真机试验检验训练结果。 机器人学习真实操作，需要训练环境准确描述动作带来的物理变化。例如，剥开一颗荔枝，涉及果壳开裂、果皮剥离和果肉形变；拿稳一个物体，则需要处理接触、摩擦与滑移。如果环境缺少决定任务成败的物理机制，增加训练次数也难以弥补这一缺口。与此同时，完全依赖真机反复试验，又面临设备占用、场景复位和数据采集等成本。 Litchi World 围绕这些问题组织开发。面对新的材料或交互，开发者可以利用已有机制，也可以由编程智能体参与补充缺失的实现，再通过测量和实验检查其有效性。经过验证的机制连同参数依据、适用条件和开发记录保留下来，供后续任务使用。 这也是“万物有理”在平台中的具体含义：不同任务背后，往往存在可以共用的物理关系。剥荔枝与撕快递袋，都涉及薄壳或薄膜受力后的破坏；拉面与挤冰淇淋，都涉及软固体的屈服。围绕这些关系积累物理实现，有助于减少…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤，只是新闻转述。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤，只是新闻转述。）"
+      ]
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "free",
+        "generate",
+        "money"
+      ],
+      "bodyChars": 13844,
+      "excerpt": "Matrix精选 2026年12月21日 25 分钟阅读 回顾 2026 这一年，我的远程工作、开源与商业化 主作者 PiEgg PicGo 开发者 Do what you love, love what you do. PiEgg PiEgg PicGo 开发者 Do what you love, love what you do. 联合作者 PiEgg PicGo 开发者 Do what you love, love what you do. PiEgg PiEgg PicGo 开发者 Do what you love, love what you do. Do what you love, love what you do. 25 分钟阅读 微信扫码分享 点击下方按钮可复制链接 利益相关声明：作者与文中产品有直接的利益相关（开发者、自家产品等） Matrix 首页推荐 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。 文章代表作者个人观点，少数派仅对标题和排版略作修改。 这是一篇没有 AI 辅助，纯人工古法手敲的万字长文。 去年差不多同一时候，作为「年更」博主的我，发表了一篇 《写在 PicGo 即将 8 周年之际》 ，收获了很多朋友的祝福和评论。现在又到一…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "blocked": []
+    },
+    {
+      "slug": "cf95960f8e21",
+      "title": "给 Claude 拉了条 0 元 99 分新加坡原生移动出口：信用卡白送的 1 年 Visa eSIM + 百元全金属路由物理隔离实测",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "free",
+        "benchmark",
+        "generate"
+      ],
+      "bodyChars": 2068,
+      "excerpt": "站里不少佬都在主力用 Claude / 海外 AI，大伙应该都懂：平台风控虽然是组合拳（设备指纹、账号权重、使用习惯都算），但绝大多数人栽跟头的第一关，其实就是万人骑的共享脏机房 IP。 前几天折腾了一套 几乎零成本、不用在电脑装任何分流软件、也不会让全家宽带设备偷跑流量 的硬核玩法，实测直接跑出 99 分新加坡电信移动原生 IP ，连 Claude 本尊都一口认出我在新加坡，整理出来给各位抄作业。 一、白嫖 1 年期 99 分移动出口：三家信用卡免费漫游 eSIM 怎么选？ 很多人抽屉里的 Visa / 万事达卡其实每年白送海外漫游 eSIM，但国行手机没原生 eSIM 硬件装不上，放着纯浪费。实测排查完三家主流活动，如果打算 写进实体 eSIM 小白卡（9eSIM / ESTK 等）插路由器在国内长期漫游 ，结论非常明确： Travelgoogoo × Visa（亚太区白金 / 御玺 / 无限卡）—— 实体白卡唯一首选 有效期给到整整 1 年 （1GB–4GB 不等，附 365 天指定通讯免流）； 招行、广发等国内发行 Visa 卡实测通过率较高（验卡会触发约 $1 预授权并原路退回）； 最关键的是 官方邮件直接发标准 LPA 二维码 ，不像别家锁死在官方 App 里导不出来； 亚太计划明确含中国内地漫游，实测落地新加坡电信移动核心网 AS45143 SingTel Mobi…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "blocked": []
+    },
+    {
+      "slug": "fffe51167f1a",
+      "title": "PR 一個都沒 merge，Gemini CLI 的 key 就被塞進公開 artifact",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "privacy"
+      ],
+      "bodyChars": 3851,
+      "excerpt": "12 月 18、19 日兩天，一個帳號對 11 個公開 repo 開了 20 個 PR。全部自己關的，多數開不到一分鐘。merge 數是零。結果 9 個專案的 CI 和 preview build 自己跑了他的程式。 他沒改 workflow 檔案。改的是測試腳本、build 指令、安裝 hook，專案每天自己會跑的那幾條。 01 洞在哪 fork PR 是陌生人寫的程式碼。GitHub 不給 fork 的 pull_request 事件 secrets，這條沒破。破的是後面兩條。 一條是 workflow_run。第一個 workflow 在 PR 上跑，沒 secrets，只把 fork 名稱和 commit 存進 artifact。第二個 workflow 被它觸發，跑在主 repo 的 context，secrets 齊全。它把 artifact 裡的 commit 讀出來，checkout，跑 fork 的測試腳本。全程沒人按過同意。 另一條是 preview build。PR 一開 Vercel、Netlify 就自動建，build 指令寫在 PR 改過的設定檔裡，環境變數就在旁邊放著。 GitHub 12 月 2 日起預設擋 pull_request_target。這次走這條的兩次都沒跑起來。跑起來的全是上面兩條，擋不到。 專案 路徑 結果 Gemini CLI A…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 建站与网络赚钱",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "blocked": []
+    },
+    {
+      "slug": "a929dddfebf2",
+      "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "free",
+        "tutorial"
+      ],
+      "bodyChars": 1471,
+      "excerpt": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale. To study these scaling laws and efficiently leverage modern hardware, we develop $χ_0$, a graph-free model that learns atomic locality from data. Wit…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤，只是介绍一个模型。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤，只是介绍一个模型。）"
+      ]
+    },
+    {
+      "slug": "85bab1d7ad1d",
+      "title": "Return7-T/hd2d-world-builder",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 4494,
+      "excerpt": "HD-2D 地图工坊 简体中文 · [English](README.en.md) · [日本語](README.ja.md) 想做一座进门就看得见钟楼、却要穿过桥洞才能走到的小镇？把想法交给 AI 编程助手，用这个 Skill 先比较几种走法，挑一张做出能走的 3D 白模。自己走一圈，再决定哪些房子值得细做。 下载 Skill 安装包 [阅读主流程](skills/hd2d-world-builder/SKILL.md) 反馈问题 v0.3.0 新增可离线试走的白模生成器、两张示例地图和七套 Godot 灯光。用[六阶段提示词](skills/hd2d-world-builder/references/prompts.md)继续做精模和像素贴图，或从[画面返修](skills/hd2d-world-builder/references/review.md)开始排查已有场景。 ![白炉镇的 Godot 实机鸟瞰图，左上是钟楼，木廊桥横跨镇中央，右边的山路通往温泉](docs/images/whitehearth.jpg) *白炉镇 · Godot 实机鸟瞰。从左下角的廊桥进镇，沿西侧石阶上山就能到钟楼。* 第一次用 下载并解压安装包。也可以从仓库的 skills 目录直接复制 hd2d-world-builder 文件夹。 将这个文件夹放到 AI 助手读取项目 Skill 的目录…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "blocked": []
+    },
+    {
+      "slug": "74e3931650c4",
+      "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 2954,
+      "excerpt": "Six years ago I started building the SVG editor I always wanted to have, as a side project. It turned into a journey down the surprisingly deep rabbit hole of 2D vector graphics. The first version is finally done, at probably the worst time ever to release a software tool. AI helped me tremendously in the final stretch. Things that took me weeks before got solved in an afternoon. Here is a concrete example: finding the intersections between two cubic Bézier curves is surprisingly difficult. I reimplemented the entire solution from \"On the cruelty of really intersecting Bézier curves\" ( https:…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "HN 检索（独立开发与变现）",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "982ecaab739d",
+      "title": "Show HN: Chess with Me – Bridging the gap between engine analysis and learning",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 1234,
+      "excerpt": "What do we have now? Stockfish - good at chess Maia - know what people play Geometry detector - detect tactics on one quiet step Then we mixed it up. Then we got a tactic detector that know whether the move good or bad with popularity(does human play like that). Then still, we don't know how to teach, because it's about an abstraction layer to figure out the situation, a teaching layer to serve beginner needs. I guess it is, so I add it. Then I made opening courses, endgame courses and a called 'thinking road' thing to check the chess discipline. Its data came from books videos. It still not…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Hacker News Search",
+      "domain": "chess-with-me.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0fc6cffab6f6",
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1910,
+      "excerpt": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely by PPA and verification feedback, GPT-6.3-Astra develops separate C++ tools for seven RISC-V desig…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f4576881b991",
+      "title": "The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1302,
+      "excerpt": "Legal analysis requires the statute text in force on the relevant date. In Germany, amendment laws specify changes, while Laws on the Internet (LotI) publishes consolidated texts that may update late. We link 1,862 amendment units from 130 Federal Law Gazette (German: Bundesgesetzblatt) documents to changes across 149 dated LotI snapshot pairs of four statutes (June 2019 to July 2025). Among 1,776 units effective on or after publication, LotI still showed old text after the effective date for at least 32.5% (Income Tax Act 52.5%, Criminal Code 26.5%, Commercial Code 9.0%, Civil Code 6.1%). Be…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "24253e2bd68e",
+      "title": "SSP: Self-Speculative Prefill",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1496,
+      "excerpt": "Long-context inference with short outputs, common in document question answering, retrieval, and code completion, is often dominated by prefill. Existing key-value (KV) construction methods accelerate prefill by avoiding exact computation, but often make open-loop decisions without assessing whether the constructed cache entries are acceptable, creating a difficult quality-speed trade-off. This motivates identifying which draft KV entries can be safely used, rather than requiring every draft to be exact. Therefore, we introduce Self-Speculative Prefill (SSP), a framework for verification-guid…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5de64d5b6c84",
+      "title": "7900 XTX 的可能性探索｜双卡篇（四）Muse Glimmer 1.5 双卡实测，从 IQ4R 到 IQ8R，速度、精度与应用",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "hardware",
+        "lowspec"
+      ],
+      "bodyChars": 10335,
+      "excerpt": "7900 XTX 的可能性探索｜双卡篇（四）Muse Glimmer 1.5 双卡实测，从 IQ4R 到 IQ8R，速度、精度与应用 上期水贴说刚刚把两张显卡拆开，一张跑 Qwen4，一张跑 Muse，两个模型各司其职，感觉这日子过得还挺美。 结果没过两天，又把两张卡合起来了。 生命不息，折腾不止。 哈哈。 首先感谢 @ terry 大佬的 Muse 单卡测试和分享 Muse Glimmer 1.5 30B 三机本地部署实测：RTX 4090D / 5070 Ti+4060 Ti / RX 7900 XTX（32K→512K 与并发对比） ( https://lcz.me/topic/4055/ )，也感谢最近几位开发者在 AMD 平台上的持续努力。短短几天，Muse 从能跑，到能跑得不错，再到支持双卡张量并行，着实让我们这些老卡用户又兴奋了一把。 既然单卡已经有人折腾得这么好了，那我就继续发挥两张卡的优势，看看这颗新鲜出炉的 30B 模型，在两张 7900 XTX 上能跑到什么程度。 顺便也想搞清楚几个问题。 两张卡跑一个 30B 模型，速度能提升多少？ 有了48GB显存，能不能奢侈一把，上个8bit？ 精度提高了，速度要牺牲多少？模型真的更聪明了吗？ 长上下文、多会话、双并发，到底能不能用？ 先上几个结果，给没耐心看完的朋友。 测试项目 双7900 XTX实测 IQ4R 中文…",
+      "quality": 10,
+      "practical": 7,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d1984582b6c2",
+      "title": "Win 255AMD 小主机中控台 + 5070 12G 硬盘盒外挂 Linux Qwen 4 AI (500 tok/s) + 3060 12G Linux 多媒体中心",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "generate",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 2951,
+      "excerpt": "最近看完闭源模型各种绚丽的前端演示，越发觉得开源社区不能只停留在跑个 demo 上——真想日常顺手干活，得把几台旧设备串成一个 随叫随到、没有班味 的本地工作流。 折腾了一晚上（尤其是给 5070 做外接 USB 盘无损双启动，比调模型还费劲），总算把 Strata-Tunnel v0.8.0 推进到了我心里的准终极形态： Win 中控台 + Linux Qwen 4 AI (500 tok/s 级) + Linux 多媒体中心 。 在 YouTube 打开视频 一、这版到底长啥样？（三机拓扑） 节点 系统形态 硬件配置 分工 中控台 255 Windows 11 MiniPC 低功耗核显 MiniPC 一站式启动菜单、 OpenCode 、双机 nvtop 、预览工作区、本地语音直控 主力推理 5070 Ubuntu Linux（外接 USB 盘启动，无头） RTX 5070 12GB + 64GB DDR5 + 内置 NVMe Basalt v0.10.0 跑 Qwen4-35B-A3B-NVFP4 （256K 上下文），负责写代码、总指挥 多媒体副机 3060 Ubuntu Linux Server（无头） RTX 3060 12GB + 32GB DDR4 ComfyUI （Qwen-Image / LTX 生图视频）、 YuE2-Studio 音乐、单机 Qwen4 几…",
+      "quality": 7,
+      "practical": 6,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e932ca6c1572",
+      "title": "# 老平台 X99（PCIe 3.0）+ R9700 32GB 实测：`xuan v0.3.0` vs `ComfyUI` 跑 MiniMax-H3 速度对比",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "generate",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 3695,
+      "excerpt": "老平台 X99（PCIe 3.0）+ R9700 32GB 实测： xuan v0.3.0 vs ComfyUI 跑 MiniMax-H3 速度对比 最近看到社区开源了专门针对 AMD Radeon AI PRO R9700 32GB（RDNA4 / gfx1201 ）从零手写的原生 C++20/HIP MiniMax-H3 推理引擎 xuan（宣） 。作者@geekyang 的实测是在 9700X + PCIe 5.0 平台上做的，而我这边是一台“老骥伏枥”的 X99（PCIe 3.0）+ R9700 32GB ，顺手升级到 ROCm 10.2.0 编译了 xuan v0.3.0 ，并在完全同机、同权重、同参数下和本机现有的 ComfyUI 做了一轮实测对比，分享给同样在用 R9700 的朋友参考。 一、测试环境与统一口径 硬件平台 ：Intel Xeon E5-2666 v3（X99 / PCIe 3.0 x16 ）/ 128GB 内存 / AMD Radeon AI PRO R9700 32GB （默认功耗墙 250W） 系统与工具链 ：Ubuntu 26.04（Linux 7.0）/ ROCm 10.2.0 （HIP 7.17.26434 / AMD Clang 24.0.0） 对比对象 ： xuan v0.3.0 ：开启 -DR9700_ENABLE_LTO=ON 编译…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "af4397b920da",
+      "title": "Mistral 5 Nano（95B-A7B）三机横评：4090 D / 5070 Ti / 7900 XTX 最佳引擎实测（NInfer-all / Basalt / RedStrata）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 2489,
+      "excerpt": "这几天把 Mistral 5 Nano Preview（ NemoChonk-Nano-95B-A7B-Preview ） 在家里三套完全不同架构的机器上彻底跑了一遍横评： RTX 4090 D 48GB（ sm_89 ） 、 RTX 5070 Ti 16GB（ sm_120 ） 和 RX 7900 XTX 24GB（ gfx1100 ） 。 核心结论先说： 选对原生专版引擎，差距高达 4×–8×。 通用 llama.cpp 根本发挥不出这颗「32 层 DeltaProduct + 8 层稀疏注意力 + 512 选 10 超稀疏 MXFP4 MoE」架构的实力。 一、三机硬件与最优引擎选型 2.9 · RTX 4090 D 48GB（ sm_89 ，62G RAM，E5-2666 v3） 最优方案： NInfer-all 2026-12-20.10 + 原生 MXFP4 （ .ninfer ，56.91 GiB）+ fp8 KV + MTP + Vision 关键参数： --expert-residency host --expert-cache-mib auto --fast-prefill --spec mtp --draft-tokens 2 --vision --vision-residency resident --max-context 524288 --max-co…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d56fe91441a9",
+      "title": "INTEL 的新月岛。",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "free",
+        "money"
+      ],
+      "bodyChars": 442,
+      "excerpt": "以下是转的新闻。 拿到卡之后，第一时间测完公布到论坛。期待ing。 本地部署DS IQ8 的模型，想想就鸡冻。 在英伟达面临困境之际，英特尔在中国赢得了大量新的AI芯片采购承诺。 路透社援引知情人士报道，字节跳动、阿里巴巴和腾讯等客户已承诺购买超过200万块英特尔新月岛（Crescent Island）芯片，总价值可能超过200亿美元，但目前尚未下达正式订单。 英特尔销售人员正在与中国客户进行私下会面， 推销该芯片作为英伟达RTX Pro 5500（符合美国出口规定，但面临更多审查）的替代品 ，定价为8000-10000美元（大致与RTX Pro 5500接近）。 黄仁勋此前公开估计，中国AI芯片市场的年规模约为500亿美元。 知情人士透露，英特尔已告知客户，其每年可供应超过50万块新月岛芯片，并计划年产量达到100万块。预计将于2027年第二季度开始量产。 英特尔CEO陈立武11月曾透露，一位客户已承诺下单近22亿美元，预计另一位超大规模客户也将跟进。",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "394ba485aa8f",
+      "title": "Strata v0.2.38 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark"
+      ],
+      "bodyChars": 11418,
+      "excerpt": "Strata 0.2.38 Run powerful AI on your own computer. Chat, code and work with images, locally. Strata 0.2.38 adds full, out-of-the-box support for Meta Muse-Glimmer 1.5 30B across NVIDIA , AMD , Intel Arc , and Apple Silicon (M1–M5). Just pick the model in the Desktop App or TUI — Strata automatically downloads the right files, turns on fast lossless drafting and vision, and tunes itself to your GPU with zero manual settings required. This release also fixes the CLI updater so strata update finishes in one pass (no more running it twice!) and includes a Qwen4 thinking-to-code fix plus a stale-…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9f806951e487",
+      "title": "Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU",
+      "category": "hardware",
+      "subcategory": "edge",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1459,
+      "excerpt": "Single-user large language model (LLM) decoding on edge devices is bottlenecked by small, expensive DRAM, as each token fetches all weights and key-value (KV) cache entries. Looped transformers reach the reasoning accuracy of larger models with fewer weights by reusing one layer stack in loop iterations (LIs), which recent work pipelines as self-speculative decoding to fetch the weights once for several tokens in parallel. Yet, each LI keeps a separate KV cache, and these caches cause most of the DRAM accesses beyond short contexts and overwhelm the DRAM storage. To curb this, we propose (1)…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "19659e34b812",
+      "title": "DeepSeek调用量再破纪录，到底缺不缺算力？",
+      "category": "local",
+      "subcategory": "selfhost",
+      "tags": [
+        "local",
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 5702,
+      "excerpt": "DeepSeek Flash 1214版本发布之后，呃，DeepSeek家族在OpenRouter上的这个调用量再一次刷新了历史新高，达到了惊人的170万亿tokens。其中这个最新的1214版本，调用量是110万亿tokens，然后其它两个老的版本调用量，是这个加起来啊，是这个60万亿tokens。就前三名完全被DeepSeek家族占据，就是4—10名里面还有大量的是中国的模型，那这些可能说调用量加起来没有DeepSeek的零头多。然后中国模型相比于美国模型，在这个OpenRouter上调用量，这个差距是越来越大，已经是完全不在一个量级了。不是有很多人开玩笑吗，说DeepSeek现在是美国的国模，不是中国的国模。因为怎么讲呢，OpenRouter的用户，有这个95%是海外的啊，只有5%是国内的，因为这是一个美国的平台，其中美国用户占比超过一半，就大量的用户都是美国的用户。这个在我们白天调用DeepSeek的时候，它是没有优惠的，没有什么折扣的，因为它的折扣是在夜间。然后等我们休息了，哎，老美调用的时候，由于时差的问题，他们反而享受了折扣，所以很多人就是嘲讽梁子啊，说他的这个模型是为美国人开发的。 但呢，我们必须为梁子说句公道话。就是说实话，我本人就是这个DeepSeek的重度用户，我的主力生产任务全部是DeepSeek完成的，就包括我的核心规划工作啊，就是基础设施了，用Deep…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1a459f5997ff",
+      "title": "Glimmer 1.5 整理：30B 稠密智商 31，32GB 跑滿 1M、24GB 跑 512K",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "agent",
+        "benchmark"
+      ],
+      "bodyChars": 2979,
+      "excerpt": "本地部署拉長上下文就爆 cache，這牆一直繞不過去。12 月 18 日 Meta 放了 Muse Glimmer 1.5，Apache 2.0，官方說 32GB 能跑滿 1M 上下文 。我把架構、智商、顯存、速度全查了一遍，官方說的和別人實測的分開寫。 01 規格 項目 規格 參數 29.6B 稠密 上下文 1,048,576 層數 52（39 局部 + 13 全域） 注意力 32 Q heads / 2 KV heads 輸入 文字、圖片、影片 授權 Apache 2.0 29.6B 稠密，文字部分 27.8B，視覺編碼器 1.8B。不是 MoE，每個 token 全部參數都得跑，這點先講在前面，速度那節會回來。 52 層 decoder。39 層滑動窗口，只看最近 2,048 個 token；13 層全域，看全部。吃文字、圖片、影片，吐文字，一張圖最多 4,096 visual tokens。視覺編碼器這代換了，ViT-G/14，50 層。文字 decoder 架構沒動，權重全重訓，蒸餾自 Muse Wonder。訓練資料 Meta 只給了個大概，沒有清單，沒法查。知識截止今年 2 月底。思考檔位 low 到 xhigh，預設就開 xhigh。Meta 自己不開 API，權重去 Hugging Face 下。 窗口那個設計是整件事的關鍵。39 層的 cache 是死的，約…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e78dd2040179",
+      "title": "Speculative Decoding Already Knows Where Your Model Is Unsure",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local",
+        "free"
+      ],
+      "bodyChars": 1301,
+      "excerpt": "Language-model agents act on the outputs they generate, but detecting a wrong output before it is acted on remains challenging. Existing uncertainty estimators either read only the generating model's own scores or run a second model over every answer, adding inference cost. To address this, we show that speculative decoding already computes such a second opinion: for every token, whether a cheap drafter agreed with the target model, a result that serving systems currently discard. We study 4 targets from 8B to 32B parameters, 21 drafter configurations and six tasks spanning question answering…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "6124cb94c33d",
+      "title": "不算是挑战的邀请。农场龙卷风3D动画提示词测试。",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "local",
+        "generate"
+      ],
+      "bodyChars": 853,
+      "excerpt": "一直比较爱看追逐龙卷风的视频，看到火山提示词测试，想也来测试一下风的场景在AI 3D下会是什么样的情况，大家感兴趣可以跑一下吧，不限模型。下面是我跑的两个模型效果。 提示词： 使用 Three.js 通过 CDN 加载，以单个 HTML 文件呈现的高质量、逼真 3D 动画： 一座被超级单体雷暴笼罩的广袤农场，暮色压境，一道巨大的锥形龙卷风从厚重暗沉的积雨云底直坠而下， 缓缓横扫过荒原农田。画面中应展现一片起伏的田野：数座白色风力发电风机矗立在开阔牧地上， 修长的塔架在狂风中微微震颤，三叶片高速旋切、被风拉成半透明的虚影，远处风机在尘幕中若隐若现； 农场中央散落着红墙白顶的农舍、深色谷仓、圆柱形青贮塔、木栅栏与成排干草捆，院场中停放着拖拉机、 联合收割机、犁耙与拖斗等农业机械，部分被强风掀动、位移甚至解体。旋转的漏斗云内部裹挟着漫天尘土、 枯叶、碎木板、秸秆与被卷起的农机零件，杂物在柱体中翻滚盘旋、不断抛起又坠落； 地面被风撕扯出环形扩散的尘雾与贴着地皮横扫的草屑，庄稼呈放射状倒伏。 翻滚的乌云内部偶有刺目的枝状闪电劈下，短暂照亮湿冷的雨幕与翻卷的漏斗轮廓；远处雨墙斜挂， 天色呈压抑的青灰与暗铜色。加入风卷碎屑粒子、贴地尘浪、体积光穿透云层、 逼真的风场扭曲与尘土自发光遮罩着色器，以及平滑自动的直升机式电影运镜： 从高空俯瞰超级单体与龙卷风全貌开始，缓缓压低高度掠向风机群， 过渡到…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b09993da5f9e",
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 5548,
+      "excerpt": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人 梦瑶 2026-12-22 19:40:54 来源： 量子位 WALL-B具身通用模型撑起复杂任务 梦瑶 发自 凹非寺量子位 | 公众号 QbitAI 果然啊，只要大脑好，形态和场景都不是问题…… 什么双足结构和五指灵巧手压根用不上。 靠一颗足够泛化的通用模型大脑，加上一副轻巧灵活的身体—— 如今的小机器人就能把酒店、康养、文旅这些难搞的 生活服务场景 统统梭哈！！！ 一套自研夹爪、可选配的三指灵巧手，再加上底部轮式底盘，就能实现灵活移动与双臂协同操作，干活一点不含糊： 人家还能听懂指令、认出物品、自主规划任务并灵活调整动作，餐桌整理、家居物品取放这些都能安排上～ 甚至面对不同任务和环境变化，其还能自主调整操作策略，把一套通用模型的泛化能力真正落到实际操作中。 就在刚刚，一直以具身模型知名的自变量机器人，终于给出了最新的硬件产品答卷—— 椰仔 （XCOCOBOT）。 而这，也是自变量首款原生搭载世界统一模型 WALL-B 的服务机器人。 甚至这模型呢，人家老早就已经在 家庭机器人量子2号 和 物流分拣双臂机器人 身上跑通了。 如今，自变量团队又开始基于WALL-B模型强大的跨本体泛化能力，进一步反向设计机器人的身体—— 让模型承担通用智能与任务泛化，本体则围绕具体服务需求，做更轻量、更灵活的硬件设计。 从通用模型到…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7d5511e1e881",
+      "title": "Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1194,
+      "excerpt": "When the answer may use only $T$ visual tokens, a label-free gradient on a finer view that the answer never sees places those tokens better than uniform resize and better than relative attention. The model answers from two images: a low-resolution view of the whole image ($T/2$ tokens) and one square crop ($T/2$). The 1024-token view used to build the map is discarded. Choice log-odds $|e \\cdot \\partial J/\\partial e|$ and next-token entropy $\\|\\partial H/\\partial e\\|$ tie. On held-out V* ($n=95$) with Qwen2.5-VL-7B, choice log-odds reaches 76.8% at $T=256$, against 44.2% for uniform resize an…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2b21e527d8db",
+      "title": "Unlocking Prefix Sharing in Time Series Foundation Models",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 1560,
+      "excerpt": "Time series foundation models (TSFMs) use the same history to draw many sample paths or forecast under different scenarios of future covariates, yet most implementations recompute that history per forecast. Language models avoid this by reusing the key-value (KV) cache of a shared prompt, but such reuse is exact only if the representation of the history does not depend on what differs between forecasts. By tracing this dependency across 14 TSFMs, we find that causal attention is neither necessary nor sufficient for sharing the full history. Sampling generally permits sharing with fixed normal…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "628adf1d0272",
+      "title": "Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1452,
+      "excerpt": "Large language model serving increasingly reuses previously computed KV caches to avoid repeatedly prefilling long or retrieved contexts. While prefix caching is exact, more flexible reuse requires cached text chunks to be composed under different future contexts, creating a mismatch between offline cache construction and online use. Existing approaches typically encode each chunk in isolation and repair the resulting cache through online selective recomputation, effectively treating unknown future context as empty. We revisit this default and introduce SurroKV, a training-free surrogate-cont…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
