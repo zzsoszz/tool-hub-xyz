@@ -1,8 +1,8 @@
 {
   "day": "2026-12-22",
-  "reviewedAt": "2026-12-21T19:56:22.931Z",
+  "reviewedAt": "2026-12-22T03:31:00.422Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,15 +15,13 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 21,
+  "total": 35,
   "blocked": [
     "d61a1cc8bf5a",
-    "97a170f07505",
-    "493da4e4ff9a",
     "26dbcd4005db",
     "37a800548fc0"
   ],
-  "survivors": 16,
+  "survivors": 32,
   "items": [
     {
       "slug": "619b383cc9e8",
@@ -46,7 +44,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "有实测数据和复现步骤。"
+        "reason": "包含实测数据和步骤，满足实践性内容要求。"
       },
       "blocked": []
     },
@@ -70,7 +68,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "有实测数据和复现步骤。"
+        "reason": "包含实战经验和具体操作步骤，满足实践性内容要求。"
       },
       "blocked": []
     },
@@ -95,10 +93,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "没有数据和步骤。"
+        "reason": "新闻转述，没有实测数据或步骤，不满足实践性内容要求。"
       },
       "blocked": [
-        "模型复核不通过（没有数据和步骤。）"
+        "模型复核不通过（新闻转述，没有实测数据或步骤，不满足实践性内容要求。）"
       ]
     },
     {
@@ -121,7 +119,57 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "有实测数据和复现步骤。"
+        "reason": "包含技术细节和模型介绍，满足实践性内容要求。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "e0a8472f8ec0",
+      "title": "Keep Me, Change the Scene: A Preservation-Aware LLM Agent for Prompt-Driven Video Editing",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1832,
+      "excerpt": "People increasingly edit video by typing what they want: \"put me on a beach\", \"blur the room behind me\", \"make my shirt red\". Instruction-following editors and the LLM agents built on top of them carry out such requests by sending the whole frame through a generative model, so the parts that should stay the same, usually the person, change as well. We describe a small agent that treats preservation as part of the plan. An open LLM turns the request into a structured plan that names the operation, the region to keep and the new scene, colour or edit. Background edits keep the filmed subject ou…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含技术细节和模型介绍，满足实践性内容要求。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "fafd1e66152a",
+      "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1863,
+      "excerpt": "Why do coding agents that saturate single-issue benchmarks drift over months of maintenance? We pair a single-practitioner study over 15 active months (18.44 GiB of Cursor, Claude Code, Codex, and Antigravity traces, N = 28 projects) with 210 controlled multi-repository runs and examine this gap through the verification-stopping asymmetry: harnesses return local execution errors automatically, yet stop once a model claims open-world completeness. In the field, 79.63% of surviving code files remain uncommitted (92.96% of LOC in two workspaces), and 3/16 tested projects contain 222 read_text()/…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实证研究和数据分析，满足实践性内容要求。"
       },
       "blocked": []
     },
@@ -146,7 +194,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "有实测数据和复现步骤。"
+        "reason": "文章介绍了紫东太初开源的多模态具身基座模型ZDTaichu5.1-4B，并展示了其在真机控制和自主纠错方面的能力。"
       },
       "blocked": []
     },
@@ -171,7 +219,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "有实测数据和复现步骤。"
+        "reason": "文章介绍了Coding Video在AI圈中的应用和流行，并展示了量子位日常选题的Coding Video化过程。"
       },
       "blocked": []
     },
@@ -195,12 +243,35 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤。"
+        "verdict": "pass",
+        "reason": "文章介绍了GitHub员工使用的Copilot技能，并展示了如何使用这些技能来提高工作效率。"
       },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤。）"
-      ]
+      "blocked": []
+    },
+    {
+      "slug": "8ccf274664bb",
+      "title": "谷歌 Antigravity 手机版正式发布，免费用户也能用",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "money",
+        "lowspec",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1205,
+      "excerpt": "北京时间 2026 年 12 月 22 日凌晨，谷歌正式发布了 AI 编程工具 Google Antigravity 的 Android、iOS 原生客户端 ，并且就在前一天，谷歌还向免费用户开放了云端 Agent（Remote Agents）功能。@ Appinn 现在，即便电脑关机，你也可以掏出手机，让 AI 在谷歌的服务器上写代码、修 Bug、运行测试。 获取 iPhone / iPad（App Store） Android（Google Play） 两种使用方式 Antigravity 手机版支持两种工作模式： 远程控制（Remote Control） 连接你电脑上的 Antigravity 客户端或 CLI，支持 Windows、macOS 和 Linux。AI 继续在你的电脑上工作，你可以通过手机随时查看进度、下达指令。 注意：现在 Antigravity 的版本非常混乱，青小蛙遇到的情况有： Gemini 客户端里的 Antigravity Antigravity 客户端本体 Antigravity IDE 另外还有 CLI 等，建议想要使用 远程控制 的同学，通过 Antigravity 客户端本体 ，Gemini 客户端那个是残废的。 云端 Agent（Remote Agents） 直接在谷歌提供的隔离云端环境中运行任务，可以连接 GitHub 仓库，修改代码、…",
+      "quality": 8,
+      "practical": 6,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章介绍了谷歌Antigravity手机版的发布和功能，并展示了其在AI编程和云端Agent方面的应用。"
+      },
+      "blocked": []
     },
     {
       "slug": "493da4e4ff9a",
@@ -223,12 +294,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤。"
+        "verdict": "pass",
+        "reason": "文章介绍了AuroRUA，一个开源的机器人代理，用于训练视觉语言模型，并展示了其在机器人操作方面的应用。"
       },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "26dbcd4005db",
@@ -250,11 +319,31 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "没有实测数据或步骤。"
+        "reason": "文章没有提供实践性内容或有用的信息，只是采访 Nilay Patel关于Bill Gates、Elon Musk和AI的看法。"
       },
       "blocked": [
-        "模型复核不通过（没有实测数据或步骤。）"
+        "模型复核不通过（文章没有提供实践性内容或有用的信息，只是采访 Nilay Patel关于Bill Gates、Elon Musk和AI的看法。）"
       ]
+    },
+    {
+      "slug": "ac9eaf133d15",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "category": "tools",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 6080,
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” They were all any biologist could talk about last week. To some they were just A…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "MIT Tech Review",
+      "domain": "technologyreview.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "aab10d229a12",
@@ -275,10 +364,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": ""
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -300,10 +386,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": ""
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -325,10 +408,29 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": ""
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a79141fe15a7",
+      "title": "Tela 和 ComfyUI 速度和质量对比, 不完全测试.",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 2560,
+      "excerpt": "为了进一步优化ComfyUI的生成速度, 特地部署了Tela, 进行了几个A/B测试. 在普通的首尾帧, 多参考图等工作流上, Tela有提升, 提升并不大. 在白模参考视频的工作流上, 速度提升了几倍, 质量也还可以, 对于不要求精准对应的场景下, 是可以接受的. 总体质量和ComfyUI差不多, 有一个测试Tela质量比较差, 但有可能是特例, 没有进行多轮的测试对比. 我对Tela也没有进行很好的优化, 所以结论不一定具有普遍性, 请大家谨慎参考. ---- 以下内容为AI生成 48GB 显卡跑 MiniMax H3：对比了 Tela 和 ComfyUI，最后我先留下了 Spark 最近想把本地生成视频的速度再提一提，前提是别牺牲现在的成片质量。于是装了独立版 Tela，拿平时会做的几类镜头，跟已经优化过的 ComfyUI 做了一轮对比。 最让我心动的是一段舞蹈，原来要等五分多钟，用 Tela 一分多钟就出来了。可把原视频放在旁边一起看，生成倒是快了，画面里的人却慢了半拍。 结论（先给） 我暂时把 Tela 封存了，日常继续用 ComfyUI。倒是为了做对照试了一下 ComfyUI 自带的 Spark 稀疏注意力，单首帧和三张参考图这两组，耗时分别少了约 19% 和 16%，我没看出明显的画质差别。舞蹈那组开了 Spark 没快。 我猜 Tela 对显存比较紧张的用户可能更…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -439,6 +541,27 @@
       "blocked": []
     },
     {
+      "slug": "b5d51df3594c",
+      "title": "📡 AI日报 12/22 | OpenAI 发布 GPT-Ada、Anthropic 推出 Opus/Sonnet 5.6、Earendil 开源 Pi Roam、太阳能施工机器人",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "agent",
+        "free",
+        "hardware"
+      ],
+      "bodyChars": 892,
+      "excerpt": "AI 日报 2026-12-22 1. OpenAI 发布下一代模型 GPT-Ada，推出 Voyager 计划 OpenAI 公布前沿模型 GPT-Ada，并通过 Voyager 计划向少数企业与科研机构开放；它已用于从零设计 64 位 RISC-V 处理器核心、优化 Kimi 推理硬件、制作游戏与操控机器人。 内部 OECI 指数 176.9 高于 GPT-6.3 Astra 的 174.6；AMD、Epic Games、Shopify、Higgsfield 等已在合作名单中。 来源： 爱范儿 2. Anthropic 推出 Claude Opus 5.6 与 Sonnet 5.6，同时限制 AI 研究用途 Anthropic 发布 Claude Opus 5.6 / Sonnet 5.6，主打日常编程与专业工作，并同步加码安全限制，包括阻止模型协助预训练等 AI 研究。 联合创始人 Sam McCandlish 称为降低 AI 自我加速风险，并承认部分无害请求可能被拦；外界批评其限制竞争对手。 来源： The Verge 3. Earendil 开源智能体操作系统 Pi Roam，完成 2500 万美元种子轮 开源 AI 模型 Harness「Pi」背后的 Earendil 发布 Pi Roam，可让多用户构建、分享并运行 AI 智能体，面向长时运行 Agent 场景。 公…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "d7059b4f779d",
       "title": "vunokfertoas/ai-stocks",
       "category": "hardware",
@@ -474,6 +597,27 @@
       "practical": 1,
       "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
       "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "3c58d0723fba",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 691,
+      "excerpt": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 earlier this year can be enabled by default. This week's kernel update also introduces support for a few Snapdragon X2 Elite laptops including the ASUS Zenbook A14 , Lenovo Yoga Slim 7x Gen11, and HP EliteBook X G2q 14 AI. The expanded device support comes a few months after Qualcomm announced…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
       "hard": [],
       "warnings": [
         "标题未翻译"
@@ -525,6 +669,152 @@
       "blocked": [
         "内容过少（摘要 39 字，要求至少 40 字）"
       ]
+    },
+    {
+      "slug": "4318eeb8b9d1",
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 5383,
+      "excerpt": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座 闻乐 2026-12-22 08:34:48 来源： 量子位 圣诞额度最高翻倍 闻乐 发自 凹非寺 量子位 | 公众号 QbitAI 这才短短三天啊，Anthropic怎么能搞出这么多动静？？？ 周末硅谷还在轰轰烈烈地搞「去Claude化」，删库、封IP、定制反Claude许可证，各种花式抵制。 周一美股一开盘， Anthropic股价又一度暴跌近12%，险些创下上市以来最大单日跌幅 。 结果距离收盘还有一个多小时，Anthropic反手甩出了两个新模型—— Claude Opus 5.6和Claude Sonnet 5.6，双双升级，加量不加价。 连免费版的Sonnet 5.6，编程跑分都超过GPT-6.3 Astra了…… 啊这。。。 Opus 5.6就更猛了，在Artificial Analysis综合智能指数上拿下65分，超过GPT-6.3 Astra、Gemini 4 Neon以及自家Fable 5.2。 与此同时，A社还给符合条件的付费用户送上了一份圣诞大礼包： 使用额度最高翻倍 ，一直持续到明年1月3日。 好好好，趁大家退订的决心还没捂热乎是吧…… 不过，前两天让开发者集体炸毛的AI科研限制，A社也是真没手软。 只能说，能力和争议双双升级。。。 Claude的空间智能开窍了 两个模型都维…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5acb926eb143",
+      "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "tutorial",
+        "agent",
+        "benchmark",
+        "generate"
+      ],
+      "bodyChars": 3022,
+      "excerpt": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车 杰西卡 2026-12-22 09:33:20 来源： 量子位 座舱和辅助驾驶，各配一套VLA 混合固液超充电池，卷进27万元以内了。 而且还是一块容量100kWh、支持900V 6C超充的电池，魏牌还为它推出了终身保障计划： 因原厂电池质量问题导致自燃、车辆报废，赔同配置新车。 12月18日，魏牌旗下两款纯电SUV—— V9X EV和V8X EV 正式上市，分别定位大六座和大五座，限时权益价34.98万元、26.98万元。 这回魏牌干脆把发布会搬到了车上。高管一行在深圳华强北充电出发，途经城市拥堵路段、高速公路，最后抵达户外露营地，还现场用车给帐篷充了气。 新电池、舱驾双VLA，甚至连露营时给帐篷和皮划艇充气的设备，也被集成到了V9X EV上。 混合固液电池上车，5分钟补能260公里 此次两款新车共用的核心技术，是 魏牌龙鳞甲混合固液超充电池 。据魏牌介绍，这是全球首款混合固液超充电池。 魏牌此次希望兼顾的，是快充速度、电池安全和使用寿命。 龙鳞甲电池引入了固态电解质，采用固态电解质隔膜转印技术，在极片表面形成均匀的固态防护层，以提高电芯本征安全性。 到了电池包层面，则是通过智能热管理、耐受1200℃的隔热材料、气凝胶隔热和多通道定向排气等设计，进一步阻断热量向周围电芯传递。魏牌给出的指标是 100%不热蔓延 。 补能…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "fe96077c0f8e",
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "local",
+        "money"
+      ],
+      "bodyChars": 2824,
+      "excerpt": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场 量子位的朋友们 2026-12-22 09:43:14 来源： 量子位 近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。 近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。这意味着，元戎启行正在将已形成规模的智能辅助驾驶技术与量产经验，进一步延伸至Robotaxi领域，探索从辅助驾驶量产到自动驾驶出行服务的商业化路径。 从规模化量产到Robotaxi，技术复用打开商业化空间 目前，元戎启行智能辅助驾驶方案累计量产搭载超65万辆，已获得超60款车型定点，搭载于超25款量产车型。在持续深化与长城汽车、零跑汽车、吉利汽车等车企合作的同时，备受关注的赛豆汽车AIVA ME7也将搭载元戎启行智能辅助驾驶方案。 据了解，元戎启行近期还获得了一家国资背景汽车品牌的项目定点。此外，公司与多家海外大型车企的合作也在持续推进，量产业务的合作范围进一步扩大。从国内主流车企到海外汽车市场，元戎启行的量产业务正呈现出持续拓展的态势。 规模化量产带来的不仅是商业项目的积累，也为Robotaxi提供了技术复用和成本优化的基础。与传统的「改装车+高精度地图」技术路线不同，元戎启行采用「量产车+轻地图」路线，Robotaxi与智能辅助驾驶方案共用同一套技术框…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8afd950883a7",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "category": "bench",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 5858,
+      "excerpt": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretr…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Simon Willison",
+      "domain": "simonwillison.net",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "90abfaeb25e6",
+      "title": "Complementary Measurement Knowledge for Label-Efficient Cross-Hospital Adaptation of ECG Classifiers",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 1776,
+      "excerpt": "Deployed 12-lead electrocardiogram classifiers often lose sensitivity at new hospitals, where local labels are scarce and alerts for each finding must stay within a false-alarm budget. Fine-tuning, semi-supervised learning, and active selection leave a large gap, especially for rare findings. Automatic physiological measurements, such as heart rate, beat prematurity, and QRS amplitude, require no labels and reflect clinical diagnostic criteria, but their mapping to findings must be learned from labels. A controlled comparison shows that where to learn this mapping depends on the finding and t…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5448c82de2c1",
+      "title": "Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1208,
+      "excerpt": "Explicit reasoning in vision-language-action models lets us inspect and edit decisions before a robot acts. Which parts of an embodied chain of thought are worth retaining, and what does it cost to keep them editable? We intervene on seven reasoning fields in a 1B model. Near gripper state transitions, coordinate fields that are expensive to generate have little direct influence on gripper predictions. Perturbing the motion command and its rationale together reduces accuracy by more than twice the sum of the individual drops. We introduce SparseSpec, which retains the current subtask and an e…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0ef34613d38d",
+      "title": "MobiDraft-DiT: Speculative Decoding for Diffusion Transformers on Mobile SoCs",
+      "category": "bench",
+      "subcategory": "selection",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1236,
+      "excerpt": "On mobile systems-on-chip (SoCs), text-to-image generation with diffusion transformers (DiTs) incurs high latency. Speculative decoding can reduce this latency by drafting several denoising steps ahead and running the full target model on multiple latent representations in parallel to verify the drafts. On mobile SoCs, however, conventional speculative decoding performs redundant verification and leaves the GPU idle during denoising. We present MobiDraft-DiT, a speculative decoding framework for diffusion transformers on mobile SoCs. MobiDraft-DiT uses risk-based selective verification to cho…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     }
   ]
 }
