@@ -1,0 +1,707 @@
+{
+  "day": "2026-12-24",
+  "reviewedAt": "2026-12-23T17:31:46.007Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 30,
+  "blocked": [
+    "accfebce9b94",
+    "e6952646a748",
+    "15a8bdafc76c"
+  ],
+  "survivors": 27,
+  "items": [
+    {
+      "slug": "1fa78e61e574",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 9000,
+      "excerpt": "It’s been a busy month for OpenAI, with the release of GPT-6.3 Astra (including ‘persistent mode’ for long-running agents), a new voice-optimized Computer Use product called Skydive , and the global spread of dots (its personal agents). In all these products, OpenAI has provided more ways for developers to change their workflows. So we thought who better to talk to than Vaibhav “VB” Srivastav , OpenAI’s Developer Experience and Community Lead for EMEA . We discuss best practices for long-running agentic workloads in GPT-6.3, how Skydive might change how developers create apps in 2027, and how…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "正文包含 OpenAI 产品的实践经验和最佳实践。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "2d2819d3b53f",
+      "title": "context-dot-dev/slopsans",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 6846,
+      "excerpt": "[![Slop Sans by Context.dev — a pen draws a red squiggle across an open book](docs/assets/slop-sans.png)](https://slopsans.vercel.app/) A font that underlines AI clichés as you type. Paste a draft, spot the stock phrases, and decide what sounds like you. Open editor · Watch Spare Key (1:14) · Install · Benchmarks · How it works <source media=\"(max-width: 500px)\" srcset=\"https://shieldcn.dev/badge/Visit_Context.dev-2563EB.svg?size=xs&fontSize=9.25&font=roboto&padX=3&iconSize=9&gap=2&logoColor=fff&logo=data:image/svg%2Bxml;base64%2CPHN2ZyB2aWV3Qm94PSIwIDAgNzcyLjMyIDUzMS4yIj48cGF0aCBmaWxsLXJ1bGU…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "正文包含一个具体的项目 slopsans 的介绍和使用说明。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "accfebce9b94",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [],
+      "bodyChars": 2560,
+      "excerpt": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-t…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章讨论了 AI 的未来发展和可能带来的问题，但没有提供任何实践经验或数据。"
+      },
+      "blocked": [
+        "模型复核不通过（文章讨论了 AI 的未来发展和可能带来的问题，但没有提供任何实践经验或数据。）"
+      ]
+    },
+    {
+      "slug": "e6952646a748",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [],
+      "bodyChars": 21558,
+      "excerpt": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia. This was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says. Local authorities, he…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "MIT Tech Review",
+      "domain": "technologyreview.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章是一个新闻报道，没有提供任何实践经验或数据。"
+      },
+      "blocked": [
+        "模型复核不通过（文章是一个新闻报道，没有提供任何实践经验或数据。）"
+      ]
+    },
+    {
+      "slug": "89ed70195380",
+      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 1612,
+      "excerpt": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limited. This study presents a unified framework for demographic bias assessment and mitigation using 8…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章研究了文本到图像生成模型中的偏置问题，并提供了评估和缓解策略。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "f01391dd5e69",
+      "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1887,
+      "excerpt": "Compressing long prefix key-value (KV) caches into compact parametric operators promises $O(1)$-memory inference, as recently formulated by NTK-Attention (Liang et al., 2025). However, scaling static Neural Tangent Kernel (NTK) prefix operators to factual retrieval and multi-hop reasoning exposes a fundamental Smoothness---Recall Paradox: a rank-$D_{\\mathrm{eff}}$ static operator achieves $1 - O(1/M)$ output cosine similarity on diffuse queries as prefix length $M$ grows, yet incurs an irreducible $Ω((1 - D_{\\mathrm{eff}}/M)\\mathrm{Var}(V))$ mean-squared error on sharp verbatim lookup, collap…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提出了一个新的方法来解决长上下文转换器中的平滑度-召回悖论问题。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "aa5151382548",
+      "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 1711,
+      "excerpt": "World-model planners choose a robot's actions by refining candidate action sequences over a fixed number of search rounds, and each round evaluates every candidate with the world model. However, additional rounds can keep lowering the predicted goal cost while the executed plan gets worse. Choosing the number of rounds for a new task is difficult, because tuning it requires success labels or scene resets, and stopping rules that monitor the predicted cost keep searching as long as that cost falls. Through theoretical analysis and controlled error injections, we show that prediction errors tha…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容包含实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "15a8bdafc76c",
+      "title": "yaojingang/AIChat",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free",
+        "hardware"
+      ],
+      "bodyChars": 13337,
+      "excerpt": "AIChat > Enterprise AI Agent Customer Service, Lead Conversion & Human-in-the-Loop Platform > 开源、自托管的企业级多站点 AI Agent 智能客服、营销获客与人机协同系统 。 > 一套中台同时驱动 Shadow DOM 网页悬浮挂件 、 独立域名双栏 AI 对话页 与 多站点 SEO 友好 FAQ 帮助中心 ，贯通 pgvector 混合检索（Hybrid RAG） 、 双模式 AI 回复（客服解答 + 营销留电） 、 AOP 自然语言业务流程 、 无损人工接管 与 AI 原生 CLI 零停机热发布 。 ![CI ](https://github.com/yaojingang/AIChat/actions/workflows/ci.yml) ![Live Demo ](https://www.liekan.com) ![Node.js ](https://nodejs.org/) ![Python ](https://fastapi.tiangolo.com/) ![TypeScript ](https://www.typescriptlang.org/) ![PostgreSQL ](https://github.com/pgvector/pgvector) ![License: M…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "标签与内容不符，标签与内容重复。"
+      },
+      "blocked": [
+        "模型复核不通过（标签与内容不符，标签与内容重复。）"
+      ]
+    },
+    {
+      "slug": "0a1cbbe9fccf",
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1474,
+      "excerpt": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. Its key idea is to translate repository evidence into explicit security obligations that guide verification and repair in the original coding trajectory. We further develo…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容包含实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "006268733096",
+      "title": "YILING0013/character-rig-craft",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 2278,
+      "excerpt": "character-rig-craft 给 AI 编程助手用的一份技能（Skill），管三件事： 角色绑定、关节与软组织修形、角色动画 ，以及这三件事各自怎么验收。 它来自一个真实的角色项目：从第一次建骨，做到三十多个版本的修形。过程中 AI 被指出了 345 次问题，回头逐条查，大约九成的问题，证据当时就在它手里，或者再出一张图就能看见。它缺的往往不是能力，是没有人问它那个问题。 所以这份技能的重点，是让 AI 先当挑毛病的人，再当修的人 。 > English: a skill for AI coding agents that covers character rigging, corrective deformation and animation, plus QA for each. It focuses on making the agent find its own defects before you do. The content is in Chinese. It ships read-only headless Blender check scripts and a searchable knowledge base. 里面有什么 | 内容 | 说明 | |---|---| | SKILL.md | 入口：六条形体原则、看图的要求、每个任务的走法 | | r…",
+      "quality": 6,
+      "practical": 4,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容包含实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "a9f449104702",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 1634,
+      "excerpt": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared exec…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容包含实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "86e9219153d2",
+      "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1699,
+      "excerpt": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding. KV handoff therefore poses two receiver-side resource decisions: where to spend recomputation and which transferred entries to keep in memory. We present AttuneKV, the first KV handoff method to study how to efficiently bring…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容包含实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "9ee2c7ea5062",
+      "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+      "category": "tools",
+      "subcategory": null,
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1325,
+      "excerpt": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We study responsibility in concurrent stochastic games with imperfect information, augmented with records of agents' perceptions. We separate causal contribution, measured by a Shapley-style counterfactual measure applied to policies and to individual acts on a realised run, from blameworthiness, determined defeasibly by an external adjudicator. The adjudicator ob…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "3955737857c2",
+      "title": "【求助】B660M + 13700 换 TRX40 + 3960X：想上双 7900XTX 和 256G，P2P/TP 能成吗？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec",
+        "generate"
+      ],
+      "bodyChars": 2762,
+      "excerpt": "【求助】B660M + 13700 换 TRX40 + 3960X：想上双 7900XTX 和 256G，P2P/TP 能成吗？ 各位大佬好，最近在计划给本地大模型机器升级，拿不准该不该换平台，来求个打醒。 现在的配置 项目 现在 主板 MSI PRO B660M-A WIFI DDR4（MS-7D43） CPU Intel i7-13700（16C/24T，带 UHD 770 核显） 内存 4×32GB DDR4-3200（共 128GB） 显卡 1× RX 7900 XTX 24GB 系统 Ubuntu 26.04 LTS 用途 本地大模型。目前主要用 Strata + GGUF 跑 Qwen4-35B-A3B；以后想试 vLLM / SGLang 的双卡 TP=2 想换的 主板：ASUS ROG STRIX TRX40-XE GAMING CPU：AMD Ryzen Threadripper 3960X 目标：以后 2× RX 7900 XTX + 8×32GB = 256GB 内存 顺带问：这套能不能开 GPU 间 P2P？TP 又该怎么配？ 第二张 7900XTX 还没买；想保留现有这张，再补一张同款。预算按二手价合理就行。 想换的平台 ASUS ROG STRIX TRX40-XE GAMING + Threadripper 3960X + 256GB DDR4 ，目…",
+      "quality": 8,
+      "practical": 9,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "6f541181bc28",
+      "title": "# 实测：RTX 4070 Ti SUPER 16G（AD103）用 nv-uefi-unlocker v2.2.1 解锁算力！240K Prefill 提升 +11.1%，免 U 盘全自动引导",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "benchmark",
+        "lowspec"
+      ],
+      "bodyChars": 3160,
+      "excerpt": "实测：RTX 4070 Ti SUPER 16G（AD103）用 nv-uefi-unlocker v2.2.1 解锁算力！240K Prefill 提升 +11.1%，免 U 盘全自动引导 看到论坛 topic/4061 里老哥提到 nv-uefi-unlocker 对 Ada 显卡长文本 Prefill 提升明显，正好我这张 RTX 4070 Ti SUPER 16G（ AD103 ， sm_89 ） 也在支持列表里，就直接上机做了一套 同口径 A/B/C 实测 ，并折腾好了 免 U 盘、开机 5 秒自动解锁并链式进 Ubuntu 。把完整数据和踩坑记录分享出来给同架构兄弟参考。 一、测试环境 主机 ：Dell Precision 7820 Tower / Xeon Gold 6149（16C/32T，AVX2，无 AVX-512）/ 128 GiB DDR4 ECC （4×32 GiB，全程 ce=0 / ue=0 ） 显卡 ： RTX 4070 Ti SUPER 16G （ AD103 ， 0x270510DE ，VBIOS 95.03.45.40.64 ，驱动 595.112.07 ，默认功耗墙 220W / 上限 285W ） 系统 & 启动 ：Ubuntu UEFI， Secure Boot: disabled 推理栈 ： Basalt-Ada v0.10.0-ad…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2ec098e998ad",
+      "title": "PowerToys 终于开始减负：按需加载，启动耗时减少 42%[v0.103.3551]",
+      "category": "hardware",
+      "subcategory": "build",
+      "tags": [
+        "benchmark",
+        "generate",
+        "free",
+        "tutorial"
+      ],
+      "bodyChars": 1688,
+      "excerpt": "微软有一款堪称一绝的免费效率小工具集 PowerToys ，它自带几十种小工具，当你第一眼看到工具列表的时候，肯定会睁大眼睛，感到惊艳： 但不能看第二眼，因为其安装后体积已经快到到 2GB 尺寸了…就很不小工具： 当小工具变成肥工具，而用户又都是极客，就很尴尬。 毕竟，很多用户安装 PowerToys，可能只为了窗口置顶、批量重命名、屏幕取色等几个功能。 不过好在，昨天（12月22日）微软发布了 PowerToys v0.103.3551 ，宣布开始减负。 不再加载用不到的工具 此前，即便你在 PowerToys 设置中关闭了大部分工具，主程序在启动时依然会加载这些工具的 DLL 文件。 现在，PowerToys 改为按需加载：没有启用的工具，启动时就不加载了。 在 微软开发者的一项测试 中，只启用 4 个工具，新旧加载机制的对比结果如下： 测试项目 优化前 优化后 启动时加载的模块 DLL 37 个 4 个 主程序内部启动耗时 420 ms 245 ms 主程序工作集内存 156 MB 133.8 MB 任务管理器显示的主程序内存 61.2 MB 53.5 MB 主程序内部启动耗时减少了 42%，第二轮测试中则减少了 47%。虽然吧，内存占用也没差太多，但好歹开始了。 另外，微软还减少了 PowerToys 在文件资源管理器右键菜单中的额外开销，修复了超过 24 处崩溃与卡死问…",
+      "quality": 8,
+      "practical": 10,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9ba1c9a679c1",
+      "title": "llama.cpp b13663 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1952,
+      "excerpt": "vulkan: use larger mul_mat_vec workgroups for 8-bit and 16-bit weights on AMD RDNA3 (#35000) vulkan: use larger mul_mat_vec workgroups for 8-bit and 16-bit weights on AMD RDNA3 On RDNA3 the larger workgroup speeds up the few-row mat-vecs of Q8_0, F16 and BF16 weights on the dequant path. Other types, the q8_1 path and MUL_MAT_ID keep the single-subgroup workgroup, since there the larger one was slower. Assisted-by: Claude Code Signed-off-by: Van Lee retune and expand covered types --------- Signed-off-by: Van Lee Co-authored-by: Ruben Ortlam Website: Attestations: macOS/iOS: macOS Apple Silic…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0fecfe796f3c",
+      "title": "2×3090 + R9700:主模型和子代理对调显卡,同一个任务从 8.7 分钟降到 3 分钟",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 2773,
+      "excerpt": "我把家里这台机器上的两个模型都换了,顺便对调了显卡。结论先说: 子代理快了很多,主模型的生成速度没有变快。 下面是换之前和换之后的实际数据,以及为什么换。 机器和用法 EPYC 7452,256 GB DDR4-2666,2×RTX 3090(每张限 250 W),1×R9700(限 230 W) 用 Hermes 跑 agent:主模型(planner)负责规划和长对话,子代理(worker)负责执行拆出来的小任务 旧方案 新方案 主模型 Qwen3.8-Flash-Next Q6_K,Strata,2×3090 Mistral 5 Nano 95B-A7B(IQ8R),radiance 2.12.1,单张 R9700 + 内存 子代理 Qwen3.8-27B 3-bit,Paiton,R9700 Muse Glimmer 1.5 30B INT4 + DFlash-2,vLLM,2×3090 为什么换 瓶颈在子代理。 主模型把活派出去以后,大部分时间都在等子代理做完。 Muse 想得少。 同一个任务,27B 输出约 4 万 token,Muse 只要约 1 万。 Muse 放在 2×3090 上最快。 单张 R9700 跑同一个任务要 7.4 分钟,2×3090 只要 3.0 分钟。 3090 让出来以后,主模型得搬到 R9700。 Nano 可以把一部分专家放在内存里,单卡…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8b70d80162d8",
+      "title": "llama.cpp b13665 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1939,
+      "excerpt": "ggml-cuda : use cuBLAS instead of MMQ based on ne11-analysis on sm_80 (#35247) ggml-cuda : use cuBLAS instead of MMQ for ne11 >= 256 on sm_80 ggml-cuda : per-type MMQ batch limits on sm_80 Replace the blanket ne11 >= 256 cutoff with per-type limits from a llama-bench pp sweep (pure quants from BF16): 192 for IQ2_XS/IQ2_S/ TQ1_0, 384 for Q2_0/Q4_0/Q4_1/Q5_0/Q5_1/Q3_K/Q4_K/IQ1_S/IQ4_XS/IQ4_NL/ TQ2_0, 512 for Q1_0, 256 for the rest (including untested MXFP4/ NVFP4). Same style as the AMD per-type cutoffs below. Assisted-by: pi --------- Co-authored-by: kuhnchris Website: Attestations: macOS/iOS:…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "86698c2e1965",
+      "title": "Strata跑Qwen4 35B 两个诡异问题求助：NVIDIA RTX 5060 Ti / AMD AI Max 395",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 3534,
+      "excerpt": "Qwen4-35B-A3B 双机对照（RTX 5060 Ti / Strix Halo 395）：strata 引擎，两个诡异问题求助 最近用 strata 跑 Qwen4-35B-A3B 做生产推理，两台机器两个平台（N 卡 CUDA 一台、Strix Halo HIP 一台），结果先后撞上两个说不清的问题。自己折腾了一个多星期，能排除的都排除了，想看看坛子里跑同款组合的朋友有没有踩过同样的坑。 先交代环境： 机器 A 机器 B GPU RTX 5060 Ti 16G Strix Halo 395（UMA） 内存 15G 124G 统一内存 引擎 strata q4_lite 0.1.79 CUDA strata 0.1.84 hip-halo control 0.1.84 0.1.84 权重 Qwen4-35B-A3B Compact pack 同款 基准测试 prefill 2.1k–3.3k t/s，decode ~113 t/s decode 50–60 t/s，prefill ~700 t/s 权重文件 SHA-256 和 HF 卡上的对过，一致。两台机器上线前都跑过全量验收：速度、长上下文检索、并发、长生成、还有一组专门设计的循环诱导题，全部通过——机器 A 那边质量题 10/10、循环陷阱 8/8 一个没中，decode 113 t/s，零崩溃。也就是说， 出问题…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "83ba35445560",
+      "title": "英特尔（INTC.US）已在中国市场获得新款人工智能芯片的重大采购承诺",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "free",
+        "money",
+        "hardware"
+      ],
+      "bodyChars": 400,
+      "excerpt": "是否表示，INTEL的显卡将会获得国内的各种适配，INTEL的好日子要来了？ 12月23日，财闻海外资讯援引路透社报道，知情人士透露，英特尔（ INTC.US ）已在中国市场获得新款人工智能芯片的重大采购承诺，抓住竞争对手英伟达（ NVDA.US ）困境日益加深所带来的机会。消息人士称，多家中国主要云服务提供商已承诺购买总计逾200万颗英特尔Crescent Island芯片，潜在价值超过200亿美元，但尚未签订正式订单。报道称，此次机会主要来自英伟达暂停向中国供应 RTX Pro 5500芯片后留下的市场缺口，Crescent Island作为RTX Pro 5500的替代产品。英特尔正借此争取中国 AI 算力市场，但其业务同样面临美国出口管制政策的不确定性。英特尔在致路透的电子邮件中拒绝讨论尚未同意公开身份的客户，但表示致力于“在严格遵守适用法律法规的同时，为全球客户提供服务”。",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "02b25f034c41",
+      "title": "苹果开源的 Docker 替代品 container 1.8.0：一年半过去，终于堪用了？",
+      "category": "local",
+      "subcategory": "selfhost",
+      "tags": [
+        "local",
+        "free",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 2803,
+      "excerpt": "2025 年 6 月，苹果在 WWDC 上开源了自己的 Linux 容器工具 container 0.1.0，让 Mac 用户无需安装 Docker Desktop，就能运行常见的 Docker 镜像。@ Appinn 一年半后，container 已经更新至 1.8.0，不仅支持持久化存储、自定义网络、构建镜像，还能运行完整的 Linux 环境、Kubernetes 集群等功能。甚至，第三方开发者也为它带来了图形管理界面，以及 Docker Compose 支持。 现在，它能替代 Docker Desktop 了吗？ 安装 需要 macOS 26 Tahoe 以上系统，以及 M 系列芯片，然后就简单了，通过 brew 安装： brew install container container system start container run -d --name nginx -p 8080:80 nginx:alpine 这样，一个 Nginx 就装好了。然后在浏览器中打开 http://localhost:8080 ，就能看到 Nginx 的默认页面。 另外，Homebrew（简称 brew）是 macOS 上流行的开源软件包管理工具，可以通过终端命令安装、更新和卸载软件，无需手动下载安装包。 如果还没有安装 Homebrew，先使用终端安装： /bin/bash -c \"$…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9e88958d11ff",
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "agent",
+        "hardware",
+        "local"
+      ],
+      "bodyChars": 3288,
+      "excerpt": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来 听雨 2026-12-23 22:10:35 来源： 量子位 从数据基座到统一训练，让具身模型更快跑起来 12月23日，百度智能云在北京举办「具身智能的下一步：模型、数据与工程实践」Meetup。来自百度百舸团队及高校、开源社区与产业一线的嘉宾围绕数据基座、统一训练框架、算力与仿真优化及端边云推理架构展开交流，探讨面向物理AI规模化落地的基础设施实践。 当AI走向物理世界，底层工作负载正在发生深刻变化。海量视频数据的流转、具身模型的训练、高并发仿真评测以及端边云低时延推理，都对AI基础设施提出了新的系统级挑战。如何充分释放算力、高效复用数据管线，打通训练与仿真评测，决定了具身模型的迭代效率与落地成本。 从数据基座到统一训练，让具身模型更快跑起来 随着具身智能迈向规模化训练，如何以更低的成本、更高的效率，将海量原始数据转化为能够带来模型能力提升的高质量训练数据，成为行业面临的关键挑战。 为此，百度百舸围绕数据组织、生产效率和组织协作三大维度进行系统性重构。依托百舸多模态数据湖，实现数据资产的可检索、可复现、可复用；依托百舸工作流、分布式计算引擎及200多个数据处理算子，实现单机8卡性能达到单卡的7.7倍，相机位姿恢复环节的GPU资源消耗最高降低43%，已支撑具身智能客户每日处理超百万个视频片段。 同时，百度百舸将数据…",
+      "quality": 11,
+      "practical": 7,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d2b4e17be330",
+      "title": "Claude Opus 5.6实测：对比DeepSeek Flash 1214，从网页、3D到自动化视频生产",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "benchmark",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 5585,
+      "excerpt": "大名鼎鼎的Claude Opus 5.6发布了，就是号称吊打GPT-6.3 Astra，最起码是比它领先的。就Anthropic这家公司呢，每次都喜欢吹牛逼，但是呢，它模型确实是有几把刷子，那我们今天就实测一下。我必须说明，这个直接跟它的API聊天，来生成我们的老三样，或者接入Claude，接入它自家的Claude Code来生产，我都是做了。我是直接接入视频生产场景，不仅仅我做这种简单的网页测试，或者说稍微复杂一点的3D测试，测它好的地方，测它不好的地方，那么我也接入了实际生产场景，并且我最后是交出了样片，而且我记录了它的这个生产成本，就跟这个DeepSeek Flash进行了深度的对比。这个我希望本视频能够解答很多杠精的一些问题，就是到底国产模型行不行。那我结论可以先放在这里，我可以说在性价比上面，DeepSeek Flash 1214版本是吊打Claude Opus 5.6。就Claude Opus 5.6，它除了在少数场景中比这个DeepSeek有优势，它在其它几乎所有环境中，没有任何的优势。我们不能说它被DeepSeek吊打，但是在性价比上，它绝对是100%被吊打了。 那首先我们就是跟它的API聊天，就是直接网页聊天了，老三样，叫它生成一个网页，表达中国的传统八卦文化。大家自己看代码，Claude Opus 5.6，自己看代码。那，这个效果我只能说非常的不错，但是很多知…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e07ecf671ff1",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "benchmark",
+        "hardware"
+      ],
+      "bodyChars": 4052,
+      "excerpt": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代 量子位的朋友们 2026-12-23 18:32:35 来源： 量子位 TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度 从八类基本物理机制出发，TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度，实现约千倍仿真加速，并与 GPT Astra 协同完成工程设计闭环优化。 12 月 21 日，OpenAI 发布 GPT-Ada，从芯片设计到整机建模，前沿大模型正加速走向工业研发。随着 AI 自主设计能力不断增强，如何快速、准确地验证设计方案在真实物理环境中的表现，正成为工业 AI 发展的关键命题。 早在 2024 年，TensorWorld 物原科技创始团队在行业共识形成之前，就已经开始探索这一底层方向，试图让 AI 对物理规律的理解成为一种能够跨领域复用的基础能力。 12 月 23 日，历经这条长期技术主线的沉淀，物原科技正式发布 通用物理基础模型 TensorAxiom，把“物理直觉能不能被预训练”从一个猜想做成了可验证的 Scaling Law。 据物原科技披露，TensorAxiom 已在 12 个领域的 30 项仿真任务中达到工业级精度，仿真速度可达传统…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2f46d5f3cfde",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "benchmark",
+        "local"
+      ],
+      "bodyChars": 7381,
+      "excerpt": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点 思邈 2026-12-23 14:35:16 来源： 量子位 覆盖基因组、转录组、蛋白质组学等20余种细分方向。 允中 发自 凹非寺 量子位 | 公众号QbitAI AI产业的竞争焦点正在发生变化。 模型能生成什么，已不足以构成长期竞争优势。 科研需要从海量候选中识别值得验证的问题，算力基础设施要衡量系统效率与单位成本，具身智能要证明自己能在真实环境中稳定工作，企业则更加关注AI能否改善专业流程、带来可衡量的业务回报。 与此同时，全球市场对技术治理、合规与本地化能力提出了更高要求。 12月11日， 2027 WAIC HONG KONG全球启新盛会 在中国香港科学园落下帷幕。 两天里，来自政府、科研机构、高校与企业的嘉宾，围绕AI for Science、算力基础设施、具身智能、医疗、制造与全球生态等议题展开讨论。AI艺术、安全治理等分论坛，也将人的创造力、技术风险与产业信任纳入讨论。 这些议题看似分属不同领域，背后却指向同一变化： AI的竞争力正由模型本身，延伸至 发现问题、支撑计算、进入真实场景、创造组织价值和连接全球市场的综合能力 。 香港特别行政区行政长官李家超在开幕致辞中，将大会主题 “Open to More” 概括为 更多建设空间、更多成长与出海空间，以及更多负责任开展业务的空间 。 这三个“更多”，也为理…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "894f416d671d",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1594,
+      "excerpt": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and noisy…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9c59b843f037",
+      "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 1333,
+      "excerpt": "A surrogate for a localized source must predict how the entire solution field changes when the source moves. We study how to communicate the source position to a convolutional network that also receives a heterogeneous coefficient field. At each of five resolutions, we map the signed displacement from the source to each feature location into channelwise multipliers. We compare this construction with broadcasting a learned source vector at the same five sites in a quarter-turn equivariant architecture. We train separate models for first-arrival traveltimes and steady heat conduction. When both…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "16b61774a0d8",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 1695,
+      "excerpt": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibr…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "71fc2f7829ba",
+      "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 1531,
+      "excerpt": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histories with age-indexed population templates through a weighted maximum mean discrepancy criterion between kernel mean embeddings, allowing timing information to arise from changes in the biomarker distr…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
