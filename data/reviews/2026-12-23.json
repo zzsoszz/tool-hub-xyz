@@ -1,8 +1,8 @@
 {
   "day": "2026-12-23",
-  "reviewedAt": "2026-12-22T17:41:10.821Z",
+  "reviewedAt": "2026-12-23T02:52:03.256Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,14 +15,16 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 32,
+  "total": 44,
   "blocked": [
+    "7a4331823c37",
     "433340226511",
     "0e34f6c3c447",
+    "52d281bad901",
     "bac4de3ce5d3",
-    "a929dddfebf2"
+    "da39a3ee5e6b"
   ],
-  "survivors": 28,
+  "survivors": 38,
   "items": [
     {
       "slug": "7a4331823c37",
@@ -45,8 +47,60 @@
         "标题未翻译"
       ],
       "agent": {
+        "verdict": "fail",
+        "reason": "内容为软件介绍，缺乏实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为软件介绍，缺乏实践性内容。）"
+      ]
+    },
+    {
+      "slug": "a9f0848f3be2",
+      "title": "Show HN: Native macOS Immich App",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [
+        "lowspec",
+        "free"
+      ],
+      "bodyChars": 342,
+      "excerpt": "I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free. Comments URL: https://news.ycombinator.com/item?id=51008514 Points: 86 # Comments: 23",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "Show HN (AI)",
+      "domain": "semblense.ricobeck.de",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
         "verdict": "pass",
-        "reason": "实践性内容，有实测数据或复现步骤"
+        "reason": "内容为软件发布，提供了下载链接和测试信息。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "3462a9450dc8",
+      "title": "zhu-j-faceonlive/Chotu-TTS",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 11529,
+      "excerpt": "Chotu-TTS One-megabyte text-to-speech that streams. On a CPU, in a browser, offline. ![Live demo ](https://huggingface.co/spaces/Zhu-FaceOnLive/Chotu-TTS) ![Model ](https://huggingface.co/Zhu-FaceOnLive/Chotu-TTS-v0.3) ! Model size ! Speed ! First audio ! Runtime ! Python ! License Live demo · [ Quick start ](#quick-start) · [ Integration guides ](#integration-guides) · [ Voices ](#voices) · [ How it works ](#how-it-works) · [ FAQ ](#faq) --- Chotu-TTS is a tiny neural text-to-speech (TTS) model for English. The whole model, vocoder included, is a single 0.99 MB ONNX file . It needs no GPU, r…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容为软件介绍，提供了实测数据和使用步骤。"
       },
       "blocked": []
     },
@@ -71,10 +125,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "只有新闻转述，没有数据或步骤"
+        "reason": "内容为软件更新日志，缺乏实践性内容。"
       },
       "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据或步骤）"
+        "模型复核不通过（内容为软件更新日志，缺乏实践性内容。）"
       ]
     },
     {
@@ -96,10 +150,36 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "只有新闻转述，没有数据或步骤"
+        "reason": "内容为个人经验分享，缺乏实践性内容。"
       },
       "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据或步骤）"
+        "模型复核不通过（内容为个人经验分享，缺乏实践性内容。）"
+      ]
+    },
+    {
+      "slug": "52d281bad901",
+      "title": "📡 AI日报 12/23 | GPT-Ada 机器人能力、Intel 获中国 200 万颗 AI 芯片承诺、Devin 登 iPhone",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "agent",
+        "generate",
+        "money"
+      ],
+      "bodyChars": 977,
+      "excerpt": "AI日报 12/23 1. GPT-Ada 展示通用大模型接管机器人的能力 OpenAI 12 月 21 日发布 GPT-Ada，并通过 Voyager 计划向部分企业与研究机构开放。在内部 50 项家庭与工厂真机任务中，GPT-Ada 平均奖励由约 0.513 升至 0.785，BEHAVIOR-1K 完整任务成功率由 40.4% 升至 60.8%；在 RoboColiseum II 未练习条件下得 58.4 分，高于 Gemini 4 Neon 的 24.4 分和 Claude Fable 5.2 的 18.3 分。 来源： 21世纪经济报道 （2026-12-23） 2. Intel 获中国客户超 200 万颗 AI 芯片采购承诺 据路透社报道，字节跳动、阿里巴巴、腾讯等客户已承诺购买超过 200 万颗 Intel Crescent Island AI 芯片，潜在价值超过 200 亿美元，但尚未下达正式订单。Intel 将该芯片定价在 8000–11000 美元，计划 2027 年第二季度量产，目标年产能 100 万颗。 来源： Taipei Times / Reuters （2026-12-23） 3. Cognition 把 AI 编程智能体 Devin 带到 iPhone 和 iPad Cognition 宣布 Devin 正式登陆 App Store，此前 iOS…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为新闻报道，缺乏实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为新闻报道，缺乏实践性内容。）"
       ]
     },
     {
@@ -121,7 +201,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "实践性内容，有实测数据或复现步骤"
+        "reason": "文章讨论了一个关于空间变差分离的研究论文，涉及学习一个压缩的层次矩阵（H-matrix）表示。"
       },
       "blocked": []
     },
@@ -144,7 +224,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "实践性内容，有实测数据或复现步骤"
+        "reason": "文章介绍了一个关于设备-边缘协同的大语言模型推理的研究论文，涉及令牌卸载和投机性解码。"
       },
       "blocked": []
     },
@@ -169,7 +249,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "实践性内容，有实测数据或复现步骤"
+        "reason": "文章介绍了一个开源工具 PortRipple，允许在局域网中共享 USB 设备，作者提供了使用 Rust 编写该工具的详细说明。"
       },
       "blocked": []
     },
@@ -194,10 +274,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "没有实测数据或步骤，只是新闻转述。"
+        "reason": "文章主要是新闻报道，没有提供任何实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（没有实测数据或步骤，只是新闻转述。）"
+        "模型复核不通过（文章主要是新闻报道，没有提供任何实测数据或步骤。）"
       ]
     },
     {
@@ -220,10 +300,12 @@
       "hard": [],
       "warnings": [],
       "agent": {
-        "verdict": "pass",
-        "reason": ""
+        "verdict": "fail",
+        "reason": "文章主要是个人回顾和总结，没有提供任何实测数据或步骤。"
       },
-      "blocked": []
+      "blocked": [
+        "模型复核不通过（文章主要是个人回顾和总结，没有提供任何实测数据或步骤。）"
+      ]
     },
     {
       "slug": "cf95960f8e21",
@@ -245,8 +327,49 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": ""
+        "reason": "文章提供了一个详细的教程，介绍如何使用信用卡白送的 1 年期 Visa eSIM 和物理隔离路由器实现 99 分新加坡原生移动出口。"
       },
+      "blocked": []
+    },
+    {
+      "slug": "d5f92111ce00",
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 4758,
+      "excerpt": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力 Jay 2026-12-23 08:07:51 来源： 量子位 “已经一年没手写代码了” Jay发自 凹非寺 量子位|公众号QbitAI 「我已经一年多没有亲手写过一行代码了。」 刚刚，Claude Code团队负责人Boris Cherny，在其最新发布的博客文章中，抛出了这样一个极具现实冲击力的切面。 随之而来的，是他对整个软件工程行业正在经历的「相变」的终极预判： 我们正在步入「软件奇点」 （Software Singularity） 。 软件开发的极限到底在哪里？ 过去几十年里，一个由数十乃至上百名精英工程师组成的团队，往往需要花费数年时间，才能完成一个大型软件项目的底层迁移或新系统的从零搭建。 但在今天，研发周期开始坍缩： 短短几个月内 ，少数几名工程师就能完成过去百人团队几年的工作量。 在各大科技巨头的代码库中，由AI生成的新代码占比正在呈指数级飙升—— 在Google，这个数字在 一年半内翻了三倍 ，达到 75% ；而在Anthropic，自2025年推出Claude Code以来，AI编写的代码比例从最初的个位数一路狂飙，如今已经逼近 100% 。 Boris认为，奇点之后，机器不仅比人更懂代码，更重要的是，它们将一个绝妙创意转化为软件的速度，将彻底超越人类决定「下一步该做什么」的思考速度。 碳基…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "3041e77a3f88",
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1123,
+      "excerpt": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR and the older MiFID II rules stock exchanges in the EU and the UK are required to publish free of charge post-trade stock data. One example here: dmd.lseg.com/dmd/TurquoiseUKPost-TradeDocuments The catch is that the data is typically available only for two business days (the minimum required) and is distributed as unstandardised CSV or JSON files. This API is intended to enable easier stock price and transactio…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "sparcero.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -265,10 +388,29 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": ""
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b0522baf4248",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1425,
+      "excerpt": "Pricing Pricing France Free Your personal AI agent for everyday tasks. Test out Vibe’s capabilities. Access on web and mobile. Limited messages and web searches. Limited coding sessions. Basic image generation and editing. 100+ connectors. Start Free Popular Pro Full access to Vibe for all-day coding and long-running tasks. $14.99 /mo Excluding taxes Including taxes Subject to fair usage limits and Mistral's Terms of Service . Mistral 5 Flash and Nano, our newest models. More access and usage. More messages and web searches. Faster responses. All-day coding in the CLI, IDE, or on web. Generat…",
+      "quality": 11,
+      "practical": 1,
+      "sourceName": "HN 检索（本地推理生态）",
+      "domain": "mistral.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -290,13 +432,8 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤，只是介绍一个模型。"
-      },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤，只是介绍一个模型。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "85bab1d7ad1d",
@@ -316,10 +453,28 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": ""
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1ed43dc900b4",
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "category": "tools",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 150,
+      "excerpt": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 235 # Comments: 54",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "mesmer.tools",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -539,6 +694,50 @@
       "blocked": []
     },
     {
+      "slug": "1ab0a887f641",
+      "title": "llama.cpp b13636 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1913,
+      "excerpt": "vulkan: Add support for FP8 KV Flash Attention, including native fp8 matrix acceleration if supported (#35377) vulkan: support fp8 kv code improvements and fixes support native fp8 FA support native fp8 in FA flip shader enable flip generally on fp8 AMD, relax precision for FP8 native in test-backend-ops add kv_rows support for fp8 FA add cm2 support adapt test-fp8 kv error threshold for native fp8 clean up fix Intel Xe1 condition add direct fp8->fp16 conversion path use copy transpose for fp8 non-native on cm2 clean up and improve code fixes after review Website: Attestations: macOS/iOS: mac…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "90dd50af5b68",
+      "title": "Strata v0.2.39 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 20422,
+      "excerpt": "Strata 0.2.39 Run powerful AI on your own computer. Chat, code and work with images, locally. Strata 0.2.39 brings full, out-of-the-box support for DeepSeek-V4.1-Flash-1214 across NVIDIA (Pascal through Blackwell & DGX Spark), AMD Radeon (RX 6000, RX 7000, R9000, and Strix Halo), Intel Arc , and Apple Silicon (M1–M5) — including native 12 GB & 16 GB GPU support up to 256K context , automatic dual-GPU scaling, lossless DSpark-3 drafting, and built-in Vision . This release also delivers major Muse-Glimmer 1.5 30B upgrades (fixing the Windows CPU image-encoding stall from 12–20 minutes down to ~…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "394ba485aa8f",
       "title": "Strata v0.2.38 发布",
       "category": "hardware",
@@ -623,6 +822,27 @@
       "blocked": []
     },
     {
+      "slug": "59038166056e",
+      "title": "Strata v0.2.40 发布",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 6249,
+      "excerpt": "Strata 0.2.40 Run powerful AI on your own computer. Chat, code and work with images, locally. Strata 0.2.40 is a fast hotfix for DeepSeek-V4.1-Flash-1214 downloads and setup across Windows, Linux, and macOS. This update updates the Desktop App ( 0.2.40 ) and Strata Control / Terminal ( 0.1.92 ) while keeping the existing 0.1.91 engine binaries unchanged — so updating takes only a few seconds and does not re-download your engine. Strata updates itself: press Update in the app or run strata update . --- What's Fixed DeepSeek-V4.1-Flash-1214 Public Hugging Face Downloads Official 5-Shard Split G…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "e78dd2040179",
       "title": "Speculative Decoding Already Knows Where Your Model Is Unsure",
       "category": "local",
@@ -641,6 +861,47 @@
       "warnings": [
         "标题未翻译"
       ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "da9f018d0cf5",
+      "title": "Just-in-Time Speculative Decoding",
+      "category": "local",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 966,
+      "excerpt": "Speculative decoding accelerates generation from large language models (LLMs) by using a draft model that iteratively proposes continuations that can be verified in parallel by the target model. State-of-the-art draft models are trained offline for a specific target model. In this work, we introduce just-in-time speculative decoding, a novel approach to accelerate generation where the draft model is learned online during generation. Our method fits a kernel regression model on hidden representations of the target LLM. After each verification step, our draft model can be updated efficiently us…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d8826bbd80b4",
+      "title": "抱脸官方搞了个localLLM的评测，各位可以参考",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 180,
+      "excerpt": "源地址： https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard 1、他是以deepseek 官方API作为基准进行测试的。 2、这个图很有意思，直观的展现了API和localLLM的成本区别： 3、同时，他也展现了能力/显存，与能力/成本的帕累托前沿 以上，各位仅供参考。",
+      "quality": 11,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
       "agent": null,
       "blocked": []
     },
