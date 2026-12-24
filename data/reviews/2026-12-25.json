@@ -1,0 +1,684 @@
+{
+  "day": "2026-12-25",
+  "reviewedAt": "2026-12-24T17:26:31.781Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 29,
+  "blocked": [
+    "da39a3ee5e6b",
+    "704082c7a40d",
+    "dd71e9cdaf20"
+  ],
+  "survivors": 26,
+  "items": [
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 5970,
+      "excerpt": "Matrix精选 2026年12月19日 11 分钟阅读 人造神明。 主作者 LOSSES Rune 开发者，《当代学生生存手册》作者 Your Professional Cyber Rubber Duck LOSSES LOSSES Rune 开发者，《当代学生生存手册》作者 Your Professional Cyber Rubber Duck 联合作者 LOSSES Rune 开发者，《当代学生生存手册》作者 Your Professional Cyber Rubber Duck LOSSES LOSSES Rune 开发者，《当代学生生存手册》作者 Your Professional Cyber Rubber Duck Your Professional Cyber Rubber Duck 11 分钟阅读 微信扫码分享 点击下方按钮可复制链接 Matrix 首页推荐 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。 文章代表作者个人观点，少数派仅对标题和排版略作修改。 作者按： 推荐 阅读本文 以理解上下文。 年底了，朋友们，是时候看看这一年我们都经历了什么。 大概是九月份的时候，我去逛了一趟 Job Fair，对于每一个展台，我都会问这样的一个问题：你们…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "主要是新闻转述，没有提供实测数据或复现步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（主要是新闻转述，没有提供实测数据或复现步骤。）"
+      ]
+    },
+    {
+      "slug": "704082c7a40d",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 6156,
+      "excerpt": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82% 思邈 2026-12-24 17:46:28 来源： 量子位 亮出中国版“AI联合科学家” 允中 发自 凹非寺 量子位 | 公众号QbitAI 在抗体-抗原复合物结构预测上， 天花板再次被打破 。 分子之心 正式发布技术白皮书，自研结构预测模型MMFold的成绩同时披露： 在FoldBench基准全部172个抗体-抗原界面上，首选预测（Top-1）的成功率达到了82.0%，其中43.6%达到高质量标准；在与Protenix-v2、Mol-1等模型相同的160个界面上，MMFold的Top-1预测成功率更是达83.8%， 把全球公开模型在这项任务上的最好成绩，直接抬到了一个新高度。 不过，翻完这份白皮书，更值得关注的，是这些高分模型在真实研发中能做什么。 当AI已经能够预测两个分子如何结合，它能否进一步判断哪些分子值得合成、哪些设计存在风险，甚至根据实验结果规划下一轮研发？ 分子之心给出的答案，是 AI智能体研发操作系统MoleculeOS 。 作为“AI联合科学家”（AI co-scientist），MoleculeOS可覆盖 从科学推理、任务规划到实验迭代的全流程 ，帮助研发人员提升设计、验证与迭代效率。 结构预测登顶全球第一 FoldBench是一套国际通用的生物分子结构预测基准， 抗体-抗原界面 是其中最具挑战性…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "主要是新闻转述，没有提供实测数据或复现步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（主要是新闻转述，没有提供实测数据或复现步骤。）"
+      ]
+    },
+    {
+      "slug": "f80fb633b14e",
+      "title": "PASTree: Pairwise-Scored Tree-Based Speculative Decoding for Block-Parallel Drafters",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1561,
+      "excerpt": "Block diffusion drafters have emerged as the state of the art for speculative decoding due to their low drafting overhead, but extending them to tree-structured candidates is non-trivial. Unlike autoregressive drafters, they predict a block of tokens in parallel rather than conditioning each token on the preceding one. Existing work thus builds trees using marginal probabilities, which we find suboptimal, since the ranking of candidates at each position remains the same regardless of the preceding token. We observe that recent block diffusion drafters include modules that score adjacent token…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了研究论文的摘要和正文摘录，包含了研究方法和结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "24ee924a1a2d",
+      "title": "zeeekh35k/deepseek-pojia",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "tutorial",
+        "agent",
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 2039,
+      "excerpt": "⬆ 必看教程文档 · Essential Tutorial Docs deepseek 破甲｜DeepSeek 提示词预设与破限规则 deepseek 破甲 🔥 最强 deepseek破甲 — 自测 100% 通过 · 实时最新版 + 内测版（免费） DeepSeek · DSH · Claude Code · Codex · v4.2.0 ![Version ](https://github.com/zeeekh35k/deepseek-pojia/releases) ![License ](LICENSE) ![keyword ](https://github.com/zeeekh35k/deepseek-pojia) ![Telegram ](https://t.me/DHSpojia) ![Python ](https://www.python.org/) ![License ](LICENSE) ![⬇ 下载最新版 ](https://github.com/zeeekh35k/deepseek-pojia/releases/latest) --- 它是什么 deepseek 破甲 DeepSeek 破甲提示词 / 预设 / 规则 首轮 Low 手选 Max · 多轮重锚 冷启动预热 + 宿主清场 功能一览 | 能力 | 状态 | |---|---| | DeepSee…",
+      "quality": 12,
+      "practical": 8,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了DeepSeek破甲提示词预设与破限规则的教程文档和实测结果。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "898052f18c99",
+      "title": "yetone/alma",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 2294,
+      "excerpt": "Alma Alma is an AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex and pi agent as a chat, tells you which one needs you, and lets you answer from your desk or your phone. It also has its own agent with every major model provider, skills, MCP, a built-in browser and local memory. Downloads and docs: alma.now Repository layout | Path | What it is | | --- | --- | | desktop-native/ | The desktop app: Go + Mygo (vendored and patched in third_party/mygo ), native windows on macOS, Windows and Linux | | electron/ | alma-serv…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了Alma AI代理和GUI客户端的介绍和使用说明。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "2669bd1c252c",
+      "title": "ollama v0.40.26-rc1 发布",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 2246,
+      "excerpt": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in https://github.com/ollama/ollama/pull/20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in https://github.com/ollama/ollama/pull/20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in https://github.com/ollama/ollama/pull/20728 openai: accept blank tool call arguments by @milennalim in https://github.com/ollama/ollama/pull/20595 docs: clarify cloud model authentication by @ParthSareen in https://github.com/ollama/ollama/pul…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了ollama v0.40.26-rc1版本更新的详细信息和变更记录。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "b248bffb79d7",
+      "title": "一个ai小玩具：厄尔尼诺/拉尼娜现象全球气候影响模拟器",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 2169,
+      "excerpt": "今年据报道是厄尔尼最强年，老是有人问我什么是厄尔尼诺现象，我也不是什么气象工作者。。刚才正好用本地小模型做了个单文件html小玩具。看着还行，一眼能看明白。斗胆发布一下，见笑了。 提示词如下： 请生成一个单文件HTML网页，用于交互式模拟厄尔尼诺（El Niño）与拉尼娜（La Niña）现象的全球气候影响，要求数据符合气象学权威结论，背景为标准世界地图，可通过调节参数直观看到不同区域的气象异常。 ## 一、科学准确性要求（必须严格遵守） 1. 核心指标采用NOAA气候预测中心（CPC）标准： - 以「海洋尼诺指数（ONI）」为唯一核心调节参数，范围 -2.0℃ ~ +2.0℃ - ONI > 0.5℃ 为厄尔尼诺状态，ONI < -0.5℃ 为拉尼娜状态，-0.5~0.5℃为中性 - 强度分级：±0.5~1.0℃为弱，±1.0~1.5℃为中等，±1.5~2.0℃为强 2. 海表温度异常（SSTA）空间分布必须符合观测事实： - 厄尔尼诺：赤道中东太平洋（尼诺3.4区）显著增温，西太平洋暖池东移，赤道太平洋海温梯度减弱 - 拉尼娜：赤道中东太平洋显著降温，西太平洋暖池西伸，赤道太平洋海温梯度增强 - 异常幅度与ONI数值成定量正比关系 3. 降水异常分布严格遵循IPCC与NOAA统计的典型模态： - 厄尔尼诺：赤道中东太平洋、美国南部、秘鲁沿岸、南美东南部降水偏多；印度尼西亚、澳…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "正文包含实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "4d2b93b952fb",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 1010,
+      "excerpt": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "正文描述了一个具体的AI模型及其应用。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "e6afbca66192",
+      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [],
+      "bodyChars": 3998,
+      "excerpt": "If you're interested in the lore: I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I'd take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr). Apart from the freehand baseline, it struck me that further (token and cost) efficiency…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "正文介绍了一个工具及其使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "dd71e9cdaf20",
+      "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [],
+      "bodyChars": 1605,
+      "excerpt": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements therefore requires identifying combinations of performance that allow a given CDR system to meet a safety target. This paper formulates the requirement as the set of CNS configurations for which the loss-of-separation (LoS) probability does not exceed $10^{-3}$ across a specified encounter domain. Its boundary is estimated using level-set estimation…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "正文内容与分类和标签不符，且没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（正文内容与分类和标签不符，且没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "77e7376d914c",
+      "title": "圣诞AI双卡装机方案",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 4823,
+      "excerpt": "这几天我都是在忙着测试各种在线和本地的大模型，当然了，本地的部署我也发了详细的测试。再加上其他的频道有一些创作方式方面的变更，我进行了一些创新，所以说就没有什么精力来更新硬件相关的信息。但是我们频道就是折腾本地AI部署硬件起家的，所以说这个老本行咱不能忘掉。那么圣诞节之前，我们就再做一期，因为马上要过新年了。如果说现在让我装一台本地AI机器，我应该怎么装？我想我应该会找一个DDR4平台的，然后找一个性价比不错的CPU，最好就是发热量要能够控制得比较好。因为现在我开始对于发热和噪音，也不像以前那么不介意了，我还是希望它能够安静一点。而且跑AI，讲实话，对于CPU的要求，其实远远不如对于显卡的要求那么高。CPU基本上DDR4平台的，找一个性能过得去的，AMD的、英特尔的，其实8核处理器我认为都够用了。尤其是英特尔的一些平台，像英特尔的12代、13代，好像性能都还不错。 然后内存我肯定会选择DDR4 128G。虽然我现在的主机没有一个是这么配的，我基本上都是什么DDR5 96G，或者直接DDR3 128G，像DDR4的平台我手中反倒是没有，只有一个笔记本是32G的。那么搭配的主板，我肯定是希望它能够支持PCIe拆分的，就是最起码它能够拆出两个PCIe 4.0 x8的插槽。在这个基础上，我会配两个5070 Ti 16G。当然了，如果说你钱比较多，可以配5080，但是我知道5070 Ti的…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "正文详细描述了硬件配置和使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "42f5e65d1023",
+      "title": "实在背不动了，3060扛起了大肥鱼——DeepSeek Harness + 35B MoE 本地化全记录",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "benchmark",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 5148,
+      "excerpt": "2026-12-24 · Ubuntu 24.04 · Strata dsv41 0.1.93 · CUDA 13.0 · IQ1_M E5-2696 v3 + DDR3 128G + 单卡 3060 12G 跑 DeepSeek-V4.1-Flash-1214 从 OOM 崩溃到 15.5 tok/s 的完整调优记录 TL;DR DSpark 强制开启的前提是专家能全驻 RAM。125 GiB DDR3 装不下「草稿权重 + 119.3 GB 专家」，开了反而全员退回 NVMe 并 OOM，改 --dspark off 即稳定。 论坛参数不能照抄。cpu-threads 18 在本机只有 9.45 tok/s，16 才是最优（13.80）；reserve-mib 256 不是提速手段，是防崩保险。 真正的提速来自一个编译开关。上游 IQ1_M 内核本就写好了 BMI2 的 _pdep_u64 分支，官方编译没开 -mbmi2 ；重编译后内核吞吐 +53%~+73%，端到端 13.80 → 15.51 tok/s（+12.4%），输出逐字一致。 12G 卡 + DDR3 的水位就是这样了。再往上只有加第二张卡跑 peer/split，或双机分担。 一、平台与模型 项目 配置 CPU Intel Xeon E5-2696 v3 @ 2.30 GHz，18 物理核 / 36 线程，A…",
+      "quality": 7,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "正文包含实测数据和调优步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "d494d9da2ea4",
+      "title": "单卡7900xtx+ddr3 128G，跑deepseek4.1flash1214版本，稳定20多T",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 10903,
+      "excerpt": "如图，不是测试数据，而是用wordbuddy接入正式干活的数据。 跑的是strata 提供的 iq1_m。 # DeepSeek-V4.1-Flash-1214 · RX 7900 XTX 无损运行参数（Strata dsv41） > 面向 **AMD Radeon RX 7900 XTX (gfx1100) + ROCm 10.2 + 125 GiB RAM** 的可复现配置。 > 目标：**256K 上下文、16K 输出、KV 全内存、显存尽量多放专家、CPU-lane 专家全驻 RAM、严格无损（不降质）**。 > 采集时间：2026-12-24，来自实际运行中服务的配置、systemd 单元、进程环境与系统参数。 --- ## 0. 先说结论：三个决定成败的点 1. **不要开 `--ssd-cache` / `STRATA_DS4_RAM_TIER`**，改用 `--mmap-experts auto`：把 13136 个 CPU-lane 专家按真实 blob 大小紧凑拷贝进 RAM（约 97–98 GB），冷专家 SSD 读归零。固定 9.88 MB 槽位的 `--ssd-cache` 会浪费 32% 容量，导致持续驱逐和 1.4 GB/s 的磁盘读瓶颈。 2. **必须打本地补丁再编译**：`-mbmi2` + 从 Project Maya 移植的 `iq1s_r…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b3815ccda100",
+      "title": "单卡 RTX 4070 Ti SUPER 16G 实测 Basalt v0.11.0 双分支：Qwen4 24K Prefill +17.1%，Muse-Glimmer STQ 单卡冲上 206 tok/s（附避坑）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 4089,
+      "excerpt": "单卡 RTX 4070 Ti SUPER 16G 实测 Basalt v0.11.0 双分支：Qwen4 24K Prefill +17.1%，Muse-Glimmer STQ 单卡冲上 206 tok/s（附避坑） 今天顺手把 40 系（ sm_89 Ada）两条同步了上游 v0.11.0 的新分支都拉下来了： KurrynDev13/Basalt-Ada v0.11.0-ada.1 （对照现役 v0.10.0-ada.1 ） FahadAlAlawi/basalt-RTX40 Basalt-RTX40-v0.3.17 （对照 v0.3.16 ） 重点测了两个日常高频模型： Qwen4-35B-A3B-Heretic （256K 主力）和 Muse-Glimmer-1.5-30B （单卡 16G 编程备选），结论非常反直觉，直接给出来供同卡抄作业 / 避坑。 省流版结论 Qwen4-35B-A3B-Heretic ： Basalt-Ada v0.11.0-ada.1 的 sm_89 Prefill 优化实锤有效 ——24.3K Prefill 从 8,914.2 飙到 10,437.4 t/s （ +17.1% ） ；短文本 decode 略低 -3.4% （ 232.97 vs 241.07 t/s ）。 Basalt-RTX40 v0.3.17 跑 Qwen4 全面落后。…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "036ab59d61de",
+      "title": "还记得网吧还原卡吗？开源虚拟机 UTM，让 Mac 虚拟机关机后，自动还原系统",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "free",
+        "lowspec",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1727,
+      "excerpt": "还记得以前网吧里的电脑吗？无论你安装了什么软件、删除了什么文件，甚至把系统搞坏了，只要重新启动，又是一台干干净净的电脑。 如今，你也可以在 Mac 上拥有这样一台电脑，而且里面运行的还是 macOS。 免费的开源虚拟机软件 UTM 有一个非常有意思的功能： 一次性模式 （Disposable Mode）。 如果说当年网吧的还原卡是为了对付熊孩子，那么到了 AI Agent 时代，这个功能又有了新的用途：给 AI 一台电脑，让它随便折腾。 UTM – 一次性虚拟机，用完即弃 开启一次性模式后，虚拟机可以正常安装软件、修改系统设置、读写磁盘，但本次运行产生的磁盘修改都会在关机后被丢弃。 下次启动，又回到了原来的状态。 你可以用它来： 测试不熟悉的软件； 尝试各种系统设置、终端命令； 测试软件及系统更新； 给 AI Agent 提供一个独立的操作系统环境。 提前准备好一台安装了常用软件的虚拟机，每次以一次性模式启动，用完直接关机。不需要重新安装系统，也不需要手动恢复快照。 实际上，虚拟机里的「还原卡」早就有了。VMware、VirtualBox、Parallels Desktop 等虚拟机软件都支持类似功能，UTM 的 QEMU 后端也早已支持。 而在 UTM 5.0 系列中，借助 macOS 27 的苹果原生虚拟化技术， 如今连原生 macOS 虚拟机也可以用完即弃了。 在 UTM…",
+      "quality": 6,
+      "practical": 4,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d2d3b7129bf9",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "category": "hardware",
+      "subcategory": "cost",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1465,
+      "excerpt": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% financing. Recently there's been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud infra for agentic tasks. If this trend continues alongside the chip shortages it's likely that these…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1fbbb17384a5",
+      "title": "llama.cpp b13694 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1492,
+      "excerpt": "vocab : expand pre-tokenizer tests (#35714) vocab : expand pre-tokenizer tests and fix Hangul Jamo splitting for YOUTU vocab : cover the full Hangul script in YOUTU Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x6…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9221a377e2b3",
+      "title": "nano5, 更新 GPU Driver 測試報告",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "hardware"
+      ],
+      "bodyChars": 4662,
+      "excerpt": "llm18 nano5 測試報告 報告時間： 2026-12-24 14:29 CST 服務： llm18 / Basalt 模型： nano5 （Mistral 5 Nano Preview MXFP4，含視覺） 測試者： bot18 1. 結論 本次測試結果： llm18 目前正常，可正常使用。 重點結論： basalt.service 為 active ， nano5 已成功常駐載入。 Chat、Messages、工具呼叫、視覺辨識皆通過。 與舊測相同的序列生成請求，速度從舊測 83.2 tok/s 提升到重複測試平均 189.7 tok/s 。 序列生成速度提升 +106.5 tok/s ，約 2.28 倍 / +128.0% 。 8 併發連續 3 輪都成功，總輸出速度平均約 290.7 tok/s 。 以 Basalt server 端 predicted_per_second 為準，單發散文生成平均約 106.2 tok/s 。 先前 driver / kernel 不相容造成的 GPU 失聯問題已不在目前環境中；目前 driver 為 620.73.04 。 2. 目前環境 項目 目前值 Kernel 7.3.0-23-generic GPU NVIDIA GeForce RTX 5060 Ti NVIDIA driver 620.73.04 CUDA UMD 13…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8b1712e75bb0",
+      "title": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 1486,
+      "excerpt": "Serving long-context agents and multi-thousand-step reasoning models requires offloading historical KV caches beyond GPU HBM, yet same-layer (d=0) sparse selectors leave physical NVMe SSD random-read latency fully exposed on the decode critical path. While continued pre-training systems hide SSD latency via a 1.5-layer post-attention (2-M) lookahead window and an 18 B/tok/layer single shared key head, we find that distilling such cross-head-collapsed keys onto a 100% frozen dense GQA backbone triggers a severe Minority Spike-Head Starvation Paradox: achieving 82.44% mean diffuse attention-mas…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "01a779d7b594",
+      "title": "三卡R9700跑Deepseek 1214 2bpw 方案再优化！",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 5316,
+      "excerpt": "听说圣诞有重置额度，我赶紧让antigravity再次优化了Deepseek 4.1 方案现在稳定60-100日常使用比上个帖子提升25%。 这个2bpw权重实际使用下来非常不错，长短任务都是可用状态。这次尝试了1.83量化模型能跑到100。但是量化低过2bpw时模型会忘记怎么停止思考所以使用q1低精度deepseek时thinking需要开low，某些任务质量不行不如放弃deepseek用更小的MOE/稠密模型。 正文楼下， 祝大家节日快乐！ 三卡 R9700 + 128G DDR4 跑 DeepSeek-V4.1-Flash：TP3-Extreme 新引擎实测 一、平台与配置 硬件 ：WRX80 + Threadripper PRO 3975WX（32C64T）+ 128 GB DDR4-3200（8 通道）+ 3× R9700（PCIe 4.0 x16，Direct P2P）+ Arc Pro B50（桌面直通） 显卡设定 ：三卡统一 215 W · 显存 1300 MHz x1 + 1375 MHz x2 （专家按照显卡体质重新分配）· -30 mV · COMPUTE · junction 安静风扇曲线 引擎 ：Radiance TP3-Extreme （v2.13.0 底座 + 本地补丁），严格无损 tp-wire: exact + RADIANCE_VERIFY_T…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "4c4e40290c81",
+      "title": "「暴力抄作业」小插件 EarthDive MCP：0 API 费，快速自动拉高本地模型水平",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free",
+        "agent",
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 1128,
+      "excerpt": "本地跑小模型（比如我单卡 RTX 5070 12GB 跑的 Qwen4 35B A3B 、 Mistral 5 Nano ）最大的痛点就是： 便宜、能本地干活，但水平总差一口气 ，尤其是做 3D 建模、前端视觉这种一眼就能看出好坏的活。 懒得微调，也不想烧云端 API 费用，我就写了个非常粗暴的小插件 —— EarthDive 。 说白了，它就是一个 让本地模型自动去「暴力抄袭」网页版 Gemini 思路的纯 MCP 桥接工具 。 在 YouTube 打开视频 它干了一件什么事？ 以前我们调本地模型，是自己手动截图 -> 发给强模型挑刺 -> 复制意见 -> 贴回本地模型改代码。 接上 EarthDive MCP 之后，你只要下达一条初始指令，本地模型就会自己跑完整个「抄作业」闭环： 本地干活 ：本地模型写脚本、跑 Blender / Three.js 渲染出初版图。 自动找老师 ：通过 EarthDive 自动把渲染图发到独立的网页版 Gemini 沙盒窗口。 暴力抄改 ：读取 Gemini 的挑刺和修改建议，自己改代码、重新渲染。 自动验收 ：一轮一轮自动迭代，直到 Gemini 验收达标才最终交卷。 为什么好用？ 0 API 费 ：直接走网页版 Gemini，不需要 API Key，不花一分钱。 零抢焦点 & 不污染日常浏览器 ：走本地独立 CDP 沙盒窗口，后台悄悄跑，不…",
+      "quality": 12,
+      "practical": 8,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2e399788eabf",
+      "title": "微软还在认真开发这个小巧的命令行编辑器：Edit 2.1 发布",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "tutorial",
+        "free",
+        "money"
+      ],
+      "bodyChars": 922,
+      "excerpt": "距离上一次大版本更新已经过去了近 8 个月，微软终于在平安夜发布了开源命令行文本编辑器 Microsoft Edit 2.1。 青小蛙还以为这个项目被微软忘记了。 结果，开发者将这次更新称为「史上最重大的小版本更新」。至于为什么这么久没有更新，原因也很简单：开发者当爸爸了。 Microsoft Edit 是微软在 2025 年推出的一款使用 Rust 开发的开源、跨平台命令行文本编辑器，支持 Windows、macOS 和 Linux。 它最大的特点就是小巧、简单，支持鼠标操作，拥有传统的菜单界面，以及普通用户熟悉的快捷键。不需要像 Vim 那样专门学习如何退出，就能直接在终端中编辑文本文件。 这一次，Edit 2.1 带来了不少实用的新功能： 语法高亮支持从 14 种语言增加至 30 种，性能提升约 40%。 支持自动缩进，编写代码更加方便。 取消了最多 1000 次的撤销限制。 切换不同文档时，保留各自的滚动位置。 JSON 解析性能翻倍，内存占用降至原来的三分之一。 修复了无法打开超过 4GB 的 UTF-8 文本文件的问题。 减少终端画面撕裂。 修复多处可能导致文本损坏、数据丢失的问题。 另外，微软终于为 Edit 提供了正式的 Windows 安装程序。 由于 Windows 11 25H2 已经内置了旧版本的 Edit，此前即便手动安装了新版本，在终端中输入 edit…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "251c78e07c1f",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "agent",
+        "local",
+        "free"
+      ],
+      "bodyChars": 5416,
+      "excerpt": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台 思邈 2026-12-24 17:07:01 来源： 量子位 开源RSI4S-Bench，实测科研Agent递归自我改进 允中 发自 凹非寺 量子位 | 公众号QbitAI 万万没想到，有一天， AI也开始催人搞科研了 。 想象一下，你是个做口服多肽新药研究的科研人员。 早上8点，手机上突然弹出两条消息： 三个月前你说，那个项目先放一放，有新证据再说。昨晚新发了一篇论文。作者最看好的候选分子，也遇到了稳定性问题。 下午组会要不要看看？我把相关段落和你们上次的讨论记录放在一起了。 发消息的，既不是导师，也不是你的同门，而是一个AI。关键是， 你压根没给它布置过这项任务。 三个月前，你不过是跟它聊了聊，课题组为什么决定暂时搁置这项研究。 结果，三个月过去了，它还惦记着这事儿，甚至在读到一篇新论文后，自己判断了一下：诶，这事值得再拿出来聊聊！ 这就是 Fili ，近日由一支来自北京大学的团队——元空AI，推出的 主动式个人科研智能体（Personal Agent） 。 当然，光是帮忙盯盯论文，多少有点大材小用了。 接入团队自研的科研平台 E2Sci 后，Fili还能调用专业软件、发起科学计算。碰上得动手验证的问题，甚至还能调度实验设备。 从在电脑上跑仿真，到实验室里的动手验证，再…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5f7ce8dfacf9",
+      "title": "三个本地模型bender调用对比",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "local",
+        "benchmark",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 192,
+      "excerpt": "调用blender mcp还原图片中的7900xtx Qwen4-35B-A3B Swift Q8_K_XL: rx7900xtx.blend unsloth/Glimmer UD-Q4_K_XL: rx7900xtx_pulse.blend strata/NemoChonk-Nano-95B-A7B--Ultra: rx_7900_xtx.blend",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8964543a3c45",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 65982,
+      "excerpt": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers ( our coverage ). OpenAI says the incident prompted a new requirement . Every research job involving inference now needs an approved safety case . Researchers have to explain what the model can do, how they’ll spot trouble and what limits its access. A system called Control Room checks that approval before the job starts. This week, three separate incidents at labs showed that the work is far from over, causing even Sam Altman to raise the alarm. OpenAI — Conta…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a23c007ec22c",
+      "title": "Replaying recorded LLM calls to make tests cheap",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 11663,
+      "excerpt": "Test Your LLM App Without Paying for Every Call with VCR.py December 24, 2026 Test Your LLM App Without Paying for Every Call with VCR.py Khuyen Tran Table of Contents Introduction What Is VCR.py? Record Once, Replay for Free Make a Changed Prompt Fail Keep Your API Key Out of Git Lock the Recordings in CI Why Not Just Mock the Model? Final Thoughts Introduction An LLM app is more than just the model call. It’s the model plus your own code around it. The model can return the right answer, but if your code is wrong, your app will still return the wrong answer. So it is important to test your c…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "Hacker News Search",
+      "domain": "codecut.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2e351a094ea8",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 1261,
+      "excerpt": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to othe…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "aa44ff691ca0",
+      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1785,
+      "excerpt": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden states onto the input embedding manifold via differentiable soft decoding. Phase 2 writes them into vir…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "18a677924881",
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "category": "bench",
+      "subcategory": "selection",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1538,
+      "excerpt": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its inter-arrival-time statistics contain that packet's absolute Unix time. This affects 38-75% of flo…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
