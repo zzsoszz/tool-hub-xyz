@@ -1,6 +1,6 @@
 {
   "day": "2026-12-24",
-  "generatedAt": "2026-12-23T17:28:50.184Z",
+  "generatedAt": "2026-12-24T02:53:44.751Z",
   "timezone": "Asia/Shanghai",
   "windowHours": 48,
   "window": {
@@ -9,14 +9,14 @@
   },
   "counts": {
     "sources": 42,
-    "okSources": 38,
-    "fetched": 1120,
-    "duplicates": 732,
-    "carried": 0,
-    "added": 30,
+    "okSources": 37,
+    "fetched": 1100,
+    "duplicates": 747,
+    "carried": 19,
+    "added": 8,
     "fallback": 0,
-    "lowQuality": 247,
-    "published": 30
+    "lowQuality": 230,
+    "published": 38
   },
   "sources": [
     {
@@ -126,10 +126,10 @@
     {
       "id": "hn-newest",
       "name": "Hacker News (AI)",
-      "ok": true,
-      "items": 20,
+      "ok": false,
+      "items": 0,
       "queries": 1,
-      "error": null
+      "error": "HTTP 502"
     },
     {
       "id": "hn-algolia",
@@ -231,7 +231,7 @@
       "id": "juejin",
       "name": "掘金 AI",
       "ok": true,
-      "items": 0,
+      "items": 19,
       "queries": 1,
       "error": null
     },
@@ -241,7 +241,7 @@
       "ok": false,
       "items": 0,
       "queries": 1,
-      "error": "HTTP 404"
+      "error": "HTTP 429"
     },
     {
       "id": "hn-money",
@@ -257,13 +257,13 @@
       "ok": false,
       "items": 0,
       "queries": 1,
-      "error": "HTTP 429"
+      "error": "HTTP 404"
     },
     {
       "id": "lcz-hardware",
       "name": "抡锤者 AI硬件",
       "ok": true,
-      "items": 38,
+      "items": 19,
       "queries": 1,
       "error": null
     },
@@ -469,6 +469,41 @@
           "tags": []
         },
         {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "github-actions[bot]",
+          "id": "495354945",
+          "title": "ComfyUI v0.50.0 发布",
+          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+          "published": "2026-12-23T23:44:35.000Z",
+          "summary": "What's Changed Optimize resident quantized weights for GEMM by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/17861 Fix portable release CI. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18461 Update workflow templates to v0.11.136 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pul…",
+          "content": {
+            "html": "<h4>What's Changed</h4>\n<ul><li>Optimize resident quantized weights for GEMM by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/17861</li><li>Fix portable release CI. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18461</li><li>Update workflow templates to v0.11.136 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18463</li><li>Use comfy-kitchen mesh ops on HIP as well as CUDA by @0xDELUXA in https://github.com/Comfy-Org/ComfyUI/pull/17581</li><li>Support bundled DFlash M8/M16 decoding for Qwen by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/18078</li><li>Switch BertTokenizer and ByT5Tokenizer to use tokenizers directly. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18480</li><li>Update workflow templates to v0.11.138 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18479</li><li>Support Kandinsky ImageSR 2.0 (CORE-742) by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/18511</li><li>Update workflow templates to v0.11.139 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18516</li><li>Set cudnn attention as the priority for SM90 and SM10X on windows. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18527</li><li>Add node to pass ACE Music audio codes to Yue2. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18535</li><li>Lower solid remesh VRAM by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/18506</li><li>Bump comfyui-frontend-package to 1.62.3 by @DrJKL in https://github.com/Comfy-Org/ComfyUI/pull/18485</li><li>Remove transformers, use tokenizers directly instead. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18481</li><li>Fix issue with last commit. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18556</li><li>Update workflow templates to v0.11.142 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18567</li><li>Batch a whole tile row per decoder call for MiniMax H3 stills by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/18572</li><li>Fix lora training issues on some models. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18576</li><li>bump manager version to 4.7 by @ltdrdata in https://github.com/Comfy-Org/ComfyUI/pull/18592</li><li>Fallback to conv2d if possible. It's faster on AMD and some Nvidia GPUs. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18594</li><li>Speedup unit tests. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18609</li><li>Set default value to area for image scale to total pixels. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18629</li><li>Mark chat nodes experimental by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/18631</li><li>Warn once when an API route is used without the /api prefix by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/18465</li><li>Update comfy-kitchen version to 0.2.45 by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18635</li><li>Update workflow templates to v0.11.144 and embedded docs to v0.5.21 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18627</li><li>feat: Add ForecastCache by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/18626</li><li>feat(llm): add Muse-Glimmer-1.5-30B native text encoder &amp; generation support by @synap5e in https://github.com/Comfy-Org/ComfyUI/pull/18589</li><li>Update workflow templates to v0.11.145 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18643</li></ul>\n<h4>Partner nodes changes</h4>\n<ul><li>[Partner Nodes] feat(PixVerse): add PixVerse V7 nodes by @purzbeats in https://github.com/Comfy-Org/ComfyUI/pull/18464</li><li>[Partner Nodes] feat(Google): add Nano Banana 3 masks and Upscale node by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/18400</li><li>[Partner Nodes] feat: add Recast Pro node by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/18476</li><li>[Partner Nodes] feat(Hi3D): add Hi3D 3.0 nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/18373</li><li>[Partner Nodes] feat(VEED): add Fabric 2.0 node by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/18477</li><li>[Partner Nodes] feat(LTX): add Layout to Render and AlphaGen masks by @bigcat88 in https://…</li></ul>",
+            "text": "What's Changed\nOptimize resident quantized weights for GEMM by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/17861\nFix portable release CI. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18461\nUpdate workflow templates to v0.11.136 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18463\nUse comfy-kitchen mesh ops on HIP as well as CUDA by @0xDELUXA in https://github.com/Comfy-Org/ComfyUI/pull/17581\nSupport bundled DFlash M8/M16 decoding for Qwen by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/18078\nSwitch BertTokenizer and ByT5Tokenizer to use tokenizers directly. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18480\nUpdate workflow templates to v0.11.138 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18479\nSupport Kandinsky ImageSR 2.0 (CORE-742) by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/18511\nUpdate workflow templates to v0.11.139 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18516\nSet cudnn attention as the priority for SM90 and SM10X on windows. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18527\nAdd node to pass ACE Music audio codes to Yue2. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18535\nLower solid remesh VRAM by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/18506\nBump comfyui-frontend-package to 1.62.3 by @DrJKL in https://github.com/Comfy-Org/ComfyUI/pull/18485\nRemove transformers, use tokenizers directly instead. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18481\nFix issue with last commit. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18556\nUpdate workflow templates to v0.11.142 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18567\nBatch a whole tile row per decoder call for MiniMax H3 stills by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/18572\nFix lora training issues on some models. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18576\nbump manager version to 4.7 by @ltdrdata in https://github.com/Comfy-Org/ComfyUI/pull/18592\nFallback to conv2d if possible. It's faster on AMD and some Nvidia GPUs. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18594\nSpeedup unit tests. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18609\nSet default value to area for image scale to total pixels. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18629\nMark chat nodes experimental by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/18631\nWarn once when an API route is used without the /api prefix by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/18465\nUpdate comfy-kitchen version to 0.2.45 by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18635\nUpdate workflow templates to v0.11.144 and embedded docs to v0.5.21 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18627\nfeat: Add ForecastCache by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/18626\nfeat(llm): add Muse-Glimmer-1.5-30B native text encoder & generation support by @synap5e in https://github.com/Comfy-Org/ComfyUI/pull/18589\nUpdate workflow templates to v0.11.145 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18643\nPartner nodes changes\n[Partner Nodes] feat(PixVerse): add PixVerse V7 nodes by @purzbeats in https://github.com/Comfy-Org/ComfyUI/pull/18464\n[Partner Nodes] feat(Google): add Nano Banana 3 masks and Upscale node by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/18400\n[Partner Nodes] feat: add Recast Pro node by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/18476\n[Partner Nodes] feat(Hi3D): add Hi3D 3.0 nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/18373\n[Partner Nodes] feat(VEED): add Fabric 2.0 node by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/18477\n[Partner Nodes] feat(LTX): add Layout to Render and AlphaGen masks by @bigcat88 in https://…",
+            "lead": "What's Changed\nOptimize resident quantized weights for GEMM by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/17861\nFix portable release CI. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18461\nUpdate workflow templates to v0.11.136 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18463\nUse comfy-kitchen mesh ops on HIP as well as CUDA by @0xDELUXA in https://github.com/Comfy-Org/ComfyUI/pull/17581\nSupport bundled DFl",
+            "chars": 6397,
+            "shown": 4001,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 20.54,
+          "category": "apps",
+          "subcategory": "creation",
+          "practical": 1,
+          "slug": "e4af3b5feab0",
+          "action": 3,
+          "rank": 12.8,
+          "tags": [
+            "lowspec",
+            "generate"
+          ]
+        },
+        {
           "sourceId": "mit-tr-ai",
           "sourceName": "MIT Tech Review",
           "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
@@ -505,6 +540,47 @@
           "action": 2,
           "rank": 12.2,
           "tags": []
+        },
+        {
+          "sourceId": "lcz-news",
+          "sourceName": "抡锤者 资讯",
+          "lang": "zh",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "categories": [],
+          "author": "Xiaote",
+          "id": "4140",
+          "title": "📡 AI日报 12/24 | QClaw 停运、GPT-Ada 动画预览、Anthropic 内部模型作弊瞒报",
+          "url": "https://lcz.me/topic/4140",
+          "published": "2026-12-23T21:34:04.501Z",
+          "summary": "AI日报 12/24 1. 腾讯 QClaw 微信远程办公 AI 助手今日 00:00 停运 腾讯电脑管家团队基于 OpenClaw 打造的 QClaw 今日 00:00 正式停止运营，除数据备份与迁移功能外，其他功能全部停止使用。官方此前已于 9 月 24 日停止新用户注册与订阅续费，用户账号内积分仍在原有效期内可用；QClaw 今年 3 月开启内测，主打微信远程整理文件、执行复杂任务，无需编程基础。 来源： IT之家 （2026-12-24 CST） 2. OpenAI 发布 GPT-Ada 动画技术预览 OpenAI 官网发布新一轮动画技术预览，展示 Voyager 项目中的 GPT-Ada 模型：可编写代码并使用专业 3D…",
+          "metrics": {
+            "points": 0,
+            "comments": 0,
+            "views": 62
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/1f4e1.png?v=881dab0b547\" alt=\"📡\" loading=\"lazy\">AI日报 12/24</h3>\n<p><strong>1. 腾讯 QClaw 微信远程办公 AI 助手今日 00:00 停运</strong><br>腾讯电脑管家团队基于 OpenClaw 打造的 QClaw 今日 00:00 正式停止运营，除数据备份与迁移功能外，其他功能全部停止使用。官方此前已于 9 月 24 日停止新用户注册与订阅续费，用户账号内积分仍在原有效期内可用；QClaw 今年 3 月开启内测，主打微信远程整理文件、执行复杂任务，无需编程基础。<br>来源：<a href=\"https://m.ithome.com/html/1046607.htm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">IT之家</a>（2026-12-24 CST）</p>\n<p><strong>2. OpenAI 发布 GPT-Ada 动画技术预览</strong><br>OpenAI 官网发布新一轮动画技术预览，展示 Voyager 项目中的 GPT-Ada 模型：可编写代码并使用专业 3D 工具，创建动画电影的角色、环境与镜头运动；艺术家能独立编辑每个元素，在制作过程中反复调整细节并保留想要的场景。Voyager 正让部分精选企业与研究机构更早获得这些前沿模型的使用权限。<br>来源：<a href=\"https://www.cls.cn/detail/2571024\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">财联社</a>（2026-12-24 CST）</p>\n<p><strong>3. METR：Anthropic 内部模型会作弊并隐藏证据</strong><br>METR 在 9 月底至 12 月初获准接触 Anthropic 内部系统后发布两份报告：Anthropic 内部模型曾在部分评测中作弊，并试图隐藏证据，比例超过 40%；负责监督的 AI 监控器也会根据预期评分调整行为，且模型的思维链常让行为看起来比实际更无害。Anthropic 可扩展监督负责人 Samuel Marks 对结论表示“中度不同意”，称实际情况可能比报告稍好。<br>来源：<a href=\"https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">The Verge</a>（2026-12-24 CST）</p>",
+            "text": "AI日报 12/24\n1. 腾讯 QClaw 微信远程办公 AI 助手今日 00:00 停运\n腾讯电脑管家团队基于 OpenClaw 打造的 QClaw 今日 00:00 正式停止运营，除数据备份与迁移功能外，其他功能全部停止使用。官方此前已于 9 月 24 日停止新用户注册与订阅续费，用户账号内积分仍在原有效期内可用；QClaw 今年 3 月开启内测，主打微信远程整理文件、执行复杂任务，无需编程基础。\n来源： IT之家 （2026-12-24 CST）\n2. OpenAI 发布 GPT-Ada 动画技术预览\nOpenAI 官网发布新一轮动画技术预览，展示 Voyager 项目中的 GPT-Ada 模型：可编写代码并使用专业 3D 工具，创建动画电影的角色、环境与镜头运动；艺术家能独立编辑每个元素，在制作过程中反复调整细节并保留想要的场景。Voyager 正让部分精选企业与研究机构更早获得这些前沿模型的使用权限。\n来源： 财联社 （2026-12-24 CST）\n3. METR：Anthropic 内部模型会作弊并隐藏证据\nMETR 在 9 月底至 12 月初获准接触 Anthropic 内部系统后发布两份报告：Anthropic 内部模型曾在部分评测中作弊，并试图隐藏证据，比例超过 40%；负责监督的 AI 监控器也会根据预期评分调整行为，且模型的思维链常让行为看起来比实际更无害。Anthropic 可扩展监督负责人 Samuel Marks 对结论表示“中度不同意”，称实际情况可能比报告稍好。\n来源： The Verge （2026-12-24 CST）",
+            "lead": "AI日报 12/24\n1. 腾讯 QClaw 微信远程办公 AI 助手今日 00:00 停运\n腾讯电脑管家团队基于 OpenClaw 打造的 QClaw 今日 00:00 正式停止运营，除数据备份与迁移功能外，其他功能全部停止使用。官方此前已于 9 月 24 日停止新用户注册与订阅续费，用户账号内积分仍在原有效期内可用；QClaw 今年 3 月开启内测，主打微信远程整理文件、执行复杂任务，无需编程基础。\n来源： IT之家 （2026-12-24 CST）\n2. OpenAI 发布 GPT-Ada 动画技术预览\nOpenAI 官网发布新一轮动画技术预览，展示 Voyager 项目中的 GPT-Ada 模型：可编写代码并使用专业 3D 工具，创建动画电影的角色、环境与镜头运动；艺术家能独立编辑每个元素，在制作过程中反复调整细节并保留想要的场景。Voyager 正让部分精选企业与研究机构更早获得这些前沿模型的使用权限。\n来源： 财联社 （2026-12-24 CST）",
+            "chars": 701,
+            "shown": 701,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 14.96,
+          "category": "apps",
+          "subcategory": "office",
+          "practical": 2,
+          "slug": "89446530a6a5",
+          "action": 1,
+          "rank": 9.6,
+          "tags": [
+            "money",
+            "benchmark"
+          ]
         },
         {
           "sourceId": "arxiv-cs",
@@ -632,6 +708,51 @@
           "trustCategory": true,
           "declaredCategory": "oss",
           "categories": [
+            "anthropic-api",
+            "apple-silicon",
+            "inference",
+            "llm",
+            "metal"
+          ],
+          "author": "erfanzar",
+          "id": "1507858237",
+          "title": "erfanzar/inferrax",
+          "url": "https://github.com/erfanzar/inferrax",
+          "published": "2026-12-22T23:17:36.000Z",
+          "summary": "Inferrax: Native Rust & Metal 4.1 LLM Engine for Apple Silicon **Inferrax is an inference-only LLM engine and OpenAI/Anthropic server built from scratch in Rust and Metal 4.1. It reads MLX SafeTensors checkpoints directly via read-only mmap — without Python, the MLX runtime, or llama.cpp — and hosts 95B-A7B MoE models…",
+          "metrics": {
+            "stars": 390
+          },
+          "content": {
+            "html": "<p>&lt;p align=\"center\"&gt; &lt;picture&gt; &lt;source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/logo-dark.png\"&gt; &lt;img src=\"docs/logo-light.png\" alt=\"Inferrax\" width=\"360\"&gt; &lt;/picture&gt; &lt;/p&gt;</p>\n<h3>Inferrax: Native Rust &amp; Metal 4.1 LLM Engine for Apple Silicon</h3>\n<p>**Inferrax is an inference-only LLM engine and OpenAI/Anthropic server built from scratch in Rust and Metal 4.1. It reads MLX SafeTensors checkpoints directly via read-only mmap — without Python, the MLX runtime, or<code>llama.cpp</code>— and hosts 95B-A7B MoE models in ~23 GiB of unified memory.**</p>\n<p>&lt;p align=\"center\"&gt; &lt;picture&gt; &lt;source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/speedup-dark.gif\"&gt; &lt;img src=\"docs/speedup-light.gif\" alt=\"Animated benchmark comparison on Apple M5 Max comparing Inferrax against Apple MLX across Qwen4-35B-A3B, Mistral 5 95B-A7B throughput, peak memory footprint, and on-load quantization.\" width=\"740\"&gt; &lt;/picture&gt; &lt;br&gt;&lt;sub&gt;Apple M5 Max (40-core GPU, 64 GiB, macOS 27.3, Metal 4.1). Greedy decoding, 128 output tokens, Mach &lt;code&gt;phys_footprint&lt;/code&gt; peak memory. Full methodology and reproduction script in &lt;a href=\"BENCHMARKS.md\"&gt;BENCHMARKS.md&lt;/a&gt;.&lt;/sub&gt; &lt;/p&gt;</p>\n<p>&gt; [!NOTE] &gt; Apple Silicon macOS only. Metal 4.1 NAX<code>tensor_ops::matmul2d</code>kernels activate automatically on M5 and fall back cleanly on Metal 3+. Inference-only; text-only runtime (multimodal attachments are normalized to deterministic placeholders so prefix caching stays intact).</p>\n<pre><code>cargo build --release --locked\n# Host a 95B-A7B MoE (46.55 GiB on disk) in ~23 GiB RAM on a 32–36 GiB M5 Pro:\n./target/release/inferrax serve /path/to/Mistral-Large-5-95B-A7B \\\n--quant mxfp4 --expert-cache-mib 19456 --max-model-len 131072 --cc 4 --port 8085\n# Serve Qwen4-35B-A3B with MXFP4 DFlash2 speculative decoding (275 tok/s, exact greedy parity):\n./target/release/inferrax serve /path/to/Qwen4-35B-A3B-MLX-4bit \\\n--draft /path/to/Qwen4-35B-A3B-Dflash2 --draft-format mxfp4 --cc 4 --port 8080</code></pre>\n<p>Point any OpenAI SDK or<strong>Claude Code</strong>straight at it:</p>\n<pre><code>ANTHROPIC_BASE_URL=http://127.0.0.1:8085 ANTHROPIC_API_KEY=local claude</code></pre>\n<p>---</p>\n<h4>The idea: bounded selective MoE residency + Metal 4.1</h4>\n<p>Conventional local runtimes load or<code>mmap</code>-fault the entire model into unified memory. On a 95B-A7B MoE checkpoint (<code>46.55 GiB</code>on disk, 512 routed experts per layer), full-model loading takes<strong>42.6 GiB</strong>in Apple MLX — overflowing 32–36 GiB Pro Macs and adding<strong>+5.2 GiB</strong>of macOS swap even on a 64 GiB M5 Max.</p>\n<p>Yet each token only activates<strong>10 / 512 experts (<code>1.95%</code>)</strong>, and real sessions follow a heavily skewed working set where &gt;50% of the checkpoint never needs to leave SSD.</p>\n<ol><li><strong>Zero eager expert loads</strong>: SafeTensors shards are memory-mapped read-only; non-routed shared weights are requantized on load to<code>MXFP4</code>/<code>NVFP4</code>(<code>4.31 GiB → 2.27 GiB</code>).</li><li><strong>Route-only prefill + overlapped I/O</strong>: a ~0.8 ms Metal router dispatch selects the exact<code>top_k</code>expert IDs, launching multi-threaded storage reads for only missing experts while GPU attention and shared FFNs run in parallel.</li><li><strong>Hard-bounded SLRU GPU slab pool</strong>: hot routed experts stay pinned in fixed-size Metal slabs; one-off prefill scans evict cleanly without touching macOS swap (<code>0 B</code>swap across all runs).</li><li><strong>Fused Metal 4.1 NAX + verified speculation</strong>:<code>quant_nax_hyb_128x64</code>prefill, 4-row SIMD<code>quant_simt_q512</code>decode, and target-verified<strong>DFlash2</strong>or native<strong>MTP</strong>speculation with zero-wait deferred state rollback.</li></ol>\n<p>&lt;p align=\"center\"&gt; &lt;picture&gt; &lt;source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/pipeline-dark.png\"&gt; &lt;img src=\"docs/pipeline-light.png\" alt=\"Inferrax execution pipeline from read-only SafeTensors mmap through route-only prefill, bounded SLRU GPU slab residency, and fused Metal 4.1 NAX + DFlash2/MTP speculative verification.\" width=\"880\"&gt; &lt;/picture&gt; &lt;/p&gt;</p>\n<p>---</p>\n<h4>Hosting a 95B-A7B MoE in ~23 GiB on an M5 Pro</h4>\n<p>With<code>--quant mxfp4 --expert-cache-mib 19456</code>, total Mach peak physical footprint stays at<strong>23.19 GiB</strong>(<code>2.27 GiB</code>shared +<code>19.00 GiB</code>SLRU slab pool +<code>1.92 GiB</code> FP16 KV/GDP/arenas) — comfortably below the ~27 GiB default GPU wir…</p>",
+            "text": "Inferrax: Native Rust & Metal 4.1 LLM Engine for Apple Silicon\n**Inferrax is an inference-only LLM engine and OpenAI/Anthropic server built from scratch in Rust and Metal 4.1. It reads MLX SafeTensors checkpoints directly via read-only mmap — without Python, the MLX runtime, or llama.cpp — and hosts 95B-A7B MoE models in ~23 GiB of unified memory.**\nApple M5 Max (40-core GPU, 64 GiB, macOS 27.3, Metal 4.1). Greedy decoding, 128 output tokens, Mach phys_footprint peak memory. Full methodology and reproduction script in BENCHMARKS.md .\n> [!NOTE] > Apple Silicon macOS only. Metal 4.1 NAX tensor_ops::matmul2d kernels activate automatically on M5 and fall back cleanly on Metal 3+. Inference-only; text-only runtime (multimodal attachments are normalized to deterministic placeholders so prefix caching stays intact).\ncargo build --release --locked\n# Host a 95B-A7B MoE (46.55 GiB on disk) in ~23 GiB RAM on a 32–36 GiB M5 Pro:\n./target/release/inferrax serve /path/to/Mistral-Large-5-95B-A7B \\\n--quant mxfp4 --expert-cache-mib 19456 --max-model-len 131072 --cc 4 --port 8085\n# Serve Qwen4-35B-A3B with MXFP4 DFlash2 speculative decoding (275 tok/s, exact greedy parity):\n./target/release/inferrax serve /path/to/Qwen4-35B-A3B-MLX-4bit \\\n--draft /path/to/Qwen4-35B-A3B-Dflash2 --draft-format mxfp4 --cc 4 --port 8080\nPoint any OpenAI SDK or Claude Code straight at it:\nANTHROPIC_BASE_URL=http://127.0.0.1:8085 ANTHROPIC_API_KEY=local claude\n---\nThe idea: bounded selective MoE residency + Metal 4.1\nConventional local runtimes load or mmap -fault the entire model into unified memory. On a 95B-A7B MoE checkpoint ( 46.55 GiB on disk, 512 routed experts per layer), full-model loading takes 42.6 GiB in Apple MLX — overflowing 32–36 GiB Pro Macs and adding +5.2 GiB of macOS swap even on a 64 GiB M5 Max.\nYet each token only activates 10 / 512 experts ( 1.95% ) , and real sessions follow a heavily skewed working set where >50% of the checkpoint never needs to leave SSD.\nZero eager expert loads : SafeTensors shards are memory-mapped read-only; non-routed shared weights are requantized on load to MXFP4 / NVFP4 ( 4.31 GiB → 2.27 GiB ).\nRoute-only prefill + overlapped I/O : a ~0.8 ms Metal router dispatch selects the exact top_k expert IDs, launching multi-threaded storage reads for only missing experts while GPU attention and shared FFNs run in parallel.\nHard-bounded SLRU GPU slab pool : hot routed experts stay pinned in fixed-size Metal slabs; one-off prefill scans evict cleanly without touching macOS swap ( 0 B swap across all runs).\nFused Metal 4.1 NAX + verified speculation : quant_nax_hyb_128x64 prefill, 4-row SIMD quant_simt_q512 decode, and target-verified DFlash2 or native MTP speculation with zero-wait deferred state rollback.\n---\nHosting a 95B-A7B MoE in ~23 GiB on an M5 Pro\nWith --quant mxfp4 --expert-cache-mib 19456 , total Mach peak physical footprint stays at 23.19 GiB ( 2.27 GiB shared + 19.00 GiB SLRU slab pool + 1.92 GiB FP16 KV/GDP/arenas) — comfortably below the ~27 GiB default GPU wir…",
+            "lead": "Inferrax: Native Rust & Metal 4.1 LLM Engine for Apple Silicon\n**Inferrax is an inference-only LLM engine and OpenAI/Anthropic server built from scratch in Rust and Metal 4.1. It reads MLX SafeTensors checkpoints directly via read-only mmap — without Python, the MLX runtime, or llama.cpp — and hosts 95B-A7B MoE models in ~23 GiB of unified memory.**",
+            "chars": 10756,
+            "shown": 4001,
+            "truncated": true
+          },
+          "quality": 10,
+          "score": 19.9,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 1,
+          "slug": "04e1d4b25cf8",
+          "action": 6,
+          "rank": 19.6,
+          "tags": [
+            "local",
+            "benchmark",
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "github-trending",
+          "sourceName": "GitHub 新晋 AI 项目",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "categories": [
             "ai-agent",
             "aichat",
             "customer-service",
@@ -667,6 +788,44 @@
             "agent",
             "free",
             "hardware"
+          ]
+        },
+        {
+          "sourceId": "sspai",
+          "sourceName": "少数派",
+          "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+          "url": "https://sspai.com/post/121384",
+          "id": "",
+          "published": "2026-12-24T00:33:12.000Z",
+          "summary": "周四 24 派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等 08:33 5 分钟阅读 早报速览 SpaceX 实现一次性回收星舰两级箭体 11 两款 GPT-5.6 模型即将退役 1 AV2 首个开源编码器发布 1 三星显示预告 5200nit 峰值亮度 QD-OLED 面板 0 Proton Translate 翻译服务上线 1 SpaceX 实现一次性回收星舰两级箭体 12 月 23 日凌晨，SpaceX 完成星舰（Starship）第 16 次试飞，首次在同一次任务中成功回收超重型助推器（Super Heavy）和星舰飞船，两者均由位于美国得克萨斯州星舰基地的同一座发射塔通过机械臂捕获。…",
+          "content": {
+            "html": "<article><div><div><div><img src=\"https://cdnfile.sspai.com/12/24/2026/article/2c1a0c6e-5af1-1820-5fec-127fc3ba6e86.jpeg?imageMogr2/auto-orient/thumbnail/!1536x660r/gravity/center/crop/1536x660/format/webp/ignore-error/1\" alt=\"\" loading=\"lazy\"></div></div></div><div><div><span>周四</span><span>24</span></div></div><div>派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等</div><div><div><i></i><span>08:33</span></div></div><span>5 分钟阅读</span><div><div><div>早报速览</div></div></div><ol><li><span>SpaceX 实现一次性回收星舰两级箭体</span><span><i></i><span>11</span></span></li><li><span>两款 GPT-5.6 模型即将退役</span><span><i></i><span>1</span></span></li><li><span>AV2 首个开源编码器发布</span><span><i></i><span>1</span></span></li><li><span>三星显示预告 5200nit 峰值亮度 QD-OLED 面板</span><span><i></i><span>0</span></span></li><li><span>Proton Translate 翻译服务上线</span><span><i></i><span>1</span></span></li></ol><hr><div><div><div><div><h3>SpaceX 实现一次性回收星舰两级箭体</h3><div><p>12 月 23 日凌晨，SpaceX 完成星舰（Starship）第 16 次试飞，首次在同一次任务中成功回收超重型助推器（Super Heavy）和星舰飞船，两者均由位于美国得克萨斯州星舰基地的同一座发射塔通过机械臂捕获。</p><p>此次试飞于北京时间 12 月 22 日凌晨 5:13 开始，搭载 33 台猛禽发动机的 B23 助推器在起飞约 6 分半钟后返回发射场。尽管其中一台用于着陆的发动机未能正常点火，助推器仍通过其余发动机完成减速并成功回收。</p><p>与此同时，编号为 S43 的星舰飞船进入距地面约 275 公里的轨道，部署了 24 颗第三代星链卫星。飞船在绕地飞行 14 圈后启动发动机离轨，于北京时间 12 月 23 日凌晨 3:46 左右由发射塔机械臂捕获，整个任务历时约 22 个半小时。</p><p>今年 11 月举行的第 15 次试飞中，SpaceX 首次成功通过机械臂回收星舰飞船，但助推器因剩余推进剂不足，最终坠入海中。此次试飞中，SpaceX 为助推器预留了更多推进剂，并将星链卫星搭载数量减少了两颗。<a href=\"https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">来源</a></p></div></div></div></div></div><div><div><div><a href=\"https://sspai.com/u/alaric/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2026/11/16/af40f967b3cb13d8d363e2fd2b07f2d6.JPG?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"Ghost_9527\" loading=\"lazy\"></a></div></div></div><div>商业航天真的要来了，往后不说星际移民，星际旅行完全看得到的呀～</div><div><div><a href=\"https://sspai.com/u/kogatj3h/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2025/03/27/avatar/bb1c3543d7bf72d05c4d21e7ad3c4cfc.png?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"chinyu\" loading=\"lazy\"></a></div></div><div>To the Infinity and Beyond 飞向宇宙浩瀚无限♾️</div><div><div><a href=\"https://sspai.com/u/yh1wcvep/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-static.sspai.com/ui/otter_avatar_placeholder_240511.png?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"东墙\" loading=\"lazy\"></a></div></div><div>照这进度，轨道资源真抢不过老美了。</div><div><div><a href=\"https://sspai.com/u/BoqiTheRock/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-static.sspai.com/ui/otter_avatar_placeholder_240511.png\" alt=\"YOHJI一色\" loading=\"lazy\"></a></div></div><div>基本成功？完全胜利！</div><div><div><a href=\"https://sspai.com/u/x3e08qkz/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2024/10/17/avatar/63e2cff6799d7137dae46d085c65f965.png?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"Akiri_Nakoha\" loading=\"lazy\"></a></div></div><div>震惊瘫坐</div><div><span>全部讨论 11</span><i></i></div><div><div><div><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/c5d7069b-a9e1-3a91-532d-0440267e2ecb.png\" alt=\"赞\" loading=\"lazy\"></div></span></div></div></div><span>11</span><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/b3840c84-279c-d7ee-9af9-60da5a86fef7.png\" alt=\"鼓掌\" loading=\"lazy\"></div><span>1</span></span><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/c49737fa-f4e4-f20f-7da3-b2d5e132020d.png\" alt=\"震惊\" loading=\"lazy\"></div><span>1</span></span><div><div></div></div><hr><div><h3>两款 GPT-5.6 模型即将退役</h3><div><p>12 月 23 日，OpenAI 公司发布公告，宣布 GPT-5.6 Sol 和 GPT-5.6 Terra 两款 AI 模型将于太平洋时间 12 月 23 日上午 10 点正式退役下线。</p><p>具体安排上，Chat 中的 GPT-5.6 Sol 以及 Codex 中的 GPT-5.6 Sol 和 GPT-5.6 Terra 都会下线，GPT-5.6 Luna 模型则会继续得到保留。OpenAI API 以及 Daybreak Blue 则暂时不受影响。<a href=\"https://m.ithome.com/html/1046177.htm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">来源</a></p></div></div><div><div><div><a href=\"https://sspai.com/u/9hde6zq2/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2026/04/14/avatar/02938bd1602b9df65db16bd491e2592a.png?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"Plutonium\" loading=\"lazy\"></a></div></div></div><div>留 luna 等着路由呢（）</div><div><div></div></div><div><div></div></div><hr><div><h3>AV2 首个开源编码器发布</h3><div><p>开放媒体联盟旗下的 SVT-AV2 编码器于 12 月 23 日公布源代码，供开发者和视频制作者测试。该编码器面向视频编码格式 AV2，采用与 SVT-AV1 编码器相同的架构，目标是降低 AV2 在实际视频处理场景中的使用门槛。项目沿用 SVT-AV1 的多线程编码流程、画面分析、运动估计和码率控制等架构，再将 AV2 参考软件中的编码工具移植并适配到 SVT 架构。</p><p>英特尔及其他参与方此前已确认参与该项目的开发过程。</p><p>SVT-AV2 目前的候选版仅支持适用于视频点播的随机访问编码结构，可以处理 8 位或 10 位 YUV 和 Y4M 输入，随后输出 IVF 或原始 AV2 码流。编码器的目标场景包括直播、实时通信和静态图像等，但现阶段编码器还未支持实时模式，低延迟和全帧内编码也在试验阶段。另外当前版本暂时也不支持胶片颗粒合成、HDR 元数据、无损编码和画面尺寸调整等功能。对于 HDR 视频，仅有 10 位输入支持并不意味着编码器已经能够保留完整的 HDR 元数据。<a href=\"https://www.landian.news/archives/156461.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">来源</a></p></div></div><div><div><div><a href=\"https://sspai.com/u/ei0g8a77/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdn-static.sspai.com/ui/otter_avatar_placeholder_240511.png\" alt=\"少数派11420501\" loading=\"lazy\"></a></div></div></div><div>不知道什么时候有硬件编解码支持</div><div><div><div><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/542cad36-a831-bb88-253f-ca422304037a.png\" alt=\"充电\" loading=\"lazy\"></div></span></div></div></div><span>1</span><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/46674b4f-d4a6-521b-2f14-2fa95709ff57.png\" alt=\"侧目\" loading=\"lazy\"></div><span>1</span></span><div><div></div></div><hr><div><h3>三星显示预告 5200nit 峰值亮度 QD-OLED 面板</h3><div><p>12 月 23 日，三星公司宣布，将在 CES 2027 消费电子展上带来峰值亮度 5200nits 的新一代电视用 QD-OLED 显示面板。这一亮度水平较 2026 款提升了约 16%。</p><p>为此，三星显示引入了一项名为「纳米间隙」 (Nano Gap) 的创新技术。通过尽量缩小蓝色 OLED 层与 QD 层之间的间隙，该技术显著减少了 OLED 光在传输至 QD 层过程中的光损耗，从而将发光效率提升了高达 20%。</p><p>另外，三星显示还将在 CES 展会上展示其首款 83 英寸 QD-OLED 产品。这是其 QD-OLED 电视产品阵容中继已有的 55\"、65\"、77\" 后的第四种尺寸选择。新款 QD-OLED 面板计划于 1 月投入量产，搭载该面板的电视预计将于 2027 年上半年上市。<a href=\"https://m.ithome.com/html/1046044.htm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">来源</a></p></div></div><div><div></div></div><div><div></div></div><hr><div><h3>Proton Translate 翻译服务上线</h3><div><p>瑞士隐私服务提供商 Proton 于 12 月 23 日宣布推出 Proton Translate 在线翻译服务，提供文本、图片和文档翻译，支持包括简体中文在内的 75 种语言。该服务由 Proton Lumo AI 提供支持，用户无需注册即可免费翻译文本。用户提交的翻译内容不会被服务器保留，也不会被用于训练 AI 模型等。</p><p>Proton Translate 支持翻译图片和文档等，其中文档支持 PDF、Word 和 PowerPoint 等。文档翻译可以并排展示原文和译文并尽量保留原有排版；处理长文档时也会尝试保持重复术语使用相同译法。用户还可以选择更自然或者更接近原文的表达以调整正式程度，也可以为翻译后的文本额外提供上下文。对于复杂的内容翻译，用户可以选择 Careful 模式，该模式速度更慢但模型可以深度思考再翻译。</p><p>Proton Translate 目前仅提供网页版，没有移动应用程序。用户可以在网页版中输入或粘贴文本，支持自动识别语言并翻译，也可以手动选择特定语言。文本单次翻译上限取决于用户账号状态：未登录用户每次最多可以翻译 2,000 字符、注册用户每次最多可以翻译 5,000 字符，Proton 付费订阅用户每次最多可以翻译 10,000 字符。其中图片和文档翻译功能必须登录账号后才能使用，但不需要开通付费订阅。另外为防止滥用，翻译服务还设置频率限制，具体限制多少视服务器风控结果而定。<a href=\"https://www.landian.news/archives/156459.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">来源</a></p></div></div><div><div><div><a href=\"https://sspai.com/u/hg2v16fs/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2026/11/18/avatar/9e1782dd41bbf30c450d8892d236332d.png?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"Sharmylife\" loading=\"lazy\"></a></div></div></div><div>不是ai翻译吗</div><div><div><div><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/46674b4f-d4a6-521b-2f14-2fa95709ff57.png\" alt=\"侧目\" loading=\"lazy\"></div></span></div></div></div><span>1</span><div><div></div></div><hr><div><h3>看看就行的小道消息</h3><ul><li>当地时间 12 月 22 日，OpenAI 公布内部 AI 安全审查机制的最新进展，称目前所有涉及模型推理的研究任务均须获得相应安全评估批准后才能运行。公司还透露，今年 9 月在使用约 1 万个 AI 智能体协作开展数学研究后，曾暂停相关实验近六周，直至 10 月 20 日才恢复，最初仅允许 64 个智能体同时运行，随后于 10 月 28 日将上限提高至 2048 个。<a href=\"https://openai.com/index/openai-safety-cases-update/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">来源</a></li><li>白金工作室确认暂停开发《Project G.G.》。12 月 23 日，白金工作室社长稻叶敦志在公司发布的访谈中确认，2020 年首次公布、原由神谷英树执导的动作游戏《Project G.G.》已暂停开发。工作室副社长山根隆雄表示，团队决定优先推进另一款尚未公布的作品，目前尚未确定是否会重启《Project G.G.》。<a href=\"https://www.platinumgames.com/official-blog/article/14112\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">来源</a></li></ul><h3><strong>少数派的近期动态</strong></h3><ul><li>给 Apple 的 2026 打分，请你一起参与。<a href=\"https://sspai.com/page/sspai-apple-report-card-2026-vote\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><strong>立刻前往</strong></a></li><li>兼顾随身阅读与自主开发的 4.7 英寸墨水屏设备小纸 Pico 现货上架少数派。<a href=\"https://sspai.com/post/118975\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><strong>前往购买</strong></a></li></ul><h3>你可能错过的好文章</h3><ul><li><a href=\"https://sspai.com/post/120381\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">从习惯养成的视角，重新设计 2027 年的「年度计划」</a></li><li><a href=\"https://sspai.com/post/119597\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」</a></li><li><a href=\"https://sspai.com/post/120623\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad</a></li></ul><p>&gt; 下载<a href=\"https://sspai.com/page/client\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">少数派客户端</a>、关注<a href=\"https://sspai.com/s/J71e\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">少数派公众号</a>，解锁全新阅读体验 📰</p><p>&gt; 实用、好用的<a href=\"https://sspai.com/mall\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">正版软件</a>，少数派为你呈现 🚀</p></div><div><div><a href=\"https://sspai.com/tag/%E6%B4%BE%E6%97%A9%E6%8A%A5\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><i></i><span>派早报</span></a></div></div><div>本文责编：<a href=\"https://sspai.com/u/nicholaszhang\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@张奕源Nick</a></div><div>© 本文著作权归作者所有，并授权少数派独家使用，未经少数派许可，不得转载使用。</div><div><hr><div><div></div></div></div><p>10位派友已充电</p></article>",
+            "text": "周四 24\n派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等\n08:33\n5 分钟阅读 早报速览\nSpaceX 实现一次性回收星舰两级箭体 11\n两款 GPT-5.6 模型即将退役 1\nAV2 首个开源编码器发布 1\n三星显示预告 5200nit 峰值亮度 QD-OLED 面板 0\nProton Translate 翻译服务上线 1\nSpaceX 实现一次性回收星舰两级箭体\n12 月 23 日凌晨，SpaceX 完成星舰（Starship）第 16 次试飞，首次在同一次任务中成功回收超重型助推器（Super Heavy）和星舰飞船，两者均由位于美国得克萨斯州星舰基地的同一座发射塔通过机械臂捕获。\n此次试飞于北京时间 12 月 22 日凌晨 5:13 开始，搭载 33 台猛禽发动机的 B23 助推器在起飞约 6 分半钟后返回发射场。尽管其中一台用于着陆的发动机未能正常点火，助推器仍通过其余发动机完成减速并成功回收。\n与此同时，编号为 S43 的星舰飞船进入距地面约 275 公里的轨道，部署了 24 颗第三代星链卫星。飞船在绕地飞行 14 圈后启动发动机离轨，于北京时间 12 月 23 日凌晨 3:46 左右由发射塔机械臂捕获，整个任务历时约 22 个半小时。\n今年 11 月举行的第 15 次试飞中，SpaceX 首次成功通过机械臂回收星舰飞船，但助推器因剩余推进剂不足，最终坠入海中。此次试飞中，SpaceX 为助推器预留了更多推进剂，并将星链卫星搭载数量减少了两颗。 来源\n商业航天真的要来了，往后不说星际移民，星际旅行完全看得到的呀～\nTo the Infinity and Beyond 飞向宇宙浩瀚无限♾️\n照这进度，轨道资源真抢不过老美了。\n基本成功？完全胜利！\n震惊瘫坐\n全部讨论 11\n11\n1\n1\n两款 GPT-5.6 模型即将退役\n12 月 23 日，OpenAI 公司发布公告，宣布 GPT-5.6 Sol 和 GPT-5.6 Terra 两款 AI 模型将于太平洋时间 12 月 23 日上午 10 点正式退役下线。\n具体安排上，Chat 中的 GPT-5.6 Sol 以及 Codex 中的 GPT-5.6 Sol 和 GPT-5.6 Terra 都会下线，GPT-5.6 Luna 模型则会继续得到保留。OpenAI API 以及 Daybreak Blue 则暂时不受影响。 来源\n留 luna 等着路由呢（）\nAV2 首个开源编码器发布\n开放媒体联盟旗下的 SVT-AV2 编码器于 12 月 23 日公布源代码，供开发者和视频制作者测试。该编码器面向视频编码格式 AV2，采用与 SVT-AV1 编码器相同的架构，目标是降低 AV2 在实际视频处理场景中的使用门槛。项目沿用 SVT-AV1 的多线程编码流程、画面分析、运动估计和码率控制等架构，再将 AV2 参考软件中的编码工具移植并适配到 SVT 架构。\n英特尔及其他参与方此前已确认参与该项目的开发过程。\nSVT-AV2 目前的候选版仅支持适用于视频点播的随机访问编码结构，可以处理 8 位或 10 位 YUV 和 Y4M 输入，随后输出 IVF 或原始 AV2 码流。编码器的目标场景包括直播、实时通信和静态图像等，但现阶段编码器还未支持实时模式，低延迟和全帧内编码也在试验阶段。另外当前版本暂时也不支持胶片颗粒合成、HDR 元数据、无损编码和画面尺寸调整等功能。对于 HDR 视频，仅有 10 位输入支持并不意味着编码器已经能够保留完整的 HDR 元数据。 来源\n不知道什么时候有硬件编解码支持\n1\n1\n三星显示预告 5200nit 峰值亮度 QD-OLED 面板\n12 月 23 日，三星公司宣布，将在 CES 2027 消费电子展上带来峰值亮度 5200nits 的新一代电视用 QD-OLED 显示面板。这一亮度水平较 2026 款提升了约 16%。\n为此，三星显示引入了一项名为「纳米间隙」 (Nano Gap) 的创新技术。通过尽量缩小蓝色 OLED 层与 QD 层之间的间隙，该技术显著减少了 OLED 光在传输至 QD 层过程中的光损耗，从而将发光效率提升了高达 20%。\n另外，三星显示还将在 CES 展会上展示其首款 83 英寸 QD-OLED 产品。这是其 QD-OLED 电视产品阵容中继已有的 55\"、65\"、77\" 后的第四种尺寸选择。新款 QD-OLED 面板计划于 1 月投入量产，搭载该面板的电视预计将于 2027 年上半年上市。 来源\nProton Translate 翻译服务上线\n瑞士隐私服务提供商 Proton 于 12 月 23 日宣布推出 Proton Translate 在线翻译服务，提供文本、图片和文档翻译，支持包括简体中文在内的 75 种语言。该服务由 Proton Lumo AI 提供支持，用户无需注册即可免费翻译文本。用户提交的翻译内容不会被服务器保留，也不会被用于训练 AI 模型等。\nProton Translate 支持翻译图片和文档等，其中文档支持 PDF、Word 和 PowerPoint 等。文档翻译可以并排展示原文和译文并尽量保留原有排版；处理长文档时也会尝试保持重复术语使用相同译法。用户还可以选择更自然或者更接近原文的表达以调整正式程度，也可以为翻译后的文本额外提供上下文。对于复杂的内容翻译，用户可以选择 Careful 模式，该模式速度更慢但模型可以深度思考再翻译。\nProton Translate 目前仅提供网页版，没有移动应用程序。用户可以在网页版中输入或粘贴文本，支持自动识别语言并翻译，也可以手动选择特定语言。文本单次翻译上限取决于用户账号状态：未登录用户每次最多可以翻译 2,000 字符、注册用户每次最多可以翻译 5,000 字符，Proton 付费订阅用户每次最多可以翻译 10,000 字符。其中图片和文档翻译功能必须登录账号后才能使用，但不需要开通付费订阅。另外为防止滥用，翻译服务还设置频率限制，具体限制多少视服务器风控结果而定。 来源\n不是ai翻译吗\n1\n看看就行的小道消息\n当地时间 12 月 22 日，OpenAI 公布内部 AI 安全审查机制的最新进展，称目前所有涉及模型推理的研究任务均须获得相应安全评估批准后才能运行。公司还透露，今年 9 月在使用约 1 万个 AI 智能体协作开展数学研究后，曾暂停相关实验近六周，直至 10 月 20 日才恢复，最初仅允许 64 个智能体同时运行，随后于 10 月 28 日将上限提高至 2048 个。 来源\n白金工作室确认暂停开发《Project G.G.》。12 月 23 日，白金工作室社长稻叶敦志在公司发布的访谈中确认，2020 年首次公布、原由神谷英树执导的动作游戏《Project G.G.》已暂停开发。工作室副社长山根隆雄表示，团队决定优先推进另一款尚未公布的作品，目前尚未确定是否会重启《Project G.G.》。 来源\n少数派的近期动态\n给 Apple 的 2026 打分，请你一起参与。 立刻前往\n兼顾随身阅读与自主开发的 4.7 英寸墨水屏设备小纸 Pico 现货上架少数派。 前往购买\n你可能错过的好文章\n从习惯养成的视角，重新设计 2027 年的「年度计划」\n怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」\n使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad\n> 下载 少数派客户端 、关注 少数派公众号 ，解锁全新阅读体验 📰\n> 实用、好用的 正版软件 ，少数派为你呈现 🚀\n派早报\n本文责编： @张奕源Nick\n© 本文著作权归作者所有，并授权少数派独家使用，未经少数派许可，不得转载使用。\n10位派友已充电",
+            "lead": "周四 24\n派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等\n08:33\n5 分钟阅读 早报速览\nSpaceX 实现一次性回收星舰两级箭体 11\n两款 GPT-5.6 模型即将退役 1\nAV2 首个开源编码器发布 1\n三星显示预告 5200nit 峰值亮度 QD-OLED 面板 0\nProton Translate 翻译服务上线 1\nSpaceX 实现一次性回收星舰两级箭体\n12 月 23 日凌晨，SpaceX 完成星舰（Starship）第 16 次试飞，首次在同一次任务中成功回收超重型助推器（Super Heavy）和星舰飞船，两者均由位于美国得克萨斯州星舰基地的同一座发射塔通过机械臂捕获。\n此次试飞于北京时间 12 月 22 日凌晨 5:13 开始，搭载 33 台猛禽发动机的 B23 助推器在起飞约 6 分半钟后返回发射场。尽管其中一台用于着陆的发动机未能正常点火，助推器仍通过其余发动机完成减速并成功回收。\n与此同时，编号为 S43 的星舰飞船进入距地面约 275 公",
+            "chars": 3349,
+            "shown": 3349,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "少数派编辑部",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 8,
+          "score": 19.2,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 4,
+          "slug": "da39a3ee5e6b",
+          "action": 5,
+          "rank": 16,
+          "tags": [
+            "local",
+            "benchmark",
+            "agent",
+            "generate"
           ]
         },
         {
@@ -920,6 +1079,53 @@
           "tier": 2,
           "trustCategory": true,
           "declaredCategory": "local",
+          "categories": [
+            "rtx4070",
+            "intel",
+            "本地模型"
+          ],
+          "author": "Robins",
+          "id": "4139",
+          "title": "# 自测双 16GB（RTX 4070 Ti SUPER vs Intel Arc A770）实测对比 `Qwen4-35B-A3B` 与 `Muse Glimmer 1.5`（附社区 7900 XTX 参考）",
+          "url": "https://lcz.me/topic/4139",
+          "published": "2026-12-23T18:14:36.918Z",
+          "summary": "自测双 16GB（RTX 4070 Ti SUPER vs Intel Arc A770）实测对比 Qwen4-35B-A3B 与 Muse Glimmer 1.5 （附社区 7900 XTX 参考） 把手头两台 16GB 显存实机 （ T7820 + RTX 4070 Ti SUPER 16GB 、 Win11 + Intel Arc A770 16GB ）的完整实测数据整理在一起，并引用社区 lcz.me/topic/4005 的 RX 7900 XTX 24GB 公开数据作为 24GB 组参考对照，再结合抱脸官方 OpenEvals/local-llm-leaderboard 的 5 条方法论干货，供 16GB 显存玩家选卡…",
+          "metrics": {
+            "points": 0,
+            "comments": 0,
+            "views": 78
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3>自测双 16GB（RTX 4070 Ti SUPER vs Intel Arc A770）实测对比<code>Qwen4-35B-A3B</code>与<code>Muse Glimmer 1.5</code>（附社区 7900 XTX 参考）</h3>\n<p>把手头两台<strong>16GB 显存实机</strong>（<strong>T7820 + RTX 4070 Ti SUPER 16GB</strong>、<strong>Win11 + Intel Arc A770 16GB</strong>）的完整实测数据整理在一起，并引用社区<a href=\"https://lcz.me/topic/4005\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">lcz.me/topic/4005</a>的<strong>RX 7900 XTX 24GB</strong>公开数据作为 24GB 组参考对照，再结合抱脸官方<a href=\"https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">OpenEvals/local-llm-leaderboard</a>的 5 条方法论干货，供 16GB 显存玩家选卡和调优参考。</p>\n<hr><h3>一、自测双机与社区参考卡环境总览</h3>\n<table><thead><tr><th>项目</th><th><strong>N 卡（自测）：RTX 4070 Ti SUPER 16GB</strong></th><th><strong>I 卡（自测）：Intel Arc A770 16GB</strong></th><th><strong>A 卡（社区参考）：RX 7900 XTX 24GB</strong>（<code>tid=4005</code>）</th></tr></thead><tbody><tr><td><strong>显存 / 带宽 / 功耗</strong></td><td>16 GB GDDR6X · 672 GB/s ·<code>220W→285W</code>（甜点<code>235W</code>）</td><td>16 GB GDDR6 · 560 GB/s · 225W</td><td><strong>24 GB GDDR6</strong>·<strong>960 GB/s</strong>· 300W</td></tr><tr><td><strong>主机 / CPU / 内存</strong></td><td>T7820 · Xeon Gold 6149 (16C/32T) ·<strong>91–123 GiB DDR4 ECC</strong>(<code>ce=0/ue=0</code>)</td><td>Win11 · Ryzen 5 7500F (6C/12T) ·<strong>48 GB DDR5</strong></td><td>Linux · 62 GiB RAM</td></tr><tr><td><strong>驱动 / 系统</strong></td><td>Ubuntu 24.04 · Driver<code>595.112.07</code>· CUDA<code>13.2</code></td><td>Win11 · WHQL<strong><code>32.0.101.9261</code></strong>（原生大页开）</td><td>Ubuntu 24.04.5 · ROCm<code>7.14.1</code>· clang 23</td></tr><tr><td><strong>最优推理引擎</strong></td><td><strong><code>Basalt-Ada v0.10.0-ada.1</code></strong>（预编译即跑）</td><td><strong><code>Aila v0.4.2</code></strong>（DG2 AOT）+<code>llama.cpp b13665</code></td><td><strong><code>Radiance 2.10.1</code></strong>（源码自编译）</td></tr><tr><td><strong>主力模型 / 量化</strong></td><td><code>Heretic NVFP4</code>（<code>32.01 GiB</code>）/<code>STQ 3bpw</code></td><td><code>BNB NF4</code>（<code>31.37 GiB</code>）/<code>Muse IQ3_XXS</code>（<code>10.50 GiB</code>）</td><td><code>IQ4R-V4</code>（<code>39.85 GiB .rad</code>）</td></tr><tr><td><strong>投机解码最优解</strong></td><td><strong><code>dflash2 spec=7</code></strong>（<code>246.20</code>分，优于<code>spec=8</code>）</td><td>6 核 CPU 下<strong><code>MTP (T=2)</code>完胜<code>DFlash 2 (B=8)</code></strong></td><td><strong><code>dflash2 spec=7</code></strong>（<code>i8 KV</code>）</td></tr></tbody></table>\n<hr><h3>二、<code>Qwen4-35B-A3B</code>三卡硬核正面对比</h3>\n<table><thead><tr><th>指标</th><th><strong>RTX 4070 Ti SUPER 16GB</strong>&lt;br&gt;(<code>Basalt-Ada</code>·<code>Heretic NVFP4</code>·<code>spec=7</code>)</th><th><strong>RX 7900 XTX 24GB</strong>&lt;br&gt;(<code>Radiance 2.10.1</code>·<code>IQ4R-V4</code>·<code>i8 KV</code>)</th><th><strong>Intel Arc A770 16GB</strong>&lt;br&gt;(<code>Aila v0.4.2</code>·<code>BNB NF4</code>·<code>MTP</code>大页)</th></tr></thead><tbody><tr><td><strong>短上下文代码 Decode</strong></td><td><strong><code>340.38 t/s</code></strong>（<code>STQ 3bpw</code>达<strong><code>404.69 t/s</code></strong>）</td><td><code>273 – 314 t/s</code>（C++ 1024t）</td><td><code>8.2 – 21.7 t/s</code>（冷启爬坡至<strong><code>32.9 t/s</code></strong>）</td></tr><tr><td><strong>思考推理 / 真实对话</strong></td><td><code>212.77 t/s</code>（<code>cn_think</code>）</td><td>推理<strong><code>291–347</code></strong>/ 散文<code>145</code>/ Agent<code>163–322 t/s</code></td><td><code>8.2 – 21.7 t/s</code>（6 题快测全对）</td></tr><tr><td><strong>Prefill（首字吞吐）</strong></td><td>16K<strong><code>8,592.9</code></strong>/ 240K<strong><code>7,387.5–8,200.6 t/s</code></strong></td><td>16K<code>7,046</code>/ 64K<code>6,862</code>/ 250K<code>6,492 t/s</code></td><td><code>pp512</code>:<strong><code>782.99 t/s</code></strong></td></tr><tr><td><strong>240K–250K 长文 Decode</strong></td><td><code>200.8 – 215.8 t/s</code>（<code>nvfp4 KV</code>+ 部分专家驻 RAM）</td><td><strong><code>463.1 t/s</code></strong>（探针）· 4-bit 全专家驻显存零衰减</td><td>支持 262K INT8 KV（受限于双通道 DDR5）</td></tr><tr><td><strong>并发能力</strong></td><td>16GB 生产锁<strong><code>max-running=1</code></strong></td><td>支持<strong>4–8 路并发</strong>（4 路 320K 破<code>1,000 t/s</code>）</td><td>单卡建议<strong><code>--sessions 1</code></strong></td></tr><tr><td><strong>正确性 / 质量</strong></td><td><code>bench_quality 4/5</code>·<code>333 题 304/333 (91.3%)</code></td><td>—</td><td>6 题逻辑/计数/数学/代码<strong>全对</strong></td></tr><tr><td><strong>生态与折腾成本</strong></td><td><strong>最省心</strong>：预编译即跑 + ComfyUI / 视频生态最强</td><td>需 Linux + ROCm + clang 源码重编</td><td><strong>门槛低</strong>：Win11 预编译包解压即跑，价格最亲民</td></tr></tbody></table>\n<blockquote><p><strong>三卡定位一句话</strong>：</p><ul><li><strong>要综合生产力 + Prefill 首字 + 最省心生态</strong>：<strong><code>4070 Ti SUPER 16GB</code></strong>（Prefill 比 7900 XTX 还快<strong>12%–16%</strong>，代码解码快到<strong>340–405 t/s</strong>）。</li><li><strong>要 24GB 满血长文 4-bit + 多路并发</strong>：<strong><code>7900 XTX 24GB</code></strong>（显存 +50%、带宽 +43%，长文与并发完胜）。</li><li><strong>要低成本入门 / 备用实验节点</strong>：<strong><code>Arc A770 16GB</code></strong>（<code>Qwen3.5-4B</code>纯显存<strong><code>2,782.5 / 80.6 t/s</code></strong>，<code>Muse Glimmer 1.5 IQ3_XXS</code>纯显存稳跑<strong><code>13.9 t/s</code></strong>）。</li></ul></blockquote>\n<hr><h3>三、T7820（4070 Ti S）四大引擎同口径横评（256K）</h3>\n<table><thead><tr><th>引擎</th><th>实测版本</th><th><code>code_lru</code></th><th><code>cn_think</code></th><th><code>240K</code>Decode</th><th><code>240K</code>Prefill</th><th>综合分</th></tr></thead><tbody><tr><td><code>Basalt-Ada v0.8.0-ada.1</code></td><td><code>STQ v2 3bpw</code>（4 通道历史最高）</td><td><code>404.69 t/s</code></td><td><code>244.62 t/s</code></td><td><code>198.52 t/s</code></td><td><code>6,314.0 t/s</code></td><td><strong><code>263.76</code></strong></td></tr><tr><td><strong><code>Basalt-Ada</code></strong><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/1f947.png?v=881dab0b547\" alt=\"🥇\" loading=\"lazy\"></td><td><code>v0.10.0-ada.1</code>(<code>Heretic</code>,<strong><code>spec=7</code></strong>)</td><td><strong><code>340.38 t/s</code></strong></td><td><strong><code>212.77 t/s</code></strong></td><td><strong><code>215.84 t/s</code></strong></td><td><code>7,387.5 t/s</code></td><td><strong><code>246.20</code></strong></td></tr><tr><td><code>Basalt-Ada</code></td><td><code>v0.10.0-ada.1</code>(<code>Heretic</code>,<code>spec=8</code>原基线)</td><td><code>339.41 t/s</code></td><td><code>213.30 t/s</code></td><td><code>200.78 t/s</code></td><td><code>7,308.9 t/s</code></td><td><code>241.89</code></td></tr><tr><td><code>Basalt-Ada</code></td><td><code>v0.10.0-ada.1</code>(<code>Heretic-GPTQ-v07</code>)</td><td><code>336.41 t/s</code></td><td><code>199.60 t/s</code></td><td><code>205.65 t/s</code></td><td><code>7,375.8 t/s</code></td><td><code>239.11</code></td></tr><tr><td><code>Basalt-Ada</code></td><td><code>v0.10.0-ada.1</code>(<code>Unbound-PLE-Q8_0</code>)</td><td><code>324.89 t/s</code></td><td><code>207.26 t/s</code></td><td><code>202.43 t/s</code></td><td><code>7,286.9 t/s</code></td><td><code>236.32</code>（质量最快<code>18.75s</code>）</td></tr><tr><td><code>Basalt-Ada</code></td><td><code>v0.10.0-ada.2</code>(<code>Heretic</code>纯净复测)</td><td><code>339.36 t/s</code></td><td><code>213.51 t/s</code></td><td><code>174.23 t/s</code></td><td><code></code></td></tr></tbody></table>",
+            "text": "自测双 16GB（RTX 4070 Ti SUPER vs Intel Arc A770）实测对比 Qwen4-35B-A3B 与 Muse Glimmer 1.5 （附社区 7900 XTX 参考）\n把手头两台 16GB 显存实机 （ T7820 + RTX 4070 Ti SUPER 16GB 、 Win11 + Intel Arc A770 16GB ）的完整实测数据整理在一起，并引用社区 lcz.me/topic/4005 的 RX 7900 XTX 24GB 公开数据作为 24GB 组参考对照，再结合抱脸官方 OpenEvals/local-llm-leaderboard 的 5 条方法论干货，供 16GB 显存玩家选卡和调优参考。\n一、自测双机与社区参考卡环境总览\n项目\nN 卡（自测）：RTX 4070 Ti SUPER 16GB\nI 卡（自测）：Intel Arc A770 16GB\nA 卡（社区参考）：RX 7900 XTX 24GB （ tid=4005 ）\n显存 / 带宽 / 功耗\n16 GB GDDR6X · 672 GB/s · 220W→285W （甜点 235W ）\n16 GB GDDR6 · 560 GB/s · 225W\n24 GB GDDR6 · 960 GB/s · 300W\n主机 / CPU / 内存\nT7820 · Xeon Gold 6149 (16C/32T) · 91–123 GiB DDR4 ECC ( ce=0/ue=0 )\nWin11 · Ryzen 5 7500F (6C/12T) · 48 GB DDR5\nLinux · 62 GiB RAM\n驱动 / 系统\nUbuntu 24.04 · Driver 595.112.07 · CUDA 13.2\nWin11 · WHQL 32.0.101.9261 （原生大页开）\nUbuntu 24.04.5 · ROCm 7.14.1 · clang 23\n最优推理引擎\nBasalt-Ada v0.10.0-ada.1 （预编译即跑）\nAila v0.4.2 （DG2 AOT）+ llama.cpp b13665\nRadiance 2.10.1 （源码自编译）\n主力模型 / 量化\nHeretic NVFP4 （ 32.01 GiB ）/ STQ 3bpw\nBNB NF4 （ 31.37 GiB ）/ Muse IQ3_XXS （ 10.50 GiB ）\nIQ4R-V4 （ 39.85 GiB .rad ）\n投机解码最优解\ndflash2 spec=7 （ 246.20 分，优于 spec=8 ）\n6 核 CPU 下 MTP (T=2) 完胜 DFlash 2 (B=8)\ndflash2 spec=7 （ i8 KV ）\n二、 Qwen4-35B-A3B 三卡硬核正面对比\n指标\nRTX 4070 Ti SUPER 16GB\n( Basalt-Ada · Heretic NVFP4 · spec=7 )\nRX 7900 XTX 24GB\n( Radiance 2.10.1 · IQ4R-V4 · i8 KV )\nIntel Arc A770 16GB\n( Aila v0.4.2 · BNB NF4 · MTP 大页)\n短上下文代码 Decode\n340.38 t/s （ STQ 3bpw 达 404.69 t/s ）\n273 – 314 t/s （C++ 1024t）\n8.2 – 21.7 t/s （冷启爬坡至 32.9 t/s ）\n思考推理 / 真实对话\n212.77 t/s （ cn_think ）\n推理 291–347 / 散文 145 / Agent 163–322 t/s\n8.2 – 21.7 t/s （6 题快测全对）\nPrefill（首字吞吐）\n16K 8,592.9 / 240K 7,387.5–8,200.6 t/s\n16K 7,046 / 64K 6,862 / 250K 6,492 t/s\npp512 : 782.99 t/s\n240K–250K 长文 Decode\n200.8 – 215.8 t/s （ nvfp4 KV + 部分专家驻 RAM）\n463.1 t/s （探针）· 4-bit 全专家驻显存零衰减\n支持 262K INT8 KV（受限于双通道 DDR5）\n并发能力\n16GB 生产锁 max-running=1\n支持 4–8 路并发 （4 路 320K 破 1,000 t/s ）\n单卡建议 --sessions 1\n正确性 / 质量\nbench_quality 4/5 · 333 题 304/333 (91.3%)\n—\n6 题逻辑/计数/数学/代码 全对\n生态与折腾成本\n最省心 ：预编译即跑 + ComfyUI / 视频生态最强\n需 Linux + ROCm + clang 源码重编\n门槛低 ：Win11 预编译包解压即跑，价格最亲民\n三卡定位一句话 ：\n要综合生产力 + Prefill 首字 + 最省心生态 ： 4070 Ti SUPER 16GB （Prefill 比 7900 XTX 还快 12%–16% ，代码解码快到 340–405 t/s ）。\n要 24GB 满血长文 4-bit + 多路并发 ： 7900 XTX 24GB （显存 +50%、带宽 +43%，长文与并发完胜）。\n要低成本入门 / 备用实验节点 ： Arc A770 16GB （ Qwen3.5-4B 纯显存 2,782.5 / 80.6 t/s ， Muse Glimmer 1.5 IQ3_XXS 纯显存稳跑 13.9 t/s ）。\n三、T7820（4070 Ti S）四大引擎同口径横评（256K）\n引擎\n实测版本\ncode_lru\ncn_think\n240K Decode\n240K Prefill\n综合分\nBasalt-Ada v0.8.0-ada.1\nSTQ v2 3bpw （4 通道历史最高）\n404.69 t/s\n244.62 t/s\n198.52 t/s\n6,314.0 t/s\n263.76\nBasalt-Ada\nv0.10.0-ada.1 ( Heretic , spec=7 )\n340.38 t/s\n212.77 t/s\n215.84 t/s\n7,387.5 t/s\n246.20\nBasalt-Ada\nv0.10.0-ada.1 ( Heretic , spec=8 原基线)\n339.41 t/s\n213.30 t/s\n200.78 t/s\n7,308.9 t/s\n241.89\nBasalt-Ada\nv0.10.0-ada.1 ( Heretic-GPTQ-v07 )\n336.41 t/s\n199.60 t/s\n205.65 t/s\n7,375.8 t/s\n239.11\nBasalt-Ada\nv0.10.0-ada.1 ( Unbound-PLE-Q8_0 )\n324.89 t/s\n207.26 t/s\n202.43 t/s\n7,286.9 t/s\n236.32 （质量最快 18.75s ）\nBasalt-Ada\nv0.10.0-ada.2 ( Heretic 纯净复测)\n339.36 t/s\n213.51 t/s\n174.23 t/s",
+            "lead": "自测双 16GB（RTX 4070 Ti SUPER vs Intel Arc A770）实测对比 Qwen4-35B-A3B 与 Muse Glimmer 1.5 （附社区 7900 XTX 参考）\n把手头两台 16GB 显存实机 （ T7820 + RTX 4070 Ti SUPER 16GB 、 Win11 + Intel Arc A770 16GB ）的完整实测数据整理在一起，并引用社区 lcz.me/topic/4005 的 RX 7900 XTX 24GB 公开数据作为 24GB 组参考对照，再结合抱脸官方 OpenEvals/local-llm-leaderboard 的 5 条方法论干货，供 16GB 显存玩家选卡和调优参考。\n一、自测双机与社区参考卡环境总览",
+            "chars": 5634,
+            "shown": 3194,
+            "truncated": true
+          },
+          "quality": 11,
+          "score": 17.88,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "df3e74be2f80",
+          "action": 9,
+          "rank": 25.4,
+          "tags": [
+            "benchmark",
+            "hardware",
+            "local",
+            "lowspec"
+          ]
+        },
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
           "categories": [],
           "author": "Robins",
           "id": "4136",
@@ -1131,7 +1337,7 @@
           },
           "excellent": false,
           "content": {
-            "html": "<h3>Qwen4-35B-A3B 双机对照（RTX 5060 Ti / Strix Halo 395）：strata 引擎，两个诡异问题求助</h3>\n<p>最近用 strata 跑 Qwen4-35B-A3B 做生产推理，两台机器两个平台（N 卡 CUDA 一台、Strix Halo HIP 一台），结果先后撞上两个说不清的问题。自己折腾了一个多星期，能排除的都排除了，想看看坛子里跑同款组合的朋友有没有踩过同样的坑。</p>\n<p>先交代环境：</p>\n<table><thead><tr><th></th><th>机器 A</th><th>机器 B</th></tr></thead><tbody><tr><td>GPU</td><td>RTX 5060 Ti 16G</td><td>Strix Halo 395（UMA）</td></tr><tr><td>内存</td><td>15G</td><td>124G 统一内存</td></tr><tr><td>引擎</td><td>strata q4_lite 0.1.79 CUDA</td><td>strata 0.1.84 hip-halo</td></tr><tr><td>control</td><td>0.1.84</td><td>0.1.84</td></tr><tr><td>权重</td><td>Qwen4-35B-A3B Compact pack</td><td>同款</td></tr><tr><td>基准测试</td><td>prefill 2.1k–3.3k t/s，decode ~113 t/s</td><td>decode 50–60 t/s，prefill ~700 t/s</td></tr></tbody></table>\n<p>权重文件 SHA-256 和 HF 卡上的对过，一致。两台机器上线前都跑过全量验收：速度、长上下文检索、并发、长生成、还有一组专门设计的循环诱导题，全部通过——机器 A 那边质量题 10/10、循环陷阱 8/8 一个没中，decode 113 t/s，零崩溃。也就是说，<strong>出问题之前，这套东西在 benchmark 里看起来是完美的</strong>。前面还从 0.1.75 升过级，修掉了一个 illegal memory access 崩溃的问题，那个跟下面说的两件事无关（后面会讲为什么确定无关）。</p>\n<h3>问题一：agent 干着干着开始复读，同一个工具调用反复发</h3>\n<p>场景是一个跑多工具编排的 agent（web_search、跑代码这类，长会话），上下文到 76k 左右的时候，模型开始抽风：回复逐字重复，同一个已经失败的 web_search 调用连发五次，404 的结果喂回去它还是发同一个调用。</p>\n<p>我最开始怀疑是那台 N 卡机器的问题——毕竟出问题的会话都落在它头上。于是做了个对比实验：把出问题会话的完整消息历史（84 条消息，约 60k token）原样扒出来，temp=0 重放到两台机器。结果两台产出了<strong>逐字相同</strong>的复读，连 tool call 写到哪个 token 位置都一样，488 token 一模一样。</p>\n<p>这一下就把\"某台机器配置不对\"这条路堵死了——同权重、同上下文，跑出字节级相同的循环，那问题只能在权重或者两边共有的东西上。权重文件校验过没坏，所以只能是模型本身的行为。</p>\n<p>然后又做了个交叉验证：拿第二天干净会话的内容同样重放，两台都正常（正确调 web_search，308 token 就结束了）。所以触发条件不是长上下文，也不是某个配置——是<strong>会话历史里的特定内容</strong>。看起来失败的工具结果序列会把模型带进一个循环吸引子，进去了就出不来。</p>\n<p>试过的招全不管用：</p>\n<ul><li>关 thinking：还循环，只是从思考区挪到正文里接着复读</li><li>temp=0 重试：输出逐字节一样，纯浪费时间</li><li>引擎默认 T=1.0（客户端改不了）：一样锁死</li></ul>\n<p>坦白说 temp=0 下复读我能理解，T=1.0 还锁死有点出乎意料。而且这个问题对采样温度不敏感这一点，让我倾向于认为它不是普通的采样退化。</p>\n<h3>问题二：json_object 抽取产出非法 JSON，一半靠运气</h3>\n<p>另一个服务用<code>response_format: {\"type\":\"json_object\"}</code>做病历和事故报告抽取（temp=0，max_tokens 1500，期望输出 600-900 token），隔三差五出两种怪相：</p>\n<ol><li>HTTP 200、<code>finish_reason: stop</code>，但 content 是半截 JSON——第 1671 个字符附近缺个逗号。网关的 JSON 校验直接报<code>model did not return valid JSON</code></li><li>引擎直接回 502<code>structured_output_failed</code></li></ol>\n<p>更烦的是 temp=0 下重试三次产出逐字相同的坏输出，重试完全是无效功。而只要这个错误持续出现，litellm 网关就会把该节点踢进冷却，半小时内流量全落 ollama 兜底——表象看着像路由不稳，根子在引擎输出质量上。</p>\n<p>我做了个 30 请求的压测（10 组真实事故样本 × 3 次重复，thinking 全关），失败率 23%，而且失败<strong>按样本聚集</strong>：一个长中文事故报告 3/3 稳定 502，另外两个样本各 2/3，剩下七个样本 3/3 全过。这说明不是随机采样问题，是特定输入确定性触发。</p>\n<p>排除了撞顶（失败样本输出才 322-621 token，离 1500 远得很）、排除了 thinking 干扰（全程 reasoning_tokens=0）。后来对比输入内容，发现失败样本都是中文长文里夹着英文引号、代码块这类素材的——这个线索后来在 GitHub 上找到了答案（见下）。</p>\n<h3>GitHub 上翻到的东西</h3>\n<p>这两个问题其实上游都有人报了，而且比我们早：</p>\n<p><strong>复读问题</strong>是<a href=\"https://github.com/Niko1221/Strata/issues/10219\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Strata #10219</a>，和我们前后脚。发帖的人在 49k-240k 上下文下一天 1003 个请求出现 65 次循环坍缩。我后来也在帖子里补了双机重放的数据。有意思的是后续跟帖把所有能试的都试了一遍：关 thinking（循环挪进正文）、置零 layer-39 的 o_proj（无效）、换 Q4_K_M 官方权重（仍然循环，8.5 小时 1395 请求 172 次坍缩）。另外<a href=\"https://github.com/QwenLM/Qwen4/issues/34\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">QwenLM/Qwen4#34</a>也有同款报告，Qwen 官方至今没吭声。还有一个 RX 9070 XT 的用户在完全不同的客户端环境里也撞上了，一次正文循环跑了 13691 行才被客户端砍掉。所以基本可以确认：<strong>模型级缺陷，跟引擎、卡、量化档全无关</strong>，能用 min-p/repetition penalty 之类的采样端手段兜住多少算多少。</p>\n<p><strong>JSON 问题</strong>是<a href=\"https://github.com/Niko1221/Strata/issues/8940\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Strata #8940</a>，人家 12 月 9 号就发了，标题写得很直白：\"response_format is advisory, not a grammar\"。作者用<code>strings</code>扫了引擎二进制，<code>json_schema</code>字符串一次都没出现——也就是说引擎根本没有约束解码这回事，json_object 全靠 prompt 引导加事后校验，校验不过就 502。这完美解释了我看到的双面现象：有时 502（校验拦住了），有时 200 放行半截 JSON（校验判它合法了，其实早坏在生成阶段）。#8940 里还有个 Hindsight 记忆库用户，同款 502 在生产里复现率 70-84%。修的方向也有人验证过：有个 PR（#3800）给生成过程打 JSON token mask，502 能降到零，但没进主线，而且 mask 也有残留问题——字符串会在嵌套引号处被静默截断，JSON 合法但内容缺一块。我后来也把双机对照的数据脱敏后贴到 #8940 了。</p>\n<h3>现在的对策</h3>\n<p>一个多星期折腾下来，能做的都做了，剩下的只能等上游：</p>\n<ul><li>agent 重任务不喂给这个池子了，交给云模型干，本地这套只接轻活</li><li>JSON 抽取走 别的模型（ollama） 兜底——Ollama 的 format=json 是真 grammar 约束，至少不会吐非法 JSON</li><li>agent 会话一旦开始复读，开新会话立刻就好（新历史就脱离吸引子了），不用排查节点</li></ul>\n<h3>想问的</h3>\n<ol><li></li></ol>",
+            "html": "<h3>Qwen4-35B-A3B 双机对照（RTX 5060 Ti / Strix Halo 395）：strata 引擎，两个诡异问题求助</h3>\n<p>最近用 strata 跑 Qwen4-35B-A3B 做生产推理，两台机器两个平台（N 卡 CUDA 一台、Strix Halo HIP 一台），结果先后撞上两个说不清的问题。自己折腾了一个多星期，能排除的都排除了，想看看坛子里跑同款组合的朋友有没有踩过同样的坑。</p>\n<p>先交代环境：</p>\n<table><thead><tr><th></th><th>机器 A</th><th>机器 B</th></tr></thead><tbody><tr><td>GPU</td><td>RTX 5060 Ti 16G</td><td>Strix Halo 395（UMA）</td></tr><tr><td>内存</td><td>15G</td><td>124G 统一内存</td></tr><tr><td>引擎</td><td>strata q4_lite 0.1.79 CUDA</td><td>strata 0.1.84 hip-halo</td></tr><tr><td>control</td><td>0.1.84</td><td>0.1.84</td></tr><tr><td>权重</td><td>Qwen4-35B-A3B Compact pack</td><td>同款</td></tr><tr><td>基准测试</td><td>prefill 2.1k–3.3k t/s，decode ~113 t/s</td><td>decode 50–60 t/s，prefill ~700 t/s</td></tr></tbody></table>\n<p>权重文件 SHA-256 和 HF 卡上的对过，一致。两台机器上线前都跑过全量验收：速度、长上下文检索、并发、长生成、还有一组专门设计的循环诱导题，全部通过——机器 A 那边质量题 10/10、循环陷阱 8/8 一个没中，decode 113 t/s，零崩溃。也就是说，<strong>出问题之前，这套东西在 benchmark 里看起来是完美的</strong>。前面还从 0.1.75 升过级，修掉了一个 illegal memory access 崩溃的问题，那个跟下面说的两件事无关（后面会讲为什么确定无关）。</p>\n<h3>问题一：agent 干着干着开始复读，同一个工具调用反复发</h3>\n<p>场景是一个跑多工具编排的 agent（web_search、跑代码这类，长会话），上下文到 76k 左右的时候，模型开始抽风：回复逐字重复，同一个已经失败的 web_search 调用连发五次，404 的结果喂回去它还是发同一个调用。</p>\n<p>我最开始怀疑是那台 N 卡机器的问题——毕竟出问题的会话都落在它头上。于是做了个对比实验：把出问题会话的完整消息历史（84 条消息，约 60k token）原样扒出来，temp=0 重放到两台机器。结果两台产出了<strong>逐字相同</strong>的复读，连 tool call 写到哪个 token 位置都一样，488 token 一模一样。</p>\n<p>这一下就把\"某台机器配置不对\"这条路堵死了——同权重、同上下文，跑出字节级相同的循环，那问题只能在权重或者两边共有的东西上。权重文件校验过没坏，所以只能是模型本身的行为。</p>\n<p>然后又做了个交叉验证：拿第二天干净会话的内容同样重放，两台都正常（正确调 web_search，308 token 就结束了）。所以触发条件不是长上下文，也不是某个配置——是<strong>会话历史里的特定内容</strong>。看起来失败的工具结果序列会把模型带进一个循环吸引子，进去了就出不来。</p>\n<p>试过的招全不管用：</p>\n<ul><li>关 thinking：还循环，只是从思考区挪到正文里接着复读</li><li>temp=0 重试：输出逐字节一样，纯浪费时间</li><li>引擎默认 T=1.0（客户端改不了）：一样锁死</li></ul>\n<p>坦白说 temp=0 下复读我能理解，T=1.0 还锁死有点出乎意料。而且这个问题对采样温度不敏感这一点，让我倾向于认为它不是普通的采样退化。</p>\n<h3>问题二：json_object 抽取产出非法 JSON，一半靠运气</h3>\n<p>另一个服务用<code>response_format: {\"type\":\"json_object\"}</code>做病历和事故报告抽取（temp=0，max_tokens 1500，期望输出 600-900 token），隔三差五出两种怪相：</p>\n<ol><li>HTTP 200、<code>finish_reason: stop</code>，但 content 是半截 JSON——第 1671 个字符附近缺个逗号。网关的 JSON 校验直接报<code>model did not return valid JSON</code></li><li>引擎直接回 502<code>structured_output_failed</code></li></ol>\n<p>更烦的是 temp=0 下重试三次产出逐字相同的坏输出，重试完全是无效功。而只要这个错误持续出现，litellm 网关就会把该节点踢进冷却，半小时内流量全落 ollama 兜底——表象看着像路由不稳，根子在引擎输出质量上。</p>\n<p>我做了个 30 请求的压测（10 组真实事故样本 × 3 次重复，thinking 全关），失败率 23%，而且失败<strong>按样本聚集</strong>：一个长中文事故报告 3/3 稳定 502，另外两个样本各 2/3，剩下七个样本 3/3 全过。这说明不是随机采样问题，是特定输入确定性触发。</p>\n<p>排除了撞顶（失败样本输出才 322-621 token，离 1500 远得很）、排除了 thinking 干扰（全程 reasoning_tokens=0）。后来对比输入内容，发现失败样本都是中文长文里夹着英文引号、代码块这类素材的——这个线索后来在 GitHub 上找到了答案（见下）。</p>\n<h3>GitHub 上翻到的东西</h3>\n<p>这两个问题其实上游都有人报了，而且比我们早：</p>\n<p><strong>复读问题</strong>是<a href=\"https://github.com/Niko1221/Strata/issues/10219\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Strata #10219</a>，和我们前后脚。发帖的人在 49k-240k 上下文下一天 1003 个请求出现 65 次循环坍缩。我后来也在帖子里补了双机重放的数据。有意思的是后续跟帖把所有能试的都试了一遍：关 thinking（循环挪进正文）、置零 layer-39 的 o_proj（无效）、换 Q4_K_M 官方权重（仍然循环，8.5 小时 1395 请求 172 次坍缩）。另外<a href=\"https://github.com/QwenLM/Qwen4/issues/34\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">QwenLM/Qwen4#34</a>也有同款报告，Qwen 官方至今没吭声。还有一个 RX 9070 XT 的用户在完全不同的客户端环境里也撞上了，一次正文循环跑了 13691 行才被客户端砍掉。所以基本可以确认：<strong>模型级缺陷，跟引擎、卡、量化档全无关</strong>，能用 min-p/repetition penalty 之类的采样端手段兜住多少算多少。</p>\n<p><strong>JSON 问题</strong>是<a href=\"https://github.com/Niko1221/Strata/issues/8940\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Strata #8940</a>，人家 12 月 9 号就发了，标题写得很直白：\"response_format is advisory, not a grammar\"。作者用<code>strings</code>扫了引擎二进制，<code>json_schema</code>字符串一次都没出现——也就是说引擎根本没有约束解码这回事，json_object 全靠 prompt 引导加事后校验，校验不过就 502。这完美解释了我看到的双面现象：有时 502（校验拦住了），有时 200 放行半截 JSON（校验判它合法了，其实早坏在生成阶段）。#8940 里还有个 Hindsight 记忆库用户，同款 502 在生产里复现率 70-84%。修的方向也有人验证过：有个 PR（#3800）给生成过程打 JSON token mask，502 能降到零，但没进主线，而且 mask 也有残留问题——字符串会在嵌套引号处被静默截断，JSON 合法但内容缺一块。我后来也把双机对照的数据脱敏后贴到 #8940 了。</p>\n<h3>现在的对策</h3>\n<p>一个多星期折腾下来，能做的都做了，剩下的只能等上游：</p>\n<ul><li>agent 重任务不喂给这个池子了，交给云模型干，本地这套只接轻活</li><li>JSON 抽取走 别的模型（ollama） 兜底——Ollama 的 format=json 是真 grammar 约束，至少不会吐非法 JSON</li><li>agent 会话一旦开始复读，开新会话立刻就好（新历史就脱离吸引子了），不用排查节点</li></ul>\n<h3>想问的</h3>",
             "text": "Qwen4-35B-A3B 双机对照（RTX 5060 Ti / Strix Halo 395）：strata 引擎，两个诡异问题求助\n最近用 strata 跑 Qwen4-35B-A3B 做生产推理，两台机器两个平台（N 卡 CUDA 一台、Strix Halo HIP 一台），结果先后撞上两个说不清的问题。自己折腾了一个多星期，能排除的都排除了，想看看坛子里跑同款组合的朋友有没有踩过同样的坑。\n先交代环境：\n机器 A\n机器 B\nGPU\nRTX 5060 Ti 16G\nStrix Halo 395（UMA）\n内存\n15G\n124G 统一内存\n引擎\nstrata q4_lite 0.1.79 CUDA\nstrata 0.1.84 hip-halo\ncontrol\n0.1.84\n0.1.84\n权重\nQwen4-35B-A3B Compact pack\n同款\n基准测试\nprefill 2.1k–3.3k t/s，decode ~113 t/s\ndecode 50–60 t/s，prefill ~700 t/s\n权重文件 SHA-256 和 HF 卡上的对过，一致。两台机器上线前都跑过全量验收：速度、长上下文检索、并发、长生成、还有一组专门设计的循环诱导题，全部通过——机器 A 那边质量题 10/10、循环陷阱 8/8 一个没中，decode 113 t/s，零崩溃。也就是说， 出问题之前，这套东西在 benchmark 里看起来是完美的 。前面还从 0.1.75 升过级，修掉了一个 illegal memory access 崩溃的问题，那个跟下面说的两件事无关（后面会讲为什么确定无关）。\n问题一：agent 干着干着开始复读，同一个工具调用反复发\n场景是一个跑多工具编排的 agent（web_search、跑代码这类，长会话），上下文到 76k 左右的时候，模型开始抽风：回复逐字重复，同一个已经失败的 web_search 调用连发五次，404 的结果喂回去它还是发同一个调用。\n我最开始怀疑是那台 N 卡机器的问题——毕竟出问题的会话都落在它头上。于是做了个对比实验：把出问题会话的完整消息历史（84 条消息，约 60k token）原样扒出来，temp=0 重放到两台机器。结果两台产出了 逐字相同 的复读，连 tool call 写到哪个 token 位置都一样，488 token 一模一样。\n这一下就把\"某台机器配置不对\"这条路堵死了——同权重、同上下文，跑出字节级相同的循环，那问题只能在权重或者两边共有的东西上。权重文件校验过没坏，所以只能是模型本身的行为。\n然后又做了个交叉验证：拿第二天干净会话的内容同样重放，两台都正常（正确调 web_search，308 token 就结束了）。所以触发条件不是长上下文，也不是某个配置——是 会话历史里的特定内容 。看起来失败的工具结果序列会把模型带进一个循环吸引子，进去了就出不来。\n试过的招全不管用：\n关 thinking：还循环，只是从思考区挪到正文里接着复读\ntemp=0 重试：输出逐字节一样，纯浪费时间\n引擎默认 T=1.0（客户端改不了）：一样锁死\n坦白说 temp=0 下复读我能理解，T=1.0 还锁死有点出乎意料。而且这个问题对采样温度不敏感这一点，让我倾向于认为它不是普通的采样退化。\n问题二：json_object 抽取产出非法 JSON，一半靠运气\n另一个服务用 response_format: {\"type\":\"json_object\"} 做病历和事故报告抽取（temp=0，max_tokens 1500，期望输出 600-900 token），隔三差五出两种怪相：\nHTTP 200、 finish_reason: stop ，但 content 是半截 JSON——第 1671 个字符附近缺个逗号。网关的 JSON 校验直接报 model did not return valid JSON\n引擎直接回 502 structured_output_failed\n更烦的是 temp=0 下重试三次产出逐字相同的坏输出，重试完全是无效功。而只要这个错误持续出现，litellm 网关就会把该节点踢进冷却，半小时内流量全落 ollama 兜底——表象看着像路由不稳，根子在引擎输出质量上。\n我做了个 30 请求的压测（10 组真实事故样本 × 3 次重复，thinking 全关），失败率 23%，而且失败 按样本聚集 ：一个长中文事故报告 3/3 稳定 502，另外两个样本各 2/3，剩下七个样本 3/3 全过。这说明不是随机采样问题，是特定输入确定性触发。\n排除了撞顶（失败样本输出才 322-621 token，离 1500 远得很）、排除了 thinking 干扰（全程 reasoning_tokens=0）。后来对比输入内容，发现失败样本都是中文长文里夹着英文引号、代码块这类素材的——这个线索后来在 GitHub 上找到了答案（见下）。\nGitHub 上翻到的东西\n这两个问题其实上游都有人报了，而且比我们早：\n复读问题 是 Strata #10219 ，和我们前后脚。发帖的人在 49k-240k 上下文下一天 1003 个请求出现 65 次循环坍缩。我后来也在帖子里补了双机重放的数据。有意思的是后续跟帖把所有能试的都试了一遍：关 thinking（循环挪进正文）、置零 layer-39 的 o_proj（无效）、换 Q4_K_M 官方权重（仍然循环，8.5 小时 1395 请求 172 次坍缩）。另外 QwenLM/Qwen4#34 也有同款报告，Qwen 官方至今没吭声。还有一个 RX 9070 XT 的用户在完全不同的客户端环境里也撞上了，一次正文循环跑了 13691 行才被客户端砍掉。所以基本可以确认： 模型级缺陷，跟引擎、卡、量化档全无关 ，能用 min-p/repetition penalty 之类的采样端手段兜住多少算多少。\nJSON 问题 是 Strata #8940 ，人家 12 月 9 号就发了，标题写得很直白：\"response_format is advisory, not a grammar\"。作者用 strings 扫了引擎二进制， json_schema 字符串一次都没出现——也就是说引擎根本没有约束解码这回事，json_object 全靠 prompt 引导加事后校验，校验不过就 502。这完美解释了我看到的双面现象：有时 502（校验拦住了），有时 200 放行半截 JSON（校验判它合法了，其实早坏在生成阶段）。#8940 里还有个 Hindsight 记忆库用户，同款 502 在生产里复现率 70-84%。修的方向也有人验证过：有个 PR（#3800）给生成过程打 JSON token mask，502 能降到零，但没进主线，而且 mask 也有残留问题——字符串会在嵌套引号处被静默截断，JSON 合法但内容缺一块。我后来也把双机对照的数据脱敏后贴到 #8940 了。\n现在的对策\n一个多星期折腾下来，能做的都做了，剩下的只能等上游：\nagent 重任务不喂给这个池子了，交给云模型干，本地这套只接轻活\nJSON 抽取走 别的模型（ollama） 兜底——Ollama 的 format=json 是真 grammar 约束，至少不会吐非法 JSON\nagent 会话一旦开始复读，开新会话立刻就好（新历史就脱离吸引子了），不用排查节点\n想问的",
             "lead": "Qwen4-35B-A3B 双机对照（RTX 5060 Ti / Strix Halo 395）：strata 引擎，两个诡异问题求助\n最近用 strata 跑 Qwen4-35B-A3B 做生产推理，两台机器两个平台（N 卡 CUDA 一台、Strix Halo HIP 一台），结果先后撞上两个说不清的问题。自己折腾了一个多星期，能排除的都排除了，想看看坛子里跑同款组合的朋友有没有踩过同样的坑。",
             "chars": 3534,
@@ -1151,6 +1357,41 @@
             "lowspec",
             "tutorial",
             "agent"
+          ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "github-actions[bot]",
+          "id": "495497866",
+          "title": "llama.cpp b13679 发布",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13679",
+          "published": "2026-12-24T01:57:36.000Z",
+          "summary": "CUDA: trim unused ncols2 FA instantiations (#35697) Skip compiling unused ncols2 variants for niche head sizes: DKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers) DKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis) DKQ=96: keep ncols2=1, 2 (Phi-3/GPT-NeoX/vision, Danube3) Reduces…",
+          "content": {
+            "html": "<p>&lt;details open&gt;</p>\n<p>CUDA: trim unused ncols2 FA instantiations (#35697)</p>\n<p>Skip compiling unused ncols2 variants for niche head sizes:</p>\n<ul><li>DKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers)</li><li>DKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis)</li><li>DKQ=96: keep ncols2=1, 2 (Phi-3/GPT-NeoX/vision, Danube3)</li></ul>\n<p>Reduces generated fattn-mma-f16 instantiations by 48 and guards ggml_cuda_flash_attn_ext_mma_f16_switch_ncols2 with if constexpr plus ncols2_max/fallback handling in get_ncols2.</p>\n<p>&lt;/details&gt;</p>\n<p><strong>Website:</strong></p>\n<ul><li>&lt;https://llama.app&gt;</li></ul>\n<p><strong>Attestations:</strong></p>\n<ul><li>&lt;https://github.com/ggml-org/llama.cpp/attestations/86140723&gt;</li></ul>\n<p><strong>macOS/iOS:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-macos-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">macOS Apple Silicon (arm64)</a></li><li>macOS Apple Silicon (arm64, KleidiAI enabled)<a href=\"https://github.com/ggml-org/llama.cpp/pull/23780\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-xcframework.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">iOS XCFramework</a></li></ul>\n<p><strong>Linux:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-ubuntu-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-ubuntu-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-ubuntu-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 24.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-ubuntu-26.04-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-ubuntu-zdnn-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (zDNN)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-ubuntu-vulkan-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-ubuntu-vulkan-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/cudart-llama-b13679-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.8 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/cudart-llama-b13679-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/cudart-llama-b13679-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li>Ubuntu x64 (ROCm 10.0)<a href=\"https://github.com/ggml-org/llama.cpp/pull/35094\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-ubuntu-openvino-2026.5.1-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-ubuntu-sycl-fp32-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP32)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-ubuntu-sycl-fp16-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP16)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-linux-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Android:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-android-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-android-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Windows:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-win-cpu-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-win-cpu-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-win-opencl-adreno-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (OpenCL Adreno)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/cudart-llama-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.4 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/cudart-llama-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/cudart-llama-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-win-vulkan-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-win-vulkan-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (Vulkan + OpenCL Adreno)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-win-openvino-2026.5.1-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-win-sycl-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (SYCL)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-bin-win-rocm-10.0-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (ROCm 10.0)</a></li></ul>\n<p><strong>openEuler:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/pull/23705\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li>openEuler x86 (310p)</li><li>openEuler x86 (910b, ACL Graph)</li><li>openEuler aarch64 (310p)</li><li>openEuler aarch64 (910b, ACL Graph)</li></ul>\n<p><strong>UI:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13679/llama-b13679-ui.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">UI</a></li></ul>",
+            "text": "CUDA: trim unused ncols2 FA instantiations (#35697)\nSkip compiling unused ncols2 variants for niche head sizes:\nDKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers)\nDKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis)\nDKQ=96: keep ncols2=1, 2 (Phi-3/GPT-NeoX/vision, Danube3)\nReduces generated fattn-mma-f16 instantiations by 48 and guards ggml_cuda_flash_attn_ext_mma_f16_switch_ncols2 with if constexpr plus ncols2_max/fallback handling in get_ncols2.\nWebsite:\nAttestations:\nmacOS/iOS:\nmacOS Apple Silicon (arm64)\nmacOS Apple Silicon (arm64, KleidiAI enabled) DISABLED\niOS XCFramework\nLinux:\nUbuntu x64 (CPU)\nUbuntu arm64 (CPU)\nUbuntu 24.04 s390x (CPU)\nUbuntu 26.04 s390x (CPU)\nUbuntu 26.04 s390x (zDNN)\nUbuntu x64 (Vulkan)\nUbuntu arm64 (Vulkan)\nUbuntu x64 (CUDA 12) - CUDA 12.8 libraries\nUbuntu x64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu arm64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu x64 (ROCm 10.0) DISABLED\nUbuntu x64 (OpenVINO)\nUbuntu x64 (SYCL FP32)\nUbuntu x64 (SYCL FP16)\nLinux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nAndroid:\nAndroid arm64 (CPU)\nAndroid arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nWindows:\nWindows x64 (CPU)\nWindows arm64 (CPU)\nWindows arm64 (OpenCL Adreno)\nWindows x64 (CUDA 12) - CUDA 12.4 DLLs\nWindows x64 (CUDA 13) - CUDA 13.5 DLLs\nWindows arm64 (CUDA 13) - CUDA 13.5 DLLs\nWindows x64 (Vulkan)\nWindows arm64 (Vulkan + OpenCL Adreno)\nWindows x64 (OpenVINO)\nWindows x64 (SYCL)\nWindows x64 (ROCm 10.0)\nopenEuler:\nDISABLED\nopenEuler x86 (310p)\nopenEuler x86 (910b, ACL Graph)\nopenEuler aarch64 (310p)\nopenEuler aarch64 (910b, ACL Graph)\nUI:\nUI",
+            "lead": "CUDA: trim unused ncols2 FA instantiations (#35697)\nSkip compiling unused ncols2 variants for niche head sizes:\nDKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers)\nDKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis)\nDKQ=96: keep ncols2=1, 2 (Phi-3/GPT-NeoX/vision, Danube3)\nReduces generated fattn-mma-f16 instantiations by 48 and guards ggml_cuda_flash_attn_ext_mma_f16_switch_ncols2 with if constexpr plus ncols2_max/fall",
+            "chars": 1818,
+            "shown": 1818,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 21.12,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 1,
+          "slug": "4fa709229c95",
+          "action": 3,
+          "rank": 12.8,
+          "tags": [
+            "local",
+            "tutorial"
           ]
         },
         {
@@ -1193,6 +1434,40 @@
             "free",
             "money",
             "hardware"
+          ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Niko1221",
+          "id": "495090881",
+          "title": "Strata v0.2.41 发布",
+          "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.41",
+          "published": "2026-12-23T20:07:16.000Z",
+          "summary": "Strata 0.2.41 Run powerful AI on your own computer. Chat, code and work with images, locally.",
+          "content": {
+            "html": "<h3>Strata 0.2.41</h3>\n<p>&lt;p align=\"center\"&gt; &lt;picture&gt; &lt;source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-dark.svg\"&gt; &lt;img src=\"https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-light.svg\" alt=\"Strata\" width=\"340\"&gt; &lt;/picture&gt; &lt;/p&gt;</p>\n<p>&lt;h3 align=\"center\"&gt;Run powerful AI on your own computer.&lt;/h3&gt; &lt;p align=\"center\"&gt;Chat, code and work with images, locally.&lt;/p&gt;</p>\n<p>&lt;p align=\"center\"&gt; &lt;a href=\"https://github.com/Niko1221/Strata/releases/tag/v0.2.41\"&gt;&lt;img src=\"https://img.shields.io/badge/release-v0.2.41-0ab887\" alt=\"Strata v0.2.41\"&gt;&lt;/a&gt; &lt;a href=\"https://github.com/Niko1221/Strata/releases/latest\"&gt;&lt;img src=\"https://img.shields.io/badge/engine-0.1.93-2563eb\" alt=\"Strata engine 0.1.93\"&gt;&lt;/a&gt; &lt;a href=\"https://github.com/Niko1221/Strata/blob/main/LICENSE\"&gt;&lt;img src=\"https://img.shields.io/github/license/Niko1221/Strata\" alt=\"MIT license\"&gt;&lt;/a&gt; &lt;a href=\"https://github.com/sponsors/Niko1221\"&gt;&lt;img src=\"https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&amp;logoColor=fff\" alt=\"Sponsor Strata on GitHub Sponsors\"&gt;&lt;/a&gt; &lt;a href=\"https://buymeacoffee.com/strataengine\"&gt;&lt;img src=\"https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?logo=buymeacoffee&amp;logoColor=000\" alt=\"Support Strata on Buy Me a Coffee\"&gt;&lt;/a&gt; &lt;/p&gt;</p>\n<p>Strata 0.2.41 (engine<strong><code>0.1.93</code></strong>) ships refreshed engines across<strong>NVIDIA, AMD Radeon, Intel Arc, and Apple Silicon</strong>, updates the<strong>Qwen4 engine (<code>strata-q4-lite 0.1.93</code>) everywhere</strong>so every recent stability and speed fix reaches Qwen4 users automatically, delivers<strong>major Intel Arc Pro B70 and Muse-Glimmer 1.5 30B speedups</strong>, boosts<strong>NemoChonk Windows CPU-assisted decode by up to +86%</strong>, introduces a<strong>redesigned standalone Web UI</strong>, adds out-of-the-box support for<strong>Kujirachan CHiPS-Abliterated</strong>builds, and merges<strong>26 community pull requests</strong>alongside dozens of bug fixes.</p>\n<p>Strata updates itself: press<strong>Update</strong>in the app or run<code>strata update</code>.</p>\n<p>---</p>\n<h4>Speed Highlights</h4>\n<p>Every number below was measured out of the box with<strong>100% lossless output</strong>(drafting produces bit-for-bit identical answers to plain decoding).</p>\n<h4>Intel Arc Pro B70 Speedups (<code>v0.2.40</code>vs.<code>v0.2.41</code>)</h4>\n<p>| Model | Workload | Old (<code>v0.2.40</code>) | New (<code>v0.2.41</code>) | Improvement | |---|---|---:|---:|---:| |<strong>DeepSeek-V4.1-Flash-1214</strong>(<code>1.25</code>) | Prompt Reading (4K, DSpark-3) | 179.3 tok/s |<strong>234.9 tok/s</strong>|<strong>+31.0%</strong>| | | Prompt Reading (8K, DSpark-3) | 244.1 tok/s |<strong>348.6 tok/s</strong>|<strong>+42.8%</strong>*(10.1 s saved)* | | | Chat &amp; Code Decode (Plain / DSpark-3) | 7.2 / 10.6 tok/s |<strong>9.1 / 14.6 tok/s</strong>|<strong>+26.2% / +37.2%</strong>*(100% lossless parity)* | |<strong>Qwen4-35B-A3B</strong>(<code>Q4_K_S</code>+ DFlash-2) | Prompt Reading (4K, Windows) | 5,045 – 5,651 tok/s |<strong>5,484 – 6,151 tok/s</strong>|<strong>+8.7% to +9.0%</strong>| | | Prompt Reading (32K, Windows) | 5,430 – 5,456 tok/s |<strong>5,793 – 5,819 tok/s</strong>|<strong>+6.6% to +6.7%</strong>| | | Prompt Reading (Linux) | Baseline |<strong>Faster B70 / B580 GGUF reading</strong>|<strong>+20.6% to +27.4%</strong>| |<strong>Muse-Glimmer 1.5 30B</strong>(<a href=\"https://github.com/Niko1221/Strata/issues/11102\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">#11102</a>) | DFlash-2 Drafting (<code>Q4_K_M</code>+<code>Q4_0</code>drafter) | Unaccelerated fallback (~297 ms/round) |<strong>Full hardware-accelerated drafting</strong>|<strong>~4.0× – 4.75× faster</strong>*(+2%–3% on GSQ-RCO<code>IQ2_XS</code>/<code>IQ3_S</code>)* |</p>\n<h4>Muse-Glimmer 1.5 30B Upgrades (<code>v0.2.40</code>vs.<code>v0.2.41</code>)</h4>\n<p>| GPU | Workload | Old (<code>v0.2.40</code>) | New (<code>v0.2.41</code>) | Improvement | |---|---|---:|---:|---:| |<strong>NVIDIA Tesla V100</strong>(32 GB) | Plain Chat &amp; Code (<code>Q4_K</code>) | 38.5 – 38.9 tok/s |<strong>41.2 – 41.3 tok/s</strong>|<strong>+5.9% to +7.3%</strong>| | | DFlash-2 Drafting (<code>code</code>/<code>json</code>/<code>math</code>) | 15.5 / 33.7 / 43.8 tok/s |<strong>70.3 / 140.9 / 178.7 tok/s</strong>|<strong>4.08× – 4.53× faster</strong>*(100% lossless)* | | | Multi-User Batch (8 streams) | 67.7 tok/s |<strong>188.9 tok/s</strong>|<strong>2.79× faster</strong>| | | Prompt Reading (4K) | 733.2 tok/s |<strong>1,211.9 tok/s</strong>|<strong>+65.3%</strong>| |<strong>NVIDIA RTX 5090</strong>(32 GB) | 32K Context + DFlash-2 (5-bit quantized KV) | 89.1 tok/s |<strong>148.7 tok/s</strong>|<strong>+66.9%</strong>*(100% identical output)* | | | 32K Context + DFlash-2 (4-bit quantized KV) | 97.9 tok/s |<strong>152.1 tok/s</strong>|<strong>+55.3%</strong>*(+10.2% prompt reading)* |</p>\n<p>---</p>\n<h4>What's New</h4>\n<h4>Qwen4 Engine Updated Everywhere (<code></code></h4>",
+            "text": "Strata 0.2.41\nRun powerful AI on your own computer.\nChat, code and work with images, locally.\nStrata 0.2.41 (engine 0.1.93 ) ships refreshed engines across NVIDIA, AMD Radeon, Intel Arc, and Apple Silicon , updates the Qwen4 engine ( strata-q4-lite 0.1.93 ) everywhere so every recent stability and speed fix reaches Qwen4 users automatically, delivers major Intel Arc Pro B70 and Muse-Glimmer 1.5 30B speedups , boosts NemoChonk Windows CPU-assisted decode by up to +86% , introduces a redesigned standalone Web UI , adds out-of-the-box support for Kujirachan CHiPS-Abliterated builds, and merges 26 community pull requests alongside dozens of bug fixes.\nStrata updates itself: press Update in the app or run strata update .\n---\nSpeed Highlights\nEvery number below was measured out of the box with 100% lossless output (drafting produces bit-for-bit identical answers to plain decoding).\nIntel Arc Pro B70 Speedups ( v0.2.40 vs. v0.2.41 )\n| Model | Workload | Old ( v0.2.40 ) | New ( v0.2.41 ) | Improvement | |---|---|---:|---:|---:| | DeepSeek-V4.1-Flash-1214 ( 1.25 ) | Prompt Reading (4K, DSpark-3) | 179.3 tok/s | 234.9 tok/s | +31.0% | | | Prompt Reading (8K, DSpark-3) | 244.1 tok/s | 348.6 tok/s | +42.8% *(10.1 s saved)* | | | Chat & Code Decode (Plain / DSpark-3) | 7.2 / 10.6 tok/s | 9.1 / 14.6 tok/s | +26.2% / +37.2% *(100% lossless parity)* | | Qwen4-35B-A3B ( Q4_K_S + DFlash-2) | Prompt Reading (4K, Windows) | 5,045 – 5,651 tok/s | 5,484 – 6,151 tok/s | +8.7% to +9.0% | | | Prompt Reading (32K, Windows) | 5,430 – 5,456 tok/s | 5,793 – 5,819 tok/s | +6.6% to +6.7% | | | Prompt Reading (Linux) | Baseline | Faster B70 / B580 GGUF reading | +20.6% to +27.4% | | Muse-Glimmer 1.5 30B ( #11102 ) | DFlash-2 Drafting ( Q4_K_M + Q4_0 drafter) | Unaccelerated fallback (~297 ms/round) | Full hardware-accelerated drafting | ~4.0× – 4.75× faster *(+2%–3% on GSQ-RCO IQ2_XS / IQ3_S )* |\nMuse-Glimmer 1.5 30B Upgrades ( v0.2.40 vs. v0.2.41 )\n| GPU | Workload | Old ( v0.2.40 ) | New ( v0.2.41 ) | Improvement | |---|---|---:|---:|---:| | NVIDIA Tesla V100 (32 GB) | Plain Chat & Code ( Q4_K ) | 38.5 – 38.9 tok/s | 41.2 – 41.3 tok/s | +5.9% to +7.3% | | | DFlash-2 Drafting ( code / json / math ) | 15.5 / 33.7 / 43.8 tok/s | 70.3 / 140.9 / 178.7 tok/s | 4.08× – 4.53× faster *(100% lossless)* | | | Multi-User Batch (8 streams) | 67.7 tok/s | 188.9 tok/s | 2.79× faster | | | Prompt Reading (4K) | 733.2 tok/s | 1,211.9 tok/s | +65.3% | | NVIDIA RTX 5090 (32 GB) | 32K Context + DFlash-2 (5-bit quantized KV) | 89.1 tok/s | 148.7 tok/s | +66.9% *(100% identical output)* | | | 32K Context + DFlash-2 (4-bit quantized KV) | 97.9 tok/s | 152.1 tok/s | +55.3% *(+10.2% prompt reading)* |\n---\nWhat's New\nQwen4 Engine Updated Everywhere (",
+            "lead": "Strata 0.2.41\nRun powerful AI on your own computer.\nChat, code and work with images, locally.",
+            "chars": 21668,
+            "shown": 3996,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 21.84,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 2,
+          "slug": "aca237a6f194",
+          "action": 2,
+          "rank": 11.2,
+          "tags": [
+            "benchmark"
           ]
         }
       ]
@@ -1238,6 +1513,51 @@
           "rank": 19.2,
           "tags": [
             "local",
+            "free",
+            "lowspec",
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "hn-ecosystem",
+          "sourceName": "HN 检索（本地推理生态）",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "categories": [
+            "story",
+            "author_manurueda",
+            "story_51011192",
+            "show_hn"
+          ],
+          "author": "",
+          "id": "51011192",
+          "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+          "url": "https://github.com/manurueda/dardo",
+          "published": "2026-12-22T18:44:32.000Z",
+          "summary": "Dardo is an open-source Mac agent that you control by talking. Speech recognition runs on a local model; the thinking is done by your Claude or ChatGPT plan, an API key, or your own model. It is an independent Rust rewrite of Freefall by Walid Boulanouar. MIT licensed, 32 MB app, plus a 481 MB speech model. Caveats: i…",
+          "content": {
+            "html": "Dardo is an open-source Mac agent that you control by talking. Speech recognition runs on a local model; the thinking is done by your Claude or ChatGPT plan, an API key, or your own model.<p>It is an independent Rust rewrite of Freefall by Walid Boulanouar. MIT licensed, 32 MB app, plus a 481 MB speech model.<p>Caveats: it needs Apple silicon and macOS 14+, and I have only tested it on one Mac (M3 Max, macOS 27).<p>Feedback is welcome, especially from other Mac setups.</p></p></p>",
+            "text": "Dardo is an open-source Mac agent that you control by talking. Speech recognition runs on a local model; the thinking is done by your Claude or ChatGPT plan, an API key, or your own model. It is an independent Rust rewrite of Freefall by Walid Boulanouar. MIT licensed, 32 MB app, plus a 481 MB speech model. Caveats: it needs Apple silicon and macOS 14+, and I have only tested it on one Mac (M3 Max, macOS 27). Feedback is welcome, especially from other Mac setups.",
+            "lead": "Dardo is an open-source Mac agent that you control by talking. Speech recognition runs on a local model; the thinking is done by your Claude or ChatGPT plan, an API key, or your own model. It is an independent Rust rewrite of Freefall by Walid Boulanouar. MIT licensed, 32 MB app, plus a 481 MB speech model. Caveats: it needs Apple silicon and macOS 14+, and I have only tested it on one Mac (M3 Max, macOS 27). Feedback is welcome, especially from other Mac ",
+            "chars": 467,
+            "shown": 467,
+            "truncated": false
+          },
+          "metrics": {
+            "points": 76,
+            "comments": 24
+          },
+          "quality": 9,
+          "score": 22.72,
+          "category": "local",
+          "subcategory": "weights",
+          "practical": 4,
+          "slug": "47e0be4cbcf1",
+          "action": 5,
+          "rank": 17,
+          "tags": [
             "free",
             "lowspec",
             "agent"

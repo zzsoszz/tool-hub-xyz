@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2026-12-23T17:31:05.248Z",
+  "collectedAt": "2026-12-24T02:55:52.419Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -135,8 +135,8 @@
           "id": "deepseek/deepseek-v4.1-flash-1214",
           "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
           "context": 1048576,
-          "promptPerMillion": 0.02,
-          "completionPerMillion": 0.09999999999999999,
+          "promptPerMillion": 0.012,
+          "completionPerMillion": 0.12,
           "free": false,
           "created": 1797250980
         },
@@ -145,20 +145,10 @@
           "id": "~deepseek/deepseek-flash-latest",
           "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
           "context": 1048576,
-          "promptPerMillion": 0.02,
-          "completionPerMillion": 0.09999999999999999,
+          "promptPerMillion": 0.012,
+          "completionPerMillion": 0.12,
           "free": false,
           "created": 1789399150
-        },
-        {
-          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-          "context": 1048576,
-          "promptPerMillion": 0.024,
-          "completionPerMillion": 0.091,
-          "free": false,
-          "created": 1797250980
         },
         {
           "name": "OpenAI: gpt-oss-20b (batch)",
@@ -169,6 +159,16 @@
           "completionPerMillion": 0.112,
           "free": false,
           "created": 1754414229
+        },
+        {
+          "name": "Thinking Machines: Inkling 2 Mini",
+          "id": "thinkingmachines/inkling-2-mini",
+          "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+          "context": 1048576,
+          "promptPerMillion": 0.02475,
+          "completionPerMillion": 0.099,
+          "free": false,
+          "created": 1795227585
         },
         {
           "name": "NVIDIA: Nemotron 3.5 Lightning",
@@ -229,6 +229,16 @@
           "completionPerMillion": 0.15,
           "free": false,
           "created": 1789176949
+        },
+        {
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
+          "context": 1048576,
+          "promptPerMillion": 0.035,
+          "completionPerMillion": 0.133,
+          "free": false,
+          "created": 1797250980
         },
         {
           "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
@@ -351,16 +361,6 @@
           "created": 1789176933
         },
         {
-          "name": "Thinking Machines: Inkling 2 Mini",
-          "id": "thinkingmachines/inkling-2-mini",
-          "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-          "context": 1048576,
-          "promptPerMillion": 0.06,
-          "completionPerMillion": 0.24,
-          "free": false,
-          "created": 1795227585
-        },
-        {
           "name": "DeepSeek: DeepSeek V4 Flash Latest",
           "id": "~deepseek/deepseek-v4-flash-latest",
           "url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest",
@@ -421,8 +421,8 @@
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "b10b950743042c765fb5210040d2caae471e961e8352c7c63352cf1d593ea0f2",
-      "bytes": 983997
+      "sha256": "5f3735203e3325c9210f289e204c6a9e475690c7e8d6b5cb7b1dc938fdaa0c51",
+      "bytes": 984613
     }
   ]
 }
