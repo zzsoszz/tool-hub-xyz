@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2026-12-24T02:55:52.419Z",
+  "collectedAt": "2026-12-24T17:25:51.618Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -135,8 +135,8 @@
           "id": "deepseek/deepseek-v4.1-flash-1214",
           "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
           "context": 1048576,
-          "promptPerMillion": 0.012,
-          "completionPerMillion": 0.12,
+          "promptPerMillion": 0.02,
+          "completionPerMillion": 0.09999999999999999,
           "free": false,
           "created": 1797250980
         },
@@ -145,10 +145,30 @@
           "id": "~deepseek/deepseek-flash-latest",
           "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
           "context": 1048576,
-          "promptPerMillion": 0.012,
-          "completionPerMillion": 0.12,
+          "promptPerMillion": 0.02,
+          "completionPerMillion": 0.09999999999999999,
           "free": false,
           "created": 1789399150
+        },
+        {
+          "name": "Meta: Llama 3.1 8B Instruct",
+          "id": "meta-llama/llama-3.1-8b-instruct",
+          "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
+          "context": 131072,
+          "promptPerMillion": 0.02,
+          "completionPerMillion": 0.04,
+          "free": false,
+          "created": 1721692800
+        },
+        {
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
+          "context": 1048576,
+          "promptPerMillion": 0.024,
+          "completionPerMillion": 0.091,
+          "free": false,
+          "created": 1797250980
         },
         {
           "name": "OpenAI: gpt-oss-20b (batch)",
@@ -231,14 +251,24 @@
           "created": 1789176949
         },
         {
-          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
+          "name": "Tencent: Hy4.1 flash",
+          "id": "tencent/hy4.1-flash",
+          "url": "https://openrouter.ai/tencent/hy4.1-flash",
           "context": 1048576,
           "promptPerMillion": 0.035,
-          "completionPerMillion": 0.133,
+          "completionPerMillion": 0.14049999999999999,
           "free": false,
-          "created": 1797250980
+          "created": 1798084902
+        },
+        {
+          "name": "Tencent: Hy4 flash",
+          "id": "tencent/hy4-flash",
+          "url": "https://openrouter.ai/tencent/hy4-flash",
+          "context": 1048576,
+          "promptPerMillion": 0.035,
+          "completionPerMillion": 0.14049999999999999,
+          "free": false,
+          "created": 1794838706
         },
         {
           "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
@@ -331,16 +361,6 @@
           "created": 1727222400
         },
         {
-          "name": "Meta: Llama 3.1 8B Instruct",
-          "id": "meta-llama/llama-3.1-8b-instruct",
-          "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
-          "context": 131072,
-          "promptPerMillion": 0.049999999999999996,
-          "completionPerMillion": 0.08,
-          "free": false,
-          "created": 1721692800
-        },
-        {
           "name": "LiquidAI: LFM2.5-24B-A2B",
           "id": "liquid/lfm-2.5-24b-a2b",
           "url": "https://openrouter.ai/liquid/lfm-2.5-24b-a2b",
@@ -389,26 +409,6 @@
           "completionPerMillion": 0.24,
           "free": false,
           "created": 1733437363
-        },
-        {
-          "name": "Thinking Machines: Inkling 2 Mini (TEE)",
-          "id": "thinkingmachines/inkling-2-mini:tee",
-          "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
-          "context": 262144,
-          "promptPerMillion": 0.06,
-          "completionPerMillion": 0.24,
-          "free": false,
-          "created": 1795227585
-        },
-        {
-          "name": "IBM: Granite 4.2 8B",
-          "id": "ibm-granite/granite-4.2-8b",
-          "url": "https://openrouter.ai/ibm-granite/granite-4.2-8b",
-          "context": 131072,
-          "promptPerMillion": 0.06,
-          "completionPerMillion": 0.15,
-          "free": false,
-          "created": 1788206780
         }
       ]
     }
@@ -421,8 +421,8 @@
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "5f3735203e3325c9210f289e204c6a9e475690c7e8d6b5cb7b1dc938fdaa0c51",
-      "bytes": 984613
+      "sha256": "c5bec8ca834d81b4be08cbde6c9942d28903cc798511f5cd37a49b6f597df1e6",
+      "bytes": 984870
     }
   ]
 }
