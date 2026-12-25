@@ -1,0 +1,590 @@
+{
+  "day": "2026-12-26",
+  "reviewedAt": "2026-12-25T17:20:53.771Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 24,
+  "blocked": [
+    "b2549331fa6e",
+    "cec45eea93b9",
+    "32aab193439a",
+    "dbc7d10cba60",
+    "f7137b7068eb"
+  ],
+  "survivors": 19,
+  "items": [
+    {
+      "slug": "2dad9548efb0",
+      "title": "【生态观察】Intel 显卡在 LLM 与 ComfyUI 上的真实进度与可用度，及与 AMD 显卡的技术对比（截至 2026-12-25）",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "benchmark",
+        "agent",
+        "local",
+        "generate"
+      ],
+      "bodyChars": 19418,
+      "excerpt": "【生态观察】截至 2026-12-25：Intel 显卡在 LLM 与 ComfyUI 上的真实进度与可用度，及与 AMD 显卡的技术对比 本文数据与软件状态截止时间为 2026-12-25，内容聚焦 Intel Arc 与 AMD 显卡在 LLM 推理与 ComfyUI 上的软件栈、内核实现、工程机制与实测表现。 本文信息收集由本人使用多个 AI agent 分别进行深度研究，经交叉比对后汇总整理而成；受公开资料覆盖范围所限，信息难免存在遗漏或偏差，欢迎指正。 文中涉及的官方文档与源码仓库原文链接，已单独整理为配套附件《参考来源_截至20261225》，随帖附上备查。 一、先说结论（TL;DR） Intel 的显卡计算软件栈刚完成一次路线收敛 ：过去那套依赖厂商扩展层的玩法正在退场—— IPEX （Intel Extension for PyTorch）已 EOL 归档， IPEX-LLM 仓库已于 1 月归档，ComfyUI 在 v0.46.0（11-18）正式删掉了 DirectML 后端。现在剩下的主线非常明确： PyTorch 原生 torch.xpu + oneAPI（DPC++/SYCL）+ Level Zero 。这减少了过去“装 XPU 版 PyTorch 还得叠一层 IPEX 补丁”的折腾。 ComfyUI 上的 Intel 可用度，比半年前上了一个台阶，但主…",
+      "quality": 13,
+      "practical": 7,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了实测数据和技术对比，属于实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "cccdb77810cd",
+      "title": "双7900XTX还能玩吗？",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "hardware",
+        "tutorial"
+      ],
+      "bodyChars": 5034,
+      "excerpt": "我在昨天的视频中推荐大家使用AMD或者说是英特尔稍微老一点的CPU，然后上DDR4的平台，搭配两张5060 Ti 16G，进入小康社会；或者说是两张5070 Ti 16G，进入这个轻奢配置；或者说是两张5080 16G，进入这个高配环节。那么就有人道心破碎：“你之前不是推荐AMD 7900XTX吗？怎么现在你不推荐了？我都买了双卡，这个双卡方案还能玩吗？”当然是能玩的。就说7900XTX，它现在单卡加上128G DDR3 1866的条子，它跑这个什么Qwen 3.8 Flash Next也好，还是跑Qwen 4 35B A3B也好，或者说是最新的这个Muse Glimmer 1.5 30B，或者说是Mistral 5 Nano 95B A7B，这些模型它们都是能够非常流畅地跑起来，就是有现实生产力的。以后就算是发布了Qwen 4 27B或者是Qwen 4.0 Flash，那么7900XTX单卡加上这个X99的洋垃圾，依然是可以玩得非常流畅。 那如果说你买的是双卡，你也更不用担心。现在双卡TP跑这个大模型，跑27B稠密模型，它表现就非常好。或者说是你是双卡一起搭配，通过Strata、Avalon或者是Strata for RDNA3，来跑这个MoE模型，它的效率也很高。然后我说的A卡的生态不好，并不是说A卡它不能玩，或者说效率就是比N卡要低很多，并不是这样。只是说一些新的技术出来之…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了实测数据和配置建议，属于实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "a1ba46ff45c0",
+      "title": "garycaogan/gary-hometown-3d",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 3357,
+      "excerpt": "江南老家 一条 46 秒的一镜到底：国庆回老家，坐在堂屋桌边，起身走出门，看看院子，抬头看柿子树，再走回灶间。像手机随手拍的，其实每一帧都是 Blender 渲出来的三维场景，场景、镜头、声音全是 Claude Opus 5.6 写的代码，没有用任何生图、生视频模型。 看成片（X） · [English](README.en.md) ![片段预览](docs/images/preview.webp) 这个仓库现在有两部分： | | 做的是什么 | 从哪看起 | | --- | --- | --- | | 江南老家 | 从零搭一个浙江乡下的老屋和院子，拍成一镜到底 | 就在这一页 | | 照着 AI 视频建三维 | 拿一段 AI 视频，反推相机，把里面的地方建成能换机位、能导进引擎的三维场景；外加一栋楼塌下来的模拟 | [video-to-scene/](video-to-scene/README.md) | ![左边是 AI 画面，右边是照着它建的三维场景](docs/images/v2s_side.jpg) 下面讲的都是江南老家。这里是整套工程：搭场景的代码、镜头路线、灯光、手机画质的后期、声音，还有把渲染拆到多台云显卡上的脚本和操作指引。 同一套场景可以随便换机位，东西一件不少，位置不变。下面这几张是片子里没有的角度，右上角把白天改成了晚上开灯： ![换机位](docs/im…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了具体的场景搭建和镜头路线代码，属于实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "b2549331fa6e",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1409,
+      "excerpt": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing explorat…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章没有提供实测数据或步骤，主要是理论介绍。"
+      },
+      "blocked": [
+        "模型复核不通过（文章没有提供实测数据或步骤，主要是理论介绍。）"
+      ]
+    },
+    {
+      "slug": "cec45eea93b9",
+      "title": "Strongly Language-Centric Causal World Models",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 1167,
+      "excerpt": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language cen…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章没有提供实测数据或步骤，主要是理论介绍。"
+      },
+      "blocked": [
+        "模型复核不通过（文章没有提供实测数据或步骤，主要是理论介绍。）"
+      ]
+    },
+    {
+      "slug": "ec9b112be72b",
+      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 1214,
+      "excerpt": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds. Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro items), half-KV policy 1133 leads 1222 by 4.4 points on Ouro's cache yet trails by 8.0 when each builds its own; on ARLoop, pairing one policy's writes with another's reads beats both, and changes pro…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了实验结果和数据分析，属于实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "32aab193439a",
+      "title": "Abomination81/magic-scraper",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 4804,
+      "excerpt": "Magic Scraper ![Release ](https://github.com/Abomination81/magic-scraper/releases) ![Python 3.11+ ](https://abomination81.com/magic-scraper/#install) ![MIT ](LICENSE) Built by Abomination81 · X @Abomination81 · GitHub [![Magic Scraper. Turn websites into JSON and CSV. Trace each field.](docs/site/magic-scraper.svg)](https://abomination81.com/magic-scraper/) Magic Scraper is a local Python web scraper that turns web pages, APIs and documents into JSON and CSV. Run it from your terminal or connect an AI assistant through the Model Context Protocol (MCP). Collect a catalog across multiple pages,…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为项目介绍，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为项目介绍，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "dbc7d10cba60",
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark",
+        "agent",
+        "local",
+        "generate"
+      ],
+      "bodyChars": 5160,
+      "excerpt": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了 听雨 2026-12-25 15:24:56 来源： 量子位 脏数据清洗、网页开发一句话搞定 听雨 发自 凹非寺 量子位|公众号QbitAI 周五晚上八点，刚想关电脑下班，老板的消息夺命连环call弹了出来： 「下周一九点全员大会，各渠道一线培训来了多少人？到场率多少？汇报PPT发我！」 看着屏幕上两张乱成一团的「脏数据」表格——一张报名表、一张签到表。 不仅信息东缺西漏，更崩溃的是，同名同姓的扎堆、跨部门重复报名的横飞，甚至还有连工号都没填的幽灵数据。 一想到接下来得肉眼核对上百条记录、手工套用VLOOKUP、去重排查到半夜，换谁血压都得飙升…… 面对这种足以让每一个职场人瞬间窒息、抓狂的「脏数据清洗」绝境，我们这次干脆放弃了折磨人的复杂嵌套函数！ 直接把这两张烂摊子Excel，一股脑抛给了一款最新的桌面端Agent～ 没有任何代码门槛，它直接按工号精准去重、跨表智能校验核对，行云流水般交付了一份支持溯源的原表与清晰利落的汇报PPT。 这款动作极其利落的Agent，并非出自互联网大厂之手，而是中国联通打造的 「元景数字员工」 。 在这个赛道里，谁也没想到，最懂中国企业安全的智能体，竟然被一家运营商先搞出来了？？ 当运营商亲自下场做Agent，瞄准的就不只是简单的办公辅助，而是在守住企业数据安全底线的前提下，让AI真正…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "f7137b7068eb",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "agent",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 4421,
+      "excerpt": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究 听雨 2026-12-25 15:27:55 来源： 量子位 Adam之父也差点丢饭碗 听雨 发自 凹非寺 量子位|公众号QbitAI 卡帕西，这位曾经手把手教全世界训练大模型的「开源大神」—— 在加入Anthropic之后到底经历了什么？ Nous Research联创、Hermes Agent主创Teknium，已经在X上猛猛爆料了！ 他表示，就在卡帕西入职Anthropic的前一周，他还在群里兴致勃勃地和大家讨论，如何用他的开源项目nanoGPT复现Nous的预训练研究。 然而，就在卡帕西入职当天，这场原本热烈的学术讨论，就这么戛然而止了。。。 不仅如此，Teknium还抛出了更重磅的炸弹！ 他透露，Anthropic内部存在一条不容逾越的铁律—— 严禁员工支持或参与任何开放AI研究 。 哪怕是深度学习领域的基石、Adam优化器的共同发明人Durk Kingma，也一样未能幸免。 这位业界顶尖大佬在离开OpenAI和Google后，于2024年底加入Anthropic，却因为在一篇致力于降低AI训练门槛的开源论文上署名，险些被Anthropic扫地出门。 A社，不愧是你啊。。。 卡帕西感慨X变了，结果被怼「变的是你」！ 事情还得从卡帕西最近在社媒上发的一条帖子说起。 有网友留言，表示自己很想念那个…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "cad7234b1057",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1787,
+      "excerpt": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolv…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "blocked": []
+    },
+    {
+      "slug": "e279a0d06c84",
+      "title": "The LLM Stack: A Practical Guide to Understanding AI",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 744,
+      "excerpt": "The LLM Stack This is an online HTML version of The LLM Stack: A Practical Guide to Understanding AI . The book breaks down modern AI systems into six clear layers, explaining how they work and how you can use them effectively. Download the PDF version Table of Contents Introduction: Why Layers Matter Chapter 1: Foundation – The Engine Room Chapter 2: The LLM Ecosystem – Navigating the Model Zoo Chapter 3: Fine-Tuning – From Generalist to Specialist Chapter 4: Interaction & Output Control – Driving the AI Chapter 5: Augmentation – Breaking Free from AI's Bubble Chapter 6: Evaluation & Monitor…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "Hacker News Search",
+      "domain": "llmstack-book.hitzel.net",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "blocked": []
+    },
+    {
+      "slug": "56b72d0cb93e",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "tutorial"
+      ],
+      "bodyChars": 1352,
+      "excerpt": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together in a single task. To study this attack surface systematically, we specify the threat model and buil…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "blocked": []
+    },
+    {
+      "slug": "8394b65ad429",
+      "title": "Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [],
+      "bodyChars": 1192,
+      "excerpt": "We present Rivus, a distributed KV caching framework that serves remote CPU KV cache at near-GPU speed. Rivus achieves this through a sophisticated data plane with three key capabilities: (1) eliminating RDMA transfer fragmentation caused by PagedAttention, (2) overlapping layer-wise remote transfers with prefill computation, and (3) minimizing interference with GPU forward execution. Consequently, when the entire KV cache resides in remote CPU memory instead of local GPU HBM, Rivus achieves 95.4-99.7% of local-GPU performance across 16K-128K prefixes and 2K-8K extends (66.7-98.5% cache hit r…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "da7326f9191a",
+      "title": "单卡 RTX 3090 跑 MiniMax H3 实测避坑：ComfyUI 0.48 Spark vs Tela 0.5.18 同口径 15 秒、色溢排查与 10 镜首过率",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 4497,
+      "excerpt": "最近拿手里的单张 RTX 3090 (24GB) 把 MiniMax H3 折腾了一整轮。论坛里之前看过几位大佬测过 Tela 的零散单次出图速度，但我自己真拿去跑 15 秒长镜头和连续出片时，连踩了好几个文档里没写的坑：卡死 25 分钟出 0 字节、加了防爆显存参数反而变慢 16%、画面大片青橘色溢、音轨比 ComfyUI 轻了整整 7.5 dB。 这里把 ComfyUI v0.47.0 / v0.48.0 原生 Spark 和 Tela v0.5.18 同卡同提示词的 3 种子中位数实测、连续 10 镜真实首过率、以及几个立竿见影的修复参数整理出来，给还在用 3090 跑 H3 的坛友省点排查时间。 一、测试环境（单卡隔离） 机器 ：Ubuntu Linux / Core Ultra 9 285K / 60 GB RAM 显卡 ：单张 RTX 3090 24GB（强制 CUDA_VISIBLE_DEVICES=0 ，另一张卡全程空载；驱动 620.73.04 / CUDA 13.0 / PyTorch 2.11 ） 引擎版本 ： ComfyUI v0.47.0 （dense 基线）与 v0.48.0 （原生 BlockSparseAttention spark-attn ， keep_percent=20.0 ， sink_conditioning=exact_kv_and_…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5cb8fd377a6e",
+      "title": "EPYC 老板沒REBAR，辛苦一點還是可以跨代打通P2P",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "agent",
+        "tutorial"
+      ],
+      "bodyChars": 4231,
+      "excerpt": "看著站上分享和github的作業猛抄，從一開始GPT web + CODEX收集資料、規劃到被審查吃閉門羹，一路轉戰 大肥魚+CODEX插件(手動更到最新版)+GOOGLE AI模式，最後終於成功打通。 想說回饋一下站上把內容整理整理發表看看，如果有不詳細的地方就請見笑了，至於弄好之後跑MAYA開dual-link反而變慢那又是令一個坑了...。 # 跨代混插硬核突破：无 BIOS ReBAR 老主板（H11SSL-i）+ RTX 3080 20G & RTX 4070 SUPER 12G 打通双大 BAR（32G+16G）与原生 PCIe P2P 卡间直连 之前看到坛里大佬们折腾双卡 P2P 获益匪浅，自己手头刚好有一台超微 H11SSL-i（EPYC 7K62）工作站，插了一张 RTX 3080 20G（GA102） 和一张 RTX 4070 SUPER 12G（AD104） 。 这组配置面临三重地狱级封锁： 消费级 GeForce 驱动默认屏蔽 P2P ； 跨世代核心混插（Ampere + Ada） ，即便内核驱动放行， libcuda.so 用户态依然硬编码拒绝跨代访问； 老主板 BIOS 只有 Above 4G Decoding、没有 ReBAR 选项 ，默认双卡只有 256 MiB 小 BAR，动态映射预算上限仅 224 MiB，大张量直接爆预算。 花了好几天把能踩的…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "689a93dc62f2",
+      "title": "【实测】Mac mini M5 Pro 64G 跑Qwen4-35B-A3B-Uncensored-MLX-oQ4e-MTP：8x 最高 219 token/s",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 2610,
+      "excerpt": "Mac mini M5 Pro 64G 实测 Qwen4-35B：4x 最均衡，8x 吞吐 219 TPS 但首字 2.6 秒，200K 首字 78 秒 测试模型：Qwen4-35B-A3B-Uncensored-MLX-oQ4e-MTP 测试引擎：Auto 硬件：Mac mini M5 Pro 64G（18+20） 单请求固定 TG 128；Batch 测试基于同一配置。 结论先行 这台 Mac mini M5 Pro 64G 跑 Qwen4-35B-A3B-Uncensored-MLX-oQ4e-MTP，整体表现比较均衡： 短中上下文生成速度可用，长上下文 prefill 吞吐稳定，64G 内存余量充足；Batch 并发甜点在 4x 左右，8x 吞吐继续提升但延迟代价明显。 核心数据： 单请求 PP 吞吐稳定在 2.5K–3.14K TPS ，PP 8192 时达到 3141.0 TPS 。 TG 生成速度在 PP 32768 时达到峰值 117.3 TPS ，TPOT 8.6 ms 。 长上下文超过 65K 后 decode 有衰减：PP 131072 时 TG 79.7 TPS ，PP 200000 时 70.5 TPS 。 PP 200000 / TG 128 的 TTFT 为 78.1 s ，E2E 79.9 s ，几乎全部时间花在 prefill，适合离线长文档处理…",
+      "quality": 12,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8ef8af707daa",
+      "title": "2×3090 跑 Muse Glimmer 1.5 30B：从 vLLM 换到 QEngine 2.7.0，写字快约 1.75 倍，prefill 快约 1.8 倍（每卡 250 W）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "hardware",
+        "agent"
+      ],
+      "bodyChars": 1514,
+      "excerpt": "我用两张 3090 跑 Muse Glimmer 1.5 30B，给 agent 当干活的模型。之前用的是 lulakien 的 vLLM 配方，12 月 24 日 QEngine 2.7.0 出来，支持了这个模型，今天就在同一台机器上用同一批 prompt 对比了一遍。测完直接换成 QEngine 了。 这样的成绩 以前用Q3.8 27b dense 完全不敢想 测试环境 2× RTX 3090 24 GB，各 PCIe 4.0 x16， 每卡限 250 W ，32 核 EPYC，256 GB DDR4，Ubuntu 24.04 两张卡都开了 P2P （改过的驱动），也都用 gpu-unlock 解锁了全速 FP16/BF16。没做这两步的机器，数字可能会低一些 模型：Meta 官方的 Muse Glimmer 1.5 30B INT4，加官方的草稿模型（assistant） vLLM：lulakien 的双 3090 配方（转换过的 W4A16 权重，DFlash 草稿深度 7，纯文本模式） QEngine：2.7.0 官方 Docker 镜像，直接用 Meta 原版文件，262K 上下文，最多 16 路并发 写字速度（tok/s，temperature 0） 测试 vLLM QEngine 2.7.0 提升 写代码 274 478 1.75x 英文散文 149 255 1.…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f0d5ca82fce6",
+      "title": "llama.cpp b13712 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1456,
+      "excerpt": "opencl : use subgroups for 128-wide max pooling (#35794) Assisted-by: OpenAI Dot (Rui) Signed-off-by: huadeng408 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "eda51eb3dfcf",
+      "title": "Mistral 5 Nano MXFP4 RDNA性能數據 RX9070 16G",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "hardware"
+      ],
+      "bodyChars": 2174,
+      "excerpt": "上次Qwen4 25B時被老特拿Basalt+5070TI挑釁，我好怨 心生怨念就來挑戰RDNA跑模型的性能，順便去拆解Basalt的原始碼在玩些甚麼... 這個優化過的推論引擎 Strata-MXFP4-RDNA 針對RDNA3、RDNA4跑MXFP4量化的MOE模型 (利用int8矩陣去加速fp4量化，cpu部分針對intel的AVX-VNNI與AMD的AVX512重新實作) 模型都是在我 RX 9070 16 GB卡上跑的，RDNA3的卡我也有做相容 我同事用RX9070XT+PCIE Gen5+9850X3D跑我這套推論引擎Qwen4 35B單會話就破200TPS 以下先介紹我的環境 硬件 項目 規格 顯示卡 AMD Radeon RX 9070 16 GB（gfx1201，RDNA4） 顯卡功耗上限 220 W 顯存時脈上限 1380 MHz CPU Intel Core Ultra 7 265K，20 核，最高 5.5 GHz 記憶體 64 GB DDR5-6000（威剛 32 GB × 2，系統可用 62 GB） 主機板 ASUS PRIME B860M-A WIFI PCIe CPU 到顯卡實跑 Gen4 x16 SSD 十銓 TM8FP6002T，2 TB NVMe 我顯卡是裝後艙用PCIE延長線的，為了訊號穩定沒開PCIE 5 軟件 項目 版本 作業系統 No…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "efe50429bec2",
+      "title": "Strata v0.2.43 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 17283,
+      "excerpt": "Strata 0.2.43 Run powerful AI on your own computer. Chat, code and work with images, locally. Strata 0.2.43 (engine 0.1.95 ) introduces a native Tencent Hy4.1-Flash GGUF engine across all four GPU vendors — NVIDIA, AMD, Apple Silicon, and Intel Arc — verified on 15 real-silicon GPUs with zero environment variables . It runs smoothly out of the box from 12 GB desktop GPUs up to 96–128 GB workstations and unified-memory systems with automatic VRAM, system RAM, and NVMe Engram streaming, 100% lossless DFly2.1 speculative drafting enabled by default, automatic Vision placement ( 0 VRAM CPU mode o…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5e18d8b1bb8f",
+      "title": "Kaggle 免費雙 T4 跑 Qwen4-35B-A3B 無審查版，262K 上下文實測顯存 27.2 GiB",
+      "category": "local",
+      "subcategory": "quantize",
+      "tags": [
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 7350,
+      "excerpt": "Qwen4-35B-A3B 開源之後，社區很快出了無審查的 GGUF 量化版。 問題是檔案不小。Q4_K_M 有 32.5 GiB ，本地沒有 32GB 顯存的人直接卡住。 Kaggle 免費給雙 T4，每張 16GB，合計 32GB，剛好塞得下。我實際跑了一遍，顯存吃 27.2 GiB ，生成 26.13 tok/s ，上下文開 262K 。下面把我用的 cell 全貼出來。 01 模型是什麼 Qwen4-35B-A3B 是阿里 12 月 4 日開源的 MoE，Apache 2.0。 40 層裡 30 層是 Gated DeltaNet 線性注意力，10 層全注意力。256 個專家每 token 路由 8 個加 1 個共享，激活約 3B 。 主幹 35B 之外還有兩塊。PLE n-gram 嵌入表約 20B ，MTP 多 token 預測約 2B，檢查點總計約 56.8B。 原生上下文 1,048,576 ，文字、圖像、影片都能吃。Artificial Analysis 智商分 25 ，150B 以下模型裡排第一。 無審查版是社區用 abliteration 改權重做的，拒答方向直接從權重裡拿掉，沒有微調。spellbreak 的 v2 版自報留出拒答率 0.3% ，MMLU 74.3%。 02 量化選哪個 下表單位 GiB。檔案大小跟實際佔顯存是兩回事，分開看。 量化 檔案…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "97102805b53d",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "benchmark",
+        "agent",
+        "hardware"
+      ],
+      "bodyChars": 2663,
+      "excerpt": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速 量子位的朋友们 2026-12-25 15:33:54 来源： 量子位 12月25日，腾讯云通过官方公众号介绍与MiniMax在大模型研发领域的最新合作进展。 过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个。围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构，将多个资源交付环节的耗时从秒级缩短至毫秒级。 在大模型的“后训练”阶段（即模型完成基础学习后，通过实战进一步提升复杂任务能力的阶段），强化学习是核心手段。为了让模型在真实场景中反复试错，研发团队需要为其提供“沙箱”。每个沙箱都相当于一台独立的虚拟计算机，大模型可以在里面编写代码、运行程序、操作浏览器，并根据执行结果不断调整自身策略。 在强化学习中，模型的推理和参数更新依赖GPU，但代码执行、环境交互等沙箱任务大量消耗CPU资源。如果沙箱准备太慢，昂贵的GPU就只能空等，直接拖慢整体训练效率。 随着强化学习规模的扩大，衡量沙箱性能的标准也在发生变化。除了单个沙箱的启动速度，数万个沙箱能否同时快速就绪，同样影响着训练效率。腾讯云举例称，一轮实验如果包含2000个任务，每个任务并行尝试32种解决方案，就需要同时准备6.4万个沙箱。即便绝大多数沙箱已经启动，只要有一小部分迟迟未能就绪，也会拖慢整轮实验…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "06c492b39fb7",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 1655,
+      "excerpt": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-of…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "18a5afe75736",
+      "title": "SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1278,
+      "excerpt": "Sparse attention uses only a small part of the KV cache at each decoding step, while cluster-based indices rank and estimate groups of keys through their centroids. Existing methods cluster keys by angular similarity, even though attention depends on the inner products between keys and decoding queries. Keys that are close in angle can therefore induce very different logits, causing important keys to be diluted in both retrieval and estimation. We introduce SIEVE, which clusters keys in the score space induced by the query distribution. Its objective minimizes residual logit error under a rob…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
