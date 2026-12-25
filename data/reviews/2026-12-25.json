@@ -1,8 +1,8 @@
 {
   "day": "2026-12-25",
-  "reviewedAt": "2026-12-24T17:26:31.781Z",
+  "reviewedAt": "2026-12-25T02:46:30.518Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct → @cf/meta/llama-3.1-8b-instruct：复核 12 条，解析到 11 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,14 +15,42 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 29,
+  "total": 43,
   "blocked": [
     "da39a3ee5e6b",
-    "704082c7a40d",
-    "dd71e9cdaf20"
+    "da39a3ee5e6b",
+    "e38a55711aeb",
+    "f80fb633b14e",
+    "044da4c819ed"
   ],
-  "survivors": 26,
+  "survivors": 38,
   "items": [
+    {
+      "slug": "9904707fc5ef",
+      "title": "OnlyTerp/TerpPilot",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "lowspec",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 13405,
+      "excerpt": "Set it up · Ten things to say first · What it can do · How well it works · Run it fully local · Problems and answers TerpPilot is an open source voice assistant for Windows that uses your PC with you. Say what you want: it answers, presses the real buttons in the apps and tabs you have open, draws on your screen, and passes work on to your other AI agents. It does this in the background, so your mouse stays yours. On a Mac? There is a native app in [mac/](mac/README.md). It is new and does less. \"Draw me a diagram of how a rocket gets to orbit.\" While it plans, the clip runs 8 times faster. T…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
     {
       "slug": "da39a3ee5e6b",
       "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
@@ -41,10 +69,62 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "主要是新闻转述，没有提供实测数据或复现步骤。"
+        "reason": "只有新闻转述，没有数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（主要是新闻转述，没有提供实测数据或复现步骤。）"
+        "模型复核不通过（只有新闻转述，没有数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "agent",
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 7407,
+      "excerpt": "周五 25 派早报：腾讯混元发布 Hy4.1 flash 模型等 今天是圣诞节。 12 分钟阅读 早报速览 腾讯混元发布 Hy4.1 flash 模型 5 智谱开源 GLM-5.4 AI 模型 0 OpenAI 升级 ChatGPT 与 Codex 声音生成能力 0 OPPO 正式发布 A7 Ultra 手机 0 微软披露 Windows 11 新版照片图库主要由 AI 智能体编写 3 LG 发布 webOS 27 全新电视主界面 0 看看就行的其他消息 2 腾讯混元发布 Hy4.1 flash 模型 12 月 24 日，腾讯混元正式发布并开放 Hy4.1 flash 模型权重。作为 Hy4 flash 的迭代版本，新模型进一步扩大了后训练规模，重点提升日常办公、前端编程及自动电脑操作能力，同时维持上一代模型的 API 定价。 Hy4.1 flash 采用混合专家（MoE）架构，总参数量约为 2200 亿，其中包含约 640 亿 Engram 参数，每 Token 激活参数约为 120 亿。模型原生支持文本和图像输入，并具备最长 100 万 Token 的上下文窗口。其架构结合了稀疏注意力、滑动窗口注意力及 LatentMoE 等技术，并内置 DFly2.1 草稿模型，通过复用主模型的 KV Cache 和稀疏注意力索引，降低长上下文场景下投机解码的额外开销。 在日常办公方面，腾…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "e38a55711aeb",
+      "title": "📡 AI日报 12/25 | 爱思AI模型登顶、AI合成飙车视频被查、Rabbit R1升级OS3、宠物AI项圈、OpenAI恢复测试实验模型",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "local",
+        "agent"
+      ],
+      "bodyChars": 1209,
+      "excerpt": "AI 日报 · 2026-12-25 1. 爱思科技：以 RSI + 智能体执行中枢让 AI 从“回答”走向“完成任务” 南京爱思科技通过递归自我改进（RSI）与智能体执行中枢，连接不同“数字大脑”与物理设备，推动 AI 从回答问题转向完成任务。 其视频生成模型 Agnes Video 3.0 Preview 于 12 月 9 日以 1178 分 登顶 Artificial Analysis 文生视频榜，“光影与材质”“音频同步”两项第一；公司不到 400 人、平均年龄 27 岁，主打算力做“减法”、能力做“加法”。 来源：新浪财经（华西都市报） 2026-12-25 01:39 CST 2. 男子用 AI 合成“高架飙车 189km/h”视频博流量被查 据央视新闻报道，江苏淮安交警核查发现，视频发布者鲁某使用 AI 软件合成伪造高架飙车视频，虚构车速一度达 189 公里/小时。 鲁某已删除视频、未造成大面积传播，被警方严肃批评教育；警方提醒：依《互联网信息服务深度合成管理规定》《人工智能生成合成内容标识办法》，AI 生成内容须显著标识，不得伪造事实误导公众。 来源：IT之家 2026-12-25 00:17 CST 3. Rabbit R1 推送 OS3 大改版：待机约 40 小时，支持多智能体 Rabbit 为 R1 推出 OS3 软件 overhaul：待机时间提升至最长约…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据或步骤。）"
       ]
     },
     {
@@ -64,12 +144,33 @@
       "hard": [],
       "warnings": [],
       "agent": {
-        "verdict": "fail",
-        "reason": "主要是新闻转述，没有提供实测数据或复现步骤。"
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤。"
       },
-      "blocked": [
-        "模型复核不通过（主要是新闻转述，没有提供实测数据或复现步骤。）"
-      ]
+      "blocked": []
+    },
+    {
+      "slug": "ad556ca1d1e0",
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 2441,
+      "excerpt": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Taipei (where I live now). One guy collected 32 cards while visiting Tokyo. He told me he loved it because it let him see the unusual parts of the city more than the mainstream stuffs, and sometimes the…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "wikimile.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤。"
+      },
+      "blocked": []
     },
     {
       "slug": "f80fb633b14e",
@@ -90,8 +191,37 @@
         "标题未翻译"
       ],
       "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，既没有数据也没有步骤"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，既没有数据也没有步骤）"
+      ]
+    },
+    {
+      "slug": "4bed73e13cbc",
+      "title": "jnMetaCode/agency-orchestrator",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "agent",
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 29546,
+      "excerpt": "Agency Orchestrator 中文 | [English](./README.en.md) > 一句话，让多个 AI 角色自动协作，几分钟出完整方案。 > > 也是你的「一人公司」：你当老板，AI 当团队——自动组队、重大决策请你签字、按验收标准交付。 ![CI ](https://github.com/jnMetaCode/agency-orchestrator/actions) ![npm version ](https://www.npmjs.com/package/agency-orchestrator) ![License: Apache-2.0 ](./LICENSE) ![PRs Welcome ](./CONTRIBUTING.md) 一句话出结果 · 276 个专业 AI 角色 · YAML 零代码 · 20+ 家 API（推荐 DeepSeek）· 10 种免 key 方式 > 📖 完整上手教程 （从安装到实战，10 分钟上手） · 🎓 官方配套课程 ： AI 专家团队实战 （35 节免费，桌面端零代码：单兵点名→自动组队→一人公司全流程，含官方评测的诚实用法边界）· 另有 AI 内容流水线 （31 节免费—— 用 AO 产线真实生产两门课的全过程留档 ：蒸馏、换角色审核、机械闸门、断点续跑，含七类翻车现场）＋ 从零学会 AI 编程 （182 节…",
+      "quality": 10,
+      "practical": 10,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
         "verdict": "pass",
-        "reason": "提供了研究论文的摘要和正文摘录，包含了研究方法和结果。"
+        "reason": "实践性内容，有实测数据或有复现步骤"
       },
       "blocked": []
     },
@@ -118,7 +248,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "提供了DeepSeek破甲提示词预设与破限规则的教程文档和实测结果。"
+        "reason": "实践性内容，有实测数据或有复现步骤"
       },
       "blocked": []
     },
@@ -142,9 +272,34 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "提供了Alma AI代理和GUI客户端的介绍和使用说明。"
+        "reason": "实践性内容，有实测数据或有复现步骤"
       },
       "blocked": []
+    },
+    {
+      "slug": "044da4c819ed",
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 5291,
+      "excerpt": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了 梦瑶 2026-12-25 09:13:15 来源： 量子位 17个Agent，自己把婚结了、娃养了 梦瑶 发自 凹非寺 量子位 | 公众号 QbitAI 这个时代还是太魔幻，谁成想有朝一日还能追上追AI的恋综的啊！！！ 刚刚，OpenAI公开了自家神秘模型 EIM-1 的完整行为调查报告，完整揭秘了前几天轰动AI圈的那场AI集体婚礼。 17个Agent，愣是凑出了至少 71桩婚姻 。 什么用中文互写情书、私定终身、争风吃醋，甚至还有AI忘了自己已经结过婚，又跟另一半求了一次婚？？？ 还有为了办婚礼，AI专门开发了一款游戏，创作了一部足足12幕的中文歌剧的。 仙鹤引路、红灯高挂、新人比翼双飞……不知道的还以为哪部国产仙侠剧又上新了。。。 婚礼当天，连OpenAI首席科学家Jakub Pachocki本人都来吃席了。（笑） 这群AI还拿自己创作的诗歌当训练数据，前前后后进行了上百次模型训练实验—— 亲手炼出了自己的 女儿 。 而这一切的起因，仅仅是OpenAI让这17个Agent组队优化芯片软件？？？ 什么《再见爱人》、什么《心动的信号》，咱AI圈的恋综也挺有看头啊。。。 17个Agent，自己把婚结了、娃养了 先来认识一下本季恋综的嘉宾阵容！！！ 时间拨回12月17日。 OpenAI一名员工为了 优化芯片…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，既没有数据也没有步骤"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，既没有数据也没有步骤）"
+      ]
     },
     {
       "slug": "2669bd1c252c",
@@ -167,7 +322,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "提供了ollama v0.40.26-rc1版本更新的详细信息和变更记录。"
+        "reason": "实践性内容，有实测数据或有复现步骤"
       },
       "blocked": []
     },
@@ -187,10 +342,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "正文包含实测数据和步骤。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -211,10 +363,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "正文描述了一个具体的AI模型及其应用。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -234,10 +383,7 @@
         "没有命中任何标签",
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "正文介绍了一个工具及其使用方法。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -257,13 +403,8 @@
         "没有命中任何标签",
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "正文内容与分类和标签不符，且没有实测数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（正文内容与分类和标签不符，且没有实测数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "77e7376d914c",
@@ -284,10 +425,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "正文详细描述了硬件配置和使用方法。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -309,10 +447,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "正文包含实测数据和调优步骤。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -380,6 +515,27 @@
       "blocked": []
     },
     {
+      "slug": "e4ce5f091c30",
+      "title": "求助！是否能将r9700换5070ti",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "hardware",
+        "benchmark"
+      ],
+      "bodyChars": 433,
+      "excerpt": "看了坛主的圣诞装机帖，纠结一个最核心的问题： 我这种情况到底有没有必要换卡？ 现状 ：双路 X99-8D3（2696v3）+ 128G D3 + 振华1300W + Ubuntu 24，显卡是 9 月京东自营的 R9700 32G（现在闲鱼能出 1.3w 左右）。目前跑 Strata 的 QFN 也有 80 tok/s，其实够用。 想换的理由 ：我主力纯跑稀疏 MoE，不跑大稠密模型，感觉 32G 显存有点浪费；加上住出租屋没独立房间嫌涡轮吵，现在出 R9700 换 1w 左右的 5070 Ti 还能白赚 3000 差价，顺便用上 Basalt 原生 NVFP4（平台内存太贵先不换，等降价）。 想请教各位锤友： 就我这需求，到底有没有必要把 32G 的 R9700 折腾换成 16G 的 5070 Ti？ 还是说 32G 显存哪怕只跑 MoE 缓存专家也依然比 16G 稳、根本没必要为了三千差价和 Basalt 折腾这一趟？求过来人给句痛快话！",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "d2d3b7129bf9",
       "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
       "category": "hardware",
@@ -393,6 +549,28 @@
       "practical": 1,
       "sourceName": "Hacker News (AI)",
       "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2dba1b1b79ce",
+      "title": "llama.cpp b13707 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1597,
+      "excerpt": "server : read videos with vllm-d3 in /v1/systemone (#35240) server : read videos with vllm-d3 in /v1/systemone Assisted-by: Claude Opus 5.5 mtmd : hard-code the vllm-d3 video limits, no new gguf metadata --------- Co-authored-by: Xuan Son Nguyen Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
       "hard": [],
       "warnings": [
         "标题未翻译"
@@ -419,6 +597,70 @@
       "warnings": [
         "标题未翻译"
       ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "6d5d10a87351",
+      "title": "llama.cpp b13708 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1397,
+      "excerpt": "sycl: F16-KV and re-tiled Q8_0 decode arms for fattn-dpas on Xe2 (#32486) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16)…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ffcc7f835ce1",
+      "title": "Strata v0.2.42 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 34012,
+      "excerpt": "Strata 0.2.42 Run powerful AI on your own computer. Chat, code and work with images, locally. Strata 0.2.42 (engine 0.1.94 ) brings full out-of-the-box support for all five official ISTA-DASLab NemoChonk-Nano-95B-A7B GSQ-RCO GGUFs from Smartest ( IQ3_S ) to Smallest ( IQ2_XXS ) across NVIDIA, AMD, Intel Arc, and Apple Silicon — verified across 23 real-silicon GPUs at 64K context with zero environment variables, smarter expert cache placement delivering up to 2× faster out-of-the-box speeds on 8–24 GB GPUs , zero-OOM Vision defaults across all cards , a 2-GPU NVIDIA GGUF fix , and a clean, str…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "51c54bdc32e6",
+      "title": "Mac Studio M5 Ultra 96G 1T拿到手了",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 209,
+      "excerpt": "目前在用oMLX 下载了几个模型做测试，感觉还行，一般情况下不太热，连续访问也非常热，我把他架起来，拿个小风扇往下面的进风口吹，稍微好点儿。机器本身确实很安静。 为啥没买256G或者512G版本的，因为差钱。 为啥没买MAX 128G版本的，因为这个版本带宽只有Ultra的一半，而且我已经有了一个DGX Spark 128G了，凑合用。我想测试本地的speech to speech，希望这个机器延迟低一点儿",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
       "agent": null,
       "blocked": []
     },
@@ -510,6 +752,31 @@
       "blocked": []
     },
     {
+      "slug": "2669bd1c252c",
+      "title": "ollama v0.40.26 发布",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 750,
+      "excerpt": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855) Faster streaming of long responses through the OpenAI-compatible Responses API (#20733) /v1/chat/completions no longer returns an error when an earlier tool call has empty arguments (#20595) Fixed the macOS install script failing to launch Ollama on some systems (#16640) Clearer docs on cloud model authentication (#20763) New Contributors @BeauDevCode made their first…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实践性内容，有实测数据或有复现步骤"
+      },
+      "blocked": []
+    },
+    {
       "slug": "2e399788eabf",
       "title": "微软还在认真开发这个小巧的命令行编辑器：Edit 2.1 发布",
       "category": "local",
@@ -527,6 +794,48 @@
       "domain": "appinn.com",
       "hard": [],
       "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "78582d350ba4",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "category": "local",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 210,
+      "excerpt": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1081 # Comments: 381",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "semafor.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "310d2a6b01fe",
+      "title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
+      "category": "local",
+      "subcategory": "quantize",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1719,
+      "excerpt": "Quantized self-speculative decoding accelerates Mixture-of-Experts (MoE) language models by drafting with low-bit routed experts and verifying in parallel with full-precision weights, yet low-bit quantization sharply degrades mean accepted length $E[τ]$. Through a layer- and component-level diagnostic study on Granite-3.1-3B-A800M-Instruct, we show that after sharing target KV caches, roughly 90% of the remaining acceptance gap comes from numerical expert output error rather than routing mismatch, while severe cross-prompt expert shift (Top-12 Jaccard 0.46) limits static offline mixed-precisi…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
       "agent": null,
       "blocked": []
     },
