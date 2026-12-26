@@ -1,6 +1,6 @@
 {
   "day": "2026-12-26",
-  "reviewedAt": "2026-12-25T17:20:53.771Z",
+  "reviewedAt": "2026-12-26T02:36:48.179Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
   "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
@@ -15,15 +15,14 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 24,
+  "total": 32,
   "blocked": [
+    "7256a38b39e9",
     "b2549331fa6e",
-    "cec45eea93b9",
-    "32aab193439a",
-    "dbc7d10cba60",
-    "f7137b7068eb"
+    "a09f29cc98d2",
+    "dbc7d10cba60"
   ],
-  "survivors": 19,
+  "survivors": 28,
   "items": [
     {
       "slug": "2dad9548efb0",
@@ -46,7 +45,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "文章提供了实测数据和技术对比，属于实践性内容。"
+        "reason": "内容涉及 Intel 显卡在 LLM 与 ComfyUI 上的进度与可用度，且包含实测表现和技术对比。"
       },
       "blocked": []
     },
@@ -71,7 +70,33 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "文章提供了实测数据和配置建议，属于实践性内容。"
+        "reason": "内容讨论双 7900XTX 的可玩性，提供了实测表现和技术分析。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "85d0fa4fd0f2",
+      "title": "sc117-labs/plinth",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "free",
+        "local",
+        "agent"
+      ],
+      "bodyChars": 10397,
+      "excerpt": "English · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) Plinth runs large language models on your own PC, and keeps them steady. Pick one and it tells you whether it will run, then downloads it, starts it and connects your apps. Free and open source, for Windows and Linux. Website · Release notes and SHA-256 · Report a problem Read the header, then decide What decides whether a model runs is written at the front of its file. Plinth reads only that part, compares it with your video memory, RAM and disk, and tells you whether the model will run an…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容介绍 Plinth 项目，提供了使用方法和技术细节。"
       },
       "blocked": []
     },
@@ -96,9 +121,35 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "文章提供了具体的场景搭建和镜头路线代码，属于实践性内容。"
+        "reason": "内容展示了一个使用 Blender 和 Claude Opus 5.6 创建的三维场景，提供了详细的技术信息。"
       },
       "blocked": []
+    },
+    {
+      "slug": "7256a38b39e9",
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 571,
+      "excerpt": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary. I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1. It is macOS 26+ only, as I wanted an editor with a great native feel. Free and open source. Let me know what you think and if there's a feature you think is missing.",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "HN 检索（独立开发与变现）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容介绍了一款 macOS 文本编辑器 Kiri，虽然提供了一些功能信息，但没有实测数据或详细的技术分析。"
+      },
+      "blocked": [
+        "模型复核不通过（内容介绍了一款 macOS 文本编辑器 Kiri，虽然提供了一些功能信息，但没有实测数据或详细的技术分析。）"
+      ]
     },
     {
       "slug": "b2549331fa6e",
@@ -120,10 +171,36 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "文章没有提供实测数据或步骤，主要是理论介绍。"
+        "reason": "内容介绍了一种训练免费的场景编辑方法 WorldShop，虽然提供了一些技术细节，但没有实测数据或详细的技术分析。"
       },
       "blocked": [
-        "模型复核不通过（文章没有提供实测数据或步骤，主要是理论介绍。）"
+        "模型复核不通过（内容介绍了一种训练免费的场景编辑方法 WorldShop，虽然提供了一些技术细节，但没有实测数据或详细的技术分析。）"
+      ]
+    },
+    {
+      "slug": "a09f29cc98d2",
+      "title": "📡 AI日报 12/26 | AI“智力兼并”与办公效率悖论、英伟达开源nano-code2video、日本NEDO选中Sakana AI、Altman呼吁加强联邦监管",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "agent",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 1588,
+      "excerpt": "AI 日报 · 2026-12-26 1. 虎嗅：AI 算力竞赛延伸至“智力资产”，资本争夺从土地转向算力与模型 2026 年三季度微软、Alphabet、亚马逊、Meta 四家资本开支合计约 2,087 亿美元 （同比 +84.2%）；腾讯三季度资本开支 814.33 亿元 （同比约 +527%），豆包大模型日均 Token 调用量已突破 400 万亿 。 文章提出“智力兼并”：AI 把分散在劳动者身上的知识、经验与判断转化为少数企业持有的模型资产，能力平权的同时可能伴随议价权与财富集中；并援引研究称客服引入生成式 AI 后人均每小时解题数 +15%，美国 22–25 岁受 AI 影响较大职业的就业规模低约 19%。 来源：虎嗅网 2026-12-26 00:14 CST 2. 财联社：AI 办公的“效率悖论”——活干得更快，下班未必更早 ActivTrak 分析 467 家企业 9,140 名知识型员工（4/1–9/25）：不用生成式 AI 的员工首末办公记录间隔平均约 7 小时 35 分，AI 用户为 8 小时 25 分至 9 小时 5 分（长约 50–90 分钟）；重度 AI 用户平均每次连续专注 37.8 分钟，比轻度用户的 48.2 分钟短约 22%。 按正常工时外口径，重度 AI 用户日均多工作约 18 分钟；不过另一项 NBER 随机对照实验（66 家企业 7,1…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有数据或步骤"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有数据或步骤）"
       ]
     },
     {
@@ -144,12 +221,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "文章没有提供实测数据或步骤，主要是理论介绍。"
+        "verdict": "pass",
+        "reason": "（无）"
       },
-      "blocked": [
-        "模型复核不通过（文章没有提供实测数据或步骤，主要是理论介绍。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "ec9b112be72b",
@@ -171,7 +246,31 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "文章提供了实验结果和数据分析，属于实践性内容。"
+        "reason": "（无）"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "80d77befba2d",
+      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 685,
+      "excerpt": "Sometimes I still have larger amounts of tokens left over before the reset of my subscription plan. Sometimes I come up with interesting and explorative projects I then implement. But sometimes I do not really have the time or motivation to come up with new projects, so I am looking for a useful way to use my tokens. I thought about running a looped agents which improve my knowledge vault(verification of notes against sources), check my existing projects for bugs; does explorative work in fields I am interested, look for dead code, update documentations. Do you have more interesting ideas? Ha…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hacker News Search",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "（无）"
       },
       "blocked": []
     },
@@ -195,12 +294,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "内容为项目介绍，没有实测数据或步骤。"
+        "verdict": "pass",
+        "reason": "（无）"
       },
-      "blocked": [
-        "模型复核不通过（内容为项目介绍，没有实测数据或步骤。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "dbc7d10cba60",
@@ -223,10 +320,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "内容为新闻转述，没有实测数据或步骤。"
+        "reason": "新闻转述，没有数据或步骤"
       },
       "blocked": [
-        "模型复核不通过（内容为新闻转述，没有实测数据或步骤。）"
+        "模型复核不通过（新闻转述，没有数据或步骤）"
       ]
     },
     {
@@ -248,13 +345,8 @@
       "domain": "qbitai.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "内容为新闻转述，没有实测数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（内容为新闻转述，没有实测数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "cad7234b1057",
@@ -275,10 +367,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": ""
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -300,10 +389,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": ""
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -325,10 +411,27 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": ""
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5c39e6a6a842",
+      "title": "AI Is an Anti-Tool",
+      "category": "tools",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 150,
+      "excerpt": "Article URL: https://jairajdevadiga.com/ai-is-an-anti-tool/ Comments URL: https://news.ycombinator.com/item?id=51050975 Points: 57 # Comments: 40",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "jairajdevadiga.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -367,6 +470,28 @@
       "quality": 9,
       "practical": 4,
       "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9ab92d672604",
+      "title": "RTX 3090 单/双卡跑 Qwen4-35B-A3B 69组实测：-lzm反杀、211 tok/s内建MTP、256K显存与 SGLang SM86 4处源码补丁排雷",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 8090,
+      "excerpt": "看论坛里大家测 Qwen4-35B-A3B 多数跑在 Strata、Seppia 或新版 5090/4090 上，针对老卡 RTX 3090 (Ampere SM86) 尤其是 双卡 NVLink + NCCL 和 SGLang 强开 的系统实测还不多。这两天拿自家的双 3090 机器一口气跑了 69 组隔离实测 （单卡 54 组严格 CUDA_VISIBLE_DEVICES=0 隔离，双卡 15 组含 SGLang 对比），结果里好几个反直觉发现，外加一套折腾半天才打通的 SGLang SM86 4 处源码补丁（以及一个必须提前避开的大坑），一并摊开供大家参考。 一、测试平台与编译参数 硬件 ：Core Ultra 7 270K Plus (24T) / 96 GB DDR5 / 2x 450W RTX 3090 24GB（4-Link NV4 NVLink 桥） 环境 ：Ubuntu Linux / CUDA 13.3 / 全程 1Hz nvidia-smi 记录功耗、温度与副卡占用 llama.cpp ： v1.2.0 ( commit 7b923e6 )，本机原生打开 SM86 + 全量化 FA + NCCL 编译（ ldd 确认链接 libnccl.so.2 ）： -DGGML_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=86 -DGGML_C…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
@@ -414,6 +539,27 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "bf61a5a759c1",
+      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+      "category": "hardware",
+      "subcategory": "build",
+      "tags": [
+        "lowspec"
+      ],
+      "bodyChars": 9698,
+      "excerpt": "Leo Leo serves DeepSeek-V4.1-Flash-1214 on two Mac Studio M5 Ultra (64-core GPU) connected by Thunderbolt 5 RDMA. It is a tensor-parallel inference server written in Rust on MLX , with its own Metal kernels, speculative decoding and an OpenAI-compatible HTTP API for text and images. It supports this model on this hardware and nothing else. There are no prebuilt binaries: you build it from source. Performance Measured on two Mac Studio M5 Ultra, each with a 64-core GPU and 256 GB of memory, on macOS 27.3 with the system settings below and no power limit. Decode is measured with thinking on, te…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "HN 检索（本地推理生态）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
       "agent": null,
       "blocked": []
     },
@@ -499,6 +645,26 @@
       "domain": "github.com",
       "hard": [],
       "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1dde4cb3cc0d",
+      "title": "Strata v0.2.44 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [],
+      "bodyChars": 19075,
+      "excerpt": "Strata 0.2.44 Run powerful AI on your own computer. Chat, code and work with images, locally. Strata 0.2.44 (engine 0.1.96 ) delivers a 4-vendor performance and reliability upgrade for Mistral 5 Nano ( NemoChonk-Nano-95B-A7B ) GSQ-RCO GGUFs across NVIDIA, AMD, Intel Arc, and Apple Silicon — measured out of the box on 9 real-silicon GPUs with zero environment variables and 100% lossless output parity . Everyday sampled chat ( T=1.0 , the official Mistral 5 default) now runs with 100% lossless speculative drafting ( DMTP-5 ) enabled by default across all four GPU vendors , boosting real-world c…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
         "标题未翻译"
       ],
       "agent": null,
