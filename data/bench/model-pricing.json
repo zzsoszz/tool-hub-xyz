@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2026-12-25T17:20:16.187Z",
+  "collectedAt": "2026-12-26T02:36:10.030Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -135,8 +135,8 @@
           "id": "deepseek/deepseek-v4.1-flash-1214",
           "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
           "context": 1048576,
-          "promptPerMillion": 0.013000000000000001,
-          "completionPerMillion": 0.21,
+          "promptPerMillion": 0.02,
+          "completionPerMillion": 0.09999999999999999,
           "free": false,
           "created": 1797250980
         },
@@ -145,8 +145,8 @@
           "id": "~deepseek/deepseek-flash-latest",
           "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
           "context": 1048576,
-          "promptPerMillion": 0.013000000000000001,
-          "completionPerMillion": 0.21,
+          "promptPerMillion": 0.02,
+          "completionPerMillion": 0.09999999999999999,
           "free": false,
           "created": 1789399150
         },
@@ -195,8 +195,8 @@
           "id": "deepseek/deepseek-v4.1-flash-1214:batch",
           "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
           "context": 1048576,
-          "promptPerMillion": 0.027,
-          "completionPerMillion": 0.159,
+          "promptPerMillion": 0.026000000000000002,
+          "completionPerMillion": 0.151,
           "free": false,
           "created": 1797250980
         },
@@ -301,6 +301,16 @@
           "created": 1734158152
         },
         {
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+          "id": "deepseek/deepseek-v4.1-flash-1017",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+          "context": 1048576,
+          "promptPerMillion": 0.04,
+          "completionPerMillion": 0.3,
+          "free": false,
+          "created": 1792225624
+        },
+        {
           "name": "Mistral: Mistral 5 Nano",
           "id": "mistralai/mistral-5-nano",
           "url": "https://openrouter.ai/mistralai/mistral-5-nano",
@@ -311,16 +321,6 @@
           "created": 1797522689
         },
         {
-          "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-          "id": "deepseek/deepseek-v4.1-flash-1017",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-          "context": 1048576,
-          "promptPerMillion": 0.045,
-          "completionPerMillion": 0.25,
-          "free": false,
-          "created": 1792225624
-        },
-        {
           "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
           "id": "deepseek/deepseek-v4-flash-0731:batch",
           "url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731:batch",
@@ -329,6 +329,16 @@
           "completionPerMillion": 0.144,
           "free": false,
           "created": 1785478908
+        },
+        {
+          "name": "DeepSeek: DeepSeek V4.1 Flash",
+          "id": "deepseek/deepseek-v4.1-flash",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+          "context": 1048576,
+          "promptPerMillion": 0.049999999999999996,
+          "completionPerMillion": 0.24,
+          "free": false,
+          "created": 1789021285
         },
         {
           "name": "DeepSeek: DeepSeek V4.1 Flash (batch)",
@@ -399,16 +409,6 @@
           "completionPerMillion": 0.18,
           "free": false,
           "created": 1785606009
-        },
-        {
-          "name": "DeepSeek: DeepSeek V4 Flash 0731",
-          "id": "deepseek/deepseek-v4-flash-0731",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
-          "context": 1048576,
-          "promptPerMillion": 0.06,
-          "completionPerMillion": 0.18,
-          "free": false,
-          "created": 1785478908
         }
       ]
     }
@@ -421,8 +421,8 @@
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "b21f77c88bb4956c77e02ae98a153bd2a6a7c0759fa5e61a84d5e254a6069c75",
-      "bytes": 985110
+      "sha256": "90c04f2e609efe00a04d0e277114f39e7b696798996bb9d1da9b32f309ff219d",
+      "bytes": 985839
     }
   ]
 }
