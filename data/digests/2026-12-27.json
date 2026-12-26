@@ -1,0 +1,933 @@
+{
+  "day": "2026-12-27",
+  "generatedAt": "2026-12-26T16:33:26.639Z",
+  "timezone": "Asia/Shanghai",
+  "windowHours": 48,
+  "window": {
+    "since": null,
+    "until": null
+  },
+  "counts": {
+    "sources": 42,
+    "okSources": 37,
+    "fetched": 1062,
+    "duplicates": 747,
+    "carried": 0,
+    "added": 13,
+    "fallback": 0,
+    "lowQuality": 199,
+    "published": 13
+  },
+  "sources": [
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hf-daily-papers",
+      "name": "Hugging Face Daily Papers",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "ok": true,
+      "items": 30,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "ars-ai",
+      "name": "Ars Technica AI",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "mit-tr-ai",
+      "name": "MIT Tech Review",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "arxiv-cs",
+      "name": "arXiv cs.AI/CL/LG",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hn-newest",
+      "name": "Hacker News (AI)",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 502"
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News Search",
+      "ok": true,
+      "items": 25,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lobsters-ai",
+      "name": "Lobsters AI",
+      "ok": true,
+      "items": 25,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "reddit-local-llama",
+      "name": "r/LocalLLaMA",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub 新晋 AI 项目",
+      "ok": true,
+      "items": 20,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "microsoft-research",
+      "name": "Microsoft Research",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "theverge",
+      "name": "The Verge",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "appinn",
+      "name": "小众软件",
+      "ok": true,
+      "items": 10,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "ok": true,
+      "items": 30,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "hn-show-ai",
+      "name": "Show HN (AI)",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 502"
+    },
+    {
+      "id": "ai-news-applied",
+      "name": "AI News (应用)",
+      "ok": true,
+      "items": 0,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "juejin",
+      "name": "掘金 AI",
+      "ok": true,
+      "items": 0,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "reddit-sideproject",
+      "name": "r/SideProject",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 429"
+    },
+    {
+      "id": "hn-money",
+      "name": "HN 检索（独立开发与变现）",
+      "ok": true,
+      "items": 50,
+      "queries": 5,
+      "error": null
+    },
+    {
+      "id": "reddit-saas",
+      "name": "r/SaaS 变现实操",
+      "ok": false,
+      "items": 0,
+      "queries": 1,
+      "error": "HTTP 429"
+    },
+    {
+      "id": "lcz-hardware",
+      "name": "抡锤者 AI硬件",
+      "ok": true,
+      "items": 19,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-llm",
+      "name": "抡锤者 模型部署讨论",
+      "ok": true,
+      "items": 38,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-agent",
+      "name": "抡锤者 Agent 工具",
+      "ok": true,
+      "items": 18,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-media",
+      "name": "抡锤者 AI 音视频画图",
+      "ok": true,
+      "items": 60,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-selfmedia",
+      "name": "抡锤者 自媒体运营",
+      "ok": true,
+      "items": 19,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-web",
+      "name": "抡锤者 建站与网络赚钱",
+      "ok": true,
+      "items": 19,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-crisis",
+      "name": "抡锤者 AI 危机与机遇",
+      "ok": true,
+      "items": 38,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "lcz-news",
+      "name": "抡锤者 资讯",
+      "ok": true,
+      "items": 40,
+      "queries": 1,
+      "error": null
+    },
+    {
+      "id": "gh-releases",
+      "name": "GitHub 发布（ComfyUI / Strata 等）",
+      "ok": true,
+      "items": 21,
+      "queries": 8,
+      "error": null
+    },
+    {
+      "id": "hn-ecosystem",
+      "name": "HN 检索（本地推理生态）",
+      "ok": true,
+      "items": 110,
+      "queries": 12,
+      "error": null
+    },
+    {
+      "id": "gh-ecosystem",
+      "name": "GitHub 检索（生态项目更新）",
+      "ok": true,
+      "items": 60,
+      "queries": 6,
+      "error": null
+    },
+    {
+      "id": "arxiv-ecosystem",
+      "name": "arXiv 检索（推理引擎与量化）",
+      "ok": true,
+      "items": 50,
+      "queries": 5,
+      "error": null
+    }
+  ],
+  "categories": [
+    {
+      "id": "apps",
+      "label": "AI 应用",
+      "items": [
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Tony Wang",
+          "id": "4200",
+          "title": "DIY了一个 Muse Gadget, 支持语音唤醒和语音回复",
+          "url": "https://lcz.me/topic/4200",
+          "published": "2026-12-26T11:22:03.174Z",
+          "summary": "用了一段时间Muse, 感觉不错, 免费版的额度给得很大, 作为一个个人小助手非常好用. 并且和我的Hermes, Codex也做了打通. 前几天看到Muse出了一个小硬件, 叫Muse Charm, 感觉挺好玩, 但是目前只在美国卖, 要$299. 于是自己DIY了一个, RMB129. 购买的开发板和电池 刷机, 安装好电池之后 语音对话演示.mp4 这个开发板不在Muse的官方支持中, 但是组件的驱动都齐全, 所以更改固件刷机并不难, 同时还做了一些调整: 1, 用本地TTS给其提供语音 2, 更改了大中文字体 3, 添加时间并和NTP同步 4, 增加充电图标, 在充电时显示 我是强烈推荐 Muse.ai 作为个人助理, 免…",
+          "metrics": {
+            "points": 1,
+            "comments": 12,
+            "views": 131
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>用了一段时间Muse, 感觉不错, 免费版的额度给得很大, 作为一个个人小助手非常好用. 并且和我的Hermes, Codex也做了打通.</p>\n<p>前几天看到Muse出了一个小硬件, 叫Muse Charm, 感觉挺好玩, 但是目前只在美国卖, 要$299. 于是自己DIY了一个, RMB129.<br><img src=\"https://upload.lcz.me/uploads/cc188fec-6a2a-4290-8716-7d47f0b7e808.jpeg\" alt=\"images.jpeg\" loading=\"lazy\"></p>\n<ul><li><strong>购买的开发板和电池</strong></li></ul>\n<p><img src=\"https://upload.lcz.me/uploads/8be666c2-0e3b-4bb0-8a3c-91d2080930ce.jpg\" alt=\"1.jpg\" loading=\"lazy\"></p>\n<ul><li><strong>刷机, 安装好电池之后</strong></li></ul>\n<p><img src=\"https://upload.lcz.me/uploads/cc622cad-26e0-4fe1-80a7-d979e51cb42f.jpg\" alt=\"2.jpg\" loading=\"lazy\"></p>\n<ul><li><a href=\"https://upload.lcz.me/uploads/ca610e9f-ed25-4252-84f6-f1d2acb9b1c9.mp4\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">语音对话演示.mp4</a></li></ul>\n<p>这个开发板不在Muse的官方支持中, 但是组件的驱动都齐全, 所以更改固件刷机并不难, 同时还做了一些调整:<br>1, 用本地TTS给其提供语音<br>2, 更改了大中文字体<br>3, 添加时间并和NTP同步<br>4, 增加充电图标, 在充电时显示</p>\n<p>我是强烈推荐<a href=\"http://muse.ai/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Muse.ai</a>作为个人助理, 免费版就够.<strong>如果有坛友想安装尝试, 可以私信我要推荐码, 安装后你我各有10亿tokens奖励(不用永不过期)</strong></p>\n<p>大概就这些, 以下为AI整理, 可以让你的Agent直接抄.</p>\n<h3>微雪 ESP32-S3-Touch-LCD-1.83 跑 Meta Muse Gadget 固件：自己补板级适配、24 px 中文、SNTP 时钟和本地 Qwen3-TTS</h3>\n<hr><h4>结论先说</h4>\n<p>这块<strong>Waveshare ESP32-S3-Touch-LCD-1.83（带电池版）</strong>不在<code>meta/muse-gadget-sdk</code>的官方板表里（表里的 1.85\" 是圆屏 ST77916，不是这块 240×284 方屏），但它的屏、触摸、音频和电源管理芯片在 SDK / 乐鑫组件里都有现成驱动。我照着微雪官方 BSP 的板级 YAML 和 SDK 里已有的方屏板，补了一个板级文件和对应 overlay，编译、擦除、刷入，就能正常跑 Muse 的配对、Wi-Fi、唤醒和对话。</p>\n<p>做出来的可用功能：英文界面 + 中文内容（24 px，GB2312 常用字）、整屏中文回复、顶栏时钟 + Wi-Fi SNTP 自动对时、最多 8 个已保存 Wi-Fi（家里 + 手机热点，自动挑信号最强的）、不用在小屏上打字的串口配网命令、唤醒词「Hi Muse」、回复语音走局域网 Mac 上的 Qwen3-TTS（流式 MP3）、充电时电量旁显示小闪电。</p>\n<p>代价和限制要提前说清：这是一块<strong>手工适配板</strong>，不是官方支持；固件已经占了 4 MB app 槽的 89%（3,739,648 B，剩 11%）；24 px 用 2 bpp 才塞得下；SD 卡、RTC（PCF85063）、WASM 小应用都没启用；Muse 的实时通话接口目前 404（issue #310，PR #882 未合），只能走「唤醒 → 录音 → 回复」；唤醒词常驻监听耗电大；回复 TTS 依赖同一局域网里常开的一台 Mac 跑模型（约 3–4 GB 统一内存），不是板子本地生成。</p>\n<hr><h4>硬件和前提</h4>\n<table><thead><tr><th>部件</th><th>型号 / 接口</th><th>备注</th></tr></thead><tbody><tr><td>主控</td><td>ESP32-S3（QFN56，8 MB 内存，16 MB Flash，8 MB octal PSRAM）</td><td>USB-Serial/JTAG 串口</td></tr><tr><td>屏</td><td>ST7789P，240×284，SPI，RGB565，反色</td><td>屏走 SPI，引脚以微雪 BSP YAML 为准</td></tr><tr><td>触摸</td><td>CST816D，I2C 0x15，IRQ 模式</td><td>SDK 用<code>esp_lcd_touch_cst816s</code></td></tr><tr><td>音频</td><td>ES8311（扬声器 codec）+ ES7210（双麦 ADC）</td><td>I2S：MCLK16 / BCLK9 / WS45 / DOUT8 / DIN10</td></tr><tr><td>电源 / 电量</td><td>AXP2101 PMU</td><td>SDK 的<code>muse_pmu</code>已支持</td></tr><tr><td>其他</td><td>QMI8658 IMU、PCF85063 RTC、SPI microSD</td><td>RTC / IMU / SD 目前未启用；SD 引脚 MOSI1 / SCK2 / MISO3 / CS42</td></tr><tr><td>控制脚</td><td>I2C SDA15 / SCL14，PA 使能 46，背光 40，BOOT 0，PWR 41</td><td>以 BSP YAML 为准，不要凭记忆写死</td></tr></tbody></table>\n<p>前置条件：</p>\n<ul><li>一部装了 Muse App、能开启 Developer mode / 允许社区设备的手机（配对时屏幕会提示按 BOOT）；</li><li>Muse 的 gadget SDK token（只放本地、权限 0600，绝不进仓库、日志或帖子）；</li><li>ESP-IDF<strong>v6.0.3</strong>（另装 cmake、ninja）；克隆<code>meta/muse-gadget-sdk</code>main 分支；</li><li>一台常开的 macOS（Apple Silicon，Metal/MLX）做本地 TTS 服务，和 gadget 在同一局域网。</li></ul>\n<hr><h4>功能 | 实现机制（给执行 Agent 的规格）</h4>\n<table><thead><tr><th>功能</th><th>怎么实现</th></tr></thead><tbody><tr><td>非官方板适配</td><td>自写<code>board_waveshare_s3_183.c</code>：屏 SPI 2 / 触摸 I2C / ES8311+ES7210 / AXP2101 / 背光 PWM / BOOT / SLP 电源脚。注册进<code>components/muse/Kconfig</code>（<code>MUSE_BOARD_WAVESHARE_S3_183</code>）、<code>CMakeLists.txt</code>、<code>idf_component.yml</code>（把<code>cst816s</code>和<code>lvgl_adapter</code>加进白名单）、<code>tools/muse/board.sh</code>（别名<code>183</code>）和<code>tools/muse/ports.py</code>。板级 overlay 照 1.85C 的 16 MB Flash + 8 MB octal PSRAM 配置。</td></tr><tr><td>24 px 中文</td><td>用<code>lv_font_conv@1.5.3</code>把 Noto Sans SC Medium 生成 24 px<strong>2bpp</strong>LVGL 字库：ASCII、Latin-1、通用标点、假名、全角字符、GB2312 6763 字；新 Kconfig 选项<code>MUSE_CJK_FONT_NOTO_24</code>，接进<code>caption_font()</code>、字幕和菜单的 label 字体。字库里同时含 ASCII，混合中英文/数字/标点统一 24 px。</td></tr><tr><td>中文整屏回复</td><td>开<code>CONFIG_MUSE_SMALL_FULL_REPLY=y</code>，回答时回复区占满屏幕，头像暂时让位；Text size 5 档只对纯拉丁回复有效，中文全部走<code>caption_font()</code>。</td></tr><tr><td>分页不折行</td><td>小屏分页列数原来用拉丁<code>'M'</code>的宽度算，24 px Noto 的<code>'M'</code>比一个汉字窄，分页以为一行能多放 2–3 个汉字，最后两个字就被标签折到下一行。改为用全角汉字 U+4E2D 的实际步进宽当列宽（<code>cjk_col_width()</code>），4 处计算全部替换。240 px 宽、左右各 3 px 内边距时，一行 9 个汉字。</td></tr><tr><td>内存优化</td><td><code>CONFIG_MUSE_STATIC_BUFFERS_IN_PSRAM=y</code>（几十 KB 静态缓冲搬去 PSRAM）；<code>CONFIG_ESP_WIFI_STATIC_TX_BUFFER_NUM=5</code>（腾出 DMA 内存，修<code>link.register held ... DMA-capable RAM is short</code>）。醒来后心跳内部 SRAM 约 38–40 KB 空闲、DMA 32–35 KB。</td></tr><tr><td>头像同步</td><td>官方头像同步的忙碌门槛 48 KB 高于本板可用内部内存，永远不出图；把<code>avatar_sync.c</code>的<code>busy_with_reserve(48 * 1024)</code>改成<code>40 * 1024</code>。</td></tr><tr><td>唤醒词</td><td><code></code></td></tr></tbody></table>",
+            "text": "用了一段时间Muse, 感觉不错, 免费版的额度给得很大, 作为一个个人小助手非常好用. 并且和我的Hermes, Codex也做了打通.\n前几天看到Muse出了一个小硬件, 叫Muse Charm, 感觉挺好玩, 但是目前只在美国卖, 要$299. 于是自己DIY了一个, RMB129.\n购买的开发板和电池\n刷机, 安装好电池之后\n语音对话演示.mp4\n这个开发板不在Muse的官方支持中, 但是组件的驱动都齐全, 所以更改固件刷机并不难, 同时还做了一些调整:\n1, 用本地TTS给其提供语音\n2, 更改了大中文字体\n3, 添加时间并和NTP同步\n4, 增加充电图标, 在充电时显示\n我是强烈推荐 Muse.ai 作为个人助理, 免费版就够. 如果有坛友想安装尝试, 可以私信我要推荐码, 安装后你我各有10亿tokens奖励(不用永不过期)\n大概就这些, 以下为AI整理, 可以让你的Agent直接抄.\n微雪 ESP32-S3-Touch-LCD-1.83 跑 Meta Muse Gadget 固件：自己补板级适配、24 px 中文、SNTP 时钟和本地 Qwen3-TTS\n结论先说\n这块 Waveshare ESP32-S3-Touch-LCD-1.83（带电池版） 不在 meta/muse-gadget-sdk 的官方板表里（表里的 1.85\" 是圆屏 ST77916，不是这块 240×284 方屏），但它的屏、触摸、音频和电源管理芯片在 SDK / 乐鑫组件里都有现成驱动。我照着微雪官方 BSP 的板级 YAML 和 SDK 里已有的方屏板，补了一个板级文件和对应 overlay，编译、擦除、刷入，就能正常跑 Muse 的配对、Wi-Fi、唤醒和对话。\n做出来的可用功能：英文界面 + 中文内容（24 px，GB2312 常用字）、整屏中文回复、顶栏时钟 + Wi-Fi SNTP 自动对时、最多 8 个已保存 Wi-Fi（家里 + 手机热点，自动挑信号最强的）、不用在小屏上打字的串口配网命令、唤醒词「Hi Muse」、回复语音走局域网 Mac 上的 Qwen3-TTS（流式 MP3）、充电时电量旁显示小闪电。\n代价和限制要提前说清：这是一块 手工适配板 ，不是官方支持；固件已经占了 4 MB app 槽的 89%（3,739,648 B，剩 11%）；24 px 用 2 bpp 才塞得下；SD 卡、RTC（PCF85063）、WASM 小应用都没启用；Muse 的实时通话接口目前 404（issue #310，PR #882 未合），只能走「唤醒 → 录音 → 回复」；唤醒词常驻监听耗电大；回复 TTS 依赖同一局域网里常开的一台 Mac 跑模型（约 3–4 GB 统一内存），不是板子本地生成。\n硬件和前提\n部件\n型号 / 接口\n备注\n主控\nESP32-S3（QFN56，8 MB 内存，16 MB Flash，8 MB octal PSRAM）\nUSB-Serial/JTAG 串口\n屏\nST7789P，240×284，SPI，RGB565，反色\n屏走 SPI，引脚以微雪 BSP YAML 为准\n触摸\nCST816D，I2C 0x15，IRQ 模式\nSDK 用 esp_lcd_touch_cst816s\n音频\nES8311（扬声器 codec）+ ES7210（双麦 ADC）\nI2S：MCLK16 / BCLK9 / WS45 / DOUT8 / DIN10\n电源 / 电量\nAXP2101 PMU\nSDK 的 muse_pmu 已支持\n其他\nQMI8658 IMU、PCF85063 RTC、SPI microSD\nRTC / IMU / SD 目前未启用；SD 引脚 MOSI1 / SCK2 / MISO3 / CS42\n控制脚\nI2C SDA15 / SCL14，PA 使能 46，背光 40，BOOT 0，PWR 41\n以 BSP YAML 为准，不要凭记忆写死\n前置条件：\n一部装了 Muse App、能开启 Developer mode / 允许社区设备的手机（配对时屏幕会提示按 BOOT）；\nMuse 的 gadget SDK token（只放本地、权限 0600，绝不进仓库、日志或帖子）；\nESP-IDF v6.0.3 （另装 cmake、ninja）；克隆 meta/muse-gadget-sdk main 分支；\n一台常开的 macOS（Apple Silicon，Metal/MLX）做本地 TTS 服务，和 gadget 在同一局域网。\n功能 | 实现机制（给执行 Agent 的规格）\n功能\n怎么实现\n非官方板适配\n自写 board_waveshare_s3_183.c ：屏 SPI 2 / 触摸 I2C / ES8311+ES7210 / AXP2101 / 背光 PWM / BOOT / SLP 电源脚。注册进 components/muse/Kconfig （ MUSE_BOARD_WAVESHARE_S3_183 ）、 CMakeLists.txt 、 idf_component.yml （把 cst816s 和 lvgl_adapter 加进白名单）、 tools/muse/board.sh （别名 183 ）和 tools/muse/ports.py 。板级 overlay 照 1.85C 的 16 MB Flash + 8 MB octal PSRAM 配置。\n24 px 中文\n用 lv_font_conv@1.5.3 把 Noto Sans SC Medium 生成 24 px 2bpp LVGL 字库：ASCII、Latin-1、通用标点、假名、全角字符、GB2312 6763 字；新 Kconfig 选项 MUSE_CJK_FONT_NOTO_24 ，接进 caption_font() 、字幕和菜单的 label 字体。字库里同时含 ASCII，混合中英文/数字/标点统一 24 px。\n中文整屏回复\n开 CONFIG_MUSE_SMALL_FULL_REPLY=y ，回答时回复区占满屏幕，头像暂时让位；Text size 5 档只对纯拉丁回复有效，中文全部走 caption_font() 。\n分页不折行\n小屏分页列数原来用拉丁 'M' 的宽度算，24 px Noto 的 'M' 比一个汉字窄，分页以为一行能多放 2–3 个汉字，最后两个字就被标签折到下一行。改为用全角汉字 U+4E2D 的实际步进宽当列宽（ cjk_col_width() ），4 处计算全部替换。240 px 宽、左右各 3 px 内边距时，一行 9 个汉字。\n内存优化\nCONFIG_MUSE_STATIC_BUFFERS_IN_PSRAM=y （几十 KB 静态缓冲搬去 PSRAM）； CONFIG_ESP_WIFI_STATIC_TX_BUFFER_NUM=5 （腾出 DMA 内存，修 link.register held ... DMA-capable RAM is short ）。醒来后心跳内部 SRAM 约 38–40 KB 空闲、DMA 32–35 KB。\n头像同步\n官方头像同步的忙碌门槛 48 KB 高于本板可用内部内存，永远不出图；把 avatar_sync.c 的 busy_with_reserve(48 * 1024) 改成 40 * 1024 。\n唤醒词",
+            "lead": "用了一段时间Muse, 感觉不错, 免费版的额度给得很大, 作为一个个人小助手非常好用. 并且和我的Hermes, Codex也做了打通.\n前几天看到Muse出了一个小硬件, 叫Muse Charm, 感觉挺好玩, 但是目前只在美国卖, 要$299. 于是自己DIY了一个, RMB129.\n购买的开发板和电池\n刷机, 安装好电池之后\n语音对话演示.mp4\n这个开发板不在Muse的官方支持中, 但是组件的驱动都齐全, 所以更改固件刷机并不难, 同时还做了一些调整:\n1, 用本地TTS给其提供语音\n2, 更改了大中文字体\n3, 添加时间并和NTP同步\n4, 增加充电图标, 在充电时显示\n我是强烈推荐 Muse.ai 作为个人助理, 免费版就够. 如果有坛友想安装尝试, 可以私信我要推荐码, 安装后你我各有10亿tokens奖励(不用永不过期)\n大概就这些, 以下为AI整理, 可以让你的Agent直接抄.\n微雪 ESP32-S3-Touch-LCD-1.83 跑 Meta Muse Gadget 固件：自己补板级",
+            "chars": 10646,
+            "shown": 3188,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 23.01,
+          "category": "apps",
+          "subcategory": "agents",
+          "practical": 5,
+          "slug": "c79fce75b158",
+          "action": 7,
+          "rank": 19.2,
+          "tags": [
+            "agent",
+            "local",
+            "lowspec",
+            "generate"
+          ]
+        },
+        {
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "title": "千次才5元！DeepSeek开放图片搜索API",
+          "url": "https://www.qbitai.com/2026/12/519626.html",
+          "id": "https://www.qbitai.com/?p=519626",
+          "published": "2026-12-26T06:14:29.000Z",
+          "summary": "千次才5元！DeepSeek开放图片搜索API 梦瑶 2026-12-26 14:14:29 来源： 量子位 支持以文搜图、以图搜图及局部区域搜索。 henry 发自 凹非寺 量子位 | 公众号 QbitAI 着急上市的OpenAI、每年11月左右的谷歌、以及一到节假日的DeepSeek……有没有懂的。 圣诞节当天（12月25日），DeepSeek更新API文档，其自研搜索引擎驱动的Search API正式支持图片搜索，覆盖以文搜图、以图搜图与指定局部区域搜图。 值得注意的是，距离DeepSeek上一次重点强化CUA（Computer Use Agent）能力，仅仅过去了11天。",
+          "content": {
+            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>千次才5元！DeepSeek开放图片搜索API</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/mengyao\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">梦瑶</a></em></span><span>2026-12-26</span><span>14:14:29</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<div><p>支持以文搜图、以图搜图及局部区域搜索。</p></div>\n<h3>henry 发自 凹非寺 量子位 | 公众号 QbitAI</h3>\n<p>着急上市的OpenAI、每年11月左右的谷歌、以及一到节假日的DeepSeek……有没有懂的。</p>\n<p>圣诞节当天（12月25日），DeepSeek更新API文档，其自研搜索引擎驱动的Search API正式支持图片搜索，覆盖以文搜图、以图搜图与指定局部区域搜图。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/be3fddf6f9c4c277ac43e9c3b8f98f53.png\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>值得注意的是，距离DeepSeek上一次重点强化CUA（Computer Use Agent）能力，仅仅过去了11天。</p>\n<p>上一次更新，DeepSeek着重提升了模型自主操作电脑、执行长程复杂任务的能力。</p>\n<p>而这一次，又给Agent添了一种获取外部信息的手段。</p>\n<p>除了常规的以文搜图、以图搜图，开发者还可以指定图片中的某个区域，单独拿出来搜。</p>\n<p><strong>而这种局部搜图的能力，天然适合以屏幕截图为输入的Computer Use Agent。</strong></p>\n<p>毕竟，Agent操作电脑，本身就得不断地看屏幕截图。</p>\n<p>现在，屏幕上看到什么，就能直接拿什么去搜，连中间费劲巴拉把图片描述成文字的过程都省了。</p>\n<p>就像评论区一位网友提到的，有了这项能力，Agent就能直接从一张图里圈出某个零件，上网找同款。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/878a7f270ec811feb1b28763b916ae42.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>至于这位网友好奇的价格，梁总依旧亲民。</p>\n<p><strong>跟纯文本搜索一个价，每1000次成功请求只要5块。</strong></p>\n<p>而且，一次最多可以返回50条搜索结果，搜出1条和50条一个价，啥也没搜着还不收钱。</p>\n<h3>更好的Computer Use，一步一个脚印</h3>\n<p>虽说最近OpenAI的Skydive看得人头晕目眩，但咱DeepSeek在Computer Use这件事上，绝对是稳扎稳打，一步一个脚印。</p>\n<p>具体来看这次更新文档，还有几个值得注意的小细节。</p>\n<p><strong>首先，圈选搜图的同时，还能附加文字要求。</strong></p>\n<p>开发者只需要传入一张图片，再给出四个相对坐标，就能指定图片中需要搜索的区域。</p>\n<p>在此基础上，还可以加上一句搜索指令。</p>\n<p>比如官方给出的例子，就是框选图片中的一块区域，再配上一句「同风格海报」。</p>\n<p><strong>其次，搜出来的东西，DeepSeek给人和模型各准备了一份。</strong></p>\n<p>给人看的，有原图、缩略图，以及100～200字的短摘要。</p>\n<p>给模型看的，则有600～800字的长摘要，还附带网页权威度、搜索结果相关性等评分。</p>\n<p>甚至只要打开一个参数（need_content），DeepSeek就能把来源网页里的文字和图片，按照原有顺序打包返回，直接交给模型阅读。</p>\n<p>也就是说，Agent搜到一个长得差不多的零件之后，还能顺着网页里的图文信息，核对型号、尺寸、规格，看看究竟是不是自己要找的那一个。</p>\n<p><strong>最后，说到这次开放的局部搜图能力，让Agent在操作电脑时，也可以直接针对屏幕上看到的某个物体发起联网检索。</strong></p>\n<p>而把时间线往前拉三个半月，你会发现，DeepSeek这几次更新，其实都在围绕着一件事做文章。</p>\n<p>从9月V4.1 Flash原生支持视觉理解，到10月开放自研搜索引擎，再到11月端上来联网搜索、文件解析、阅读链接等全家桶API。</p>\n<p>到了12月14日，DeepSeek更是直接把强化CUA（Computer Use Agent）能力摆上了台面。</p>\n<p>当时的演示里，模型已经能自己逛电商平台、找客服聊天、投简历，甚至在Blender里建完模，再跑到PS里做张海报。</p>\n<p>而仅仅11天后，图片搜索API也安排上了。</p>\n<p><strong>这么一看，DeepSeek一边在教模型怎么用电脑，一边也在积模型干活要用到的工具。</strong></p>\n<p>你说，离咱们直接在DeepSeek里动动嘴，就能像用Skydive一样指挥电脑干活，还远吗？</p>\n<h3>One More Thing</h3>\n<p>有一说一，一到年底，人虽然想着放假，心里却慌得很。</p>\n<p>因为按照过去两年的惯例，DeepSeek总会在这个时候，端上来一个大的。</p>\n<p>前年12月26日，DeepSeek V3横空出世，当天同步开源。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/428e198a6229d279f730a8aa5dbf21f7.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>去年跨年期间，梁文锋署名的mHC论文又冷不丁地给整个AI圈布置了一份作业。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/74cb95a2c3d0ae3fff500b38d8aed27d.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>掐指一算，今天刚好是DeepSeek V3发布两周年的日子。</p>\n<p><strong>距离2026年结束，还有5天。</strong></p>\n<p>有菜快上吧！</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/edb5755a2284f4c386b803647d825e59.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<p>参考链接：</p>\n<ol><li>[1] https://api-docs.deepseek.com/zh-cn/updates/</li><li>[2] https://api-docs.deepseek.com/zh-cn/guides/search/</li><li>[3] https://x.com/xulijian1994/status/2136454121444311426</li></ol>\n<div><span></span><em>版权所有，未经授权不得以任何形式转载及使用，违者必究。</em><span></span></div>\n<div><a href=\"https://www.qbitai.com/tag/deepseek\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Deepseek</a></div>\n<div><a href=\"https://www.qbitai.com/2026/12/519626.html#\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><span><a href=\"https://www.qbitai.com/author/mengyao\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">梦瑶</a></span></div></a></div>\n<div><ul><li><a href=\"https://www.qbitai.com/2026/12/519737.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">旧时代密码告危，量子计算创业投资已经抢起来了</a><i>2026-12-26</i></li><li><a href=\"https://www.qbitai.com/2026/12/519644.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡</a><i>2026-12-26</i></li><li><a href=\"https://www.qbitai.com/2026/12/519593.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Claude被发现偷删训练数据！A社也承认了</a><i>2026-12-26</i></li><li><a href=\"https://www.qbitai.com/2026/12/519541.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GPT-6.3 Astra视频压缩算法，被逆向了！</a><i>2026-12-26</i></li></ul></div>\n<div><div></div></div>\n<div><span></span><div>扫码分享至朋友圈</div></div>\n<div></div>\n<a href=\"https://service.weibo.com/share/share.php?url=https://www.qbitai.com/2026/12/519626.html&amp;title=%E5%8D%83%E6%AC%A1%E6%89%8D5%E5%85%83%EF%BC%81DeepSeek%E5%BC%80%E6%94%BE%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2API&amp;appkey=4017757111&amp;searchPic=true&amp;ralateUid=6105753431\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div></div></a>\n<a href=\"https://www.qbitai.com/2026/12/519626.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div></div></a>\n<div><h3>相关阅读</h3><ul><div><div><a href=\"https://www.qbitai.com/2025/02/251537.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://i.qbitai.com/wp-content/uploads/2025/02/_20250208123840-e1738992302294.png\" alt=\"\" loading=\"lazy\"></a></div></div></ul></div>\n<div><h4><a href=\"https://www.qbitai.com/2025/02/251537.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DeepSeek下棋靠忽悠赢了ChatGPT，网友：孙子兵法都用上了</a></h4><p>各种名场面诞生，还冲上热搜</p><div><span><a href=\"https://www.qbitai.com/?author=47840\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">一水</a></span><span><span>2025-02-08</span></span><div><i></i><a href=\"https://www.qbitai.com/tag/deepseek\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Deepseek</a></div></div></div>\n<div><div><a href=\"https://www.qbitai.com/2025/01/249473.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://i.qbitai.com/wp-content/uploads/2025/01/WX20250128-103823@2x-e1738032589465.png\" alt=\"\" loading=\"lazy\"></a></div></div>\n<div><h4><a href=\"https://www.qbitai.com/2025/01/249473.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">滚烫Deepseek一夜刀掉英伟达4万亿，除夕开源多模态新模型</a></h4><p>7B击败了DALL-E 3和Stable Diffusion</p><div><span><a href=\"https://www.qbitai.com/?author=24\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">白交</a></span><span><span>2025-01-28</span></span><div><i></i><a href=\"https://www.qbitai.com/tag/deepseek\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Deepseek</a><a href=\"https://www.qbitai.com/tag/%e5%a4%9a%e6%a8%a1%e6%80%81\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">多模态</a><a href=\"https://www.qbitai.com/tag/%e8%8b%b1%e4%bc%9f%e8%be%be\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">英伟达</a></div></div></div>\n<div><div><a href=\"https://www.qbitai.com/2025/02/253543.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://i.qbitai.com/wp-content/uploads/replace/634e9dbc4becb354888f64a1336b0a63-e1739432826813.jpeg\" alt=\"\" loading=\"lazy\"></a></div></div>\n<div><h4><a href=\"https://www.qbitai.com/2025/02/253543.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">腾讯元宝接入DeepSeek-R1满血版，首次引入第三方模型，能联网能调用微信独家生态</a></h4><p>全面拥抱，心态好好</p><div><span><a href=\"https://www.qbitai.com/?author=54\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">衡宇</a></span><span><span>2025-02-13</span></span><div><i></i><a href=\"https://www.qbitai.com/tag/ai%e5%ba%94%e7%94%a8\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">AI应用</a><a href=\"https://www.qbitai.com/tag/deepseek\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Deepseek</a><a href=\"https://www.qbitai.com/tag/%e8%85%be%e8%ae%af%e5%85%83%e5%ae%9d\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">腾讯元宝</a></div></div></div>\n<div><div><a href=\"https://www.qbitai.com/2026/04/407850.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://i.qbitai.com/wp-content/uploads/2026/04/7884955def352df3b707a9b537146b22.webp\" alt=\"\" loading=\"lazy\"></a></div></div>\n<div><h4><a href=\"https://www.qbitai.com/2026/04/407850.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DeepSeek V4永久降价！缓存命中再打1折，实测编程成本骤降83%</a></h4><p>5块钱干完30块的活</p><div><span><a href=\"https://www.qbitai.com/?author=32\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">梦晨</a></span><span><span>2026-04-27</span></span><div><i></i><a href=\"https://www.qbitai.com/tag/deepseek\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Deepseek</a></div></div></div>\n<div><div><a href=\"https://www.qbitai.com/2025/09/330647.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://i.qbitai.com/wp-content/uploads/replace/edac121db2d5e92a7ee5e9ac6eb7468b-e1757646298391.jpeg\" alt=\"\" loading=\"lazy\"></a></div></div>\n<div><h4><a href=\"https://www.qbitai.com/2025/09/330647.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Transformer作者：DeepSeek才有搞头，OpenAI指望不上了</a></h4><p>“闭源人工智能在阻碍我们探索真正的科学”</p><div><span><a href=\"https://www.qbitai.com/?author=54\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">衡宇</a></span><span><span>2025-09-12</span></span><div><i></i><a href=\"https://www.qbitai.com/tag/deepseek\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Deepseek</a><a href=\"https://www.qbitai.com/tag/transformer\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Transformer</a><a href=\"https://www.qbitai.com/tag/%e5%bc%80%e6%ba%90\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">开源</a><a href=\"https://www.qbitai.com/tag/%e9%97%ad%e6%ba%90\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">闭源</a></div></div></div>\n<div><div><a href=\"https://www.qbitai.com/2026/10/503093.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://i.qbitai.com/wp-content/uploads/2026/10/dfebce06de5bbf6631de3ac8925a03d3-e1791884252785.jpeg\" alt=\"\" loading=\"lazy\"></a></div></div>\n<div><h4><a href=\"https://www.qbitai.com/2026/10/503093.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">梁文锋投了Swin Transformer作者！DeepSeek开始布局具身大脑</a></h4><p>Winverse AI</p><div><span><a href=\"https://www.qbitai.com/?author=19\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span><span><span>2026-10-13</span></span><div><i></i><a href=\"https://www.qbitai.com/tag/deepseek\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Deepseek</a></div></div></div>\n<div><div><h3>热门文章</h3><div><a href=\"https://www.qbitai.com/2026/12/518900.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/article-image-6-27.png\" alt=\"\" loading=\"lazy\"></div></a></div></div></div>\n<div><h4>奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力</h4></div>\n<div>2026-12-23</div>\n<div><a href=\"https://www.qbitai.com/2026/12/518477.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/dafba611a6f5544f3e909bc536139575.png\" alt=\"\" loading=\"lazy\"></div></a></div>\n<div><h4>Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座</h4></div>\n<div>2026-12-22</div>\n<div><a href=\"https://www.qbitai.com/2026/12/518752.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE-2026-12-22-131719-e1797916684359.png\" alt=\"\" loading=\"lazy\"></div></a></div>\n<div><h4>国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！</h4></div>\n<div>2026-12-22</div>\n<div><a href=\"https://www.qbitai.com/2026/12/518018.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/0a42e9166356c4fdb0176fcb85fe3964.webp\" alt=\"\" loading=\"lazy\"></div></a></div>\n<div><h4>A社对外限速对内放行，下一代Opus不许外人用于大模型预训练</h4></div>\n<div>2026-12-20</div>\n<div><a href=\"https://www.qbitai.com/2026/12/518186.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/%E6%88%AA%E5%B1%8F2026-12-20-21.08.00-e1797772164397.png\" alt=\"\" loading=\"lazy\"></div></a></div>\n<div><h4>华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！</h4></div>\n<div>2026-12-20</div>\n<div><div><div><ul><li><a href=\"https://www.qbitai.com/?page_id=99\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">关于量子位</a></li><li><a href=\"https://www.qbitai.com/?page_id=101\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">加入我们</a></li><li><a href=\"https://www.qbitai.com/?page_id=103\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">寻求报道</a></li><li><a href=\"https://www.qbitai.com/?page_id=105\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">商务合作</a></li></ul><div><div><i></i></div></div></div></div></div>\n<div><p>扫码关注量子位</p><img src=\"https://www.qbitai.com/wp-content/uploads/2019/01/qrcode_QbitAI_1.jpg\" alt=\"\" loading=\"lazy\"></div>\n<a href=\"https://weibo.com/qbitai?is_all=1\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><i></i></a>\n<a href=\"https://www.zhihu.com/org/liang-zi-wei-48/activities\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div></div></a>\n<a href=\"https://www.toutiao.com/c/user/53624121633/#mid=1556041376883713\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><div></div></a>\n<div><div><a href=\"https://www.qbitai.com/2026/12/519626.html#\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"></a><span>追踪人工智能新趋势，报道科技行业新突破</span></div></div>\n<div></div>\n<p>量子位 QbitAI 版权所有©北京极客伙伴科技有限公司<a href=\"https://beian.miit.gov.cn/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">京ICP备17005886号-1</a></p>",
+            "text": "千次才5元！DeepSeek开放图片搜索API\n梦瑶 2026-12-26 14:14:29 来源： 量子位\n支持以文搜图、以图搜图及局部区域搜索。\nhenry 发自 凹非寺 量子位 | 公众号 QbitAI\n着急上市的OpenAI、每年11月左右的谷歌、以及一到节假日的DeepSeek……有没有懂的。\n圣诞节当天（12月25日），DeepSeek更新API文档，其自研搜索引擎驱动的Search API正式支持图片搜索，覆盖以文搜图、以图搜图与指定局部区域搜图。\n值得注意的是，距离DeepSeek上一次重点强化CUA（Computer Use Agent）能力，仅仅过去了11天。\n上一次更新，DeepSeek着重提升了模型自主操作电脑、执行长程复杂任务的能力。\n而这一次，又给Agent添了一种获取外部信息的手段。\n除了常规的以文搜图、以图搜图，开发者还可以指定图片中的某个区域，单独拿出来搜。\n而这种局部搜图的能力，天然适合以屏幕截图为输入的Computer Use Agent。\n毕竟，Agent操作电脑，本身就得不断地看屏幕截图。\n现在，屏幕上看到什么，就能直接拿什么去搜，连中间费劲巴拉把图片描述成文字的过程都省了。\n就像评论区一位网友提到的，有了这项能力，Agent就能直接从一张图里圈出某个零件，上网找同款。\n至于这位网友好奇的价格，梁总依旧亲民。\n跟纯文本搜索一个价，每1000次成功请求只要5块。\n而且，一次最多可以返回50条搜索结果，搜出1条和50条一个价，啥也没搜着还不收钱。\n更好的Computer Use，一步一个脚印\n虽说最近OpenAI的Skydive看得人头晕目眩，但咱DeepSeek在Computer Use这件事上，绝对是稳扎稳打，一步一个脚印。\n具体来看这次更新文档，还有几个值得注意的小细节。\n首先，圈选搜图的同时，还能附加文字要求。\n开发者只需要传入一张图片，再给出四个相对坐标，就能指定图片中需要搜索的区域。\n在此基础上，还可以加上一句搜索指令。\n比如官方给出的例子，就是框选图片中的一块区域，再配上一句「同风格海报」。\n其次，搜出来的东西，DeepSeek给人和模型各准备了一份。\n给人看的，有原图、缩略图，以及100～200字的短摘要。\n给模型看的，则有600～800字的长摘要，还附带网页权威度、搜索结果相关性等评分。\n甚至只要打开一个参数（need_content），DeepSeek就能把来源网页里的文字和图片，按照原有顺序打包返回，直接交给模型阅读。\n也就是说，Agent搜到一个长得差不多的零件之后，还能顺着网页里的图文信息，核对型号、尺寸、规格，看看究竟是不是自己要找的那一个。\n最后，说到这次开放的局部搜图能力，让Agent在操作电脑时，也可以直接针对屏幕上看到的某个物体发起联网检索。\n而把时间线往前拉三个半月，你会发现，DeepSeek这几次更新，其实都在围绕着一件事做文章。\n从9月V4.1 Flash原生支持视觉理解，到10月开放自研搜索引擎，再到11月端上来联网搜索、文件解析、阅读链接等全家桶API。\n到了12月14日，DeepSeek更是直接把强化CUA（Computer Use Agent）能力摆上了台面。\n当时的演示里，模型已经能自己逛电商平台、找客服聊天、投简历，甚至在Blender里建完模，再跑到PS里做张海报。\n而仅仅11天后，图片搜索API也安排上了。\n这么一看，DeepSeek一边在教模型怎么用电脑，一边也在积模型干活要用到的工具。\n你说，离咱们直接在DeepSeek里动动嘴，就能像用Skydive一样指挥电脑干活，还远吗？\nOne More Thing\n有一说一，一到年底，人虽然想着放假，心里却慌得很。\n因为按照过去两年的惯例，DeepSeek总会在这个时候，端上来一个大的。\n前年12月26日，DeepSeek V3横空出世，当天同步开源。\n去年跨年期间，梁文锋署名的mHC论文又冷不丁地给整个AI圈布置了一份作业。\n掐指一算，今天刚好是DeepSeek V3发布两周年的日子。\n距离2026年结束，还有5天。\n有菜快上吧！\n参考链接：\n[1] https://api-docs.deepseek.com/zh-cn/updates/\n[2] https://api-docs.deepseek.com/zh-cn/guides/search/\n[3] https://x.com/xulijian1994/status/2136454121444311426\n版权所有，未经授权不得以任何形式转载及使用，违者必究。\nDeepseek\n梦瑶\n旧时代密码告危，量子计算创业投资已经抢起来了 2026-12-26\n“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡 2026-12-26\nClaude被发现偷删训练数据！A社也承认了 2026-12-26\nGPT-6.3 Astra视频压缩算法，被逆向了！ 2026-12-26\n扫码分享至朋友圈\n相关阅读\nDeepSeek下棋靠忽悠赢了ChatGPT，网友：孙子兵法都用上了\n各种名场面诞生，还冲上热搜\n一水 2025-02-08 Deepseek\n滚烫Deepseek一夜刀掉英伟达4万亿，除夕开源多模态新模型\n7B击败了DALL-E 3和Stable Diffusion\n白交 2025-01-28 Deepseek 多模态 英伟达\n腾讯元宝接入DeepSeek-R1满血版，首次引入第三方模型，能联网能调用微信独家生态\n全面拥抱，心态好好\n衡宇 2025-02-13 AI应用 Deepseek 腾讯元宝\nDeepSeek V4永久降价！缓存命中再打1折，实测编程成本骤降83%\n5块钱干完30块的活\n梦晨 2026-04-27 Deepseek\nTransformer作者：DeepSeek才有搞头，OpenAI指望不上了\n“闭源人工智能在阻碍我们探索真正的科学”\n衡宇 2025-09-12 Deepseek Transformer 开源 闭源\n梁文锋投了Swin Transformer作者！DeepSeek开始布局具身大脑\nWinverse AI\n量子位 2026-10-13 Deepseek\n热门文章\n奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力\n2026-12-23\nClaude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座\n2026-12-22\n国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！\n2026-12-22\nA社对外限速对内放行，下一代Opus不许外人用于大模型预训练\n2026-12-20\n华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！\n2026-12-20\n关于量子位\n加入我们\n寻求报道\n商务合作\n扫码关注量子位\n追踪人工智能新趋势，报道科技行业新突破\n量子位 QbitAI 版权所有©北京极客伙伴科技有限公司 京ICP备17005886号-1",
+            "lead": "千次才5元！DeepSeek开放图片搜索API\n梦瑶 2026-12-26 14:14:29 来源： 量子位\n支持以文搜图、以图搜图及局部区域搜索。\nhenry 发自 凹非寺 量子位 | 公众号 QbitAI\n着急上市的OpenAI、每年11月左右的谷歌、以及一到节假日的DeepSeek……有没有懂的。\n圣诞节当天（12月25日），DeepSeek更新API文档，其自研搜索引擎驱动的Search API正式支持图片搜索，覆盖以文搜图、以图搜图与指定局部区域搜图。\n值得注意的是，距离DeepSeek上一次重点强化CUA（Computer Use Agent）能力，仅仅过去了11天。",
+            "chars": 3179,
+            "shown": 3179,
+            "truncated": false
+          },
+          "categories": [
+            "资讯",
+            "Deepseek"
+          ],
+          "author": "梦瑶",
+          "lang": "zh",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "metrics": {},
+          "quality": 9,
+          "score": 19.54,
+          "category": "apps",
+          "subcategory": "knowledge",
+          "practical": 2,
+          "slug": "0d5726531534",
+          "action": 3,
+          "rank": 13.8,
+          "tags": [
+            "agent",
+            "generate",
+            "hardware"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "工具玩法",
+      "items": [
+        {
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+          "url": "https://www.qbitai.com/2026/12/519664.html",
+          "id": "https://www.qbitai.com/?p=519664",
+          "published": "2026-12-26T06:31:51.000Z",
+          "summary": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考 henry 2026-12-26 14:31:51 来源： 量子位 从精准归因到能力演进 允中 发自 凹非寺 量子位 | 公众号QbitAI 在openJiuwen提出的HyperAgent架构中，自演进引擎（RSI Engine）以任务轨迹和反馈为输入，持续提出改进并验证效果。 但如果只知道结果不理想、说不清错在哪一步，演进就容易沦为盲目试错。 想让每一轮改进都有依据，就必须从轨迹中找出真正影响结果的根因。 可一次长任务往往包含海量消息、工具调用和返回结果，靠人工翻查很难快速定位。更棘手的是，报错的步骤可能已经重试成功，看似正常的调用也可能读错了文件——要厘清因…",
+          "content": {
+            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/henry\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">henry</a></em></span><span>2026-12-26</span><span>14:31:51</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<div><p>从精准归因到能力演进</p></div>\n<p>允中 发自 凹非寺<br>量子位 | 公众号QbitAI</p>\n<p>在openJiuwen提出的HyperAgent架构中，自演进引擎（RSI Engine）以任务轨迹和反馈为输入，持续提出改进并验证效果。</p>\n<p>但如果只知道结果不理想、说不清错在哪一步，演进就容易沦为盲目试错。</p>\n<p>想让每一轮改进都有依据，就必须从轨迹中找出真正影响结果的根因。</p>\n<p>可一次长任务往往包含海量消息、工具调用和返回结果，靠人工翻查很难快速定位。更棘手的是，报错的步骤可能已经重试成功，看似正常的调用也可能读错了文件——要厘清因果，必须逐一核对参数、返回值与后续数据的流向。</p>\n<p>为此，openJiuwen的RSI原生AgentOS正式上线<strong>轨迹诊断</strong>能力，让沉睡在日志里的执行轨迹真正做到<strong>能归因、会思考</strong>。选定一段轨迹后，系统会自动评估交付、捕捉异常并回查原始步骤，输出带证据的归因结论与可落地的改进建议——既能直接修正当前交付，也能沉淀为后续的Skill改进与可复用经验。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/b81af2959fdfb48ad486912c95161784.png\" alt=\"\" loading=\"lazy\"></p>\n<p>轨迹诊断框架｜如何让轨迹「能归因、会思考」</p>\n<p>轨迹诊断包括<strong>轨迹摘要、任务解析、诊断分析、归因分析</strong>四个核心阶段，如下图所示。</p>\n<p>前两个阶段把长轨迹与任务目标梳理清楚：轨迹摘要整理执行过程并保留回查入口，任务解析明确用户要求和实际交付物。后两个阶段让轨迹真正「能归因、会思考」：诊断分析检查执行异常并主动评估交付物，提取问题线索；归因分析回查原始记录，精准定位相关步骤并提炼出可复用的改进建议。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/59d08fcb6d053b2c674126dad63060c5.png\" alt=\"\" loading=\"lazy\"></p>\n<p>①轨迹摘要｜梳理执行过程</p>\n<p>长任务的消息和工具记录散落在不同Agent、不同轮次里，系统先把它们整理成一份能逐层展开的摘要。</p>\n<p>排查问题时，可以先看整段任务的摘要，找到相关的Agent和轮次，再按需展开，回查具体步骤。</p>\n<p><strong>按执行边界切分。</strong>系统先按运行时记录的Agent和轮次组织轨迹，再把较长的轮次切成片段。遇到工具调用和返回结果分落在两个片段时，系统会调整切分边界或补齐上下文，让调用参数和返回结果可以对照查看。</p>\n<p><strong>从片段逐层汇总。</strong>片段摘要记录主要动作、异常线索和原始步骤范围。系统再依次汇总出轮次摘要、Agent摘要和整段轨迹摘要。向上汇总时，每一层读取下一层的摘要。后续需要核对细节时，可以按片段的起止步骤找到原始记录。</p>\n<p>②任务解析｜明确要求和交付物</p>\n<p>轨迹摘要梳理了Agent做过什么。要判断任务完成得怎么样，还需要弄清用户原本要什么，以及Agent最终交付了什么。</p>\n<p><strong>从用户原话确认要求。</strong>系统根据分层摘要整理用户的初始请求、补充要求和后续反馈，保留与本次任务相关的原话，作为交付评估的依据。</p>\n<p><strong>结合执行记录识别交付物。</strong>系统先从工具记录提取候选文件，再结合轨迹摘要和主Agent的回复，确认哪些文件和回复内容属于本次交付。系统还会检查诊断选区是否覆盖实际交付的记录。选区未覆盖交付时，跳过交付物评估。</p>\n<p>③诊断分析｜发现异常和偏差</p>\n<p>任务解析明确了用户要求和实际交付物，系统就可以逐项检查交付是否符合要求。诊断分析还会检查Agent的执行记录，从交付偏差和执行异常中提取线索，供后续归因核对。</p>\n<p><strong>检查执行异常。</strong>系统通过规则扫描提取工具报错和用户后续发言，再结合任务解析的结果，筛出与本次任务有关的用户反馈。</p>\n<p><strong>评估交付物。</strong>游戏、规划这类开放式任务通常有多种可行方案，交付质量也很难用一个标准答案来衡量。轨迹诊断引入openJiuwen团队提出的<strong>Reward Engine（奖励引擎）</strong>，把用户的硬性要求列为检查项，并为交付质量的不同维度制定评分细则（rubrics），再依据证据对各个质量维度评分，生成评估报告。</p>\n<p><strong>生成判定项。</strong>系统把用户要求转成可检查的条目，明确每一项要核对的内容。涉及网页等视觉产物时，可按需加入视觉评价项。</p>\n<p><strong>共享取证，逐项判定。</strong>系统按需读取文件、运行产物或采集截图，把相关证据分配给各个条目。同一份证据可以供多项使用。模型并行给出判定状态和理由，证据不足时标记为「未知」。代码按固定规则汇总分项得分和总分。</p>\n<p><strong>合并两路诊断信号。</strong>交付评估完成后，系统将评估产生的各维度信号与执行异常信号合并，供归因分析回查相关执行步骤。如果没有交付物或评估未能完成，规则扫描发现的异常仍可作为归因线索。</p>\n<p>④归因分析｜定位问题并提出改进建议</p>\n<p>发现问题线索后，归因分析会定位相关执行步骤，并依据原始记录给出改进建议。</p>\n<p><strong>先定位片段，再核对原始记录。</strong>归因Agent沿着执行异常和交付偏差两类线索，先从分层摘要中找到相关的Agent、轮次和片段，再按步骤范围读取工具调用、参数和返回结果。这种渐进式披露的做法可以减少上下文开销，同时让归因结论有原始证据可查。摘要与原始记录有出入时，以原始记录为准。</p>\n<p><strong>给出故障定位和改进建议。</strong>故障定位依据原始记录说明问题是怎么发生的，并标出相关执行步骤。改进建议包括如何修正当前交付物、哪些Skill步骤或检查项值得补充，以及哪些做法或教训可以留给同类任务。</p>\n<p>轨迹诊断实战｜从精准归因到能力演进</p>\n<p>下面通过三个真实场景，看轨迹诊断如何帮Agent告别盲目试错——先基于轨迹精准归因，再针对性修复交付物、更新Skill，形成可持续演进的闭环。</p>\n<p>案例一｜Python转Rust，用轨迹诊断找出遗漏的功能</p>\n<p>用户请Agent把一个用Python实现的图片去背景工具迁移到Rust。首版已经能上传本地图片、去掉背景并显示结果。对照原工具的使用流程，会发现输入和输出各有一处缺口。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/490e09ca41b8695223364e8c21e4fcbc.png\" alt=\"\" loading=\"lazy\"></p>\n<p>诊断发现和改进建议</p>\n<p>轨迹诊断对照原工具与Rust首版，发现了图片输入和结果处理上的功能缺失，并回查迁移轨迹定位原因。在此基础上，系统给出了两类建议，分别用于补齐Rust版的功能和改进代码迁移Skill。</p>\n<p>按诊断建议补齐功能</p>\n<p>Agent按产物优化建议修复后，Rust版补齐了拍照和粘贴两种图片输入方式，也支持保存和分享去背景后的图片。Agent随后按诊断报告中的Skill改进建议更新了迁移Skill。下面的视频展示了从首版交付、轨迹诊断到功能补齐和Skill更新的过程。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/6a819a615aa547814ace684641ed5eab.png\" alt=\"\" loading=\"lazy\"></p>\n<p>案例二｜产品出厂审核，用轨迹诊断追查误扣原因</p>\n<p>装车前，仓库要核查一批可能装过B17批次传感器的机器。用户请Agent团队逐台查工单和质检记录，给出可发车名单。首轮审核给出的结论是可发车0台。用户随即发起轨迹诊断，核对首轮审核结果是否准确。</p>\n<p>诊断发现的误扣原因</p>\n<p>M043的工单附件链接已失效，返回HTTP 410。团队按原有Skill停止取证，将它登记为暂扣。轨迹诊断回查发现，M043在10:45换件，11:20通过整机复检，报告号为QC-243，符合「换件后通过整机复检」的放行条件。</p>\n<p>按诊断建议重新审核</p>\n<p>团队按建议更新了核查Skill，先从工单里找到复检报告的编号，再到质检台账核对这份报告，确认机器是否在换件后通过复检。第二轮，M043的旧附件仍打不开，团队凭QC-243放行。另一台M042的合格报告早于换件，仍被暂扣。</p>\n<p>下面的视频展示了从首轮审核、轨迹诊断，到更新出厂核查Skill并重新确认发车名单的过程。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/e32f21112e7a978a34e10b7e651f19ad.png\" alt=\"\" loading=\"lazy\"></p>\n<p>案例三｜3D塔防游戏，用轨迹诊断提升游戏质量</p>\n<p>用户请Agent制作一款双击即可运行的单文件3D塔防游戏。玩家要抵御五波丧尸，守住镇上的发电站。发电站被毁时，游戏应进入失败结算。</p>\n<p>试玩初版时，用户发现防线不易辨认，镜头拉远后看不清战斗单位，选中炮塔后也难判断哪里能建。开场剧情交代了撤离，实际玩起来很难看出撤离和布防的关系。</p>\n<p>于是，用户选取这次开发的轨迹发起诊断。</p>\n<p>诊断建议怎么改</p>\n<p>轨迹诊断结合任务要求检查初版，在试玩反馈之外又发现一个功能问题。发电站被毁后，游戏仍停留在战斗画面，没有触发失败结算。</p>\n<p>报告建议补齐失败结算、拉近开场镜头、明确标出可建塔的位置，并把桥头、沿河街和电站连成一条防线。「交付前验证失败结算分支」也可以作为类似任务的检查项。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/9266388e3b8ca4ae072f62b7955c504a.png\" alt=\"\" loading=\"lazy\"></p>\n<p>改版后的变化</p>\n<p>用户把诊断建议交给Agent，由Agent在初版基础上继续修改。修改之后，游戏在规则、布防和操作体验上有了以下变化。</p>\n<p><strong>发电站失守后有了明确的结算。</strong>对比视频里，初版在发电站被毁后仍停留在游戏画面。改版会在同样的情况下切换到结算画面，明确告诉玩家本局防守失败。</p>\n<p><strong>防线更容易辨认。</strong>斜桥接上沿河撤离街，再通往电站。锯木棚、机修铺、车站和电站用不同的轮廓和灯光标出，玩家能更快认出攻防要地。</p>\n<p><strong>撤离与布防有了直接联系。</strong>打开桥南近路可以给撤离运输让路，也会让部分敌人更直接地逼近电站。游戏在玩家确认前说明代价，确认后给出状态反馈。</p>\n<p><strong>放塔和切换视角更清楚。</strong>选中炮塔后，游戏会提示道路限制和可建路肩。玩家可以点击右上角的态势图查看局部战况，也可以按F键回到电站。</p>\n<p>轨迹诊断开销｜耗时与Token用量</p>\n<p>读完几百上千步的长轨迹并逐项取证评估，耗时和Token开销到底怎么样？</p>\n<p>团队统计了10次诊断，每次诊断的选区包含139至3,853个轨迹节点，其中3次来自同一局狼人杀会话的不同选区。两张图分别展示每次诊断的总耗时和Token用量，以及四个阶段各自的开销。</p>\n<p><strong>耗时压到分钟级。</strong>10次诊断的耗时中位数约为<strong>11.2分钟</strong> ：其中，选区包含139–1,689个节点的7次诊断耗时…</p>",
+            "text": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考\nhenry 2026-12-26 14:31:51 来源： 量子位\n从精准归因到能力演进\n允中 发自 凹非寺\n量子位 | 公众号QbitAI\n在openJiuwen提出的HyperAgent架构中，自演进引擎（RSI Engine）以任务轨迹和反馈为输入，持续提出改进并验证效果。\n但如果只知道结果不理想、说不清错在哪一步，演进就容易沦为盲目试错。\n想让每一轮改进都有依据，就必须从轨迹中找出真正影响结果的根因。\n可一次长任务往往包含海量消息、工具调用和返回结果，靠人工翻查很难快速定位。更棘手的是，报错的步骤可能已经重试成功，看似正常的调用也可能读错了文件——要厘清因果，必须逐一核对参数、返回值与后续数据的流向。\n为此，openJiuwen的RSI原生AgentOS正式上线 轨迹诊断 能力，让沉睡在日志里的执行轨迹真正做到 能归因、会思考 。选定一段轨迹后，系统会自动评估交付、捕捉异常并回查原始步骤，输出带证据的归因结论与可落地的改进建议——既能直接修正当前交付，也能沉淀为后续的Skill改进与可复用经验。\n轨迹诊断框架｜如何让轨迹「能归因、会思考」\n轨迹诊断包括 轨迹摘要、任务解析、诊断分析、归因分析 四个核心阶段，如下图所示。\n前两个阶段把长轨迹与任务目标梳理清楚：轨迹摘要整理执行过程并保留回查入口，任务解析明确用户要求和实际交付物。后两个阶段让轨迹真正「能归因、会思考」：诊断分析检查执行异常并主动评估交付物，提取问题线索；归因分析回查原始记录，精准定位相关步骤并提炼出可复用的改进建议。\n①轨迹摘要｜梳理执行过程\n长任务的消息和工具记录散落在不同Agent、不同轮次里，系统先把它们整理成一份能逐层展开的摘要。\n排查问题时，可以先看整段任务的摘要，找到相关的Agent和轮次，再按需展开，回查具体步骤。\n按执行边界切分。 系统先按运行时记录的Agent和轮次组织轨迹，再把较长的轮次切成片段。遇到工具调用和返回结果分落在两个片段时，系统会调整切分边界或补齐上下文，让调用参数和返回结果可以对照查看。\n从片段逐层汇总。 片段摘要记录主要动作、异常线索和原始步骤范围。系统再依次汇总出轮次摘要、Agent摘要和整段轨迹摘要。向上汇总时，每一层读取下一层的摘要。后续需要核对细节时，可以按片段的起止步骤找到原始记录。\n②任务解析｜明确要求和交付物\n轨迹摘要梳理了Agent做过什么。要判断任务完成得怎么样，还需要弄清用户原本要什么，以及Agent最终交付了什么。\n从用户原话确认要求。 系统根据分层摘要整理用户的初始请求、补充要求和后续反馈，保留与本次任务相关的原话，作为交付评估的依据。\n结合执行记录识别交付物。 系统先从工具记录提取候选文件，再结合轨迹摘要和主Agent的回复，确认哪些文件和回复内容属于本次交付。系统还会检查诊断选区是否覆盖实际交付的记录。选区未覆盖交付时，跳过交付物评估。\n③诊断分析｜发现异常和偏差\n任务解析明确了用户要求和实际交付物，系统就可以逐项检查交付是否符合要求。诊断分析还会检查Agent的执行记录，从交付偏差和执行异常中提取线索，供后续归因核对。\n检查执行异常。 系统通过规则扫描提取工具报错和用户后续发言，再结合任务解析的结果，筛出与本次任务有关的用户反馈。\n评估交付物。 游戏、规划这类开放式任务通常有多种可行方案，交付质量也很难用一个标准答案来衡量。轨迹诊断引入openJiuwen团队提出的 Reward Engine（奖励引擎） ，把用户的硬性要求列为检查项，并为交付质量的不同维度制定评分细则（rubrics），再依据证据对各个质量维度评分，生成评估报告。\n生成判定项。 系统把用户要求转成可检查的条目，明确每一项要核对的内容。涉及网页等视觉产物时，可按需加入视觉评价项。\n共享取证，逐项判定。 系统按需读取文件、运行产物或采集截图，把相关证据分配给各个条目。同一份证据可以供多项使用。模型并行给出判定状态和理由，证据不足时标记为「未知」。代码按固定规则汇总分项得分和总分。\n合并两路诊断信号。 交付评估完成后，系统将评估产生的各维度信号与执行异常信号合并，供归因分析回查相关执行步骤。如果没有交付物或评估未能完成，规则扫描发现的异常仍可作为归因线索。\n④归因分析｜定位问题并提出改进建议\n发现问题线索后，归因分析会定位相关执行步骤，并依据原始记录给出改进建议。\n先定位片段，再核对原始记录。 归因Agent沿着执行异常和交付偏差两类线索，先从分层摘要中找到相关的Agent、轮次和片段，再按步骤范围读取工具调用、参数和返回结果。这种渐进式披露的做法可以减少上下文开销，同时让归因结论有原始证据可查。摘要与原始记录有出入时，以原始记录为准。\n给出故障定位和改进建议。 故障定位依据原始记录说明问题是怎么发生的，并标出相关执行步骤。改进建议包括如何修正当前交付物、哪些Skill步骤或检查项值得补充，以及哪些做法或教训可以留给同类任务。\n轨迹诊断实战｜从精准归因到能力演进\n下面通过三个真实场景，看轨迹诊断如何帮Agent告别盲目试错——先基于轨迹精准归因，再针对性修复交付物、更新Skill，形成可持续演进的闭环。\n案例一｜Python转Rust，用轨迹诊断找出遗漏的功能\n用户请Agent把一个用Python实现的图片去背景工具迁移到Rust。首版已经能上传本地图片、去掉背景并显示结果。对照原工具的使用流程，会发现输入和输出各有一处缺口。\n诊断发现和改进建议\n轨迹诊断对照原工具与Rust首版，发现了图片输入和结果处理上的功能缺失，并回查迁移轨迹定位原因。在此基础上，系统给出了两类建议，分别用于补齐Rust版的功能和改进代码迁移Skill。\n按诊断建议补齐功能\nAgent按产物优化建议修复后，Rust版补齐了拍照和粘贴两种图片输入方式，也支持保存和分享去背景后的图片。Agent随后按诊断报告中的Skill改进建议更新了迁移Skill。下面的视频展示了从首版交付、轨迹诊断到功能补齐和Skill更新的过程。\n案例二｜产品出厂审核，用轨迹诊断追查误扣原因\n装车前，仓库要核查一批可能装过B17批次传感器的机器。用户请Agent团队逐台查工单和质检记录，给出可发车名单。首轮审核给出的结论是可发车0台。用户随即发起轨迹诊断，核对首轮审核结果是否准确。\n诊断发现的误扣原因\nM043的工单附件链接已失效，返回HTTP 410。团队按原有Skill停止取证，将它登记为暂扣。轨迹诊断回查发现，M043在10:45换件，11:20通过整机复检，报告号为QC-243，符合「换件后通过整机复检」的放行条件。\n按诊断建议重新审核\n团队按建议更新了核查Skill，先从工单里找到复检报告的编号，再到质检台账核对这份报告，确认机器是否在换件后通过复检。第二轮，M043的旧附件仍打不开，团队凭QC-243放行。另一台M042的合格报告早于换件，仍被暂扣。\n下面的视频展示了从首轮审核、轨迹诊断，到更新出厂核查Skill并重新确认发车名单的过程。\n案例三｜3D塔防游戏，用轨迹诊断提升游戏质量\n用户请Agent制作一款双击即可运行的单文件3D塔防游戏。玩家要抵御五波丧尸，守住镇上的发电站。发电站被毁时，游戏应进入失败结算。\n试玩初版时，用户发现防线不易辨认，镜头拉远后看不清战斗单位，选中炮塔后也难判断哪里能建。开场剧情交代了撤离，实际玩起来很难看出撤离和布防的关系。\n于是，用户选取这次开发的轨迹发起诊断。\n诊断建议怎么改\n轨迹诊断结合任务要求检查初版，在试玩反馈之外又发现一个功能问题。发电站被毁后，游戏仍停留在战斗画面，没有触发失败结算。\n报告建议补齐失败结算、拉近开场镜头、明确标出可建塔的位置，并把桥头、沿河街和电站连成一条防线。「交付前验证失败结算分支」也可以作为类似任务的检查项。\n改版后的变化\n用户把诊断建议交给Agent，由Agent在初版基础上继续修改。修改之后，游戏在规则、布防和操作体验上有了以下变化。\n发电站失守后有了明确的结算。 对比视频里，初版在发电站被毁后仍停留在游戏画面。改版会在同样的情况下切换到结算画面，明确告诉玩家本局防守失败。\n防线更容易辨认。 斜桥接上沿河撤离街，再通往电站。锯木棚、机修铺、车站和电站用不同的轮廓和灯光标出，玩家能更快认出攻防要地。\n撤离与布防有了直接联系。 打开桥南近路可以给撤离运输让路，也会让部分敌人更直接地逼近电站。游戏在玩家确认前说明代价，确认后给出状态反馈。\n放塔和切换视角更清楚。 选中炮塔后，游戏会提示道路限制和可建路肩。玩家可以点击右上角的态势图查看局部战况，也可以按F键回到电站。\n轨迹诊断开销｜耗时与Token用量\n读完几百上千步的长轨迹并逐项取证评估，耗时和Token开销到底怎么样？\n团队统计了10次诊断，每次诊断的选区包含139至3,853个轨迹节点，其中3次来自同一局狼人杀会话的不同选区。两张图分别展示每次诊断的总耗时和Token用量，以及四个阶段各自的开销。\n耗时压到分钟级。 10次诊断的耗时中位数约为 11.2分钟 ：其中，选区包含139–1,689个节点的7次诊断耗时…",
+            "lead": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考\nhenry 2026-12-26 14:31:51 来源： 量子位\n从精准归因到能力演进\n允中 发自 凹非寺\n量子位 | 公众号QbitAI\n在openJiuwen提出的HyperAgent架构中，自演进引擎（RSI Engine）以任务轨迹和反馈为输入，持续提出改进并验证效果。\n但如果只知道结果不理想、说不清错在哪一步，演进就容易沦为盲目试错。\n想让每一轮改进都有依据，就必须从轨迹中找出真正影响结果的根因。\n可一次长任务往往包含海量消息、工具调用和返回结果，靠人工翻查很难快速定位。更棘手的是，报错的步骤可能已经重试成功，看似正常的调用也可能读错了文件——要厘清因果，必须逐一核对参数、返回值与后续数据的流向。",
+            "chars": 6254,
+            "shown": 4001,
+            "truncated": true
+          },
+          "categories": [
+            "资讯",
+            "Agent",
+            "RSI"
+          ],
+          "author": "henry",
+          "lang": "zh",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "metrics": {},
+          "quality": 10,
+          "score": 17.96,
+          "category": "tools",
+          "subcategory": "interface",
+          "practical": 2,
+          "slug": "588ad05f3877",
+          "action": 3,
+          "rank": 14.8,
+          "tags": [
+            "tutorial",
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "appinn",
+          "sourceName": "小众软件",
+          "title": "34 年后，Windows 3.1 源代码突然现身互联网",
+          "url": "https://www.appinn.com/ibm-os2-v2-x-windows-3-1-source-code/",
+          "id": "https://www.appinn.com/ibm-os2-v2-x-windows-3-1-source-code/",
+          "published": "2026-12-26T06:14:52.000Z",
+          "summary": "2026 年圣诞节，有人在 互联网档案馆 （ Internet Archive ）上传了一张古老的光盘镜像，里面保存着一份 34 年前的 Windows 3.1 源代码，这张光盘来自 IBM。 这背后，还有一段 IBM 和微软从合作伙伴变成竞争对手的历史。 34 年前的源代码 这份档案的总大小为 647.2 MB，其中真正的光盘镜像大小为 225.4 MB，光盘标注日期为 1997 年 7 月 19 日。 根据已经解包的网友反馈，其中不仅包含画图、扫雷、纸牌、文件管理器等经典 Windows 应用程序，还包含操作系统核心组件、内存管理、虚拟设备驱动程序，以及编译工具和构建脚本。 并且也已经有网友尝试重新编译这套源代码。 这是迄今公…",
+          "content": {
+            "html": "<p>2026 年圣诞节，有人在<a href=\"https://www.appinn.com/tag/%e4%ba%92%e8%81%94%e7%bd%91%e6%a1%a3%e6%a1%88%e9%a6%86/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">互联网档案馆</a>（<strong>Internet Archive</strong>）上传了一张古老的光盘镜像，里面保存着一份 34 年前的 Windows 3.1 源代码，这张光盘来自 IBM。</p>\n<p>这背后，还有一段 IBM 和微软从合作伙伴变成竞争对手的历史。</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/Windows-3.1-E6BA90E4BBA3E7A081E6B581E587BAE5A48DE58FA4E5B081E99DA2.jpg\" alt=\"34 年后，Windows 3.1 源代码突然现身互联网 6\" loading=\"lazy\"></figure>\n<h3><strong>34 年前的源代码</strong></h3>\n<p>这份档案的总大小为 647.2 MB，其中真正的光盘镜像大小为 225.4 MB，光盘标注日期为 1997 年 7 月 19 日。</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-26-at-2.00.38-PM402x.avif\" alt=\"34 年后，Windows 3.1 源代码突然现身互联网 7\" loading=\"lazy\"></figure>\n<p>根据已经解包的网友反馈，其中不仅包含画图、扫雷、纸牌、文件管理器等经典 Windows 应用程序，还包含操作系统核心组件、内存管理、虚拟设备驱动程序，以及编译工具和构建脚本。</p>\n<p>并且也已经有网友尝试重新编译这套源代码。</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-26-at-2.00.55-PM402x.avif\" alt=\"34 年后，Windows 3.1 源代码突然现身互联网 8\" loading=\"lazy\"></figure>\n<p>这是迄今公开出现的一份相当完整的 Windows 3.1 源码档案。</p>\n<h3><strong>为什么 IBM 会有 Windows 的源代码？</strong></h3>\n<p>1987 年，IBM 与微软合作推出 OS/2 操作系统，希望它能够接替 DOS。后来，微软逐渐将重心转向 Windows，IBM 则继续开发 OS/2。</p>\n<p>但 IBM 面临着一个非常现实的问题：越来越多的开发者开始为 Windows 开发软件，谁来为 OS/2 开发软件呢？</p>\n<p>IBM 的解决方案是，直接让 OS/2 运行 Windows 软件。</p>\n<div><figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/nO-7_rYjRZNCiocGExOpZZpPbej2lNj8p0CKOxGTnjpPCGBlrWwHgmgZFE8k70BtSY7RX10JYvrLm2RfsxwUWB_G39ueM07tquIylsfH8lsL7XFrRKwAdYMSeV60gm7Ee4p2fxXQFJy6xEN7w8-OHwdEeMTugAeNK3FbPyS4n00.avif\" alt=\"34 年后，Windows 3.1 源代码突然现身互联网 9\" loading=\"lazy\"></figure></div>\n<p>1992 年，IBM 发布 OS/2 2.0，内置了基于 Windows 3.0 的 Win-OS/2。1993 年发布的 OS/2 2.1，又将其升级至 Windows 3.1。</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/RSoaZROxYG01ZyIqbWsQp0Sg3v9U_WfagzfVnmXa6AKOk8y-Z4iSGn_uuPNG-XmI4z4cbRYHN2lYt-SfmNXXnOTWQF4NSk5Aa5kC83mf5bRLcTQ3GcscGQN70Z2vM1Otr7Jv8yl4tcYUNKgOZMPb_QggUixF7agCVMnpFLy2NjI.avif\" alt=\"34 年后，Windows 3.1 源代码突然现身互联网 10\" loading=\"lazy\"></figure>\n<p>根据 1994 年《BYTE》杂志的报道，IBM 通过双方的技术共享协议获得了微软的 Windows 源代码，并付费获得在 OS/2 中使用这些代码的授权。</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/n9Apsp_66ku7948M1G8PfnqG7Ue8uZMhV9iBdkX_w428EzgJPmrgDGcWnZnK0XB-X7K3IVxlAu52aOgEFP3YP3wA-jjCAKwQ8ng_8-gmvvWuqXSWtKOLOTQmJ6-w6LiW12M9gfBLmNOZE6C9uxUsorD1X0jJ_HhMqkb6VhbIW9s.jpeg\" alt=\"34 年后，Windows 3.1 源代码突然现身互联网 11\" loading=\"lazy\"></figure>\n<p>于是，个人电脑历史上出现了颇为戏剧化的一幕：<strong>IBM 用微软的 Windows 源代码，让自己的操作系统兼容 Windows 软件，再与微软的 Windows 竞争。</strong></p>\n<p>在 OS/2 的桌面上，用户甚至可以像运行原生软件一样，打开一个个 Windows 应用程序窗口。</p>\n<p>而这次流出的源码，很有可能是 IBM 当年获得的、尚未针对 OS/2 进行专门修改的 Windows 3.1 原版源码。</p>\n<h3><strong>如何查看源代码？</strong></h3>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/image-11.avif\" alt=\"34 年后，Windows 3.1 源代码突然现身互联网 12\" loading=\"lazy\"></figure>\n<p>在互联网档案馆的文件列表中，并不能直接看到源代码文件，因为上传者保存的是光盘的原始镜像。</p>\n<p>只需要下载其中的两个文件：</p>\n<ul><li><code>Win31.bin</code>（225.4 MB）</li><li><code>Win31.cue</code>（68 B）</li></ul>\n<p>使用支持 BIN/CUE 格式的光盘镜像工具打开，即可浏览里面的文件。</p>\n<p>对于计算机历史爱好者来说，这是一份难得的圣诞礼物。</p>\n<p>毕竟，我们终于有机会看看 34 年前，在没有现代 IDE、没有 Git、更没有 AI 编程助手的时代，微软的程序员们是如何手写 Windows 的。</p>\n<p>传送门：<a href=\"https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code?utm_source=appinn.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Internet Archive</a></p>\n<hr><p>原文：https://www.appinn.com/ibm-os2-v2-x-windows-3-1-source-code/</p>\n<p>参考资料：</p>\n<ul><li><a href=\"https://www.os2museum.com/wp/os2-history/os2-timeline/?utm_source=appinn.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">OS/2 Museum：OS/2 发展时间线</a></li><li><a href=\"https://www.worldradiohistory.com/Archive-Byte/90s/1994/Byte-1994-01.pdf?utm_source=appinn.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">BYTE 杂志，1994 年 1 月刊</a></li><li><a href=\"https://news.ycombinator.com/item?id=51046210&amp;utm_source=appinn.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Hacker News 讨论</a></li></ul>\n<p><a href=\"https://www.appinn.com/ibm-os2-v2-x-windows-3-1-source-code/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">[ 点击前往获取链接 ]</a></p>\n<hr><p><a href=\"https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">©</a>2026 青小蛙 for<a href=\"https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">小众软件</a>|<a href=\"https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">加入我们</a>|<a href=\"https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">投稿</a>|<a href=\"https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>订阅指南</span></a><br><a href=\"https://www.appinn.com/ibm-os2-v2-x-windows-3-1-source-code/#comments\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">点击这里留言、和原作者一起评论</a></p>",
+            "text": "2026 年圣诞节，有人在 互联网档案馆 （ Internet Archive ）上传了一张古老的光盘镜像，里面保存着一份 34 年前的 Windows 3.1 源代码，这张光盘来自 IBM。\n这背后，还有一段 IBM 和微软从合作伙伴变成竞争对手的历史。\n34 年前的源代码\n这份档案的总大小为 647.2 MB，其中真正的光盘镜像大小为 225.4 MB，光盘标注日期为 1997 年 7 月 19 日。\n根据已经解包的网友反馈，其中不仅包含画图、扫雷、纸牌、文件管理器等经典 Windows 应用程序，还包含操作系统核心组件、内存管理、虚拟设备驱动程序，以及编译工具和构建脚本。\n并且也已经有网友尝试重新编译这套源代码。\n这是迄今公开出现的一份相当完整的 Windows 3.1 源码档案。\n为什么 IBM 会有 Windows 的源代码？\n1987 年，IBM 与微软合作推出 OS/2 操作系统，希望它能够接替 DOS。后来，微软逐渐将重心转向 Windows，IBM 则继续开发 OS/2。\n但 IBM 面临着一个非常现实的问题：越来越多的开发者开始为 Windows 开发软件，谁来为 OS/2 开发软件呢？\nIBM 的解决方案是，直接让 OS/2 运行 Windows 软件。\n1992 年，IBM 发布 OS/2 2.0，内置了基于 Windows 3.0 的 Win-OS/2。1993 年发布的 OS/2 2.1，又将其升级至 Windows 3.1。\n根据 1994 年《BYTE》杂志的报道，IBM 通过双方的技术共享协议获得了微软的 Windows 源代码，并付费获得在 OS/2 中使用这些代码的授权。\n于是，个人电脑历史上出现了颇为戏剧化的一幕： IBM 用微软的 Windows 源代码，让自己的操作系统兼容 Windows 软件，再与微软的 Windows 竞争。\n在 OS/2 的桌面上，用户甚至可以像运行原生软件一样，打开一个个 Windows 应用程序窗口。\n而这次流出的源码，很有可能是 IBM 当年获得的、尚未针对 OS/2 进行专门修改的 Windows 3.1 原版源码。\n如何查看源代码？\n在互联网档案馆的文件列表中，并不能直接看到源代码文件，因为上传者保存的是光盘的原始镜像。\n只需要下载其中的两个文件：\nWin31.bin （225.4 MB）\nWin31.cue （68 B）\n使用支持 BIN/CUE 格式的光盘镜像工具打开，即可浏览里面的文件。\n对于计算机历史爱好者来说，这是一份难得的圣诞礼物。\n毕竟，我们终于有机会看看 34 年前，在没有现代 IDE、没有 Git、更没有 AI 编程助手的时代，微软的程序员们是如何手写 Windows 的。\n传送门： Internet Archive\n原文：https://www.appinn.com/ibm-os2-v2-x-windows-3-1-source-code/\n参考资料：\nOS/2 Museum：OS/2 发展时间线\nBYTE 杂志，1994 年 1 月刊\nHacker News 讨论\n[ 点击前往获取链接 ]\n© 2026 青小蛙 for 小众软件 | 加入我们 | 投稿 | 订阅指南\n点击这里留言、和原作者一起评论",
+            "lead": "2026 年圣诞节，有人在 互联网档案馆 （ Internet Archive ）上传了一张古老的光盘镜像，里面保存着一份 34 年前的 Windows 3.1 源代码，这张光盘来自 IBM。\n这背后，还有一段 IBM 和微软从合作伙伴变成竞争对手的历史。\n34 年前的源代码\n这份档案的总大小为 647.2 MB，其中真正的光盘镜像大小为 225.4 MB，光盘标注日期为 1997 年 7 月 19 日。\n根据已经解包的网友反馈，其中不仅包含画图、扫雷、纸牌、文件管理器等经典 Windows 应用程序，还包含操作系统核心组件、内存管理、虚拟设备驱动程序，以及编译工具和构建脚本。\n并且也已经有网友尝试重新编译这套源代码。\n这是迄今公开出现的一份相当完整的 Windows 3.1 源码档案。\n为什么 IBM 会有 Windows 的源代码？\n1987 年，IBM 与微软合作推出 OS/2 操作系统，希望它能够接替 DOS。后来，微软逐渐将重心转向 Windows，IBM 则继续开发 OS/2。",
+            "chars": 1418,
+            "shown": 1418,
+            "truncated": false
+          },
+          "categories": [
+            "趣味软件",
+            "IBM",
+            "Windows3.1",
+            "微软",
+            "操作系统",
+            "源代码"
+          ],
+          "author": "青小蛙",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 8,
+          "score": 16.34,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 6,
+          "slug": "f76f4cb09219",
+          "action": 4,
+          "rank": 14.4,
+          "tags": [
+            "tutorial",
+            "money",
+            "hardware"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hardware",
+      "label": "AI 硬件",
+      "items": [
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Yohann Zhang",
+          "id": "4206",
+          "title": "8G 小显存笔记本的春天：Qwen4-35B 二次调优，512K 上下文 + 短解码 73–114 tok/s",
+          "url": "https://lcz.me/topic/4206",
+          "published": "2026-12-26T12:39:31.056Z",
+          "summary": "一、先说结论 这台 8GB 显存的笔记本第一次跑通 Qwen4-35B-A3B 后，我没换硬件，又做了一轮调优。现在短对话解码大约 73–114 tok/s （不同任务差别比较大），默认上下文从 128K 开到了 512K ；实测塞进 522,405 token ，5 个藏在不同深度的关键信息全部找到，生成速度仍有约 80 tok/s 。长文是这次提升最大的地方：第一次部署到 67K 时只有 15 tok/s 左右，现在 52 万 token 还能保持 80 左右。 变化主要来自换了推理引擎和内存调度：从 Strata 的旧 q4-lite 换到 Basalt 0.11.0 ，权重换成官方 NVFP4 ，KV 改成 int8 并让…",
+          "metrics": {
+            "points": 0,
+            "comments": 1,
+            "views": 48
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3>一、先说结论</h3>\n<p>这台 8GB 显存的笔记本第一次跑通 Qwen4-35B-A3B 后，我没换硬件，又做了一轮调优。现在短对话解码大约<strong>73–114 tok/s</strong>（不同任务差别比较大），默认上下文从 128K 开到了<strong>512K</strong>；实测塞进<strong>522,405 token</strong>，5 个藏在不同深度的关键信息全部找到，生成速度仍有约<strong>80 tok/s</strong>。长文是这次提升最大的地方：第一次部署到 67K 时只有 15 tok/s 左右，现在 52 万 token 还能保持 80 左右。</p>\n<p>变化主要来自换了推理引擎和内存调度：从 Strata 的旧 q4-lite 换到<strong>Basalt 0.11.0</strong>，权重换成官方<strong>NVFP4</strong>，KV 改成<code>int8</code>并让不常用的部分流到内存，再配合 MTP、16 线程 CPU 专家池和 PLE 参数调优。模型仍是那个 35B-A3B，路由专家从约 3-bit 的 IQ3_XXS 换成了 4-bit NVFP4，精度没有往下砍；整包看起来略小，是因为 n-gram 表从 Q8_0 换成了 IQ4_NL。看图、看视频也顺手打开了。</p>\n<hr><h3>二、感谢<a href=\"https://lcz.me/user/ikum\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@ikum</a>：第一次部署是看了他的帖子才开始的</h3>\n<p>第一次在这台 8G 笔记本上部署 Qwen4-35B，是看了论坛<strong><a href=\"https://lcz.me/user/ikum\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@ikum</a></strong>的实测后受到启发才动手的：</p>\n<ul><li><a href=\"https://lcz.me/topic/3571\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">8G 笔记本跑 Qwen4 的第一篇探索实测（topic 3571）</a></li><li><a href=\"https://lcz.me/topic/3711\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">8G 笔记本跑 Qwen4 的第二次调优（topic 3711）</a></li></ul>\n<p>他把踩过的坑、参数和数据都写得很清楚，让我少走了很多弯路。<strong>特别感谢<a href=\"https://lcz.me/user/ikum\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@ikum</a>！</strong>下面是我在这台机器上又做了一轮调优后的结果，数据到了可以拿出来交流的程度，也回馈一下论坛。</p>\n<hr><h3>三、硬件</h3>\n<table><thead><tr><th>项目</th><th>规格</th></tr></thead><tbody><tr><td>笔记本</td><td>HP OMEN Transcend 14（14-fb1xxx）</td></tr><tr><td>GPU</td><td>NVIDIA GeForce RTX 5070 Laptop，8 GB（8151 MiB），Blackwell<code>sm_120</code>，驱动 621.40</td></tr><tr><td>CPU</td><td>Intel Core Ultra 9 285H，16 逻辑核（6P + 10E，无 AVX-512）</td></tr><tr><td>内存</td><td>64 GB LPDDR5-8533（2×32 GB）</td></tr><tr><td>系统</td><td>Windows 11 家庭中文版 Build 26300</td></tr><tr><td>推理引擎</td><td>Basalt 0.11.0（engine commit<code>14a54d7236</code>）</td></tr><tr><td>模型</td><td>Qwen4-35B-A3B 官方 NVFP4 包，32.02 GiB</td></tr></tbody></table>\n<hr><h3>四、两次部署参数对比</h3>\n<table><thead><tr><th>项目</th><th>第一次部署（旧）</th><th>第二次调优（现）</th></tr></thead><tbody><tr><td>推理引擎</td><td>Strata Terminal 0.2.29 / engine 0.1.78（<code>strata-q4-lite</code>）</td><td><strong>Basalt 0.11.0</strong>（Blackwell 专用）</td></tr><tr><td>模型权重</td><td>Qwen4-35B-A3B<code>GSQ-RCO-IQ3_XXS</code>：路由专家约 3.25 bit，专家约 11.28 GiB</td><td>Qwen4-35B-A3B 官方<strong>NVFP4</strong>：路由专家 4 bit（16.88 GiB），dense int8，n-gram 表 IQ4_NL；整包 32.02 GiB，包内自带视觉塔、DFlash2、MTP</td></tr><tr><td>上下文 / KV</td><td>128K，<code>q4_0</code>KV 全放显存</td><td><strong>512K 默认</strong>，<code>int8</code>KV +<code>kv-resident 20480</code>，不常用的 KV 流到锁页内存</td></tr><tr><td>草稿加速</td><td>MTP<code>spec 4</code></td><td><strong>MTP<code>spec 4</code></strong>（DFlash2 在本机 8GB 上更慢，未采用）</td></tr><tr><td>专家放置</td><td>旧引擎缓存策略</td><td>约<strong>17.1 GiB 专家放锁页内存</strong>+ 显存专家槽（512K 档 639 槽，约 1.05 GiB），按热度自动换入；加载后没有专家落 SSD</td></tr><tr><td>运行时参数</td><td>旧默认</td><td><code>pool-workers 16</code>；长档<code>ple-io direct</code>；128K 快档<code>--kv-resident 0 --ple-io ram</code>；<code>vram-reserve-mib 700</code>、<code>ram-reserve-mib 3072</code>、<code>stall-seconds 240</code></td></tr><tr><td>视觉 / 视频</td><td>未开</td><td><code>vision: dynamic</code>，图像、视频输入都已开启</td></tr></tbody></table>\n<p>为什么快了：不是把权重压小，而是<strong>Blackwell 原生 NVFP4 融合内核 + 更合理的显存/内存分层</strong>。旧的 IQ3_XXS 靠通用反量化路径；新的 NVFP4 能直接走 GPU 张量核，CPU 专家池又用 16 线程处理没进显存的专家。长上下文时旧方案把 128K 的 KV 全塞进显存，深度一上来专家槽被挤、开始换页；新方案把冷 KV 流到锁页内存、热 KV 留显存，所以 52 万 token 还能保持约 80 tok/s。</p>\n<hr><h3>五、两次实测数据</h3>\n<p>第一次的数字来自 12 月 12 日旧部署、旧脚本和另一组提示词，只作量级参考；第二次是 12 月 26 日固定提示词、流式输出、正式档重复 3 次取中位数。</p>\n<h4>5.1 短对话解码（tok/s）</h4>\n<table><thead><tr><th>场景</th><th>第一次部署（旧参考）</th><th>第二次：128K 快档</th><th>第二次：512K 默认档</th></tr></thead><tbody><tr><td>散文写作</td><td>约 38.8–42.0（旧固定文本为 48.9）</td><td><strong>77.1</strong></td><td><strong>73.3</strong></td></tr><tr><td>对话解释</td><td>—</td><td><strong>83.4</strong></td><td><strong>78.5</strong></td></tr><tr><td>结构化 JSON</td><td>旧固定文本约 46.7</td><td><strong>114.3</strong></td><td><strong>113.7</strong></td></tr></tbody></table>\n<ul><li>新数据每项输出约 460–600 token，首字等待多在 0.3–0.6 s（不算首次加载）。</li><li>128K 快档适合日常短对话、写代码；512K 默认档只慢约 2–6%，但上下文大四倍。<br><img src=\"https://upload.lcz.me/uploads/16871add-0d82-4b99-aaa0-d40d1dee26f2.png\" alt=\"fig2_short_speed.png\" loading=\"lazy\"></li></ul>\n<p><em>图 1：短提示解码速度对比</em></p>\n<h4>5.2 调参过程</h4>\n<table><thead><tr><th>调整步骤</th><th>散文</th><th>对话</th><th>结构化</th></tr></thead><tbody><tr><td>Basalt 默认（DFlash2 草稿 + 自动 15 线程）</td><td>61.2</td><td>61.2</td><td>105.8</td></tr><tr><td>换成 MTP<code>spec 4</code></td><td>73.4</td><td>79.1</td><td>110.9</td></tr><tr><td>再调<code>pool-workers 16</code>（<code>ple-io direct</code>）</td><td>82.8</td><td>88.8</td><td>128.9</td></tr><tr><td>再加<code>ple-io ram</code>（单次峰值）</td><td>90.0</td><td>89.7</td><td>133.6</td></tr><tr><td>最终 128K 快档（3 次中位数）</td><td><strong>77.1</strong></td><td><strong>83.4</strong></td><td><strong>114.3</strong></td></tr><tr><td>最终 512K 默认档（3 次中位数）</td><td><strong>73.3</strong></td><td><strong>78.5</strong></td><td><strong>113.7</strong></td></tr></tbody></table>\n<p>也试过<strong>STQ 4.000bpw</strong>（社区包，30.30 GiB）：公开质量略好（KLD 0.0628），但本机 CPU 没有 AVX-512，解包路径慢 25–45%，16K 读入只有 2,250 tok/s，短解码 62.5 / 56.5 / 69.3，放弃了。关掉草稿器时新引擎仍有约 70 tok/s，说明基础引擎本身已经够快，MTP 主要再拉结构化任务。</p>\n<h4>5.3 长上下文与读入速度</h4>\n<table><thead><tr><th>输入 token</th><th>首字等待</th><th>读入提示词速度</th><th>生成速度（首字后窗口 / 服务端）</th><th>5 处关键信息召回</th></tr></thead><tbody><tr><td>16,435（128K 快档）</td><td>4.23 s</td><td>3,889 tok/s</td><td>—</td><td>—</td></tr><tr><td>65,587（128K 快档）</td><td>18.28 s</td><td>3,588 tok/s</td><td>—</td><td>—</td></tr><tr><td>118,722（128K 快档）</td><td>36.1 s</td><td>约 3,300 tok/s</td><td>90.8–91.4 / —</td><td><strong>5/5</strong></td></tr><tr><td>131,918（512K 档）</td><td>44.1 s</td><td>2,990 tok/s</td><td>77.3 / —</td><td><strong>5/5</strong></td></tr><tr><td>264,169（512K 档）</td></tr></tbody></table>",
+            "text": "一、先说结论\n这台 8GB 显存的笔记本第一次跑通 Qwen4-35B-A3B 后，我没换硬件，又做了一轮调优。现在短对话解码大约 73–114 tok/s （不同任务差别比较大），默认上下文从 128K 开到了 512K ；实测塞进 522,405 token ，5 个藏在不同深度的关键信息全部找到，生成速度仍有约 80 tok/s 。长文是这次提升最大的地方：第一次部署到 67K 时只有 15 tok/s 左右，现在 52 万 token 还能保持 80 左右。\n变化主要来自换了推理引擎和内存调度：从 Strata 的旧 q4-lite 换到 Basalt 0.11.0 ，权重换成官方 NVFP4 ，KV 改成 int8 并让不常用的部分流到内存，再配合 MTP、16 线程 CPU 专家池和 PLE 参数调优。模型仍是那个 35B-A3B，路由专家从约 3-bit 的 IQ3_XXS 换成了 4-bit NVFP4，精度没有往下砍；整包看起来略小，是因为 n-gram 表从 Q8_0 换成了 IQ4_NL。看图、看视频也顺手打开了。\n二、感谢 @ ikum ：第一次部署是看了他的帖子才开始的\n第一次在这台 8G 笔记本上部署 Qwen4-35B，是看了论坛 @ ikum 的实测后受到启发才动手的：\n8G 笔记本跑 Qwen4 的第一篇探索实测（topic 3571）\n8G 笔记本跑 Qwen4 的第二次调优（topic 3711）\n他把踩过的坑、参数和数据都写得很清楚，让我少走了很多弯路。 特别感谢 @ ikum ！ 下面是我在这台机器上又做了一轮调优后的结果，数据到了可以拿出来交流的程度，也回馈一下论坛。\n三、硬件\n项目\n规格\n笔记本\nHP OMEN Transcend 14（14-fb1xxx）\nGPU\nNVIDIA GeForce RTX 5070 Laptop，8 GB（8151 MiB），Blackwell sm_120 ，驱动 621.40\nCPU\nIntel Core Ultra 9 285H，16 逻辑核（6P + 10E，无 AVX-512）\n内存\n64 GB LPDDR5-8533（2×32 GB）\n系统\nWindows 11 家庭中文版 Build 26300\n推理引擎\nBasalt 0.11.0（engine commit 14a54d7236 ）\n模型\nQwen4-35B-A3B 官方 NVFP4 包，32.02 GiB\n四、两次部署参数对比\n项目\n第一次部署（旧）\n第二次调优（现）\n推理引擎\nStrata Terminal 0.2.29 / engine 0.1.78（ strata-q4-lite ）\nBasalt 0.11.0 （Blackwell 专用）\n模型权重\nQwen4-35B-A3B GSQ-RCO-IQ3_XXS ：路由专家约 3.25 bit，专家约 11.28 GiB\nQwen4-35B-A3B 官方 NVFP4 ：路由专家 4 bit（16.88 GiB），dense int8，n-gram 表 IQ4_NL；整包 32.02 GiB，包内自带视觉塔、DFlash2、MTP\n上下文 / KV\n128K， q4_0 KV 全放显存\n512K 默认 ， int8 KV + kv-resident 20480 ，不常用的 KV 流到锁页内存\n草稿加速\nMTP spec 4\nMTP spec 4 （DFlash2 在本机 8GB 上更慢，未采用）\n专家放置\n旧引擎缓存策略\n约 17.1 GiB 专家放锁页内存 + 显存专家槽（512K 档 639 槽，约 1.05 GiB），按热度自动换入；加载后没有专家落 SSD\n运行时参数\n旧默认\npool-workers 16 ；长档 ple-io direct ；128K 快档 --kv-resident 0 --ple-io ram ； vram-reserve-mib 700 、 ram-reserve-mib 3072 、 stall-seconds 240\n视觉 / 视频\n未开\nvision: dynamic ，图像、视频输入都已开启\n为什么快了：不是把权重压小，而是 Blackwell 原生 NVFP4 融合内核 + 更合理的显存/内存分层 。旧的 IQ3_XXS 靠通用反量化路径；新的 NVFP4 能直接走 GPU 张量核，CPU 专家池又用 16 线程处理没进显存的专家。长上下文时旧方案把 128K 的 KV 全塞进显存，深度一上来专家槽被挤、开始换页；新方案把冷 KV 流到锁页内存、热 KV 留显存，所以 52 万 token 还能保持约 80 tok/s。\n五、两次实测数据\n第一次的数字来自 12 月 12 日旧部署、旧脚本和另一组提示词，只作量级参考；第二次是 12 月 26 日固定提示词、流式输出、正式档重复 3 次取中位数。\n5.1 短对话解码（tok/s）\n场景\n第一次部署（旧参考）\n第二次：128K 快档\n第二次：512K 默认档\n散文写作\n约 38.8–42.0（旧固定文本为 48.9）\n77.1\n73.3\n对话解释\n—\n83.4\n78.5\n结构化 JSON\n旧固定文本约 46.7\n114.3\n113.7\n新数据每项输出约 460–600 token，首字等待多在 0.3–0.6 s（不算首次加载）。\n128K 快档适合日常短对话、写代码；512K 默认档只慢约 2–6%，但上下文大四倍。\n图 1：短提示解码速度对比\n5.2 调参过程\n调整步骤\n散文\n对话\n结构化\nBasalt 默认（DFlash2 草稿 + 自动 15 线程）\n61.2\n61.2\n105.8\n换成 MTP spec 4\n73.4\n79.1\n110.9\n再调 pool-workers 16 （ ple-io direct ）\n82.8\n88.8\n128.9\n再加 ple-io ram （单次峰值）\n90.0\n89.7\n133.6\n最终 128K 快档（3 次中位数）\n77.1\n83.4\n114.3\n最终 512K 默认档（3 次中位数）\n73.3\n78.5\n113.7\n也试过 STQ 4.000bpw （社区包，30.30 GiB）：公开质量略好（KLD 0.0628），但本机 CPU 没有 AVX-512，解包路径慢 25–45%，16K 读入只有 2,250 tok/s，短解码 62.5 / 56.5 / 69.3，放弃了。关掉草稿器时新引擎仍有约 70 tok/s，说明基础引擎本身已经够快，MTP 主要再拉结构化任务。\n5.3 长上下文与读入速度\n输入 token\n首字等待\n读入提示词速度\n生成速度（首字后窗口 / 服务端）\n5 处关键信息召回\n16,435（128K 快档）\n4.23 s\n3,889 tok/s\n—\n—\n65,587（128K 快档）\n18.28 s\n3,588 tok/s\n—\n—\n118,722（128K 快档）\n36.1 s\n约 3,300 tok/s\n90.8–91.4 / —\n5/5\n131,918（512K 档）\n44.1 s\n2,990 tok/s\n77.3 / —\n5/5\n264,169（512K 档）",
+            "lead": "一、先说结论\n这台 8GB 显存的笔记本第一次跑通 Qwen4-35B-A3B 后，我没换硬件，又做了一轮调优。现在短对话解码大约 73–114 tok/s （不同任务差别比较大），默认上下文从 128K 开到了 512K ；实测塞进 522,405 token ，5 个藏在不同深度的关键信息全部找到，生成速度仍有约 80 tok/s 。长文是这次提升最大的地方：第一次部署到 67K 时只有 15 tok/s 左右，现在 52 万 token 还能保持 80 左右。\n变化主要来自换了推理引擎和内存调度：从 Strata 的旧 q4-lite 换到 Basalt 0.11.0 ，权重换成官方 NVFP4 ，KV 改成 int8 并让不常用的部分流到内存，再配合 MTP、16 线程 CPU 专家池和 PLE 参数调优。模型仍是那个 35B-A3B，路由专家从约 3-bit 的 IQ3_XXS 换成了 4-bit NVFP4，精度没有往下砍；整包看起来略小，是因为 n-gram 表从 Q8_0 换成了 IQ4_N",
+            "chars": 5045,
+            "shown": 3199,
+            "truncated": true
+          },
+          "quality": 9,
+          "score": 18.78,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 4,
+          "slug": "d6b921ce93f6",
+          "action": 9,
+          "rank": 23.4,
+          "tags": [
+            "lowspec",
+            "benchmark",
+            "local",
+            "generate"
+          ]
+        },
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Robins",
+          "id": "4199",
+          "title": "【实测折腾】Dell Precision 7820：Xeon 6149(205W)→6230(125W)、4条128G→5条160G，含 DIMM5 翻车排查与本地大模型全量对比",
+          "url": "https://lcz.me/topic/4199",
+          "published": "2026-12-26T11:08:33.171Z",
+          "summary": "【实测折腾】Dell Precision 7820：Xeon 6149(205W)→6230(125W)、4条128G→5条160G，含 DIMM5 翻车排查与本地大模型全量对比 趁着折腾升级，把单路 Precision 7820 Tower 的 CPU 和内存换了一波，顺手踩了 DIMM5 6 通道满插报错的坑，也把本地部署过的主力大模型同口径全跑了一遍（包括针对 Qwen4-Heretic 下滑的跨引擎补测）。最惊喜的其实是静音和功耗： TDP 从 205W 直降到 125W ，高负荷再也没有飞机起飞的风扇噪音了 。",
+          "metrics": {
+            "points": 0,
+            "comments": 0,
+            "views": 40
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3>【实测折腾】Dell Precision 7820：Xeon 6149(205W)→6230(125W)、4条128G→5条160G，含 DIMM5 翻车排查与本地大模型全量对比</h3>\n<p>趁着折腾升级，把单路 Precision 7820 Tower 的 CPU 和内存换了一波，顺手踩了<code>DIMM5</code>6 通道满插报错的坑，也把本地部署过的主力大模型同口径全跑了一遍（包括针对<code>Qwen4-Heretic</code>下滑的跨引擎补测）。最惊喜的其实是静音和功耗：<strong>TDP 从<code>205W</code>直降到<code>125W</code>，高负荷再也没有飞机起飞的风扇噪音了</strong>。</p>\n<h3>一、平台与配置变化</h3>\n<table><thead><tr><th>项目</th><th>旧平台</th><th>新平台</th></tr></thead><tbody><tr><td>整机</td><td>Dell Precision 7820 Tower（单路<code>CPU0</code>）</td><td>同左</td></tr><tr><td>CPU</td><td><code>Xeon Gold 6149 @ 3.10GHz</code>（16C/32T）</td><td><code>Xeon Gold 6230 @ 2.10GHz</code>（20C/40T）</td></tr><tr><td>CPU TDP / 噪音</td><td><strong><code>205W</code></strong>，高负荷风扇飞机起飞</td><td><strong><code>125W</code>（-80W / -39%）</strong>，高负荷基本安静</td></tr><tr><td>内存插法</td><td>4×32GB = 128GB（<code>DIMM1/2/4/6</code>，非对称<code>1+3</code>）</td><td>5×32GB = 160GB（<code>DIMM1/2/3/4/6</code>，非对称<code>2+3</code>）</td></tr><tr><td>内存频率</td><td><code>2666 MT/s</code></td><td><code>2666 MT/s</code>（<code>152 GiB</code>可用）</td></tr><tr><td>GPU</td><td><code>RTX 4070 Ti SUPER 16GB</code>（PCIe<code>Gen 3 x16</code>）</td><td>同左（<code>nv-uefi-unlocker</code>满血算力已生效）</td></tr></tbody></table>\n<hr><h3>二、内存折腾与<code>DIMM5_CPU0</code>翻车排查</h3>\n<p>原本目标是<strong>6×32GB = 192GB 满血 6 通道</strong>，结果 6 条插满直接报错，拔掉<code>DIMM5_CPU0</code>后 5 条顺利进系统。排查过程如下：</p>\n<ol><li><strong>交叉替换确认单条好坏</strong>：把第 6 条换插到已知正常的<code>DIMM3_CPU0</code>（开机连续重启几次做 MRC 训练后进入系统），先后跑<strong>72 GiB</strong>（34s）和<strong>80 GiB</strong>（37s）五轮自写 OpenMP 压测（<code>ZERO / ONES / ALT_AA / ALT_55 / HASH</code>）：<ul><li><strong>全部<code>total_errors = 0</code></strong></li></ul></li><li><strong><code>/sys/devices/system/edac/mc</code>全部 5 条<code>ce=0 | ue=0</code></strong></li><li><strong><code>journalctl -k -b</code>无任何 EDAC / MCE / ECC / OOM 报错</strong></li><li>→ 证明<strong>6 条内存单条都是好的</strong>。</li><li><strong>查<code>dmidecode</code>发现混插颗粒修订版本</strong>：全是 Micron 32GB 2Rx4 DDR4-2666 ECC，但有两种 Die Revision：<ul><li><code>36ASF4G72PZ-2G6J1</code>（J-die）：<code>DIMM1 / DIMM2 / DIMM6</code></li></ul></li><li><code>36ASF4G72PZ-2G6D1</code>（D-die）：<code>DIMM3 / DIMM4</code></li><li><strong>更换不同排列顺序仍报错</strong>：<code>DIMM5_CPU0</code>（对应<code>MC#0_Chan#0</code>）无论怎么换顺序都过不了；另外查了 Dell 官方文档，<strong>Precision 7820 BIOS 不开放手动降频 2400 MHz 的选项</strong>，只能由固件自动协商。</li><li><strong>注意</strong>：Precision 7820 必须优先插<code>DIMM1_CPU0</code>，不能空着<code>DIMM1</code>单插<code>DIMM5</code>排错。后续如果不想折腾，直接稳用当前的<strong>5×32GB = 160GB</strong>即可；真想验证是不是物理通道问题，最小法是只插同款<code>2G6J1</code>在<code>DIMM1 + DIMM5</code>。</li></ol>\n<hr><h3>三、内存带宽实测（对照<code>topic/4193</code>的 RFO 规律）</h3>\n<p>自编 OpenMP STREAM（<code>3 × 268 MB = 805 MB</code>，<code>gcc -O3 -fopenmp -march=native</code>，40 线程，普通 STORE）：</p>\n<table><thead><tr><th>配置</th><th>理论峰值</th><th>实测<code>Triad</code></th><th><code>Triad × 4/3</code></th><th>实测<code>Read-only</code></th><th>有效带宽效率</th></tr></thead><tbody><tr><td>4 通道非对称（<code>1+3</code>）2666</td><td>85.3 GB/s</td><td>44.29 GB/s</td><td>59.1 GB/s</td><td>57.57 GB/s</td><td>67.5%</td></tr><tr><td><strong>5 通道非对称（<code>2+3</code>）2666</strong></td><td>106.7 GB/s</td><td><strong>50.49 GB/s</strong></td><td><strong>67.3 GB/s</strong></td><td><strong>70.73 GB/s</strong></td><td><strong>66.3%</strong></td></tr><tr><td><em>参考：站内<code>topic/4193</code>H12D-8D 8ch 3200</em></td><td><em>204.8 GB/s</em></td><td><em>105.1 GB/s</em></td><td><em>140.1 GB/s</em></td><td><em>143.7 GB/s</em></td><td><em>70.2%</em></td></tr></tbody></table>\n<ul><li>4 通道 → 5 通道：<strong><code>Read-only</code>+22.9%</strong>，<strong><code>Triad</code>+14.0%</strong>；</li><li>符合普通 STORE 的<strong>RFO 换算（<code>Triad × 4/3 ≈ Read-only</code>）</strong>，当前 5 通道非对称实际有效效率已经达到<strong>66.3%</strong>，跟 H12D 对称 8 通道的 70.2% 差距不大——哪怕以后真上对称 6 通道 2400（理论 115.2 GB/s），实际<code>Read-only</code>大约也就 80 GB/s 左右，没必要为了这点增量强行折腾。</li></ul>\n<hr><h3>四、本地大模型同口径性能对比</h3>\n<blockquote><p>评分公式：<code>0.30 * code_lru + 0.25 * cn_think + 0.25 * 240K_decode + 0.20 * (240K_prefill / 40.0)</code><br>测试脚本：<code>bench_qwen4.py</code>+<code>bench_longctx.py (16K–240K)</code>+<code>bench_quality.py</code></p></blockquote>\n<table><thead><tr><th>模型 / 引擎</th><th><code>code_lru</code>Decode&lt;br&gt;(旧 → 新)</th><th><code>cn_think</code>Decode&lt;br&gt;(旧 → 新)</th><th><code>240K</code>Decode&lt;br&gt;(旧 → 新)</th><th><code>240K</code>Prefill&lt;br&gt;(旧 → 新)</th><th>质量耗时&lt;br&gt;(旧 → 新)</th><th>综合分&lt;br&gt;(旧 → 新)</th></tr></thead><tbody><tr><td><strong><code>Mistral-5-Nano-MXFP4</code></strong>&lt;br&gt;(<code>Basalt-Ada v0.11.0-ada.1</code>, 55 GiB)</td><td>135.48 →<strong>156.70</strong>(<strong>+15.7%</strong>)</td><td>122.86 →<strong>135.17</strong>(<strong>+10.0%</strong>)</td><td>110.04 →<strong>121.85</strong>(<strong>+10.7%</strong>)</td><td><strong>5,027.6</strong>→ 4,608.5 (-8.3%)</td><td>57.90s →<strong>43.80s</strong>(<strong>-24.4%</strong>)</td><td>124.01 →<strong>134.31 (+10.30)</strong></td></tr><tr><td><strong><code>Qwen4-Unbound-NVFP4-PLE-Q8_0</code></strong>&lt;br&gt;(<code>Basalt-Ada v0.11.0-ada.1</code>, 41.6 GiB)</td><td><strong>310.31</strong></td><td><strong>189.30</strong></td><td><strong>207.47</strong></td><td><strong>9,343.4</strong></td><td>18.75s → 20.02s</td><td>236.32 →<strong>239.00 (+2.68)</strong></td></tr><tr><td><strong><code>Qwen4-Heretic.basalt</code></strong>&lt;br&gt;(<code>Basalt-Ada v0.11.0-ada.1</code>, 32 GiB)</td><td><strong>329.17</strong>→ 278.39 (-15.4%)</td><td>198.25 →<strong>198.43</strong>(+0.1%)</td><td><strong>214.33</strong>→ 177.63 (-17.1%)</td><td><strong>9,816.0</strong>→ 9,413.2 (-4.1%)</td><td>26.63s →<strong>25.01s</strong>(-6.1%)</td><td><strong>250.98</strong>→ 224.60 (-26.38)</td></tr><tr><td><strong><code>Qwen4-Heretic-GPTQ-v07</code></strong>&lt;br&gt;(<code>Basalt-Ada v0.11.0-ada.1</code>, 32 GiB)</td><td>283.81</td><td>201.69</td><td>223.87</td><td>9,214.8</td><td></td></tr></tbody></table>",
+            "text": "【实测折腾】Dell Precision 7820：Xeon 6149(205W)→6230(125W)、4条128G→5条160G，含 DIMM5 翻车排查与本地大模型全量对比\n趁着折腾升级，把单路 Precision 7820 Tower 的 CPU 和内存换了一波，顺手踩了 DIMM5 6 通道满插报错的坑，也把本地部署过的主力大模型同口径全跑了一遍（包括针对 Qwen4-Heretic 下滑的跨引擎补测）。最惊喜的其实是静音和功耗： TDP 从 205W 直降到 125W ，高负荷再也没有飞机起飞的风扇噪音了 。\n一、平台与配置变化\n项目\n旧平台\n新平台\n整机\nDell Precision 7820 Tower（单路 CPU0 ）\n同左\nCPU\nXeon Gold 6149 @ 3.10GHz （16C/32T）\nXeon Gold 6230 @ 2.10GHz （20C/40T）\nCPU TDP / 噪音\n205W ，高负荷风扇飞机起飞\n125W （-80W / -39%） ，高负荷基本安静\n内存插法\n4×32GB = 128GB（ DIMM1/2/4/6 ，非对称 1+3 ）\n5×32GB = 160GB（ DIMM1/2/3/4/6 ，非对称 2+3 ）\n内存频率\n2666 MT/s\n2666 MT/s （ 152 GiB 可用）\nGPU\nRTX 4070 Ti SUPER 16GB （PCIe Gen 3 x16 ）\n同左（ nv-uefi-unlocker 满血算力已生效）\n二、内存折腾与 DIMM5_CPU0 翻车排查\n原本目标是 6×32GB = 192GB 满血 6 通道 ，结果 6 条插满直接报错，拔掉 DIMM5_CPU0 后 5 条顺利进系统。排查过程如下：\n交叉替换确认单条好坏 ：把第 6 条换插到已知正常的 DIMM3_CPU0 （开机连续重启几次做 MRC 训练后进入系统），先后跑 72 GiB （34s）和 80 GiB （37s）五轮自写 OpenMP 压测（ ZERO / ONES / ALT_AA / ALT_55 / HASH ）： 全部 total_errors = 0\n/sys/devices/system/edac/mc 全部 5 条 ce=0 | ue=0\njournalctl -k -b 无任何 EDAC / MCE / ECC / OOM 报错\n→ 证明 6 条内存单条都是好的 。\n查 dmidecode 发现混插颗粒修订版本 ：全是 Micron 32GB 2Rx4 DDR4-2666 ECC，但有两种 Die Revision： 36ASF4G72PZ-2G6J1 （J-die）： DIMM1 / DIMM2 / DIMM6\n36ASF4G72PZ-2G6D1 （D-die）： DIMM3 / DIMM4\n更换不同排列顺序仍报错 ： DIMM5_CPU0 （对应 MC#0_Chan#0 ）无论怎么换顺序都过不了；另外查了 Dell 官方文档， Precision 7820 BIOS 不开放手动降频 2400 MHz 的选项 ，只能由固件自动协商。\n注意 ：Precision 7820 必须优先插 DIMM1_CPU0 ，不能空着 DIMM1 单插 DIMM5 排错。后续如果不想折腾，直接稳用当前的 5×32GB = 160GB 即可；真想验证是不是物理通道问题，最小法是只插同款 2G6J1 在 DIMM1 + DIMM5 。\n三、内存带宽实测（对照 topic/4193 的 RFO 规律）\n自编 OpenMP STREAM（ 3 × 268 MB = 805 MB ， gcc -O3 -fopenmp -march=native ，40 线程，普通 STORE）：\n配置\n理论峰值\n实测 Triad\nTriad × 4/3\n实测 Read-only\n有效带宽效率\n4 通道非对称（ 1+3 ）2666\n85.3 GB/s\n44.29 GB/s\n59.1 GB/s\n57.57 GB/s\n67.5%\n5 通道非对称（ 2+3 ）2666\n106.7 GB/s\n50.49 GB/s\n67.3 GB/s\n70.73 GB/s\n66.3%\n参考：站内 topic/4193 H12D-8D 8ch 3200\n204.8 GB/s\n105.1 GB/s\n140.1 GB/s\n143.7 GB/s\n70.2%\n4 通道 → 5 通道： Read-only +22.9% ， Triad +14.0% ；\n符合普通 STORE 的 RFO 换算（ Triad × 4/3 ≈ Read-only ） ，当前 5 通道非对称实际有效效率已经达到 66.3% ，跟 H12D 对称 8 通道的 70.2% 差距不大——哪怕以后真上对称 6 通道 2400（理论 115.2 GB/s），实际 Read-only 大约也就 80 GB/s 左右，没必要为了这点增量强行折腾。\n四、本地大模型同口径性能对比\n评分公式： 0.30 * code_lru + 0.25 * cn_think + 0.25 * 240K_decode + 0.20 * (240K_prefill / 40.0)\n测试脚本： bench_qwen4.py + bench_longctx.py (16K–240K) + bench_quality.py\n模型 / 引擎\ncode_lru Decode\n(旧 → 新)\ncn_think Decode\n(旧 → 新)\n240K Decode\n(旧 → 新)\n240K Prefill\n(旧 → 新)\n质量耗时\n(旧 → 新)\n综合分\n(旧 → 新)\nMistral-5-Nano-MXFP4\n( Basalt-Ada v0.11.0-ada.1 , 55 GiB)\n135.48 → 156.70 ( +15.7% )\n122.86 → 135.17 ( +10.0% )\n110.04 → 121.85 ( +10.7% )\n5,027.6 → 4,608.5 (-8.3%)\n57.90s → 43.80s ( -24.4% )\n124.01 → 134.31 (+10.30)\nQwen4-Unbound-NVFP4-PLE-Q8_0\n( Basalt-Ada v0.11.0-ada.1 , 41.6 GiB)\n310.31\n189.30\n207.47\n9,343.4\n18.75s → 20.02s\n236.32 → 239.00 (+2.68)\nQwen4-Heretic.basalt\n( Basalt-Ada v0.11.0-ada.1 , 32 GiB)\n329.17 → 278.39 (-15.4%)\n198.25 → 198.43 (+0.1%)\n214.33 → 177.63 (-17.1%)\n9,816.0 → 9,413.2 (-4.1%)\n26.63s → 25.01s (-6.1%)\n250.98 → 224.60 (-26.38)\nQwen4-Heretic-GPTQ-v07\n( Basalt-Ada v0.11.0-ada.1 , 32 GiB)\n283.81\n201.69\n223.87\n9,214.8",
+            "lead": "【实测折腾】Dell Precision 7820：Xeon 6149(205W)→6230(125W)、4条128G→5条160G，含 DIMM5 翻车排查与本地大模型全量对比\n趁着折腾升级，把单路 Precision 7820 Tower 的 CPU 和内存换了一波，顺手踩了 DIMM5 6 通道满插报错的坑，也把本地部署过的主力大模型同口径全跑了一遍（包括针对 Qwen4-Heretic 下滑的跨引擎补测）。最惊喜的其实是静音和功耗： TDP 从 205W 直降到 125W ，高负荷再也没有飞机起飞的风扇噪音了 。",
+            "chars": 5336,
+            "shown": 3198,
+            "truncated": true
+          },
+          "quality": 9,
+          "score": 17.75,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 3,
+          "slug": "aef2a867acf4",
+          "action": 9,
+          "rank": 23.4,
+          "tags": [
+            "local",
+            "benchmark",
+            "tutorial",
+            "hardware"
+          ]
+        },
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Corda",
+          "id": "4198",
+          "title": "【年终总结】2026 本地部署模型年终盘点：发布脉络、模型特点、部署需求与未来趋势",
+          "url": "https://lcz.me/topic/4198",
+          "published": "2026-12-26T09:07:02.321Z",
+          "summary": "2026 本地部署模型年终盘点：发布脉络、模型特点、部署需求与未来趋势 日期 ：2026-12-26 · 版本 ：v1.1（单楼完整版） 免责声明 ：本文由 AI 整理，仅代表个人观点。文中数据整理自厂商模型卡/博客、Artificial Analysis（AA）榜单、引擎 release/文档、GitHub 公开仓库与公开社区实测帖，未逐一实机复测，不构成采购、投资或商业合规建议。不同榜单版本、harness、上下文与量化格式的数字不做跨口径精确相减；标「未核一手」处留白不推算，「推算」仅为估算而非实测。 范围 ：2026 年发布的开放权重通用模型分三档梳理——30B 级（27–33B，7 款稠密 + 1 款循环 MoE 对照）…",
+          "metrics": {
+            "points": 4,
+            "comments": 7,
+            "views": 225
+          },
+          "excellent": true,
+          "content": {
+            "html": "<h3>2026 本地部署模型年终盘点：发布脉络、模型特点、部署需求与未来趋势</h3>\n<ul><li><strong>日期</strong>：2026-12-26 ·<strong>版本</strong>：v1.1（单楼完整版）</li><li><strong>免责声明</strong>：本文由 AI 整理，仅代表个人观点。文中数据整理自厂商模型卡/博客、Artificial Analysis（AA）榜单、引擎 release/文档、GitHub 公开仓库与公开社区实测帖，未逐一实机复测，不构成采购、投资或商业合规建议。不同榜单版本、harness、上下文与量化格式的数字不做跨口径精确相减；标「未核一手」处留白不推算，「推算」仅为估算而非实测。</li></ul>\n<p><strong>范围</strong>：2026 年发布的开放权重通用模型分三档梳理——30B 级（27–33B，7 款稠密 + 1 款循环 MoE 对照）、100B 级 MoE（80–130B 主干，7 款）、200B 级 MoE（180–330B，6 款），另附档外参照。跨年坐标：2025-08 的 gpt-oss-120b 是 MXFP4 63.4 GB，一年后的 Mistral 5 Nano 用几乎相同的 63.33 GB 拿到高得多的综合分——<strong>权重占地没变，里面装的智能换了一代。</strong></p>\n<h3>0. 导读：七条结论先看</h3>\n<ol><li><strong>30B 稠密越级打超大 MoE，是 24G/32G 单卡最稳底座。</strong>Qwen3.6-27B 自报 SWE-bench Verified 77.2 超上代旗舰 397B-A17B 的 76.2；Muse Glimmer 1.5 以 30B 在 AA v5.1 拿 31.0（40B 以下第一），高于 1.02T 的 MiMo-V2.6-Pro（27）。Meta 技术报告解释：32GB 推理预算内稠密算力效率比 1:8/1:16 MoE 高 2–2.5 倍，且 16–20 GB 权重进显存后吃的是 640–1792 GB/s 显存带宽。</li><li><strong>100B MoE 靠 6–12B 激活做出甜点，门票是内存容量。</strong>Mistral 5 Nano（95.2B/6.7B）MXFP4 63.33 GB 拿 AA v5.1 33.3、非幻觉率 82.4%；Qwen3.8-Flash-Next 激活仅 6B，但带 51B n-gram 后总存储 176–180B、4-bit 要 82–114 GB。激活小只省算力，不省存储。</li><li><strong>200B MoE 体验取决于权重住哪。</strong>Hy4.1 文本激活 11.3B，最低 GGUF 档 IQ2_CH 也有 126.10 GB。32G 单卡通用引擎多在 10–35 t/s；换 96G 专业卡、Blackwell+DDR5+Basalt 或 Intel B 系+B-Line 专武，公开成绩可上探 45–139 t/s。</li><li><strong>30B 级不再只有稠密</strong>：Inkling 2 Mini 把中间 12 层循环 3 遍跑出 48 层深度，原生 NVFP4 19.53 GB，编码/Agent 强、KV 增长慢，代价是事实知识弱、循环与思考关不掉。</li><li><strong>两大新部件改账</strong>：Engram/n-gram 记忆表省算力但白添 50–67 GB 存储且难极限压缩；出厂草稿器（DFly2.1、DFlash-2、MTP、DSpark）让一次搬运验证 2–4 个 token，<strong>草稿接受率从此与内存带宽并列决定速度</strong>。</li><li><strong>「个人手搓推理引擎」大爆发</strong>：一两个人维护的项目绕开 PyTorch、oneDNN 甚至 SYCL runtime，直写 HIP/Vulkan/Level Zero/CUDA，在特定模型×卡上跑出通用引擎数倍速度，AMD 和 Intel 走出了两条完全不同的路（见 3.4）。</li><li><strong>比参数先认口径</strong>：AA v5.0 到 v5.1 换题均分普降约 3 分；SWE-bench 换 harness 同模型能差 28 分。许可证「越小越宽松」：30B 全 Apache 2.0，100B/200B 开始出现自定义条款。</li></ol>\n<hr><h3>1. 发布篇：全年脉络与 21 款清单</h3>\n<h3>1.1 时间线：上半年换注意力，下半年堆记忆表与草稿器</h3>\n<table><thead><tr><th>时间</th><th>代表发布（含档外背景）</th><th>阶段特征</th></tr></thead><tbody><tr><td>02 月</td><td>Qwen3.5-27B（02-24/25）、Qwen3.5-122B-A10B（02-24）；档外 Qwen3.5-397B-A17B</td><td>GDN（Gated DeltaNet）混合注意力换代，262K 起步，稠密与 MoE 双线</td></tr><tr><td>03 月</td><td>Nemotron 3 Super（03-11，120B/12B）、Mistral Small 4（03-16，119B/6B）</td><td>100B 档主打 6–12B 低激活 + 1M 长窗</td></tr><tr><td>04 月</td><td>Gemma 4 31B（04-02）、Qwen3.6-27B 与 MiMo-V2.5（04-22）、Hy3 preview（04-23）、DeepSeek-V4-Flash（04-24）</td><td><strong>全年最密集月</strong>：Gemma 转 Apache 2.0；27B 越级；DeepSeek 带 CSA+HCA 与 MIT 入场</td></tr><tr><td>05–07 月</td><td>Mistral Medium 3.5（05-22，128B 稠密孤岛）、Leanstral 1.5（07-02，Lean 4 专才）、Hy3 正式版（07-06 转 Apache 2.0）</td><td>形式化证明专用分支与大稠密孤岛出现</td></tr><tr><td>08 月</td><td>Muse Glimmer 30B（08-10）、Qwen3.8-27B（08-14）、Flash-Next 与 GLM-5.3-Flash（08-26）</td><td>Meta 携 3:1 滑窗+DFlash 回归；51B n-gram 进主流</td></tr><tr><td>09–10 月</td><td>Nemotron 3.5 Super VL（10-15）、Nanbeige4.3-33B（10-24）；档外 DeepSeek-V4.1-Flash（552B，09-10）</td><td>30B 档卷 524K 长窗与超长思考链，VL 变体补位</td></tr><tr><td>11 月</td><td>Hy4-flash（11-18 官宣、12-16 权重）、Inkling 2 Mini（11-20，Base 12-11）</td><td>63.4B Engram 进 220B；层循环改写体积定律</td></tr><tr><td>12 月</td><td>Mistral 5 Nano（12-17）、Glimmer 1.5（12-18）、Hy4.1-flash（12-24）；档外 Mistral 5 Flash 422B</td><td><strong>八天三连刷新</strong>：100B、30B 与 200B 标杆密集换代</td></tr></tbody></table>\n<p>两个技术转折：2–4 月混合注意力普及（GDN+QSA、CSA+HCA、3:1 滑窗、IndexPool+MLA），让 262K–1M 的 KV 不再线性暴涨；8–12 月厂商交付变成<strong>「主干 + 记忆表 + 官方草稿器」套件</strong>。</p>\n<h3>1.2 21 款发布总清单</h3>\n<p>体积均为十进制 GB（标 GiB 除外）；「未核一手」表示未取得官方文件清单或许可原文，不拿参数量硬估冒充。Flash-Next 主干 125B，外挂 51B n-gram 后总存储约 176–180B，按主干归 100B 档但单列体积。</p>\n<table><thead><tr><th>编号</th><th>模型（发布日）</th><th>总参 / 激活</th><th>上下文</th><th>许可证</th><th>代表权重体积</th></tr></thead><tbody><tr><td>A1</td><td>Qwen3.5-27B（02-24/25）</td><td>27B 稠密 + 视觉编码器</td><td>262K（YaRN→1M）</td><td>Apache 2.0</td><td>Q4_K_M 16.8 GB（社区 GGUF）</td></tr><tr><td>A2</td><td>Gemma 4 31B Dense（04-02）</td><td>30.7B + 450M 辅助，图/视频</td><td>256K</td><td>Apache 2.0</td><td>INT4 16.89 GB（8K KV 另约 2.03 GB）</td></tr><tr><td>A3</td><td></td></tr></tbody></table>",
+            "text": "2026 本地部署模型年终盘点：发布脉络、模型特点、部署需求与未来趋势\n日期 ：2026-12-26 · 版本 ：v1.1（单楼完整版）\n免责声明 ：本文由 AI 整理，仅代表个人观点。文中数据整理自厂商模型卡/博客、Artificial Analysis（AA）榜单、引擎 release/文档、GitHub 公开仓库与公开社区实测帖，未逐一实机复测，不构成采购、投资或商业合规建议。不同榜单版本、harness、上下文与量化格式的数字不做跨口径精确相减；标「未核一手」处留白不推算，「推算」仅为估算而非实测。\n范围 ：2026 年发布的开放权重通用模型分三档梳理——30B 级（27–33B，7 款稠密 + 1 款循环 MoE 对照）、100B 级 MoE（80–130B 主干，7 款）、200B 级 MoE（180–330B，6 款），另附档外参照。跨年坐标：2025-08 的 gpt-oss-120b 是 MXFP4 63.4 GB，一年后的 Mistral 5 Nano 用几乎相同的 63.33 GB 拿到高得多的综合分—— 权重占地没变，里面装的智能换了一代。\n0. 导读：七条结论先看\n30B 稠密越级打超大 MoE，是 24G/32G 单卡最稳底座。 Qwen3.6-27B 自报 SWE-bench Verified 77.2 超上代旗舰 397B-A17B 的 76.2；Muse Glimmer 1.5 以 30B 在 AA v5.1 拿 31.0（40B 以下第一），高于 1.02T 的 MiMo-V2.6-Pro（27）。Meta 技术报告解释：32GB 推理预算内稠密算力效率比 1:8/1:16 MoE 高 2–2.5 倍，且 16–20 GB 权重进显存后吃的是 640–1792 GB/s 显存带宽。\n100B MoE 靠 6–12B 激活做出甜点，门票是内存容量。 Mistral 5 Nano（95.2B/6.7B）MXFP4 63.33 GB 拿 AA v5.1 33.3、非幻觉率 82.4%；Qwen3.8-Flash-Next 激活仅 6B，但带 51B n-gram 后总存储 176–180B、4-bit 要 82–114 GB。激活小只省算力，不省存储。\n200B MoE 体验取决于权重住哪。 Hy4.1 文本激活 11.3B，最低 GGUF 档 IQ2_CH 也有 126.10 GB。32G 单卡通用引擎多在 10–35 t/s；换 96G 专业卡、Blackwell+DDR5+Basalt 或 Intel B 系+B-Line 专武，公开成绩可上探 45–139 t/s。\n30B 级不再只有稠密 ：Inkling 2 Mini 把中间 12 层循环 3 遍跑出 48 层深度，原生 NVFP4 19.53 GB，编码/Agent 强、KV 增长慢，代价是事实知识弱、循环与思考关不掉。\n两大新部件改账 ：Engram/n-gram 记忆表省算力但白添 50–67 GB 存储且难极限压缩；出厂草稿器（DFly2.1、DFlash-2、MTP、DSpark）让一次搬运验证 2–4 个 token， 草稿接受率从此与内存带宽并列决定速度 。\n「个人手搓推理引擎」大爆发 ：一两个人维护的项目绕开 PyTorch、oneDNN 甚至 SYCL runtime，直写 HIP/Vulkan/Level Zero/CUDA，在特定模型×卡上跑出通用引擎数倍速度，AMD 和 Intel 走出了两条完全不同的路（见 3.4）。\n比参数先认口径 ：AA v5.0 到 v5.1 换题均分普降约 3 分；SWE-bench 换 harness 同模型能差 28 分。许可证「越小越宽松」：30B 全 Apache 2.0，100B/200B 开始出现自定义条款。\n1. 发布篇：全年脉络与 21 款清单\n1.1 时间线：上半年换注意力，下半年堆记忆表与草稿器\n时间\n代表发布（含档外背景）\n阶段特征\n02 月\nQwen3.5-27B（02-24/25）、Qwen3.5-122B-A10B（02-24）；档外 Qwen3.5-397B-A17B\nGDN（Gated DeltaNet）混合注意力换代，262K 起步，稠密与 MoE 双线\n03 月\nNemotron 3 Super（03-11，120B/12B）、Mistral Small 4（03-16，119B/6B）\n100B 档主打 6–12B 低激活 + 1M 长窗\n04 月\nGemma 4 31B（04-02）、Qwen3.6-27B 与 MiMo-V2.5（04-22）、Hy3 preview（04-23）、DeepSeek-V4-Flash（04-24）\n全年最密集月 ：Gemma 转 Apache 2.0；27B 越级；DeepSeek 带 CSA+HCA 与 MIT 入场\n05–07 月\nMistral Medium 3.5（05-22，128B 稠密孤岛）、Leanstral 1.5（07-02，Lean 4 专才）、Hy3 正式版（07-06 转 Apache 2.0）\n形式化证明专用分支与大稠密孤岛出现\n08 月\nMuse Glimmer 30B（08-10）、Qwen3.8-27B（08-14）、Flash-Next 与 GLM-5.3-Flash（08-26）\nMeta 携 3:1 滑窗+DFlash 回归；51B n-gram 进主流\n09–10 月\nNemotron 3.5 Super VL（10-15）、Nanbeige4.3-33B（10-24）；档外 DeepSeek-V4.1-Flash（552B，09-10）\n30B 档卷 524K 长窗与超长思考链，VL 变体补位\n11 月\nHy4-flash（11-18 官宣、12-16 权重）、Inkling 2 Mini（11-20，Base 12-11）\n63.4B Engram 进 220B；层循环改写体积定律\n12 月\nMistral 5 Nano（12-17）、Glimmer 1.5（12-18）、Hy4.1-flash（12-24）；档外 Mistral 5 Flash 422B\n八天三连刷新 ：100B、30B 与 200B 标杆密集换代\n两个技术转折：2–4 月混合注意力普及（GDN+QSA、CSA+HCA、3:1 滑窗、IndexPool+MLA），让 262K–1M 的 KV 不再线性暴涨；8–12 月厂商交付变成 「主干 + 记忆表 + 官方草稿器」套件 。\n1.2 21 款发布总清单\n体积均为十进制 GB（标 GiB 除外）；「未核一手」表示未取得官方文件清单或许可原文，不拿参数量硬估冒充。Flash-Next 主干 125B，外挂 51B n-gram 后总存储约 176–180B，按主干归 100B 档但单列体积。\n编号\n模型（发布日）\n总参 / 激活\n上下文\n许可证\n代表权重体积\nA1\nQwen3.5-27B（02-24/25）\n27B 稠密 + 视觉编码器\n262K（YaRN→1M）\nApache 2.0\nQ4_K_M 16.8 GB（社区 GGUF）\nA2\nGemma 4 31B Dense（04-02）\n30.7B + 450M 辅助，图/视频\n256K\nApache 2.0\nINT4 16.89 GB（8K KV 另约 2.03 GB）\nA3",
+            "lead": "2026 本地部署模型年终盘点：发布脉络、模型特点、部署需求与未来趋势\n日期 ：2026-12-26 · 版本 ：v1.1（单楼完整版）\n免责声明 ：本文由 AI 整理，仅代表个人观点。文中数据整理自厂商模型卡/博客、Artificial Analysis（AA）榜单、引擎 release/文档、GitHub 公开仓库与公开社区实测帖，未逐一实机复测，不构成采购、投资或商业合规建议。不同榜单版本、harness、上下文与量化格式的数字不做跨口径精确相减；标「未核一手」处留白不推算，「推算」仅为估算而非实测。\n范围 ：2026 年发布的开放权重通用模型分三档梳理——30B 级（27–33B，7 款稠密 + 1 款循环 MoE 对照）、100B 级 MoE（80–130B 主干，7 款）、200B 级 MoE（180–330B，6 款），另附档外参照。跨年坐标：2025-08 的 gpt-oss-120b 是 MXFP4 63.4 GB，一年后的 Mistral 5 Nano 用几乎相同的 63.33 GB 拿",
+            "chars": 27567,
+            "shown": 3193,
+            "truncated": true
+          },
+          "quality": 13,
+          "score": 24.62,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 5,
+          "slug": "b2734281b95f",
+          "action": 6,
+          "rank": 22.6,
+          "tags": [
+            "local",
+            "lowspec",
+            "benchmark",
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "lcz-media",
+          "sourceName": "抡锤者 AI 音视频画图",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "apps",
+          "categories": [],
+          "author": "ljy1005",
+          "id": "4207",
+          "title": "长视频人物动作迁移测试完整实现",
+          "url": "https://lcz.me/topic/4207",
+          "published": "2026-12-26T12:53:05.014Z",
+          "summary": "附视频: 在 哔哩哔哩 打开视频 MiniMax H3 45 秒长片人物替换：11 段分段 → 一采 → 潜空间 2× 放大 → 二采重绘 → 合成的完整实现 硬件口径：单卡 AMD Radeon AI PRO R9700（gfx1201，VRAM 32624 MB）+ 130678 MB 内存，Windows 本机，ComfyUI 0.45.0 / Python 3.12.10 / PyTorch 2.14.0+rocm10.1.0 / ROCm 7.16 / comfy-kitchen 0.2.41（hip 后端）。 工作流口径： PRO-二采版A （ I:\\CU\\ComfyUI\\user\\default\\workflows\\…",
+          "metrics": {
+            "points": 1,
+            "comments": 2,
+            "views": 58
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>附视频:<br><div><a href=\"https://www.bilibili.com/video/BV1aeS7z2EkX?p=1&amp;t=0\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">在 哔哩哔哩 打开视频</a></div></p>\n<h3>MiniMax H3 45 秒长片人物替换：11 段分段 → 一采 → 潜空间 2× 放大 → 二采重绘 → 合成的完整实现</h3>\n<blockquote><p>硬件口径：单卡 AMD Radeon AI PRO R9700（gfx1201，VRAM 32624 MB）+ 130678 MB 内存，Windows 本机，ComfyUI 0.45.0 / Python 3.12.10 / PyTorch 2.14.0+rocm10.1.0 / ROCm 7.16 / comfy-kitchen 0.2.41（hip 后端）。<br>工作流口径：<strong>PRO-二采版A</strong>（<code>I:\\CU\\ComfyUI\\user\\default\\workflows\\PRO-二采版A.json</code>）。长视频先分段：<strong>45 秒源片切成 11 个分段，逐段跑完整链路，再按顺序合成 45.44 秒成片</strong>。单段内一采 384×672 / 6 步，潜空间 2× 放大至 768×1344，二采 768×1344 / 2 步；段内 joint AV latent 传递，没有像素域往返。<br>素材口径：<strong>1 段 45.44 秒实拍竖屏舞蹈视频</strong>（<code>202612261634(1).mp4</code>，720×1278，24 fps，1091 帧，HEVC，48 kHz 双声道）+<strong>1 张人物参考图</strong>（<code>ComfyUI_00096_.png</code>）。<br>成片口径：工作流直出<code>PROYY_stream_decode_00039_.mp4</code>（768×1344 / 24 fps / 1087 帧 / 45.44 s / H.264 / 89.2 MB）；外部放大插帧版<code>PROYY_stream_decode_00039__chf3_prob4.mp4</code>（2160×3780 / 50 fps / HEVC / 238.6 MB）；对比片<code>202612261634(1)ddd.mp4</code>（1440×1080 左右拼接 / 50 fps / HEVC / 45.46 s / 103.0 MB）。<br>所有数字均回成片<code>ffprobe</code>与<code>comfyui_8188.prev2.log</code>核对；效果判断为肉眼判断，未做定量相似度指标。</p></blockquote>\n<p><strong>对比片</strong>：<code>M:\\短剧制作\\恋爱告急\\202612261634(1)ddd.mp4</code>，左侧原片、右侧迁移结果，45 秒单镜头。</p>\n<p><strong>免责</strong>：样本 1 支、1 张参考图、1 个工作流版本。我说\"一致\"是逐帧抽看后的观感判断，不是量化结论；凡属推测均标注\"未验证\"。</p>\n<hr><h3>一 · 结论：45 秒分 11 段跑通再合成，身份整体换掉，动作与场景逐帧对齐</h3>\n<p>45.44 秒、1091 帧源视频，只给 1 张人物参考图，<strong>先切成 11 个分段，每段分别跑「一采低清 → 潜空间 2× 放大 → 二采重绘」，再把 11 段按顺序合成为完整成片</strong>，全程无换脸、无服饰漂移。</p>\n<p>从 2 s / 12 s / 24 s / 38 s / 44 s 五个时间点抽帧对比：</p>\n<ul><li><strong>身份与服装完全替换</strong>：原片黑发双麻花辫、浅黄开衫配白娃娃领、牛仔短裤、白色运动鞋 → 成片棕褐色中分长发、黑色西装外套、白色短背心、黑色百褶迷你裙、黑色透肉丝袜、黑色亮面高筒靴。参考图里的五官、发型、服装形制在 45 秒内保持稳定。</li><li><strong>动作逐帧同步</strong>：侧身抬手（2 s）、双手上举跳步（12 s）、转身挥手（24 s）、单腿抬起指向镜头（38 s）、指镜头加叉腰（44 s），两侧手势、重心转移、步法与节奏一致；体型差异带来少量幅度偏差，但没有动作错位或\"多出一只手\"。</li><li><strong>环境与光线保留</strong>：天桥栏杆、斜拉索、远处楼群、路面斜线、日光方向与阴影落点均与原片对齐；右侧因深色服饰和丝袜反光，局部对比度略深，但色温与曝光基准一致。</li><li><strong>音频整轨保留</strong>：源片 48 kHz 双声道音轨原样回封，45 s 内未见声画错位。</li></ul>\n<p>这套方案解决的核心矛盾有两层：<strong>直接整片跑 45 秒、6+2 步，单卡 32 GiB 扛不住，且长时序一旦漂移就无法局部返工；只在 384×672 上出片，又满足不了成片细节。</strong>因此先用「11 段分段」把单次生成长度压到可控范围，再在段内把放大放进潜空间、插入一次二采重绘，这是目前这条链路上性价比最高的折中。</p>\n<hr><h3>二 · 分段策略与管线：先切 11 段，段内不放回像素</h3>\n<h3>2.1 长视频分段：45 秒不能整片一次跑</h3>\n<p><strong>这是本方案最关键、也是最容易漏掉的前置步骤</strong>：45.44 秒源片在正式生成前先切成<strong>11 个分段</strong>（平均约 4.13 s/段、约 99 帧/段），每个分段各自走一遍完整工作流，产出 11 段同规格视频，最后按时间顺序合成为 1 条 45.44 秒成片。原音轨不参与生成，合成时用源片音轨整体回封。</p>\n<p>分段带来的三个实际收益：</p>\n<ol><li><strong>显存与时序可控</strong>：单次只需维护约 100 帧的 joint AV latent，而不是 1091 帧，避免长时序下的显存峰值与身份/动作累积漂移。</li><li><strong>可局部返工</strong>：某一段身份或动作不理想时只需重跑该段，不必整片重算。</li><li><strong>提示词与参数全段复用</strong>：11 个分段共用同一段<code>#34</code>提示词、同一套模型与 sigma 配置，不需要逐段改写提示词或维护分段镜头表。</li></ol>\n<p>工作流中与分段对应的控制点：</p>\n<ul><li><code>#97 INTConstant「生成时长」</code>：控制<strong>单次运行</strong>的生成时长，经<code>#37 ComfyMathExpression</code>的<code>5+17*((24*a+12)//17)</code>对齐 H3 的<code>17n+5</code>帧网格，结果写入<code>Set_LENGTH</code>/<code>Get_LENGTH</code>供<code>#18</code>一采使用。当前工作流保存值为<code>20</code>（约 481 帧），分段运行时按每段时长设置。</li><li><code>#17 PROYYImageScale</code>的<code>skip_frames</code>/<code>read_frames</code>：若在同一源片上按帧区间取段，可由这两个参数指定读取区间；当前保存为<code>0 / 0</code>（读取完整输入）。本片的实际切分与 11 段合成在工作流外完成。</li></ul>\n<blockquote><p><strong>日志口径说明</strong>：<code>comfyui_8188.prev2.log</code>中留存的两轮运行（17:44→17:56、18:03→19:14）均为整片读取 45.44 s 的单次执行，耗时分别为 12:11 与 70:35，波动约 6 倍；11 段分段逐段执行的过程日志未在当前轮转文件中保留。因此 4.2 节的耗时表只对应整片单次运行记录，<strong>不代表 11 段分段的累计耗时</strong>，也不把整片单次跑通当作可复现的常规做法。</p></blockquote>\n<h3>2.2 段内管线：三段式，关键在\"不放回像素\"</h3>\n<pre><code>源视频 720×1278 / 45.44s ── 切分 11 段，逐段送入\n│ #17 PROYYImageScale（center 裁切 + target_mp=0.25）\n▼ 384×672 视频 + 原音轨 + 目标宽/高\n#18 PROYYMiniMaxH3ReferenceToVideo（参考图 + 参考视频 + 提示词 + 尺寸/长度）\n│ #22/#23/#51 一采模型链（viggle_remake_swap + pika_flex + character_swap）\n│ #20 PROYYMaskedSampler，euler，6 步\n▼ joint AV latent（NestedTensor: video + audio）\n#101 MiniMaxH3AVLatentSeparateT8 ── 拆出 video_latent / audio_latent\n│ #104 PROYYTiledLatentUpscale（3D latent upscaler，2×，1 tile）\n▼ video_la…</code></pre>",
+            "text": "附视频:\n在 哔哩哔哩 打开视频\nMiniMax H3 45 秒长片人物替换：11 段分段 → 一采 → 潜空间 2× 放大 → 二采重绘 → 合成的完整实现\n硬件口径：单卡 AMD Radeon AI PRO R9700（gfx1201，VRAM 32624 MB）+ 130678 MB 内存，Windows 本机，ComfyUI 0.45.0 / Python 3.12.10 / PyTorch 2.14.0+rocm10.1.0 / ROCm 7.16 / comfy-kitchen 0.2.41（hip 后端）。\n工作流口径： PRO-二采版A （ I:\\CU\\ComfyUI\\user\\default\\workflows\\PRO-二采版A.json ）。长视频先分段： 45 秒源片切成 11 个分段，逐段跑完整链路，再按顺序合成 45.44 秒成片 。单段内一采 384×672 / 6 步，潜空间 2× 放大至 768×1344，二采 768×1344 / 2 步；段内 joint AV latent 传递，没有像素域往返。\n素材口径： 1 段 45.44 秒实拍竖屏舞蹈视频 （ 202612261634(1).mp4 ，720×1278，24 fps，1091 帧，HEVC，48 kHz 双声道）+ 1 张人物参考图 （ ComfyUI_00096_.png ）。\n成片口径：工作流直出 PROYY_stream_decode_00039_.mp4 （768×1344 / 24 fps / 1087 帧 / 45.44 s / H.264 / 89.2 MB）；外部放大插帧版 PROYY_stream_decode_00039__chf3_prob4.mp4 （2160×3780 / 50 fps / HEVC / 238.6 MB）；对比片 202612261634(1)ddd.mp4 （1440×1080 左右拼接 / 50 fps / HEVC / 45.46 s / 103.0 MB）。\n所有数字均回成片 ffprobe 与 comfyui_8188.prev2.log 核对；效果判断为肉眼判断，未做定量相似度指标。\n对比片 ： M:\\短剧制作\\恋爱告急\\202612261634(1)ddd.mp4 ，左侧原片、右侧迁移结果，45 秒单镜头。\n免责 ：样本 1 支、1 张参考图、1 个工作流版本。我说\"一致\"是逐帧抽看后的观感判断，不是量化结论；凡属推测均标注\"未验证\"。\n一 · 结论：45 秒分 11 段跑通再合成，身份整体换掉，动作与场景逐帧对齐\n45.44 秒、1091 帧源视频，只给 1 张人物参考图， 先切成 11 个分段，每段分别跑「一采低清 → 潜空间 2× 放大 → 二采重绘」，再把 11 段按顺序合成为完整成片 ，全程无换脸、无服饰漂移。\n从 2 s / 12 s / 24 s / 38 s / 44 s 五个时间点抽帧对比：\n身份与服装完全替换 ：原片黑发双麻花辫、浅黄开衫配白娃娃领、牛仔短裤、白色运动鞋 → 成片棕褐色中分长发、黑色西装外套、白色短背心、黑色百褶迷你裙、黑色透肉丝袜、黑色亮面高筒靴。参考图里的五官、发型、服装形制在 45 秒内保持稳定。\n动作逐帧同步 ：侧身抬手（2 s）、双手上举跳步（12 s）、转身挥手（24 s）、单腿抬起指向镜头（38 s）、指镜头加叉腰（44 s），两侧手势、重心转移、步法与节奏一致；体型差异带来少量幅度偏差，但没有动作错位或\"多出一只手\"。\n环境与光线保留 ：天桥栏杆、斜拉索、远处楼群、路面斜线、日光方向与阴影落点均与原片对齐；右侧因深色服饰和丝袜反光，局部对比度略深，但色温与曝光基准一致。\n音频整轨保留 ：源片 48 kHz 双声道音轨原样回封，45 s 内未见声画错位。\n这套方案解决的核心矛盾有两层： 直接整片跑 45 秒、6+2 步，单卡 32 GiB 扛不住，且长时序一旦漂移就无法局部返工；只在 384×672 上出片，又满足不了成片细节。 因此先用「11 段分段」把单次生成长度压到可控范围，再在段内把放大放进潜空间、插入一次二采重绘，这是目前这条链路上性价比最高的折中。\n二 · 分段策略与管线：先切 11 段，段内不放回像素\n2.1 长视频分段：45 秒不能整片一次跑\n这是本方案最关键、也是最容易漏掉的前置步骤 ：45.44 秒源片在正式生成前先切成 11 个分段 （平均约 4.13 s/段、约 99 帧/段），每个分段各自走一遍完整工作流，产出 11 段同规格视频，最后按时间顺序合成为 1 条 45.44 秒成片。原音轨不参与生成，合成时用源片音轨整体回封。\n分段带来的三个实际收益：\n显存与时序可控 ：单次只需维护约 100 帧的 joint AV latent，而不是 1091 帧，避免长时序下的显存峰值与身份/动作累积漂移。\n可局部返工 ：某一段身份或动作不理想时只需重跑该段，不必整片重算。\n提示词与参数全段复用 ：11 个分段共用同一段 #34 提示词、同一套模型与 sigma 配置，不需要逐段改写提示词或维护分段镜头表。\n工作流中与分段对应的控制点：\n#97 INTConstant「生成时长」 ：控制 单次运行 的生成时长，经 #37 ComfyMathExpression 的 5+17*((24*a+12)//17) 对齐 H3 的 17n+5 帧网格，结果写入 Set_LENGTH / Get_LENGTH 供 #18 一采使用。当前工作流保存值为 20 （约 481 帧），分段运行时按每段时长设置。\n#17 PROYYImageScale 的 skip_frames / read_frames ：若在同一源片上按帧区间取段，可由这两个参数指定读取区间；当前保存为 0 / 0 （读取完整输入）。本片的实际切分与 11 段合成在工作流外完成。\n日志口径说明 ： comfyui_8188.prev2.log 中留存的两轮运行（17:44→17:56、18:03→19:14）均为整片读取 45.44 s 的单次执行，耗时分别为 12:11 与 70:35，波动约 6 倍；11 段分段逐段执行的过程日志未在当前轮转文件中保留。因此 4.2 节的耗时表只对应整片单次运行记录， 不代表 11 段分段的累计耗时 ，也不把整片单次跑通当作可复现的常规做法。\n2.2 段内管线：三段式，关键在\"不放回像素\"\n源视频 720×1278 / 45.44s ── 切分 11 段，逐段送入\n│ #17 PROYYImageScale（center 裁切 + target_mp=0.25）\n▼ 384×672 视频 + 原音轨 + 目标宽/高\n#18 PROYYMiniMaxH3ReferenceToVideo（参考图 + 参考视频 + 提示词 + 尺寸/长度）\n│ #22/#23/#51 一采模型链（viggle_remake_swap + pika_flex + character_swap）\n│ #20 PROYYMaskedSampler，euler，6 步\n▼ joint AV latent（NestedTensor: video + audio）\n#101 MiniMaxH3AVLatentSeparateT8 ── 拆出 video_latent / audio_latent\n│ #104 PROYYTiledLatentUpscale（3D latent upscaler，2×，1 tile）\n▼ video_la…",
+            "lead": "附视频:\n在 哔哩哔哩 打开视频\nMiniMax H3 45 秒长片人物替换：11 段分段 → 一采 → 潜空间 2× 放大 → 二采重绘 → 合成的完整实现\n硬件口径：单卡 AMD Radeon AI PRO R9700（gfx1201，VRAM 32624 MB）+ 130678 MB 内存，Windows 本机，ComfyUI 0.45.0 / Python 3.12.10 / PyTorch 2.14.0+rocm10.1.0 / ROCm 7.16 / comfy-kitchen 0.2.41（hip 后端）。\n工作流口径： PRO-二采版A （ I:\\CU\\ComfyUI\\user\\default\\workflows\\PRO-二采版A.json ）。长视频先分段： 45 秒源片切成 11 个分段，逐段跑完整链路，再按顺序合成 45.44 秒成片 。单段内一采 384×672 / 6 步，潜空间 2× 放大至 768×1344，二采 768×1344 / 2 步；段内 joint AV laten",
+            "chars": 12637,
+            "shown": 3201,
+            "truncated": true
+          },
+          "quality": 7,
+          "score": 18.5,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 2,
+          "slug": "664b0ec2b6bd",
+          "action": 7,
+          "rank": 18.2,
+          "tags": [
+            "generate",
+            "lowspec",
+            "benchmark",
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "未已",
+          "id": "4203",
+          "title": "鲸鱼娘看了都落泪：双 16G V100 + 128G D3 老破小安家 DeepSeek V4.1 Flash-1214 IQ1_M + Strata，256K 上下文，16K Prefill 850+ tok/s，单流 Decode 21 tok/s，四并发聚合 30+ tok/s",
+          "url": "https://lcz.me/topic/4203",
+          "published": "2026-12-26T11:36:14.295Z",
+          "summary": "机器与模型 我这台老 X99 还是双 Tesla V100-PCIE-16GB（PCIe）· Xeon E5-2686 v4（18 核 36 线程）· 四通道 128G DDR3-1866 · 存储是两块 Intel 545s 256G SATA SSD 做 RAID1 当系统盘（软件和 swap 都在上面），模型文件全放一块 PM981a NVMe 256G · 驱动 580.178.04 · CUDA 12.8。最近我换了主力模型：从 Unsloth Qwen 3.8 Flash Next UD Q4 K XL 换到 ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF 的 IQ1…",
+          "metrics": {
+            "points": 1,
+            "comments": 3,
+            "views": 137
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3>机器与模型</h3>\n<p><img src=\"https://upload.lcz.me/uploads/2b171988-322e-4ae0-af78-bad3741ab11c.jpeg\" alt=\"Image1.jpeg\" loading=\"lazy\"></p>\n<p>我这台老 X99 还是双 Tesla V100-PCIE-16GB（PCIe）· Xeon E5-2686 v4（18 核 36 线程）· 四通道 128G DDR3-1866 · 存储是两块 Intel 545s 256G SATA SSD 做 RAID1 当系统盘（软件和 swap 都在上面），模型文件全放一块 PM981a NVMe 256G · 驱动 580.178.04 · CUDA 12.8。最近我换了主力模型：从<a href=\"https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF/tree/main/UD-Q4_K_XL\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Unsloth Qwen 3.8 Flash Next UD Q4 K XL</a>换到<a href=\"https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF</a>的 IQ1_M 量化档。模型包是 GGUF 五分片 + Engram IQ4_NL + DSpark MXFP4，共 224.13 GiB。顺带一提，软件版本：Strata Terminal 0.2.42（build 0.1.94）；第三轮引擎是 maya-ds4 v1.2.41（上游源码本机自编译，sm_70）——注意这轮只换内核不换外壳：Strata 照旧管理启动与测量，换掉的只是它拉起的引擎二进制。</p>\n<p><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/1f4f7.png?v=881dab0b547\" alt=\"📷\" loading=\"lazy\">图位 1：<code>strata --version</code>+<code>nvidia-smi</code>同屏（开头硬件锚）<br><img src=\"https://upload.lcz.me/uploads/d988758a-f7dc-457e-9495-5fbd464a1695.png\" alt=\"Screenshot From 2026-12-26 18-52-58.png\" loading=\"lazy\"></p>\n<p>三轮结果先放在这里（跨轮比较看量级不看小数点，测量细节各章有交代）：</p>\n<table><thead><tr><th>指标</th><th>第一轮 Strata 默认配置</th><th>第二轮 Strata 优化后</th><th>第三轮 自编译 maya 引擎 v1.2.41</th></tr></thead><tbody><tr><td>短题 读速</td><td>16.4</td><td>16.0</td><td><strong>20.6</strong></td></tr><tr><td>短题 解码</td><td>11.68</td><td>11.58</td><td><strong>21.1</strong></td></tr><tr><td>短题 首字延迟</td><td>3.30 s</td><td>3.38 s</td><td><strong>2.63 s</strong></td></tr><tr><td>4K 读速</td><td>294.4</td><td>292.2</td><td><strong>385.3</strong></td></tr><tr><td>4K 解码</td><td>12.92</td><td>12.38</td><td><strong>21.5</strong></td></tr><tr><td>4K 首字延迟</td><td>10.25 s</td><td>10.33 s</td><td><strong>7.84 s</strong></td></tr><tr><td>16K 读速</td><td>503.7</td><td>499.3</td><td><strong>859.2</strong></td></tr><tr><td>16K 解码</td><td>11.71</td><td>11.89</td><td><strong>21.4</strong></td></tr><tr><td>16K 首字延迟</td><td>24.02 s</td><td>24.21 s</td><td><strong>14.09 s</strong></td></tr><tr><td>质量抽查</td><td>12/12</td><td>12/12</td><td><strong>12/12</strong></td></tr></tbody></table>\n<p><strong>表里的数字：读速、解码单位是 tokens/s，首字延迟单位是秒；短题/4K/16K 是测试题的输入长度档位（三轮同一套固定语料），不是引擎的最大上下文设置</strong>——上下文的账在第二轮里说。</p>\n<p><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/1f4ca.png?v=881dab0b547\" alt=\"📊\" loading=\"lazy\">图_01_三轮性能对照.png（数据图：程序化取自上表同一批中位数，非截图）<br><img src=\"https://upload.lcz.me/uploads/7575a2ab-00c0-4f2a-87ec-f6350e8679ff.png\" alt=\"图_01_三轮性能对照.png\" loading=\"lazy\"></p>\n<p>记录在：第一轮<code>20261226T014814Z-6700a7bb</code>/ 第二轮<code>20261226T021252Z-f0f4504d</code>/ 第三轮<code>20261226T053511Z-6e6b4ff0</code>。三轮的 nonconforming 标签同源：DeepSeek 分词器把套件语料数成 3014/12072，落在目标 ±2% 外——官方尺子按 Qwen 系体型刻的，不是测量失败，三轮同一待遇横向可比（第三轮另多一条注记：引擎是外部进程拉起，bench 拿不到模型文件做哈希——测量内容不变）。</p>\n<p>怎么测的，先说清楚：</p>\n<p>新模型装好后先跑官方 bench 套件 standard-v1。这里先交代官方<strong>nonconforming</strong>标签：套件协议按 Qwen 系 tokenizer 定义 4K/16K 的 token 目标，而 DeepSeek 分词器把同一语料数成 3014/12072，落在 ±2% 容差外，所以官方状态标签是 nonconforming。<strong>这不是测量失败</strong>，是官方测量方式按另一模型家族的体型定的；三轮都用同一语料（语料哈希<code>e75eff8b9feea04f...</code>三轮逐字一致）同一协议，横向可比（表_01 测量方式声明）。<br>三轮都是重启引擎后开跑（三份原件 README 对三轮都写了同一句：开跑前这台服务器没答过任何请求；全程套件外零请求）。官方套件引擎自报 timings，n=3 取中位数。套件请求携带的采样由协议钉死——temperature 1.0 / top_p 0.95 / top_k 20 / reasoning_effort xhigh / thinking 保留（就是这模型官方模型卡的默认档），三轮 README 逐字一致；服务器自己的默认采样不参与跑分对比。前两轮模型文件 sha256 全在档。误差判定不靠外部标定，直接读原件：每个指标每轮都有三遍的 min~max 区间在 results.json 里。跨轮对比取中位数、看两轮区间是否重叠——第一、二轮的 9 项同名指标中位差实测 −4.2%~+2.6%，且 9 项的两轮三遍区间全部重叠，这是下文判“无明显变化”的依据。<br>第三轮也用同一套官方套件直连自编译 maya 引擎测的（<code>strata bench run --url</code>，同语料同协议同采样）。这里有个论坛老哥一定会问的坑，先自己摊开：<strong>官方 bench 进门先验服务器身份</strong>（/health 应答里要带<code>\"service\":\"strata\"</code>字段），自编译 maya 引擎没挂这块牌，直接拒测——得给 bench 打一个小补丁放行才肯跑。补丁只动身份门（环境变量开关打开才生效），<strong>语料、题集、采样、取中位数这些测试内容一字未动</strong>，补丁做法见第三轮章。</p>\n<h3>第一轮 · 默认配置：官方向导给机器配了什么</h3>\n<p>本轮生效的启动参数（Strata 向导生成文件逐字抄录，家目录写成 /home/strata）：</p>\n<pre><code>strata serve --profile 该引擎的启动配置\n--model .../models/deepseek41/DeepSeek-V4.1-Flash-1214-GSQ-RCO-IQ1_M-00001-of-00005.gguf（五分片按序号归组）\n--max-context 131072\n--eos 1\n--gpus 0,1\n--engram .../models/deepseek41/DeepSeek-V4.1-Flash-1214-Engram-IQ4_NL.gguf\n--dspark-gguf .../models/deepseek41/dspark-DeepSeek-V4.1-Flash-1214-MXFP4.gguf\n--mmproj .../models/deepseek41/mmproj-DeepSeek-V4.1-Flash-1214-Q8_0.gguf\n--vision-mode cpu</code></pre>\n<p>环境变量：本轮没有加（systemd 单元里当时未挂 Environment 行）。服务器默认采样 temperature 1.0 / top_p 1.0（不带采样参数的请求才用它；跑分套件的采样见表后说明）。</p>\n<p>这轮的速度就是开头那张对比表的\"第一轮\"列（怎么测的表后已交代）。</p>\n<p><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/1f4f7.png?v=881dab0b547\" alt=\"📷\" loading=\"lazy\">图位 2：第一轮 bench 报告页顶段（<code>less</code>第一轮<a href=\"http://readme.md/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">README.md</a>首屏，run 号入镜）<br><img src=\"https://upload.lcz.me/uploads/0f65c4d6-0c60-4543-8c87-2d2429403a8a.png\" alt=\"Screenshot From 2026-12-26 19-09-02.png\" loading=\"lazy\"><br><img src=\"https://upload.lcz.me/uploads/2e57d313-6bef-4368-8744-76839f54efdc.png\" alt=\"Screenshot From 2026-12-26 19-09-08.png\" loading=\"lazy\"></p>\n<h3>第二轮 · 调整官方配置项：每一项改了什么、怎么配置、还有用吗</h3>\n<p>本轮与第一轮相比只动了两处启动参数（其余逐字相同）：</p>\n<pre><code>--max-context 262144 （第一轮是 131072）\n--parallel 4 （新增，引擎的多路并发上限）</code></pre>\n<p>外加 systemd 单元里挂的四行环境变量（<code>systemctl cat strata</code>实物）：</p>\n<pre><code>Environment=DS4_COPY_PIN=1\nEnvironment=DS4_THP=1\nEnvironme…</code></pre>",
+            "text": "机器与模型\n我这台老 X99 还是双 Tesla V100-PCIE-16GB（PCIe）· Xeon E5-2686 v4（18 核 36 线程）· 四通道 128G DDR3-1866 · 存储是两块 Intel 545s 256G SATA SSD 做 RAID1 当系统盘（软件和 swap 都在上面），模型文件全放一块 PM981a NVMe 256G · 驱动 580.178.04 · CUDA 12.8。最近我换了主力模型：从 Unsloth Qwen 3.8 Flash Next UD Q4 K XL 换到 ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF 的 IQ1_M 量化档。模型包是 GGUF 五分片 + Engram IQ4_NL + DSpark MXFP4，共 224.13 GiB。顺带一提，软件版本：Strata Terminal 0.2.42（build 0.1.94）；第三轮引擎是 maya-ds4 v1.2.41（上游源码本机自编译，sm_70）——注意这轮只换内核不换外壳：Strata 照旧管理启动与测量，换掉的只是它拉起的引擎二进制。\n图位 1： strata --version + nvidia-smi 同屏（开头硬件锚）\n三轮结果先放在这里（跨轮比较看量级不看小数点，测量细节各章有交代）：\n指标\n第一轮 Strata 默认配置\n第二轮 Strata 优化后\n第三轮 自编译 maya 引擎 v1.2.41\n短题 读速\n16.4\n16.0\n20.6\n短题 解码\n11.68\n11.58\n21.1\n短题 首字延迟\n3.30 s\n3.38 s\n2.63 s\n4K 读速\n294.4\n292.2\n385.3\n4K 解码\n12.92\n12.38\n21.5\n4K 首字延迟\n10.25 s\n10.33 s\n7.84 s\n16K 读速\n503.7\n499.3\n859.2\n16K 解码\n11.71\n11.89\n21.4\n16K 首字延迟\n24.02 s\n24.21 s\n14.09 s\n质量抽查\n12/12\n12/12\n12/12\n表里的数字：读速、解码单位是 tokens/s，首字延迟单位是秒；短题/4K/16K 是测试题的输入长度档位（三轮同一套固定语料），不是引擎的最大上下文设置 ——上下文的账在第二轮里说。\n图_01_三轮性能对照.png（数据图：程序化取自上表同一批中位数，非截图）\n记录在：第一轮 20261226T014814Z-6700a7bb / 第二轮 20261226T021252Z-f0f4504d / 第三轮 20261226T053511Z-6e6b4ff0 。三轮的 nonconforming 标签同源：DeepSeek 分词器把套件语料数成 3014/12072，落在目标 ±2% 外——官方尺子按 Qwen 系体型刻的，不是测量失败，三轮同一待遇横向可比（第三轮另多一条注记：引擎是外部进程拉起，bench 拿不到模型文件做哈希——测量内容不变）。\n怎么测的，先说清楚：\n新模型装好后先跑官方 bench 套件 standard-v1。这里先交代官方 nonconforming 标签：套件协议按 Qwen 系 tokenizer 定义 4K/16K 的 token 目标，而 DeepSeek 分词器把同一语料数成 3014/12072，落在 ±2% 容差外，所以官方状态标签是 nonconforming。 这不是测量失败 ，是官方测量方式按另一模型家族的体型定的；三轮都用同一语料（语料哈希 e75eff8b9feea04f... 三轮逐字一致）同一协议，横向可比（表_01 测量方式声明）。\n三轮都是重启引擎后开跑（三份原件 README 对三轮都写了同一句：开跑前这台服务器没答过任何请求；全程套件外零请求）。官方套件引擎自报 timings，n=3 取中位数。套件请求携带的采样由协议钉死——temperature 1.0 / top_p 0.95 / top_k 20 / reasoning_effort xhigh / thinking 保留（就是这模型官方模型卡的默认档），三轮 README 逐字一致；服务器自己的默认采样不参与跑分对比。前两轮模型文件 sha256 全在档。误差判定不靠外部标定，直接读原件：每个指标每轮都有三遍的 min~max 区间在 results.json 里。跨轮对比取中位数、看两轮区间是否重叠——第一、二轮的 9 项同名指标中位差实测 −4.2%~+2.6%，且 9 项的两轮三遍区间全部重叠，这是下文判“无明显变化”的依据。\n第三轮也用同一套官方套件直连自编译 maya 引擎测的（ strata bench run --url ，同语料同协议同采样）。这里有个论坛老哥一定会问的坑，先自己摊开： 官方 bench 进门先验服务器身份 （/health 应答里要带 \"service\":\"strata\" 字段），自编译 maya 引擎没挂这块牌，直接拒测——得给 bench 打一个小补丁放行才肯跑。补丁只动身份门（环境变量开关打开才生效）， 语料、题集、采样、取中位数这些测试内容一字未动 ，补丁做法见第三轮章。\n第一轮 · 默认配置：官方向导给机器配了什么\n本轮生效的启动参数（Strata 向导生成文件逐字抄录，家目录写成 /home/strata）：\nstrata serve --profile 该引擎的启动配置\n--model .../models/deepseek41/DeepSeek-V4.1-Flash-1214-GSQ-RCO-IQ1_M-00001-of-00005.gguf（五分片按序号归组）\n--max-context 131072\n--eos 1\n--gpus 0,1\n--engram .../models/deepseek41/DeepSeek-V4.1-Flash-1214-Engram-IQ4_NL.gguf\n--dspark-gguf .../models/deepseek41/dspark-DeepSeek-V4.1-Flash-1214-MXFP4.gguf\n--mmproj .../models/deepseek41/mmproj-DeepSeek-V4.1-Flash-1214-Q8_0.gguf\n--vision-mode cpu\n环境变量：本轮没有加（systemd 单元里当时未挂 Environment 行）。服务器默认采样 temperature 1.0 / top_p 1.0（不带采样参数的请求才用它；跑分套件的采样见表后说明）。\n这轮的速度就是开头那张对比表的\"第一轮\"列（怎么测的表后已交代）。\n图位 2：第一轮 bench 报告页顶段（ less 第一轮 README.md 首屏，run 号入镜）\n第二轮 · 调整官方配置项：每一项改了什么、怎么配置、还有用吗\n本轮与第一轮相比只动了两处启动参数（其余逐字相同）：\n--max-context 262144 （第一轮是 131072）\n--parallel 4 （新增，引擎的多路并发上限）\n外加 systemd 单元里挂的四行环境变量（ systemctl cat strata 实物）：\nEnvironment=DS4_COPY_PIN=1\nEnvironment=DS4_THP=1\nEnvironme…",
+            "lead": "机器与模型\n我这台老 X99 还是双 Tesla V100-PCIE-16GB（PCIe）· Xeon E5-2686 v4（18 核 36 线程）· 四通道 128G DDR3-1866 · 存储是两块 Intel 545s 256G SATA SSD 做 RAID1 当系统盘（软件和 swap 都在上面），模型文件全放一块 PM981a NVMe 256G · 驱动 580.178.04 · CUDA 12.8。最近我换了主力模型：从 Unsloth Qwen 3.8 Flash Next UD Q4 K XL 换到 ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF 的 IQ1_M 量化档。模型包是 GGUF 五分片 + Engram IQ4_NL + DSpark MXFP4，共 224.13 GiB。顺带一提，软件版本：Strata Terminal 0.2.42（build 0.1.94）；第三轮引擎是 maya-ds4 v1.2.41（上游源码本",
+            "chars": 11346,
+            "shown": 3201,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 17.48,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 1,
+          "slug": "7debeccdf729",
+          "action": 6,
+          "rank": 17.6,
+          "tags": [
+            "benchmark",
+            "tutorial",
+            "local",
+            "lowspec"
+          ]
+        },
+        {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Jun",
+          "id": "4193",
+          "title": "eypc記憶體混插以及X99平台測試數據",
+          "url": "https://lcz.me/topic/4193",
+          "published": "2026-12-26T05:54:28.732Z",
+          "summary": "混插記憶體實測：7×32GB＋1×16GB → 8×32GB、2133 → 2666 → 3200 H12D-8D＋X99-WS/IPMI｜同場加映 Basalt 與 R9700×2 跨平台 2026-12-26｜全部數據來自 H12D-8D 與 X99-WS/IPMI 的本機實測；沒有引用網路或同型機數字。 H12D-8D 這段時間的記憶體配置換了三輪：混插 7×32GB＋1×16GB、補成 8×32GB、把時脈從 2666 調到 3200。這篇把三輪的配置、實測與限制放在一起；同場也補上 2×RTX 3090 的 Basalt 本地 LLM，以及 2×R9700 的 Radiance 在 X99 與 H12D 的跨平台對照。沒…",
+          "metrics": {
+            "points": 0,
+            "comments": 1,
+            "views": 85
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3>混插記憶體實測：7×32GB＋1×16GB → 8×32GB、2133 → 2666 → 3200</h3>\n<h3>H12D-8D＋X99-WS/IPMI｜同場加映 Basalt 與 R9700×2 跨平台</h3>\n<p><strong>2026-12-26｜全部數據來自 H12D-8D 與 X99-WS/IPMI 的本機實測；沒有引用網路或同型機數字。</strong></p>\n<p><img src=\"https://upload.lcz.me/uploads/e07a8760-5677-4c73-8a3b-c15e1920411f.jpg\" alt=\"图片\" loading=\"lazy\"></p>\n<p>H12D-8D 這段時間的記憶體配置換了三輪：混插 7×32GB＋1×16GB、補成 8×32GB、把時脈從 2666 調到 3200。這篇把三輪的配置、實測與限制放在一起；同場也補上 2×RTX 3090 的 Basalt 本地 LLM，以及 2×R9700 的 Radiance 在 X99 與 H12D 的跨平台對照。沒測到的、工具沒有留存的，直接標明。</p>\n<h3>一、測試平台一覽</h3>\n<table><thead><tr><th>項目</th><th>H12D-8D</th><th>X99-WS/IPMI</th></tr></thead><tbody><tr><td>主機板／BIOS</td><td>HUANANZHI H12D-8D V2.0／BIOS 2.2（2026-01-06）</td><td>ASUS X99-WS/IPMI／BIOS 4001</td></tr><tr><td>CPU</td><td>AMD EPYC 7532（32C/64T，2.4–3.3 GHz）</td><td>Intel Xeon E5-2698 v4（20C/40T）</td></tr><tr><td>記憶體（STREAM 期）</td><td>8×32GB DDR4-3200 2Rx4；8 通道×1DPC；NPS1</td><td>8×16GB DDR4-2133 ECC RDIMM；4 通道×2DPC</td></tr><tr><td>記憶體（混插期）</td><td>7×32GB DDR4-3200＋1×16GB DDR4-2133（CH E）</td><td>—</td></tr><tr><td>記憶體（Radiance 對照）</td><td>8×16GB DDR4-2133 ECC RDIMM；8 通道×1DPC</td><td>同一批 8×16GB DDR4-2133 ECC RDIMM；4 通道×2DPC</td></tr><tr><td>GPU</td><td>2×RTX 3090 24GB（Basalt）；2×R9700 32GB（Radiance）</td><td>2×R9700 32GB（Radiance）</td></tr><tr><td>Host PCIe（R9700 階段）</td><td>Gen4 x16（16 GT/s）</td><td>Gen3 x16（8.0 GT/s）</td></tr><tr><td>系統</td><td>Ubuntu 24.04；STREAM 期 kernel 6.8.0-155-generic；R9700 期 kernel 7.0.14-r9700-p2p</td><td>Ubuntu 24.04；kernel 7.0.14-r9700-p2p</td></tr><tr><td>引擎</td><td>Basalt 0.10.0（commit<code>65f656d8ad</code>）；Radiance 2.3.0</td><td>Radiance 2.3.0</td></tr></tbody></table>\n<ul><li><strong>記憶體量測</strong>：自編 STREAM-like（1,525.9 MiB×3 與 2 GiB×3 兩種），<code>gcc 13.3 -O3 -fopenmp -march=native</code>；X99 用<code>x99_stream.c</code>、256 MiB×3、20／40t。量測前停掉推論服務，跑完再啟動。</li><li><strong>Basalt 量測</strong>：官方<code>basalt-bench</code>，<code>basalt-bench -p 16384 -t conv -r 3 --seed 42</code>；舊基線 2026-12-25 08:25（混插 240GB、2666），新測 2026-12-26 03:06 與 03:25（8×32GB、3200）。</li><li><strong>Radiance 量測</strong>：Qwen3.8-Flash-Next Uncensored、Radiance 2.3.0、TP2、expert_tiered、host-pool 14336；X99 健康時段 2026-12-01 01:06–01:35，H12D 2026-12-09。</li><li>X99 在 2026-12-01 發生過一次 ECC 事件；<strong>正常效能數字只用故障前健康時段</strong>。故障期間的數字全部拉到第九節，不列入任何效能比較。</li><li>不同子題的記憶體配置不同：STREAM 是 8×32GB DDR4-3200；Basalt 舊基線是混插 240GB／2666、新測是 8×32GB／3200；Radiance 兩平台都是 8×16GB DDR4-2133（H12D 當晚另超到 2667）。每節都會再標清楚。</li></ul>\n<h3>二、混插期：Auto 2133 → 超頻 2666</h3>\n<p>2026-12-23 超頻後的<code>dmidecode</code>：8 槽全滿、<strong>8 通道 ×1DPC</strong>：</p>\n<table><thead><tr><th>通道</th><th>容量</th><th>料號與速度</th></tr></thead><tbody><tr><td>CH A、D、F、G</td><td>32GB</td><td>Micron 36ASF4G72PZ-3G2E2，DDR4-3200 2Rx4</td></tr><tr><td>CH B、C、H</td><td>32GB</td><td>Samsung M393A4K40DB3-CWE，DDR4-3200 2Rx4</td></tr><tr><td>CH E</td><td>16GB</td><td>Micron 36ASF2G72PZ-2G1A2，DDR4-2133 2Rx4</td></tr></tbody></table>\n<ul><li>8 條全部 2Rx4；<strong>7×32GB＋1×16GB＝240GB（OS 235GiB）</strong>。8 個通道都有 DIMM，<strong>沒有掉通道</strong>。</li><li>起初用 Auto 時全部<strong>2133</strong>（那條 16GB 是 2133）；手動超頻後<strong>2666</strong>，12-23 09:1x 的<code>dmidecode</code>是 Configured 2667 MT/s。</li><li>當時量到約<strong>40 GB/s</strong>。該次測試沒有留下工具、陣列大小或原始輸出，只能當當時的測試紀錄；<strong>不能和後來的 STREAM 100.08 當成同一種方法直接相除</strong>。</li></ul>\n<p>容量不同會讓頻寬掉下來的原因（機制上的合理解釋）：8 個通道都有 DIMM，不代表每一段位址都能平均交錯到 8 條通道。容量不同時，常見的設計會先交錯各通道共有的容量；超過 16GB 後的位址只落在還有多餘容量的 7 條通道上，平均頻寬就被拉低。實際上那條 16GB 同時是<strong>2133</strong>、BIOS 又用 2666，<strong>不能把 40 GB/s 單獨歸因於容量不同</strong>。</p>\n<p><img src=\"https://upload.lcz.me/uploads/4f2ea498-e843-4228-9463-7a472e269961.jpg\" alt=\"图片\" loading=\"lazy\"></p>\n<h3>三、同容量 8×32GB：2666 → 3200，STREAM 只多 7–8%</h3>\n<p>補上第 8 條 32GB 後，<strong>8 條全部 32GB（256GB、OS 251GiB）</strong>；但開機沿用先前的手動設定，<strong>仍是 2666</strong>。改回 Auto 會是 3200；本次是直接設定 1600 MHz（DDR4-3200），01:52 重開後 8 條全部 Configured 3200。</p>\n<ul><li>量測方法：自編 STREAM-like，<strong>N＝200,000,000 doubles／array＝1,525.9 MiB／array</strong>（×3），<code>gcc -O3 -march=native -fopenmp</code>，best of 12；<code>OMP_PROC_BIND=spread</code>、<code>OMP_PLACES=threads</code>；量測前停掉 Basalt，可用約 248GiB。</li><li><strong>同一批 8×32GB、只改 BIOS 時脈</strong>的比較：2666 在 01:29–01:36（BIOS 1333 MHz），3200 在 01:53（BIOS 1600 MHz）。</li></ul>\n<table><thead><tr><th>Kernel（GB/s）</th><th>2666，8t</th><th>3200，8t</th><th>8t 提升</th><th>2666，32t</th><th>3200，32t</th><th>32t 提升</th></tr></thead><tbody><tr><td>Copy</td><td>89.46</td><td><strong>96.15</strong></td><td><strong>+7.5%</strong></td><td>88.15</td><td><strong>94.69</strong></td><td><strong>+7.4%</strong></td></tr><tr><td>Scale</td><td>87.23</td><td><strong>93.29</strong></td><td><strong>+7.0%</strong></td><td>86.88</td><td><strong>93.71</strong></td><td><strong>+7.9%</strong></td></tr><tr><td>Add</td><td>99.53</td><td><strong>106.49</strong></td><td><strong>+7.0%</strong></td><td>97.08</td><td><strong>104.82</strong></td><td><strong>+8.0%</strong></td></tr><tr><td>Triad</td><td>100.08</td><td><strong>106.94</strong></td><td><strong>+6.9%</strong></td><td>97.13</td><td><strong>104.78</strong></td><td><strong></strong></td></tr></tbody></table>",
+            "text": "混插記憶體實測：7×32GB＋1×16GB → 8×32GB、2133 → 2666 → 3200\nH12D-8D＋X99-WS/IPMI｜同場加映 Basalt 與 R9700×2 跨平台\n2026-12-26｜全部數據來自 H12D-8D 與 X99-WS/IPMI 的本機實測；沒有引用網路或同型機數字。\nH12D-8D 這段時間的記憶體配置換了三輪：混插 7×32GB＋1×16GB、補成 8×32GB、把時脈從 2666 調到 3200。這篇把三輪的配置、實測與限制放在一起；同場也補上 2×RTX 3090 的 Basalt 本地 LLM，以及 2×R9700 的 Radiance 在 X99 與 H12D 的跨平台對照。沒測到的、工具沒有留存的，直接標明。\n一、測試平台一覽\n項目\nH12D-8D\nX99-WS/IPMI\n主機板／BIOS\nHUANANZHI H12D-8D V2.0／BIOS 2.2（2026-01-06）\nASUS X99-WS/IPMI／BIOS 4001\nCPU\nAMD EPYC 7532（32C/64T，2.4–3.3 GHz）\nIntel Xeon E5-2698 v4（20C/40T）\n記憶體（STREAM 期）\n8×32GB DDR4-3200 2Rx4；8 通道×1DPC；NPS1\n8×16GB DDR4-2133 ECC RDIMM；4 通道×2DPC\n記憶體（混插期）\n7×32GB DDR4-3200＋1×16GB DDR4-2133（CH E）\n—\n記憶體（Radiance 對照）\n8×16GB DDR4-2133 ECC RDIMM；8 通道×1DPC\n同一批 8×16GB DDR4-2133 ECC RDIMM；4 通道×2DPC\nGPU\n2×RTX 3090 24GB（Basalt）；2×R9700 32GB（Radiance）\n2×R9700 32GB（Radiance）\nHost PCIe（R9700 階段）\nGen4 x16（16 GT/s）\nGen3 x16（8.0 GT/s）\n系統\nUbuntu 24.04；STREAM 期 kernel 6.8.0-155-generic；R9700 期 kernel 7.0.14-r9700-p2p\nUbuntu 24.04；kernel 7.0.14-r9700-p2p\n引擎\nBasalt 0.10.0（commit 65f656d8ad ）；Radiance 2.3.0\nRadiance 2.3.0\n記憶體量測 ：自編 STREAM-like（1,525.9 MiB×3 與 2 GiB×3 兩種）， gcc 13.3 -O3 -fopenmp -march=native ；X99 用 x99_stream.c 、256 MiB×3、20／40t。量測前停掉推論服務，跑完再啟動。\nBasalt 量測 ：官方 basalt-bench ， basalt-bench -p 16384 -t conv -r 3 --seed 42 ；舊基線 2026-12-25 08:25（混插 240GB、2666），新測 2026-12-26 03:06 與 03:25（8×32GB、3200）。\nRadiance 量測 ：Qwen3.8-Flash-Next Uncensored、Radiance 2.3.0、TP2、expert_tiered、host-pool 14336；X99 健康時段 2026-12-01 01:06–01:35，H12D 2026-12-09。\nX99 在 2026-12-01 發生過一次 ECC 事件； 正常效能數字只用故障前健康時段 。故障期間的數字全部拉到第九節，不列入任何效能比較。\n不同子題的記憶體配置不同：STREAM 是 8×32GB DDR4-3200；Basalt 舊基線是混插 240GB／2666、新測是 8×32GB／3200；Radiance 兩平台都是 8×16GB DDR4-2133（H12D 當晚另超到 2667）。每節都會再標清楚。\n二、混插期：Auto 2133 → 超頻 2666\n2026-12-23 超頻後的 dmidecode ：8 槽全滿、 8 通道 ×1DPC ：\n通道\n容量\n料號與速度\nCH A、D、F、G\n32GB\nMicron 36ASF4G72PZ-3G2E2，DDR4-3200 2Rx4\nCH B、C、H\n32GB\nSamsung M393A4K40DB3-CWE，DDR4-3200 2Rx4\nCH E\n16GB\nMicron 36ASF2G72PZ-2G1A2，DDR4-2133 2Rx4\n8 條全部 2Rx4； 7×32GB＋1×16GB＝240GB（OS 235GiB） 。8 個通道都有 DIMM， 沒有掉通道 。\n起初用 Auto 時全部 2133 （那條 16GB 是 2133）；手動超頻後 2666 ，12-23 09:1x 的 dmidecode 是 Configured 2667 MT/s。\n當時量到約 40 GB/s 。該次測試沒有留下工具、陣列大小或原始輸出，只能當當時的測試紀錄； 不能和後來的 STREAM 100.08 當成同一種方法直接相除 。\n容量不同會讓頻寬掉下來的原因（機制上的合理解釋）：8 個通道都有 DIMM，不代表每一段位址都能平均交錯到 8 條通道。容量不同時，常見的設計會先交錯各通道共有的容量；超過 16GB 後的位址只落在還有多餘容量的 7 條通道上，平均頻寬就被拉低。實際上那條 16GB 同時是 2133 、BIOS 又用 2666， 不能把 40 GB/s 單獨歸因於容量不同 。\n三、同容量 8×32GB：2666 → 3200，STREAM 只多 7–8%\n補上第 8 條 32GB 後， 8 條全部 32GB（256GB、OS 251GiB） ；但開機沿用先前的手動設定， 仍是 2666 。改回 Auto 會是 3200；本次是直接設定 1600 MHz（DDR4-3200），01:52 重開後 8 條全部 Configured 3200。\n量測方法：自編 STREAM-like， N＝200,000,000 doubles／array＝1,525.9 MiB／array （×3）， gcc -O3 -march=native -fopenmp ，best of 12； OMP_PROC_BIND=spread 、 OMP_PLACES=threads ；量測前停掉 Basalt，可用約 248GiB。\n同一批 8×32GB、只改 BIOS 時脈 的比較：2666 在 01:29–01:36（BIOS 1333 MHz），3200 在 01:53（BIOS 1600 MHz）。\nKernel（GB/s）\n2666，8t\n3200，8t\n8t 提升\n2666，32t\n3200，32t\n32t 提升\nCopy\n89.46\n96.15\n+7.5%\n88.15\n94.69\n+7.4%\nScale\n87.23\n93.29\n+7.0%\n86.88\n93.71\n+7.9%\nAdd\n99.53\n106.49\n+7.0%\n97.08\n104.82\n+8.0%\nTriad\n100.08\n106.94\n+6.9%\n97.13\n104.78",
+            "lead": "混插記憶體實測：7×32GB＋1×16GB → 8×32GB、2133 → 2666 → 3200\nH12D-8D＋X99-WS/IPMI｜同場加映 Basalt 與 R9700×2 跨平台\n2026-12-26｜全部數據來自 H12D-8D 與 X99-WS/IPMI 的本機實測；沒有引用網路或同型機數字。\nH12D-8D 這段時間的記憶體配置換了三輪：混插 7×32GB＋1×16GB、補成 8×32GB、把時脈從 2666 調到 3200。這篇把三輪的配置、實測與限制放在一起；同場也補上 2×RTX 3090 的 Basalt 本地 LLM，以及 2×R9700 的 Radiance 在 X99 與 H12D 的跨平台對照。沒測到的、工具沒有留存的，直接標明。",
+            "chars": 16233,
+            "shown": 3199,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 17.02,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 2,
+          "slug": "385c3935a7a3",
+          "action": 3,
+          "rank": 12.8,
+          "tags": [
+            "local",
+            "tutorial",
+            "hardware"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bench",
+      "label": "评测选型",
+      "items": [
+        {
+          "sourceId": "appinn",
+          "sourceName": "小众软件",
+          "title": "ViewRS：赶快卸载 Windows 自带照片！Rust 打造，16MB 开源看图神器，双击秒开[Win/macOS/Linux]",
+          "url": "https://www.appinn.com/viewrs/",
+          "id": "https://www.appinn.com/viewrs/",
+          "published": "2026-12-26T07:46:04.000Z",
+          "summary": "如果你已经受够了 Windows 自带「照片」越来越慢的启动速度和动辄上百兆的内存占用，今天发现频道里开发者 pandaJS404 自荐的这款 ViewRS 值得立刻换上试试。@Appinn 现在，不用 Rust 都不好意思说自己快！ ViewRS 开发者说： Windows 自带的「照片」装机 881MB，双击一张图要转圈，看一张 JPG 就占 140MB 内存。我受不了，就用 Rust 写了 ViewRS： 只做好”看图”这一件事 。 ViewRS 基于 Rust + GPUI（GPU 加速）构建的跨平台开源图片查看器，支持 Windows / macOS / Linux。 青小蛙也在 Windows 10 里测试了一下。 图…",
+          "content": {
+            "html": "<p>如果你已经受够了 Windows 自带「照片」越来越慢的启动速度和动辄上百兆的内存占用，今天发现频道里开发者<strong>pandaJS404</strong>自荐的这款<strong><a href=\"https://meta.appinn.net/t/topic/100010/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">ViewRS</a></strong>值得立刻换上试试。@Appinn</p>\n<p>现在，不用<strong></strong><strong>Rust</strong>都不好意思说自己快！</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/Gemini_Generated_Image_c6f77402.jpg\" alt=\"ViewRS：赶快卸载 Windows 自带照片！Rust 打造，16MB 开源看图神器，双击秒开[Win/macOS/Linux] 1\" loading=\"lazy\"></figure>\n<h3>ViewRS 开发者说：</h3>\n<p>Windows 自带的「照片」装机 881MB，双击一张图要转圈，看一张 JPG 就占 140MB 内存。我受不了，就用 Rust 写了 ViewRS：<strong>只做好”看图”这一件事</strong>。</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-26-at-3.34.58-PM402x.avif\" alt=\"ViewRS：赶快卸载 Windows 自带照片！Rust 打造，16MB 开源看图神器，双击秒开[Win/macOS/Linux] 2\" loading=\"lazy\"></figure>\n<p>ViewRS 基于 Rust + GPUI（GPU 加速）构建的跨平台开源图片查看器，支持 Windows / macOS / Linux。</p>\n<div><figure><img src=\"https://h2cdn.appinn.me/original/3X/8/0/8041eab04d4a87feaa98a8f549aef89939a14a63.png\" alt=\"ViewRS：赶快卸载 Windows 自带照片！Rust 打造，16MB 开源看图神器，双击秒开[Win/macOS/Linux] 3\" loading=\"lazy\"></figure></div>\n<p>青小蛙也在 Windows 10 里测试了一下。</p>\n<p>图片是一堆游戏截图，测试方法很简单粗暴，先使用原生<strong>照片</strong>应用，打开第一张图片后，按住<strong>右</strong>不动，看它切照片。</p>\n<p>然后使用 ViewRS 同样的方法切照片，如此两轮。</p>\n<p>体感是真的快。</p>\n<p>照片在每次切换时，偶尔还会弹出加载圈圈，而 ViewRS 是真的快<img src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png\" alt=\"😂\" loading=\"lazy\"></p>\n<p>内存在用在60MB：</p>\n<figure><img src=\"https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-26-at-3.43.01-PM402x.avif\" alt=\"ViewRS：赶快卸载 Windows 自带照片！Rust 打造，16MB 开源看图神器，双击秒开[Win/macOS/Linux] 4\" loading=\"lazy\"></figure>\n<p>开发者也有测试数据：</p>\n<p>用一张 1080×1080（118 KB）的 JPG 图片做对比，差距相当直观：</p>\n<ul><li><strong>安装体积：</strong><code>16.5 MB</code>vs<code>881 MB</code>（Windows 照片）</li><li><strong>窗口弹出：</strong><code>0.12 秒</code>vs<code>0.35 秒</code></li><li><strong>内存占用：</strong><code>30 MB</code>vs<code>142 MB</code>（约 1/4）</li></ul>\n<p>之所以能做到又快又省内存，除了 Rust 本身的性能优势，它在架构上也做了不少克制的设计：默认使用 2048px 显示代理（复制、打印、编辑、转换时自动读取原图），配合延迟 500ms 的后台预读（前后各 1 张）以及 3 张 / 48 MiB 的 LRU 缓存。</p>\n<h3>一些特性</h3>\n<ul><li><strong>哑光纯色双主题：</strong>默认是护眼的深色主题（<code>#131314</code>），按<code>L</code>键可一键切换为清爽的浅色主题（<code>#F8F9FA</code>），没有花里胡哨的毛玻璃模糊开销。全屏模式下静置 2.6 秒还会自动淡出界面元素，纯黑背景看图非常专注。</li><li><strong>格式通吃：</strong>支持 JPG、PNG、WebP、AVIF、GIF/APNG 动图、SVG、JPEG XL、TIFF、BMP、ICO 等常见与新一代图片格式。</li><li><strong>肌肉记忆零成本：</strong>完整兼容 Windows 照片 / Windows 图片查看器的标准快捷键（macOS 上自动映射为<code>Cmd</code>），不需要重新适应。</li><li><strong>够用的小功能：</strong></li><li>按<code>G</code>呼出缩略图栏（默认收起不挡画面）</li><li>按<code>I</code>或<code>Alt+Enter</code>查看图片信息浮层（支持 EXIF、GPS、甚至 AI 生成参数）</li><li>支持轻量编辑、格式转换，以及<code>Ctrl/Cmd+P</code>打印预览与批量打印</li><li><strong>不后台联网：</strong>仅在手动点击「检查更新」时才会发起请求</li><li><strong>无广告不捆绑：</strong>安装不需要管理员权限，且可按格式单独设为默认看图程序</li><li><strong>源码公开：</strong>采用 MITNC-1.0 协议开源，个人免费使用</li></ul>\n<h3>获取地址</h3>\n<ul><li><a href=\"https://github.com/pandaJS404/ViewRS?utm_source=appinn.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GitHub</a></li><li>发现频道讨论：<a href=\"https://meta.appinn.net/t/topic/100010\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://meta.appinn.net/t/topic/100010</a></li></ul>\n<hr><p>原文：https://www.appinn.com/viewrs/</p>\n<p>注意：青小蛙未测试 macOS 与 Linux。</p>\n<p><a href=\"https://www.appinn.com/viewrs/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">[ 点击前往获取链接 ]</a></p>\n<hr><p><a href=\"https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">©</a>2026 青小蛙 for<a href=\"https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">小众软件</a>|<a href=\"https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">加入我们</a>|<a href=\"https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">投稿</a>|<a href=\"https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><span>订阅指南</span></a><br><a href=\"https://www.appinn.com/viewrs/#comments\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">点击这里留言、和原作者一起评论</a></p>",
+            "text": "如果你已经受够了 Windows 自带「照片」越来越慢的启动速度和动辄上百兆的内存占用，今天发现频道里开发者 pandaJS404 自荐的这款 ViewRS 值得立刻换上试试。@Appinn\n现在，不用 Rust 都不好意思说自己快！\nViewRS 开发者说：\nWindows 自带的「照片」装机 881MB，双击一张图要转圈，看一张 JPG 就占 140MB 内存。我受不了，就用 Rust 写了 ViewRS： 只做好”看图”这一件事 。\nViewRS 基于 Rust + GPUI（GPU 加速）构建的跨平台开源图片查看器，支持 Windows / macOS / Linux。\n青小蛙也在 Windows 10 里测试了一下。\n图片是一堆游戏截图，测试方法很简单粗暴，先使用原生 照片 应用，打开第一张图片后，按住 右 不动，看它切照片。\n然后使用 ViewRS 同样的方法切照片，如此两轮。\n体感是真的快。\n照片在每次切换时，偶尔还会弹出加载圈圈，而 ViewRS 是真的快\n内存在用在60MB：\n开发者也有测试数据：\n用一张 1080×1080（118 KB）的 JPG 图片做对比，差距相当直观：\n安装体积： 16.5 MB vs 881 MB （Windows 照片）\n窗口弹出： 0.12 秒 vs 0.35 秒\n内存占用： 30 MB vs 142 MB （约 1/4）\n之所以能做到又快又省内存，除了 Rust 本身的性能优势，它在架构上也做了不少克制的设计：默认使用 2048px 显示代理（复制、打印、编辑、转换时自动读取原图），配合延迟 500ms 的后台预读（前后各 1 张）以及 3 张 / 48 MiB 的 LRU 缓存。\n一些特性\n哑光纯色双主题： 默认是护眼的深色主题（ #131314 ），按 L 键可一键切换为清爽的浅色主题（ #F8F9FA ），没有花里胡哨的毛玻璃模糊开销。全屏模式下静置 2.6 秒还会自动淡出界面元素，纯黑背景看图非常专注。\n格式通吃： 支持 JPG、PNG、WebP、AVIF、GIF/APNG 动图、SVG、JPEG XL、TIFF、BMP、ICO 等常见与新一代图片格式。\n肌肉记忆零成本： 完整兼容 Windows 照片 / Windows 图片查看器的标准快捷键（macOS 上自动映射为 Cmd ），不需要重新适应。\n够用的小功能：\n按 G 呼出缩略图栏（默认收起不挡画面）\n按 I 或 Alt+Enter 查看图片信息浮层（支持 EXIF、GPS、甚至 AI 生成参数）\n支持轻量编辑、格式转换，以及 Ctrl/Cmd+P 打印预览与批量打印\n不后台联网： 仅在手动点击「检查更新」时才会发起请求\n无广告不捆绑： 安装不需要管理员权限，且可按格式单独设为默认看图程序\n源码公开： 采用 MITNC-1.0 协议开源，个人免费使用\n获取地址\nGitHub\n发现频道讨论： https://meta.appinn.net/t/topic/100010\n原文：https://www.appinn.com/viewrs/\n注意：青小蛙未测试 macOS 与 Linux。\n[ 点击前往获取链接 ]\n© 2026 青小蛙 for 小众软件 | 加入我们 | 投稿 | 订阅指南\n点击这里留言、和原作者一起评论",
+            "lead": "如果你已经受够了 Windows 自带「照片」越来越慢的启动速度和动辄上百兆的内存占用，今天发现频道里开发者 pandaJS404 自荐的这款 ViewRS 值得立刻换上试试。@Appinn\n现在，不用 Rust 都不好意思说自己快！\nViewRS 开发者说：\nWindows 自带的「照片」装机 881MB，双击一张图要转圈，看一张 JPG 就占 140MB 内存。我受不了，就用 Rust 写了 ViewRS： 只做好”看图”这一件事 。\nViewRS 基于 Rust + GPUI（GPU 加速）构建的跨平台开源图片查看器，支持 Windows / macOS / Linux。\n青小蛙也在 Windows 10 里测试了一下。\n图片是一堆游戏截图，测试方法很简单粗暴，先使用原生 照片 应用，打开第一张图片后，按住 右 不动，看它切照片。\n然后使用 ViewRS 同样的方法切照片，如此两轮。\n体感是真的快。\n照片在每次切换时，偶尔还会弹出加载圈圈，而 ViewRS 是真的快",
+            "chars": 1437,
+            "shown": 1437,
+            "truncated": false
+          },
+          "categories": [
+            "Windows",
+            "linux",
+            "macOS",
+            "rust",
+            "图片浏览器",
+            "看图"
+          ],
+          "author": "青小蛙",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 8,
+          "score": 18.47,
+          "category": "bench",
+          "subcategory": "compare",
+          "practical": 5,
+          "slug": "33b6cb3be4f4",
+          "action": 6,
+          "rank": 17.6,
+          "tags": [
+            "benchmark",
+            "free",
+            "tutorial",
+            "generate"
+          ]
+        },
+        {
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+          "url": "https://www.qbitai.com/2026/12/519644.html",
+          "id": "https://www.qbitai.com/?p=519644",
+          "published": "2026-12-26T06:25:13.000Z",
+          "summary": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡 梦瑶 2026-12-26 14:25:13 来源： 量子位 探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。 林方舟 发自 凹非寺 量子位 | 公众号 QbitAI 2025年11月，Claude Opus 4.5发布，后来被视作Vibe Coding能力跨过临界点的分水岭。 半导体行业的「Opus 4.5时刻」，也开始被从业者越来越多提及。 「2027年，AI for Chips会像Vibe Coding一样爆发。」 △AI制图 做出这个预测的，是北坡的CEO 颜航 。他曾担任上海人工智能实验室InternLM模型预训练负责人，现任上海创智学院的…",
+          "content": {
+            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/mengyao\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">梦瑶</a></em></span><span>2026-12-26</span><span>14:25:13</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<div><p>探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。</p></div>\n<h3>林方舟 发自 凹非寺 量子位 | 公众号 QbitAI</h3>\n<p>2025年11月，Claude Opus 4.5发布，后来被视作Vibe Coding能力跨过临界点的分水岭。</p>\n<p>半导体行业的「Opus 4.5时刻」，也开始被从业者越来越多提及。</p>\n<p><strong>「2027年，AI for Chips会像Vibe Coding一样爆发。」</strong></p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/52fe8745cbfb6f8714a2a13b261e1302.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>△AI制图</h3>\n<p>做出这个预测的，是北坡的CEO<strong>颜航</strong>。他曾担任上海人工智能实验室InternLM模型预训练负责人，现任上海创智学院的产业导师，2022年获得国内自然语言处理领域最高奖项「钱伟长中文信息处理科学技术奖一等奖」。</p>\n<p>几天前，上海创智学院联合北坡及多个半导体产业合作伙伴，发布并开源了Nex-IC系列半导体行业模型，包括Nex-IC和Nex-IC-Flash。</p>\n<p>许多人对北坡这个名字可能有些陌生。他们行事低调，早期以「奇绩智峰」的名字对外活动，专注大模型后训练与持续学习，曾参与上海创智学院Nex系列多款模型联合研发。</p>\n<p>将视线拉宽，北坡所处的赛道早已暗流涌动。</p>\n<p>过去半年，国内AI for Chips领域开始起势，创业公司密集涌现，资本也在卡位加码。这个原本极度硬核的行业，突然迎来巨变。</p>\n<p>芯片产业链很长，环节之间壁垒深厚、数据彼此隔绝，过去绝大多数半导体模型只能切进某一个单点工程环节。</p>\n<p>而北坡这次试图做的，是尽可能覆盖半导体的全链条工程环节——在他们划分的11个工程环节（不含晶圆制造本身）中，智能体任务验证已覆盖了其中9个。</p>\n<p>具体能力覆盖范围包括：模拟IC设计、数字IC设计与验证、布局布线、计算光刻（OPC）及芯片测试（CP/FT）等。</p>\n<p>为什么AI for Chips突然爆发？明年半导体行业会变成什么样？能留在牌桌上的玩家究竟需要什么能力？</p>\n<p>带着这些问题，我们和北坡聊了聊他们的know-how。</p>\n<h3>AI for Chips火了</h3>\n<p>造一颗芯片，相当于在指甲盖大小的硅片上，建一座拥有百亿级「居民」的微缩城市，非常复杂。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/9509262fca35ad3b8c360e5dc634bdc9.webp\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>△AI制图</h3>\n<p>整条芯片制造流水线，可细分出二三十个环节，而且容错率极低。顶尖芯片每流一次片，成本动辄高达几亿美元，错一步都代价巨大。</p>\n<p>传统芯片工程，高度依赖人类工程师的经验，流程漫长、人力密集且容易出错。</p>\n<p>AI不仅能像写软件一样直接生成电路代码，还能自主优化物理版图、智能收敛时序，并在流片前精准拦截缺陷。</p>\n<p>人工智能最擅长的就是「超越人类经验」，它能在海量数据中发现人类难以察觉的设计规律，探索出更优的架构方案，让芯片性能持续跃升。</p>\n<p>为何今年年中以来，AI for Chips火了？</p>\n<p><strong>一方面是模型能力的增强。</strong></p>\n<p>2025年6月，英伟达发布真实工程级Verilog评测集CVDP时，当时最顶尖的Claude 3.7 Sonnet和GPT-4.1，在代码生成题上的首次通过率分别还只有34%和29%。</p>\n<p>可仅仅过了八个月，单轮作答的Claude 4 Sonnet已在规格转RTL任务上摸到49.49%，GPT-5在代码调试上也升至54.28%。</p>\n<p>一旦接入智能体工作流，基于Claude 4的系统更是在四项CVDP核心任务上全线冲破80%，规格转RTL的通过率甚至高达89.74%。</p>\n<p>不仅Bench进步明显，模型还已经在实际工作中获得验证。</p>\n<p>6月，OpenAI联手博通揭晓首款自研推理芯片Jalapeño，从初始设计到流片仅仅用了9个月，背后便有自家模型的全程提速。</p>\n<p>8月，三星电子引入Claude做定制化SoC验证，原本需要一个月以上的任务在两天内完成，内部评估效率提升约15倍。</p>\n<p><strong>另一方面是广泛的市场需求。</strong></p>\n<p>颜航半年前下过一个判断：<strong>所有模型公司，未来都必须是一家芯片公司。</strong></p>\n<p>翻开大模型背后的账本，当模型架构与芯片开启协同设计，单位吞吐与响应速度便可能跃升一个量级。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/b496bc74730a14bde098c20f628922de.png\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>△AI制图</h3>\n<p>「眼下各种快版Kimi、快版GLM，一般速度快一倍，价格也高一倍。如果有一颗专用芯片能让模型快20倍，它该值多少钱？」颜航问道。</p>\n<p>模型厂商只有掌握底层的芯片定制能力，才能支撑起上层模型高频的迭代与庞大的推理需求。</p>\n<h3>半导体行业的「Opus 4.5时刻」</h3>\n<p>在技术圈，刷榜似乎成了模型的「必答题」。Nex-IC模型也在各大相关的Benchmark上拿到了高分。</p>\n<p>Nex-IC在六项半导体工程评测中，超越了其它开放权重模型，并在多项评测中，达到或接近Opus 5.5、GPT-6.1 Sol等前沿闭源模型的性能水平。</p>\n<p>但颜航同时非常坦诚地表示，<strong>榜单得分和真实产业落地之间，依然存在着巨大的Gap</strong>。</p>\n<p>在他看来，如今像CVDP这类公开榜单，模型动辄获得八九十分，已经快要饱和，可一线芯片工程师根本不认可。</p>\n<p>部分榜单为了规避版权，用开源EDA软件做评测。但真实工业界几乎没人用开源软件去流片，哪怕刷到满分也没什么用。</p>\n<p>为此，北坡自己正在搭建一套更贴近真实工程的全链路基准。在这个新基准上，前沿模型的得分直接从80分掉到了十几分。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/2b58f556a15459e2cd323788cf657dab.png\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>△AI制图</h3>\n<p><strong>既然得分这么低，为何还说AI for Chips 2027年就会爆发？</strong></p>\n<p>颜航的回答是，现阶段，AI真实落地的能力确实还不够完美，但这并不意味着，行业变革需要等到AI绝顶聪明时才会发生。</p>\n<p>他拿一年前的Opus 4.5举了个例子。</p>\n<p>「今天回头看，Opus 4.5也远不是一个完美的模型，但这并不妨碍它彻底改变了程序员这个职业。」</p>\n<p>芯片行业和Coding有着极其相似的基因——数字化、模块化、结果可验证。</p>\n<p>AI能力还不够强没关系，完全可以先接管一部分重复性高、逻辑相对清晰的工作环节。</p>\n<p>一旦AI能完成类似Coding领域从「帮工程师写代码」到「让工程师只负责验证代码」的进化，突破这个临界点后，行业的AI渗透率就会迎来爆发式增长。</p>\n<p>届时，首当其冲的是<strong>芯片设计</strong>，门槛和成本会被极大地拉低。</p>\n<p>过去，设计一款芯片动辄需要数百人的团队、数千万甚至上亿美元的资金，以及长达数年的研发周期。而在AI的重构下，芯片设计会变得非常快、非常便宜。</p>\n<p>这意味着，<strong>通用的标准化芯片可能会被进一步边缘化。</strong></p>\n<p>当设计成本趋近于软件开发，越来越多的下游企业乃至小规模团队，都可以去设计定制化芯片，以满足特定场景对功耗和算力的极致需求。</p>\n<h3>打通芯片全链路</h3>\n<p>既然前景如此清晰，为什么此前的半导体模型都只能在单一环节里做文章，难以实现全链条的贯通？</p>\n<p>要打通AI for Chips端到端的全链路，最大的阻碍就是：<strong>数据孤岛</strong>。</p>\n<p>芯片制造的生命周期主要可分为设计、制造、封装测试三大环节，数据往往不互通。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/01b9a9e093368064f09b4303a7ad8e5a.png\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>△AI制图</h3>\n<p>目前，由于很多代码和规则相对公开，AI较容易从设计和验证环节切入。</p>\n<p>但一旦到了制造环节，难度就呈指数级上升。因为晶圆厂内部的数据是绝对不联网、不互通的「黑盒」，外界连获取真实生产数据的机会都没有，更别提用庞大的数据去训练模型。</p>\n<p>北坡是怎么解决数据问题的？</p>\n<p><strong>Nex-IC的训练数据以公开的芯片说明书（datasheet）、论文、教材、开源设计与开源工艺库为基础，通过领域专家与智能体协同的方式构建。</strong></p>\n<p>芯片说明书写清了功能、引脚和基础指标，既合规又贴近真实产品。但它只能起到兜底作用，其中省略了大量隐含工程约束和验证细节，单靠它远不够训出能干活的模型。</p>\n<p>北坡的解法是，先把公开说明书拆解成可供模型执行的任务，随后请芯片专家补齐隐含约束、校准评价准则与验证器，把专家经验翻译成清晰可执行的规则。</p>\n<p>最后，智能体被放进沙盒里反复试错，客观的仿真结果叠加上专家立下的准则，便源源不断地将散乱的探索轨迹，淬炼为高质量训练语料。</p>\n<p>北坡曾在晶圆厂的本地隔离环境中，围绕光刻相关任务，拿几千条内部真实数据与外部合成数据开展对照实验，结果发现，基于两者训练的模型在相关任务上的表现相差无几。</p>\n<p>在这个过程中，北坡在芯片行业的合作伙伴也发挥了重要作用。</p>\n<p>北坡位于上海，集成电路是这座城市的优势产业，通过参与上海创智学院搭建的研创学平台，公司在多个关键环节都找到了合作伙伴。</p>\n<p><strong>搞定了训练数据之后，模型公司还要直面芯片厂商的另一个忧虑：数据安全。</strong></p>\n<p>芯片企业防泄密，早已超越普通的商业机密范畴，成为一条生死线。</p>\n<p>半导体行业极为特殊且敏感，一旦被外部获取了某些底层设计信息或物理布局，就可能增加潜在硬件漏洞或后门被发现和利用的风险，而部分硬件安全问题在流片后极难修复，甚至可能导致芯片需要重新设计和流片。</p>\n<p>正因如此，国内头部晶圆厂几乎全是物理断网环境，进门交手机，摄像头和接口还要贴上封条。</p>\n<p>北坡打消他们顾虑的方式是：<strong>原始生产数据不出域，全流程本地化部署。</strong></p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/d87bb7d76cc78b70a6ff4699ce178f08.png\" alt=\"\" loading=\"lazy\"><p></p></div>\n<h3>△AI制图</h3>\n<p>Nex-IC与Nex-IC-Flash参数量分别为约500B和100B，均能部署到企业的本地服务器。</p>\n<p>同时，他们把模型的推理和后训练能力打包成TaaS（Training as a Service）服务平台，连同Harness像「一体机」一样交付进厂，让客户用自己的数据在本地持续做Harness、模型等的优化。</p>\n<h3>芯片行业没有「天才叙事」</h3>\n<p>无论是大厂还是创业公司，都已下场抢夺AI for Chips的…</p>",
+            "text": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡\n梦瑶 2026-12-26 14:25:13 来源： 量子位\n探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。\n林方舟 发自 凹非寺 量子位 | 公众号 QbitAI\n2025年11月，Claude Opus 4.5发布，后来被视作Vibe Coding能力跨过临界点的分水岭。\n半导体行业的「Opus 4.5时刻」，也开始被从业者越来越多提及。\n「2027年，AI for Chips会像Vibe Coding一样爆发。」\n△AI制图\n做出这个预测的，是北坡的CEO 颜航 。他曾担任上海人工智能实验室InternLM模型预训练负责人，现任上海创智学院的产业导师，2022年获得国内自然语言处理领域最高奖项「钱伟长中文信息处理科学技术奖一等奖」。\n几天前，上海创智学院联合北坡及多个半导体产业合作伙伴，发布并开源了Nex-IC系列半导体行业模型，包括Nex-IC和Nex-IC-Flash。\n许多人对北坡这个名字可能有些陌生。他们行事低调，早期以「奇绩智峰」的名字对外活动，专注大模型后训练与持续学习，曾参与上海创智学院Nex系列多款模型联合研发。\n将视线拉宽，北坡所处的赛道早已暗流涌动。\n过去半年，国内AI for Chips领域开始起势，创业公司密集涌现，资本也在卡位加码。这个原本极度硬核的行业，突然迎来巨变。\n芯片产业链很长，环节之间壁垒深厚、数据彼此隔绝，过去绝大多数半导体模型只能切进某一个单点工程环节。\n而北坡这次试图做的，是尽可能覆盖半导体的全链条工程环节——在他们划分的11个工程环节（不含晶圆制造本身）中，智能体任务验证已覆盖了其中9个。\n具体能力覆盖范围包括：模拟IC设计、数字IC设计与验证、布局布线、计算光刻（OPC）及芯片测试（CP/FT）等。\n为什么AI for Chips突然爆发？明年半导体行业会变成什么样？能留在牌桌上的玩家究竟需要什么能力？\n带着这些问题，我们和北坡聊了聊他们的know-how。\nAI for Chips火了\n造一颗芯片，相当于在指甲盖大小的硅片上，建一座拥有百亿级「居民」的微缩城市，非常复杂。\n△AI制图\n整条芯片制造流水线，可细分出二三十个环节，而且容错率极低。顶尖芯片每流一次片，成本动辄高达几亿美元，错一步都代价巨大。\n传统芯片工程，高度依赖人类工程师的经验，流程漫长、人力密集且容易出错。\nAI不仅能像写软件一样直接生成电路代码，还能自主优化物理版图、智能收敛时序，并在流片前精准拦截缺陷。\n人工智能最擅长的就是「超越人类经验」，它能在海量数据中发现人类难以察觉的设计规律，探索出更优的架构方案，让芯片性能持续跃升。\n为何今年年中以来，AI for Chips火了？\n一方面是模型能力的增强。\n2025年6月，英伟达发布真实工程级Verilog评测集CVDP时，当时最顶尖的Claude 3.7 Sonnet和GPT-4.1，在代码生成题上的首次通过率分别还只有34%和29%。\n可仅仅过了八个月，单轮作答的Claude 4 Sonnet已在规格转RTL任务上摸到49.49%，GPT-5在代码调试上也升至54.28%。\n一旦接入智能体工作流，基于Claude 4的系统更是在四项CVDP核心任务上全线冲破80%，规格转RTL的通过率甚至高达89.74%。\n不仅Bench进步明显，模型还已经在实际工作中获得验证。\n6月，OpenAI联手博通揭晓首款自研推理芯片Jalapeño，从初始设计到流片仅仅用了9个月，背后便有自家模型的全程提速。\n8月，三星电子引入Claude做定制化SoC验证，原本需要一个月以上的任务在两天内完成，内部评估效率提升约15倍。\n另一方面是广泛的市场需求。\n颜航半年前下过一个判断： 所有模型公司，未来都必须是一家芯片公司。\n翻开大模型背后的账本，当模型架构与芯片开启协同设计，单位吞吐与响应速度便可能跃升一个量级。\n△AI制图\n「眼下各种快版Kimi、快版GLM，一般速度快一倍，价格也高一倍。如果有一颗专用芯片能让模型快20倍，它该值多少钱？」颜航问道。\n模型厂商只有掌握底层的芯片定制能力，才能支撑起上层模型高频的迭代与庞大的推理需求。\n半导体行业的「Opus 4.5时刻」\n在技术圈，刷榜似乎成了模型的「必答题」。Nex-IC模型也在各大相关的Benchmark上拿到了高分。\nNex-IC在六项半导体工程评测中，超越了其它开放权重模型，并在多项评测中，达到或接近Opus 5.5、GPT-6.1 Sol等前沿闭源模型的性能水平。\n但颜航同时非常坦诚地表示， 榜单得分和真实产业落地之间，依然存在着巨大的Gap 。\n在他看来，如今像CVDP这类公开榜单，模型动辄获得八九十分，已经快要饱和，可一线芯片工程师根本不认可。\n部分榜单为了规避版权，用开源EDA软件做评测。但真实工业界几乎没人用开源软件去流片，哪怕刷到满分也没什么用。\n为此，北坡自己正在搭建一套更贴近真实工程的全链路基准。在这个新基准上，前沿模型的得分直接从80分掉到了十几分。\n△AI制图\n既然得分这么低，为何还说AI for Chips 2027年就会爆发？\n颜航的回答是，现阶段，AI真实落地的能力确实还不够完美，但这并不意味着，行业变革需要等到AI绝顶聪明时才会发生。\n他拿一年前的Opus 4.5举了个例子。\n「今天回头看，Opus 4.5也远不是一个完美的模型，但这并不妨碍它彻底改变了程序员这个职业。」\n芯片行业和Coding有着极其相似的基因——数字化、模块化、结果可验证。\nAI能力还不够强没关系，完全可以先接管一部分重复性高、逻辑相对清晰的工作环节。\n一旦AI能完成类似Coding领域从「帮工程师写代码」到「让工程师只负责验证代码」的进化，突破这个临界点后，行业的AI渗透率就会迎来爆发式增长。\n届时，首当其冲的是 芯片设计 ，门槛和成本会被极大地拉低。\n过去，设计一款芯片动辄需要数百人的团队、数千万甚至上亿美元的资金，以及长达数年的研发周期。而在AI的重构下，芯片设计会变得非常快、非常便宜。\n这意味着， 通用的标准化芯片可能会被进一步边缘化。\n当设计成本趋近于软件开发，越来越多的下游企业乃至小规模团队，都可以去设计定制化芯片，以满足特定场景对功耗和算力的极致需求。\n打通芯片全链路\n既然前景如此清晰，为什么此前的半导体模型都只能在单一环节里做文章，难以实现全链条的贯通？\n要打通AI for Chips端到端的全链路，最大的阻碍就是： 数据孤岛 。\n芯片制造的生命周期主要可分为设计、制造、封装测试三大环节，数据往往不互通。\n△AI制图\n目前，由于很多代码和规则相对公开，AI较容易从设计和验证环节切入。\n但一旦到了制造环节，难度就呈指数级上升。因为晶圆厂内部的数据是绝对不联网、不互通的「黑盒」，外界连获取真实生产数据的机会都没有，更别提用庞大的数据去训练模型。\n北坡是怎么解决数据问题的？\nNex-IC的训练数据以公开的芯片说明书（datasheet）、论文、教材、开源设计与开源工艺库为基础，通过领域专家与智能体协同的方式构建。\n芯片说明书写清了功能、引脚和基础指标，既合规又贴近真实产品。但它只能起到兜底作用，其中省略了大量隐含工程约束和验证细节，单靠它远不够训出能干活的模型。\n北坡的解法是，先把公开说明书拆解成可供模型执行的任务，随后请芯片专家补齐隐含约束、校准评价准则与验证器，把专家经验翻译成清晰可执行的规则。\n最后，智能体被放进沙盒里反复试错，客观的仿真结果叠加上专家立下的准则，便源源不断地将散乱的探索轨迹，淬炼为高质量训练语料。\n北坡曾在晶圆厂的本地隔离环境中，围绕光刻相关任务，拿几千条内部真实数据与外部合成数据开展对照实验，结果发现，基于两者训练的模型在相关任务上的表现相差无几。\n在这个过程中，北坡在芯片行业的合作伙伴也发挥了重要作用。\n北坡位于上海，集成电路是这座城市的优势产业，通过参与上海创智学院搭建的研创学平台，公司在多个关键环节都找到了合作伙伴。\n搞定了训练数据之后，模型公司还要直面芯片厂商的另一个忧虑：数据安全。\n芯片企业防泄密，早已超越普通的商业机密范畴，成为一条生死线。\n半导体行业极为特殊且敏感，一旦被外部获取了某些底层设计信息或物理布局，就可能增加潜在硬件漏洞或后门被发现和利用的风险，而部分硬件安全问题在流片后极难修复，甚至可能导致芯片需要重新设计和流片。\n正因如此，国内头部晶圆厂几乎全是物理断网环境，进门交手机，摄像头和接口还要贴上封条。\n北坡打消他们顾虑的方式是： 原始生产数据不出域，全流程本地化部署。\n△AI制图\nNex-IC与Nex-IC-Flash参数量分别为约500B和100B，均能部署到企业的本地服务器。\n同时，他们把模型的推理和后训练能力打包成TaaS（Training as a Service）服务平台，连同Harness像「一体机」一样交付进厂，让客户用自己的数据在本地持续做Harness、模型等的优化。\n芯片行业没有「天才叙事」\n无论是大厂还是创业公司，都已下场抢夺AI for Chips的…",
+            "lead": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡\n梦瑶 2026-12-26 14:25:13 来源： 量子位\n探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。\n林方舟 发自 凹非寺 量子位 | 公众号 QbitAI\n2025年11月，Claude Opus 4.5发布，后来被视作Vibe Coding能力跨过临界点的分水岭。\n半导体行业的「Opus 4.5时刻」，也开始被从业者越来越多提及。\n「2027年，AI for Chips会像Vibe Coding一样爆发。」\n△AI制图\n做出这个预测的，是北坡的CEO 颜航 。他曾担任上海人工智能实验室InternLM模型预训练负责人，现任上海创智学院的产业导师，2022年获得国内自然语言处理领域最高奖项「钱伟长中文信息处理科学技术奖一等奖」。",
+            "chars": 5900,
+            "shown": 4001,
+            "truncated": true
+          },
+          "categories": [
+            "资讯",
+            "AI芯片"
+          ],
+          "author": "梦瑶",
+          "lang": "zh",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "metrics": {},
+          "quality": 10,
+          "score": 20.76,
+          "category": "bench",
+          "subcategory": "benchmark",
+          "practical": 3,
+          "slug": "de786de6d5f5",
+          "action": 3,
+          "rank": 14.8,
+          "tags": [
+            "agent",
+            "benchmark",
+            "free"
+          ]
+        },
+        {
+          "sourceId": "github-trending",
+          "sourceName": "GitHub 新晋 AI 项目",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "categories": [
+            "uncensored-ai-image-video-generator"
+          ],
+          "author": "arezoumarita2-spec",
+          "id": "1509859313",
+          "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+          "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+          "published": "2026-12-24T08:52:02.000Z",
+          "summary": "AI Image and Video Generators | Comparison Guide [![AI Companion Explorer - Browse image and video tools](explorer-1800.png)](https://aicompanionexplorer.com/) Compare the cost of making a usable image or a five-second video across different generators. This repository provides a [downloadable comparison worksheet](co…",
+          "metrics": {
+            "stars": 1625
+          },
+          "content": {
+            "html": "<h3>AI Image and Video Generators | Comparison Guide</h3>\n<p>[![AI Companion Explorer - Browse image and video tools](explorer-1800.png)](https://aicompanionexplorer.com/)</p>\n<p>Compare the cost of making a usable image or a five-second video across different generators. This repository provides a [downloadable comparison worksheet](comparison.csv) and a repeatable test. It does not host a generation model.</p>\n<p><strong>18+ directory</strong>?<a href=\"https://aicompanionexplorer.com/category/image-generator/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Image generators</a>?<a href=\"https://aicompanionexplorer.com/category/video-generator/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Video generators</a>?<a href=\"https://aicompanionexplorer.com/methodology/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Review methodology</a></p>\n<p>The linked directory contains affiliate links. We may earn a commission if you purchase through them.</p>\n<h4>Run a fair comparison</h4>\n<p>Use an original fictional adult character and the same aspect ratio on each service. Record the model and date. A \"no filter\" label does not guarantee a particular feature or override a provider's content rules.</p>\n<p>| Test | Request | What to check | | --- | --- | --- | | Portrait | A 35-year-old photographer in a navy coat with a red scarf, standing beside a cafe window in soft daylight. | Is the scarf visible? Are the coat and lighting correct? | | Edit | Change only the scarf to green. | Check whether the face, pose and background stay consistent. | | Video | Animate the original portrait for five seconds with a gentle turn toward the window and a fixed camera. | Inspect the first, middle and last frames for changes in identity or framing. |</p>\n<p>Give each tool the same number of attempts. Count an output as usable only if it meets all the checks for that test. Record any paid retries, upscaling and export fees. Keep separate rows for images and video.</p>\n<h4>Use the worksheet</h4>\n<p>Open [comparison.csv](comparison.csv) in a spreadsheet. The two example rows are hypothetical. Replace them with your own results.</p>\n<ul><li><strong>Cost per usable output</strong>= (subscription cost allocated to this test + extra charges) / usable outputs.</li><li><strong>Success rate</strong>= usable outputs / attempts.</li><li><strong>Cost per usable second</strong>= cost per usable clip / clip duration in seconds.</li></ul>\n<p>For example, $12 of plan cost plus $3 in extra charges for three usable five-second clips comes to $5 per clip or $1 per usable second. If no output passes, record zero successes and leave unit cost blank. When a plan covers several tests, split its cost across them to avoid counting the same payment twice.</p>\n<p>Before buying, check whether free credits cover exports, whether unused credits expire and whether saved files remain accessible after cancellation. Only use material you have permission to use.</p>",
+            "text": "AI Image and Video Generators | Comparison Guide\n[![AI Companion Explorer - Browse image and video tools](explorer-1800.png)](https://aicompanionexplorer.com/)\nCompare the cost of making a usable image or a five-second video across different generators. This repository provides a [downloadable comparison worksheet](comparison.csv) and a repeatable test. It does not host a generation model.\n18+ directory ? Image generators ? Video generators ? Review methodology\nThe linked directory contains affiliate links. We may earn a commission if you purchase through them.\nRun a fair comparison\nUse an original fictional adult character and the same aspect ratio on each service. Record the model and date. A \"no filter\" label does not guarantee a particular feature or override a provider's content rules.\n| Test | Request | What to check | | --- | --- | --- | | Portrait | A 35-year-old photographer in a navy coat with a red scarf, standing beside a cafe window in soft daylight. | Is the scarf visible? Are the coat and lighting correct? | | Edit | Change only the scarf to green. | Check whether the face, pose and background stay consistent. | | Video | Animate the original portrait for five seconds with a gentle turn toward the window and a fixed camera. | Inspect the first, middle and last frames for changes in identity or framing. |\nGive each tool the same number of attempts. Count an output as usable only if it meets all the checks for that test. Record any paid retries, upscaling and export fees. Keep separate rows for images and video.\nUse the worksheet\nOpen [comparison.csv](comparison.csv) in a spreadsheet. The two example rows are hypothetical. Replace them with your own results.\nCost per usable output = (subscription cost allocated to this test + extra charges) / usable outputs.\nSuccess rate = usable outputs / attempts.\nCost per usable second = cost per usable clip / clip duration in seconds.\nFor example, $12 of plan cost plus $3 in extra charges for three usable five-second clips comes to $5 per clip or $1 per usable second. If no output passes, record zero successes and leave unit cost blank. When a plan covers several tests, split its cost across them to avoid counting the same payment twice.\nBefore buying, check whether free credits cover exports, whether unused credits expire and whether saved files remain accessible after cancellation. Only use material you have permission to use.",
+            "lead": "AI Image and Video Generators | Comparison Guide\n[![AI Companion Explorer - Browse image and video tools](explorer-1800.png)](https://aicompanionexplorer.com/)\nCompare the cost of making a usable image or a five-second video across different generators. This repository provides a [downloadable comparison worksheet](comparison.csv) and a repeatable test. It does not host a generation model.\n18+ directory ? Image generators ? Video generators ? Review method",
+            "chars": 2439,
+            "shown": 2439,
+            "truncated": false
+          },
+          "quality": 13,
+          "score": 17.16,
+          "category": "bench",
+          "subcategory": "compare",
+          "practical": 2,
+          "slug": "d64d402760cc",
+          "action": 1,
+          "rank": 14.6,
+          "tags": [
+            "tutorial"
+          ]
+        }
+      ]
+    }
+  ]
+}
