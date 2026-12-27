@@ -1,0 +1,439 @@
+{
+  "day": "2026-12-28",
+  "reviewedAt": "2026-12-27T17:06:02.200Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 17,
+  "blocked": [
+    "bf9f9528033d",
+    "da39a3ee5e6b",
+    "eed25df55a62",
+    "cbeef9afa556",
+    "567a04472f7f"
+  ],
+  "survivors": 12,
+  "items": [
+    {
+      "slug": "a726ba86e89d",
+      "title": "将小爱音箱和Muse连接, 支持三路唤醒",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [
+        "local",
+        "benchmark",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 6935,
+      "excerpt": "昨天把Muse 和微雪的开发板调通, 对话的体验很好. 于是今天干脆把我之前的小爱音箱 S12 进一步改造, 调整了 bridge, 也成功接入了 muse. 目前小爱音箱支持三路唤醒: 原生小爱 DeepSeek, 支持连续对话, 自制了一个自动更新的memory, 对我有一定了解. 速度较快 Muse, 支持连续对话, 对我非常了解, 但是回复稍慢, 可以接受. 注意能破解root的小爱音箱型号有限, 对大多数坛友的借鉴意义不见得很大. 不过确实很有意思, 如果感兴趣, 可以试着去咸鱼淘一淘有没有能破解的型号. 以下内容由AI生成: 小爱音箱 S12 改造分享：Open-XiaoAI 桥接改多唤醒词接入（DeepSeek + Muse），附之前的 root 过程 结论先说 家里客厅那台老小爱音箱 MDZ-25-DA（S12），之前已经 root 过、也用它跑通 Open-XiaoAI 接本地大模型，但体验一般：本地模型慢、回答啰嗦、而且只有一个唤醒词。这次主要动了 桥接层 ，把它改成三路语音： 喊「小爱同学」→ 还是原生小爱，完全没动； 喊「你好肥鱼」→ 先回一声「肥鱼来了」，然后走 DeepSeek 在线模型（0.4–1.4 秒）； 喊「你好小麦」→ 回「麦麦来了」，走 Muse（带主人记忆，回答更有意思，但一轮 4.6–5.2 秒，有点慢，勉强能接受）。 所有回答还是用小…",
+      "quality": 7,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "bf9f9528033d",
+      "title": "Obsidian 发布 2026 年度用户调查：本地存储第一，Markdown 第二",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "local",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 2324,
+      "excerpt": "Obsidian 官方发布了 2026 年度用户调查结果 。 今年 10 月，Obsidian 问了大家平时用什么设备记笔记、装了多少个插件、有没有用上 AI。报告里一共展示了 3785 人的回答。 Obsidian 是一款用 Markdown 文件保存笔记的软件。问大家最喜欢 Obsidian 的什么，91.1% 的人选了「本地文件、离线使用」，排第一。其次是「Markdown 文件」，占 81.9%。 这两项排在前面，青小蛙一点也不意外。倒是有一项，我以为怎么也能排进前三，结果只排到了第七： 免费。 这道题可以多选，具体排名是这样的： 选「免费使用」的有 2154 人，比选「本地文件、离线使用」的少了 1295 人。 再往下看，青小蛙发现，Obsidian 自己的付费同步服务，倒是有一半多的人在用。 笔记都存在本地，手机上怎么看？ Windows 和 macOS 只差了 132 人。选 Linux 的倒是挺多，比选 Android、iOS 的加起来还多了 444 人。 以手机、平板为主的只有 253 人，可电脑、手机都用的有 3207 人。 至于怎么同步，排第一的是 Obsidian 自家的付费服务 Obsidian Sync，1989 人在用，占 52.6%。接下来是 Git（15.8%）、Syncthing（14.1%）、iCloud（12.5%）。 这道题也可以多选，还…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
+      ]
+    },
+    {
+      "slug": "5afe566863b1",
+      "title": "Show HN: OpenSurgery – practice surgery in your browser",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1041,
+      "excerpt": "Hi everyone I work as a surgical resident in the NHS in the UK. I've been working on OpenSurgery over the last several months alongside my brother who is a robotics and RL engineer. OpenSurgery allows anyone to practice a real operation right in their browser. No downloads required and it's absolutely free to use. We have started with a laparoscopic cholecystectomy (gallbladder removal), which is one of the most commonly performed procedure around the world. We are going to be rolling out more surgical procedures over the coming months, and a few different hardware projects too. We're hoping…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "opensurgery.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "agent",
+        "tutorial",
+        "money"
+      ],
+      "bodyChars": 8618,
+      "excerpt": "Matrix精选 2026年12月24日 17 分钟阅读 都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？ 主作者 玉树芝兰 少数派作者 王树义。大学教师，终身学习者。稍微懂一点儿写作、演讲、Python和机器学习。欢迎关注我的公众号“玉树芝兰”(nkwangshuyi)。 玉树芝兰 玉树芝兰 少数派作者 王树义。大学教师，终身学习者。稍微懂一点儿写作、演讲、Python和机器学习。欢迎关注我的公众号“玉树芝兰”(nkwangshuyi)。 联合作者 玉树芝兰 少数派作者 王树义。大学教师，终身学习者。稍微懂一点儿写作、演讲、Python和机器学习。欢迎关注我的公众号“玉树芝兰”(nkwangshuyi)。 玉树芝兰 玉树芝兰 少数派作者 王树义。大学教师，终身学习者。稍微懂一点儿写作、演讲、Python和机器学习。欢迎关注我的公众号“玉树芝兰”(nkwangshuyi)。 王树义。大学教师，终身学习者。稍微懂一点儿写作、演讲、Python和机器学习。欢迎关注我的公众号“玉树芝兰”(nkwangshuyi)。 17 分钟阅读 微信扫码分享 点击下方按钮可复制链接 Matrix 首页推荐 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点。 文章代表作者个人观点，少…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有数据和步骤，内容与标签不符。"
+      },
+      "blocked": [
+        "模型复核不通过（没有数据和步骤，内容与标签不符。）"
+      ]
+    },
+    {
+      "slug": "eed25df55a62",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "tutorial"
+      ],
+      "bodyChars": 7206,
+      "excerpt": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness 衡宇 2026-12-27 10:20:08 来源： 量子位 终极目标是亲手下架Claude Code 鹭羽 发自 凹非寺 量子位 | 公众号 QbitAI Claude Code ，可能有一天会被它的创造者亲手删掉。 因为很快基模就能直接搞定一切，根本不需要它了。 最炸裂的暴论，往往出自最懂它的人。 在 Lex Fridman的最新访谈 中，Claude Code之父Boris Cherny，以及Claude平台工程负责人Katelyn Lesse火力全开。 其中最尖锐的，莫过于Boris对Harness的判断： 随着模型越来越强， Harness会越做越薄 。很多今天我们精心设计的工具、提示词和工作流，最终都会被“苦涩的教训”给吞噬殆尽。 甚至在被问到“你作为Claude Code负责人，目标是不是让它下架”时，Boris只是神秘一笑： 我觉得那会是一件很棒的事。 好好好，可以提前给Claude Code倒计时了。 （doge） 但这场对话的含金量远不止于此。 两位身处AI编程最前线的工程师，几乎把过去一年Anthropic内部的工程范式剧变摊开来讲了个底掉： Claude Code自己的代码，过去一年已经 100% 由AI编写。 AI编程里 至少80% 的魔法都来自基模本身…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有数据和步骤，标签与内容不符。"
+      },
+      "blocked": [
+        "模型复核不通过（没有数据和步骤，标签与内容不符。）"
+      ]
+    },
+    {
+      "slug": "cbeef9afa556",
+      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "generate",
+        "benchmark",
+        "tutorial",
+        "money"
+      ],
+      "bodyChars": 4319,
+      "excerpt": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了 衡宇 2026-12-27 12:35:02 来源： 量子位 AI正式进入许愿创作时代 henry 发自 凹非寺 量子位 | 公众号 QbitAI 临近年底呐，大家都爱复盘。 无论是仍然顽抗，处于FOMO ，还是彻底瘫坐，拥抱“大睡理论”的朋友，看 AI 这一年的狂飙，可能都有一个越来越矛盾的感受： AI正在以前所未有的速度降低创作门槛，但我的钱包好像不想让我跨过这道门槛。 就比如你看最最最经典，甚至已经让人觉得有点土的「鹈鹕骑小车」测试。 年初的Claude 4.5和年底的Claude 5.6，肉眼可见地压根就不是一个 Level。 一个基本上是四肢各长各的。 △ 图源：Alex Albert 另一个已经开始给鹈鹕拍公路电影了。 △ 图源： Alex Albert 再比如，同样一个提示词，让GPT做一段水滴中藏着一座城市的动画。 半年前的GPT-5.6 Sol，做出来的东西基本上就是一坨。 △ 图源： Shakshi 再看看现在的GPT-6.3 Astra，完全轻舟已过万重山好嘛？ △ 图源： Shakshi 而且，今年不光是模型能力，模型迭代速度也是飞一般的感觉。 据GPT 6.3不完全统计，今年9月以来，平均每隔6.9天，就有一家大厂发布新模型。 上一代牛得不行的模型，没过两周就成了次优选项。 大伙刚摸索出来的使用经验，…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有数据和步骤，内容与标签不符。"
+      },
+      "blocked": [
+        "模型复核不通过（没有数据和步骤，内容与标签不符。）"
+      ]
+    },
+    {
+      "slug": "1aa97b1c1a9b",
+      "title": "Hater's Guide to the AI Bubble",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 171,
+      "excerpt": "Article URL: https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/ Comments URL: https://news.ycombinator.com/item?id=51069941 Points: 28 # Comments: 13",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "wheresyoured.at",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了一个实践性内容，讲述了如何在 single-card RTX 4080 SUPER 32G 上部署 Strata 0.2.41 和 Qwen4-35B-A3B Ultra 模型，包括实测基线和 10 个坑。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "b8961725b413",
+      "title": "【小白首发】单卡 RTX 4080 SUPER 32G 跑 Qwen4-35B-A3B Ultra：Strata 0.2.41 本地部署方案、实测基线与 10 个坑",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark",
+        "hardware"
+      ],
+      "bodyChars": 11501,
+      "excerpt": "A3B Ultra：Strata 0.2.41 本地部署方案、实测基线与 10 个坑 机器：单卡 RTX 4080 SUPER 32G 魔改（Windows 11 原生，无 WSL）· 引擎：Strata 0.2.41 终端版 / strata-q4-lite 0.1.94 · 模型：Qwen4-35B-A3B Ultra （28.08 GB）+ PLE-Q8_0 + MTP 草稿 结论先行： 这是一台本地推理机 ——服务只监听本机回环地址，客户端在同一台机器上通过 OpenAI 兼容接口访问； 128K 配置下 122K token 长文检索： prefill 5,848 tok/s、decode 136.5 tok/s、33.0 秒跑完、5/5 全对 ； 改成 256K + thinking 开 + vision 关后，9.4 小时负载 254 条请求，其中 41 条 prompt 超过 128K（132K–194K） ，decode 中位 102.9 tok/s，显存 31,334 / 32,760 MiB，没 OOM； 最大的坑不是速度，而是 10 小时连续长测之后开始“幻觉” ：上下文饱和 + 自动压缩丢信息 + 超长输出回灌，不是硬件故障。 此帖由小白初次使用AI撰写，有不足之处还请各位大佬批评指正！ 1. 硬件与运行环境 项目 配置 显卡 NVIDIA RTX 40…",
+      "quality": 8,
+      "practical": 11,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了实践性内容，讲述了单卡 RTX 3090 如何把 15 秒视频拉到 60 秒，包括 4 种长片拼接方法的耗时、色偏和翻车实测。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "ba9f198e0eda",
+      "title": "单卡 3090 把 15 秒视频拉到 60 秒：4 种长片拼接（9 组配置）耗时、色偏与翻车实测",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 3451,
+      "excerpt": "上一篇测完单卡 RTX 3090 跑 MiniMax H3 的 5 秒和 15 秒基准之后，紧接着遇到一个更实际的问题：想出一段完整的 60 秒 长镜头，单卡 24GB 显存到底该用哪种拼接路线？ 我把目前常用的 4 种长片思路拆成 9 组配置 （硬切、末帧接力、潜空间滑动窗 pin / average 、以及 4 倍光流插帧），全部钉死单卡隔离跑了 29 段素材 + 6 条 60 秒成片，同步记录了 8,953 条 1Hz 功耗数据和逐帧色偏（ΔE）、清晰度留存、接缝 SSIM 与光流抖动。所有翻车镜头（塑料化衰减、768p 滑窗畸变、光流鬼影）都没藏着，直接摊开对比。 一、测试条件与功耗口径 硬件 ：单张 RTX 3090 24GB（每组强制单卡隔离 CUDA_VISIBLE_DEVICES=0 或 1 ，驱动 + Ubuntu Linux + Sfumato Tela v0.5.18 ） 模型 ： minimax_h3_ref2va / minimax_h3_fl2va ( int8_convrot ) + 8-step Turbo LoRA ( --cfg 1.0 --sampler euler ) 功耗基线 ：8,441 个满载 1Hz 采样点测得单卡中位功耗 299.9 W （峰值 333.4 W，最高温 80.6°C），显存最高吃到了 23,566 MiB 。 二、…",
+      "quality": 11,
+      "practical": 3,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了实践性内容，讲述了在 4060 8G 笔记本电脑上为一段文字生成配音、视频和字幕的折腾过程，包括 Basalt 和 Qwen4-35B-A3B-orcarouter-abl-STQ-2.25bpw 的使用。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "6ff5d68e00cf",
+      "title": "【出差时的玩具】在 4060 8G 笔记本电脑上给一段文字生成配音、视频和字幕的折腾过程分享",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "generate",
+        "lowspec",
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 1517,
+      "excerpt": "一、背景 上周出差，高铁单程4小时40分，长路漫漫无心睡眠，闲极无聊之下就用笔记本上的Basalt + Qwen4-35B-A3B-orcarouter-abl-STQ-2.25bpw 在离线状态下为本机几个需要独占显卡的软件做了一个AI服务面板，方便各软件的启动、停止和状态监视。小本本虽然能力弱，但下车前也做完了。 不得不说，Basalt确实很牛，在 8G 显存的硬件平台上，整个项目耗时3.5小时，提示词 36,307,131，缓存复用33,615,270，生成token 926,098， 平均 prefill 1474 t/s，decode 73.4 t/s，峰值情况下 prefill 可冲到 2400 t/s， decode 可过 100t/s。 返程时也不想闲着，就想把从一段文字到配音、到校对的全过程梳理一下，在一个页面流程里完成相关工作。于是离线状态下有做了第二个页面：配音工作台。小本本也挺给力，下车前完成了初步流程。回家后，挂上7900xtx的Radiance + swift-qwen4 继续完善，效果还行，能正确给一段文字进行配音，然后对配音文件再进行语音识别和字幕生成，最终由 LLM 进行审核。 到了这一步，就想干脆就在这个笔记本上完成一个闭环吧，把视频生成的工作也交给 tela 跑完全流程。于是昨天折腾到了大半夜，总算告一段落：可以在上一步生成的配音和字幕文件的…",
+      "quality": 8,
+      "practical": 6,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了实践性内容，讲述了 1080P 30 秒视频一次生成的过程，包括硬件配置、生成参数和实际运算表现。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "94c2f8f600aa",
+      "title": "1080P 30 秒视频一次生成.(大圣 AI tela-Studio v0.7.1 / Tela Engine 0.5.20)",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "generate",
+        "local",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 1027,
+      "excerpt": "经过多次提示词修改、低分辨率测试及长视频分窗调整，终于突破以往20秒的生成瓶颈，完成一次性30秒长视频生成。 本次同时使用两台主机，分别测试30秒与40秒的长视频生成能力。 一、硬件配置 项目 左侧主机 右侧主机 CPU Ryzen 9 9900X / Ryzen 7 9800X3D GPU RTX 5060 Ti 16GB / RTX 5060 Ti 16GB DRAM 64GB / 128GB 生成内容 林间奔赴 / 玄幻武打 视频长度 30秒 / 40秒 总帧数 736帧 / 974帧 生成状态 已完成 / 测试中 二、生成参数 大圣 AI tela-Studio v0.7.1 Tela Engine 0.5.20 MiniMax H3 Ref2VA BF16 分辨率：1920 × 1088 采样器：Euler Steps：6 CFG：1.0 CRF：14 窗口帧数：141 重叠帧数：39 Blend：Auto 三、实际运算表现 项目 30秒 / 40秒 分窗数 7 / 10 总采样步数 42 / 60 VRAM使用量 15.0GB / 15.2GB 模型常驻层数 5/50 / 4/50 每步运算时间 280.4秒 / 323.2秒 画面预估总耗时 约3小时29分 / 约5小时47分 以上为截图当时的运算数据，实际完成时间可能有所差异。 四、30秒成片验收 本次生成包含多人…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章提供了实践性内容，讲述了 llama.cpp b13732 的发布，包括 CUDA 的 mul_mat kernels 的添加和 gemv16 的优化。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "567a04472f7f",
+      "title": "llama.cpp b13732 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 2162,
+      "excerpt": "CUDA: add mul_mat kernels for skinny matrices at few columns (#36014) CUDA: add mul_mat kernels for skinny BF16/F16/F32 matrices at few columns MMVF reads 4 bytes per thread and step and uses one block per weight row, which leaves too few bytes in flight for matrices with few rows or short rows, and too few blocks for matrices with fewer rows than SMs. gemv16: one src1 column with BF16 weights, 16-byte loads, 1 to 8 warps per weight row picked so that there are at least 2 blocks per SM. small-M: at most 256 weight rows and 2-16 columns, one warp per row and K slice, the slices are added by a…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章没有提供实践性内容，只是发布了一个更新日志，没有任何实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（文章没有提供实践性内容，只是发布了一个更新日志，没有任何实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "43dfdd262810",
+      "title": "华为昇腾AI芯片，2027供应量翻倍？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "money",
+        "lowspec"
+      ],
+      "bodyChars": 3994,
+      "excerpt": "华为最近有大动作，就是宣布明年要把昇腾AI系列的供货量从100万颗提升到200万颗，直接翻倍。那么这个消息传出来，很多人就觉得振奋人心。因为讲实话，现在买到英伟达、AMD的高端推理芯片，或者说是训练芯片，已经基本上不可能了。那么最近甚至连英特尔生产的这些低规格的、完全不在制裁范围之内的芯片，都是遭到了中国大陆头部AI厂商的疯狂抢购。然后陈立武不是在接受采访的时候洋洋得意地表示嘛，中国单一大客户就对它这个新月岛发起的订购意向，就高达22亿美金。这还仅仅是一家，很多人估计就是腾讯了。 当然了，推理市场这一块，你除了说英特尔、AMD，包括英伟达，它有些低端型号的GPU并不在制裁范围之内，就我们国内像什么寒武纪、摩尔线程、海光、沐曦、壁仞这些企业，它们都能搞。就说这一块，未来讲实话，尽管产能上面还是有些紧张，但是并不致命。可能说目前比较紧缺的，就是能够用于大模型训练的，那就是华为的昇腾了吧。你寒武纪也好，还是海光也好，讲实话，在单芯片的效能上面，在互联的技术上面，比起华为还是有比较大的差距。现在国内的头部AI企业，基本上都是在向国产算力过渡，但是这个过渡讲实话，还是需要一定时间的。就是手中已经有的英伟达计算集群，那是维持现有的业务，或者说尽可能地用国产芯片来担当推理任务，把英伟达的集群给解放出来，用于训练。 当然了，各个头部的云厂商可能也会推出一些算力租用的服务，但是由于海外算力租用这条…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c3d6a9ef9401",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "benchmark",
+        "local",
+        "free"
+      ],
+      "bodyChars": 6082,
+      "excerpt": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」 衡宇 2026-12-27 12:32:38 来源： 量子位 神经网络只是通向AGI的「脚手架」吗？ 林方舟 发自 凹非寺 量子位 | 公众号 QbitAI 一场关于通用人工智能 （AGI） 底层路线的实验，刚刚颠覆了整个AI界的「常识」。 OpenAI研究工程师翁家翌 （Jiayi Weng） 证实， 纯代码策略能在复杂的视觉任务上正面击败神经网络。 在他的最新实验中，在不依赖任何神经网络 （NN） 和梯度下降参与的情况下，由GPT-6.3 Astra生成的纯代码在ImageNet上跑出了66.0%的Top-1准确率，超越了深度学习的经典模型 AlexNet 。 有趣的是，翁家翌这次实验，与2012年ImageNet比赛拿下亚军、 仅次于AlexNet的ISI团队 ，使用了同样的 Fisher向量 提取图像特征的策略，只是分类方法不同。 这相当于， 翁家翌使用纯代码策略，跟当年的冠军AlexNet打了一场「重赛」，赢下了这场跨越十几年的「复仇之战」。 另外，纯代码的统治力并未止步于视觉分类，在Atari游戏、MuJoCo控制任务挑战上，纯代码策略均展现了不俗的实力。 在最考验长程规划与直觉的 围棋挑战 中，它迭代出的仅约2000行C++纯代码自弈程序，在完全不消耗token的情况下，对弈开源引擎Pachi胜率高达…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "3228fbec24ea",
+      "title": "单张3090 Strata 跑通 Agent Venus 125B A6B",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "agent",
+        "local",
+        "hardware"
+      ],
+      "bodyChars": 7804,
+      "excerpt": "响应老大号召，第一时间尝试把 Agent Venus 跑进 Strata 里面。总的来说就是因为模型本身就是 QFN 的微调，让你的在线模型 agent 去帮你折腾就行了，折腾的时候你去刷刷手机，一会儿就弄好了。如果热度起来了，估计 Strata 团队一个版本内就能适配好。 Prefill 2500 左右，Decode 40-60 浮动，没做任何优化。如果改成双卡我有信心能跑到100+。而且这个是实打实的 100+，不会过度思考。如果是 QFN 的话，因为思考实在太多了，实际 Decode 体感其实也就是 40-50。 鹈鹕测试效果对比：QFN / Q4 35B / Agent Venus 125B A6B / Grok 4.7 / Gemini 4 Helium。更牛的模型就不上了，没什么意义。 agent-venus-5model-pelican-comparison.html 最搞笑的还得是这个Grok，蹬了快20分钟，我说白了效果并不比 QFN / Agent Venus 好到哪里去。 基本同意老大的观点，喜欢QFN的可以去试试，主要是使用起来会比QFN舒服很多，我之前被QFN那个过度思考折磨的不行，Qwen4 35B出来后火速换掉了。对于我来说 Qwen4 足够好，而且速度很快，对于我的工作流来说 Qwen4 35B A3B 就是当前的最优解。我没有什么 compute…",
+      "quality": 9,
+      "practical": 6,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a2137032084f",
+      "title": "【实测】单卡 R9700 + Brilliance v2026.12.25 跑 Swift-Qwen4-35B-A3B 无审查版：136K prefill 10.7K t/s，4 路并发墙钟 +25%",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "local",
+        "hardware"
+      ],
+      "bodyChars": 4128,
+      "excerpt": "今天把推理引擎从 Brilliance v2026.12.13（Radiance 2.9.0）升到官方正式版 v2026.12.25（Radiance 2.13.0），顺便把模型从自压的 Swift 无审查 .rad 换成 davetha 刚上架的整包版。同硬件、同量化配方，做了 2×2 四组 A/B（旧/新引擎 × 自压/davetha 模型）完整对照。先说结论： 这次变快几乎全是引擎升级的功劳，换模型本身速度打平 ；prefill 全面 +25% 左右，精度与稳定性没退步，已正式切换，旧版保留一周作回退。 测试日期 ：2026-12-27 平台 ：Windows 11 Pro 26H2 / Ryzen 7 9700X / 96GB DDR5 / 外接 Radeon AI PRO R9700 32GB（OCuLink PCIe 4.0 x4，驱动 32.0.32029.2010）/ Brilliance v2026.12.25（Radiance 2.13.0 / ROCm 10.2.0） 一句话结论 ：同为 4-bit 无审查、同张外接 R9700，新引擎 prefill +24.6%、4 路并发墙钟 +25.3%、长输出无乱码；davetha 整包模型与自压版单流打平（±1.1% 内），赢在并发与冷启动。已正式切换，旧引擎与自压模型保留一周回退。 测试对象 新引擎 ：Bril…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "87ea7b5e5cc4",
+      "title": "3060 跑 Agent-Venus-35BA3B：GGUF 改造进 Strata 的完整记录",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "local",
+        "benchmark",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 2524,
+      "excerpt": "先说背景：机器是 i5-10400 + RTX 3060 12GB + 64GB 内存，想把新发布的 Agent-Venus-35BA3B（MoE，35B 总参 / 3B 激活，Apache 2.0）跑起来。主文件从 ModelScope 下的（HF 直连限速太厉害），bartowski 的 GGUF，36.1GB，sha256 核对过和 HF 官方一致。本文就是本机实操记录，模型来源 ModelScope 的 bartowski/Agent-Venus-35BA3B-GGUF，打包工具为 Strata 官方脚本，没用任何来路不明的整合包。顺带提醒：E 盘已经用了九成，36GB 的原始文件加 21.7GB 的改造版，放之前先看看余量。 第一个坑：以为 Strata 能直接 import GGUF，执行 models import --plan 直接被拒，提示 this is not a model size Strata knows。架构相同也没用，引擎要求它认识的工件形态。只能自己走 拆分 → 打包 → 画像 这条链。 第二个坑在拆分。第一版 split 脚本报 Quantized tensor bytes per row (248320) is not a multiple of Q8_0 type size (34)。查了半天，发现 gguf 读出来的 data.shape…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
