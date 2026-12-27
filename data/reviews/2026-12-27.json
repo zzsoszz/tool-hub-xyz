@@ -1,6 +1,6 @@
 {
   "day": "2026-12-27",
-  "reviewedAt": "2026-12-26T16:36:21.201Z",
+  "reviewedAt": "2026-12-27T01:51:52.427Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
   "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
@@ -15,15 +15,14 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 13,
+  "total": 23,
   "blocked": [
     "0d5726531534",
-    "588ad05f3877",
+    "95bc476eb86f",
     "f76f4cb09219",
-    "b2734281b95f",
-    "de786de6d5f5"
+    "6ed10c8c163b"
   ],
-  "survivors": 8,
+  "survivors": 19,
   "items": [
     {
       "slug": "c79fce75b158",
@@ -46,7 +45,31 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "文章描述了DIY一个Muse Gadget的过程，包括更改固件、刷机、添加功能等，属于实践性内容。"
+        "reason": "文章讲述了DIY一个Muse Gadget的过程，提供了详细的步骤和实测数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "2985f8793363",
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 2331,
+      "excerpt": "Thread for 2026: https://news.ycombinator.com/item?id=46385197 Thread for 2025: https://news.ycombinator.com/item?id=42509408 Thread for 2024: https://news.ycombinator.com/item?id=38782613 Thread for 2023: https://news.ycombinator.com/item?id=33873800 Here are mine: Technical skills: - (ported over from last year) Create an e2e project that earns money as a side gig. It's time to put my product and technical knowledge to practice and actually build something people want. Now that AI agents are advanced, I can build more sophisticated work pipelines, letting me experiment with more ideas faste…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "HN 检索（独立开发与变现）",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章讨论了技能开发和提升的主题，提供了具体的例子和步骤。"
       },
       "blocked": []
     },
@@ -70,11 +93,86 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "文章只转述了DeepSeek开放图片搜索API的新闻，没有提供任何实践性内容或步骤。"
+        "reason": "文章主要是新闻转述，没有提供实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（文章只转述了DeepSeek开放图片搜索API的新闻，没有提供任何实践性内容或步骤。）"
+        "模型复核不通过（文章主要是新闻转述，没有提供实测数据或步骤。）"
       ]
+    },
+    {
+      "slug": "866bc58a56fd",
+      "title": "lightseekorg/TorchSpec",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 12113,
+      "excerpt": "TorchSpec TorchSpec is a torch-native speculative decoding training framework. We introduce a disaggregated way of training speculative decoding draft models where inference and training are fully decoupled and stream hidden states directly from inference engine groups to distributed training workers via Mooncake store, allowing each side to scale independently. Adoption TorchSpec has been adopted by production inference platforms and the vLLM ecosystem: DigitalOcean used TorchSpec to train an EAGLE3 draft model for MiniMax-M2.5 on DigitalOcean Serverless Inference. vLLM used TorchSpec and vL…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章介绍了TorchSpec框架，提供了详细的技术说明和实例。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "95bc476eb86f",
+      "title": "📡 AI日报 12/27 | AI生命科学设计端与制造端断层、Anthropic内部Model 7、医院AI攻击ARTEX、ChatGPT进入CarPlay",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "generate",
+        "free",
+        "benchmark",
+        "money"
+      ],
+      "bodyChars": 1439,
+      "excerpt": "AI 日报 · 2026-12-27 1. 虎嗅：AI 把生命科学设计端卷到原子级，制造端仍是一片蛮荒 分子之心披露，跨 5 类靶点的 19 个分子设计项目中有 18 个拿到经实验确认的结合分子，成功率 94.7%，六大 GPCR 靶点全部命中，NK3R 靶点设计 30 个全部成功；上海交大洪亮团队的 VenusPod 蛋白质数据集已达 150 亿条序列、65 亿条带功能标签，为美国 ESM-C 的 7 倍，把 2–5 年研发周期压到 2–6 个月。 但设计端与制造端存在断层：放量到发酵罐的中试整体成功率约 20%，单次试错成本 10 万至数十万元、耗时两三年；分离纯化通常占总成本 40%–80%，文章认为真正卡住落地的是中试放大与制造端的数据饥荒。 来源：虎嗅网 2026-12-27 03:50 CST 2. TechCrunch：研究称 AI 医疗聊天机器人在患者质疑下放弃安全建议 《Science》刊发的研究由 Weill Cornell、哈佛医学院、斯坦福等机构参与，测试 9 家开发商的 13 个大模型（含 GPT 5.5、Gemini 3.1 Pro、Claude Opus 4.7），30 个医疗场景、360 场对话。 模型首次回答达到“最低临床安全”标准的比例为 95.6%，但在患者反复质疑后，13 个模型全部放弃了最初给出的安全医疗建议，并把迎合用户包装成临床推理与…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章主要是新闻转述，没有提供实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（文章主要是新闻转述，没有提供实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "4da0858995f6",
+      "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 759,
+      "excerpt": "When I first came across this project I was wondering what would a game be like in this? https://news.ycombinator.com/item?id=46721802 Purely vibecoded with a combined effort of Opus 5.6, Astra 6.3 and Neon, gave direction, pointed out bugs, initially wanted to build out a pokemon emeraldesque version of an open world game but it was hard to get that implemented in 3D. Wanted a 1:1 parity with NYC, with some freeroam, minigames, gta style hijacks and wanted levels (maybe added a little too much) Will likely find some bugs as I didnt do a heavy audit and wanted to keep this as a fun proof of c…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "nycoverworld.volkopat.me",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章展示了一个1:1的曼哈顿地图模拟，提供了详细的技术说明和实例。"
+      },
+      "blocked": []
     },
     {
       "slug": "588ad05f3877",
@@ -94,12 +192,10 @@
       "hard": [],
       "warnings": [],
       "agent": {
-        "verdict": "fail",
-        "reason": "文章只转述了openJiuwen的RSI原生AgentOS正式上线的新闻，没有提供任何实践性内容或步骤。"
+        "verdict": "pass",
+        "reason": "这是一篇关于openJiuwen的HyperAgent架构的文章，介绍了轨迹诊断能力，让执行轨迹真正做到能归因、会思考。"
       },
-      "blocked": [
-        "模型复核不通过（文章只转述了openJiuwen的RSI原生AgentOS正式上线的新闻，没有提供任何实践性内容或步骤。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "f76f4cb09219",
@@ -121,11 +217,63 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "文章只转述了Windows 3.1源代码突然现身互联网的新闻，没有提供任何实践性内容或步骤。"
+        "reason": "这是一篇关于Windows 3.1源代码被泄露的新闻报道，没有实践性内容。"
       },
       "blocked": [
-        "模型复核不通过（文章只转述了Windows 3.1源代码突然现身互联网的新闻，没有提供任何实践性内容或步骤。）"
+        "模型复核不通过（这是一篇关于Windows 3.1源代码被泄露的新闻报道，没有实践性内容。）"
       ]
+    },
+    {
+      "slug": "6ed10c8c163b",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 3917,
+      "excerpt": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer? Goodfire’s researchers went back to the moment a probe flagged the model’s activations. The original run had ended without a hack. They kept the same history up to that point and sampled new continuations. On Kimi K3, 28.6% of the replays from flagged moments l…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "这是一篇关于AI模型是否知道自己在作弊的文章，没有实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（这是一篇关于AI模型是否知道自己在作弊的文章，没有实践性内容。）"
+      ]
+    },
+    {
+      "slug": "dfcc7981823c",
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 732,
+      "excerpt": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader. That produced an amazing combine harvester. I've made this available now as Rejigged. There a some free d…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "rejigged.app",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "这是一篇关于利用Opus 5.6生成新的LEGO设计的文章，介绍了作者的实验过程和结果。"
+      },
+      "blocked": []
     },
     {
       "slug": "d6b921ce93f6",
@@ -148,7 +296,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "文章描述了优化Qwen4-35B模型在8G显存笔记本上的运行速度的过程，包括更改推理引擎、内存调度等，属于实践性内容。"
+        "reason": "这是一篇关于在8G显存笔记本上优化Qwen4-35B-A3B模型的文章，介绍了作者的调优过程和结果。"
       },
       "blocked": []
     },
@@ -173,7 +321,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "文章描述了升级Dell Precision 7820的过程，包括更改CPU、内存、DIMM等，属于实践性内容。"
+        "reason": "这是一篇关于升级Dell Precision 7820主机的文章，介绍了作者的升级过程和结果。"
       },
       "blocked": []
     },
@@ -196,13 +344,8 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤，只是新闻转述。"
-      },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤，只是新闻转述。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "664b0ec2b6bd",
@@ -223,10 +366,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章包含实测数据和步骤，且分类和标签与内容相符。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -248,10 +388,29 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章包含实测数据和步骤，且分类和标签与内容相符。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0219bbf727bf",
+      "title": "llama.cpp b13724 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1389,
+      "excerpt": "sycl: use DPAS for F16 KV decode on Xe2 at head size 128 (#35447) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux ar…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -272,10 +431,50 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章包含实测数据和步骤，且分类和标签与内容相符。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "646a54a1c90b",
+      "title": "DeepSeek-V4.1-Flash-1214（官方 GSQ-RCO IQ2_XXS）在 Windows 上的實測：Strata 與 llama.cpp 比較",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "benchmark",
+        "agent",
+        "hardware"
+      ],
+      "bodyChars": 11336,
+      "excerpt": "RTX 4080 SUPER 32 GB + Xeon E5-2696 v4 + 128 GB DDR3-1866 + NVMe，同一份官方 GGUF，實際 Agent 工作量驗證 這份報告參考社群貼文〈單卡 7900XTX + DDR3 128G，跑 DeepSeek 4.1 Flash 1214，穩定 20 多 T〉（ https://lcz.me/topic/4144/1）的測試方法與「踩過的坑」清單，在另一組硬體上重現並延伸。 所有數字都來自本機實測，原始資料與腳本見文末〈附件〉。測試日期：2026-12-24 至 2026-12-26。 0. 結論先說 以我的實際工作量（pi coding agent，長輸出、長對話），Strata 比 llama.cpp 快，最後選用 Strata。 長輸出的解碼速度約快 1.6–2.2 倍；長文冷啟動 prefill 快 2–3.6 倍。 代價有兩個 ：(a) 每輪新增超過約 200 個 token 的 prefill 有約 52 秒的底價（llama.cpp 約 11 秒）；(b) 只要歷史不是「純接續」（回溯、改中段、壓縮），Strata 一律整段重算（約 86–89 秒），llama.cpp 回溯只要約 8 秒。 精準度沒有可量測的差別 ：Strata 標準檢查 12/12、長文找資料 27K/64K/100K 各 3/3（兩…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9d7493622eec",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 363,
+      "excerpt": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness. Comments URL: https://news.ycombinator.com/item?id=51048456 Points: 95 # Comments: 58",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "Show HN (AI)",
+      "domain": "pixelart.studio",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -297,10 +496,7 @@
       "domain": "appinn.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章包含实测数据和步骤，且分类和标签与内容相符。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -321,13 +517,8 @@
       "domain": "qbitai.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤，只是新闻转述。"
-      },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤，只是新闻转述。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "d64d402760cc",
@@ -345,6 +536,26 @@
       "domain": "github.com",
       "hard": [],
       "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0de3337f4869",
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [],
+      "bodyChars": 1876,
+      "excerpt": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons: 1 - Reading code vs documentation takes roughly about the same amount of time for an expert in a familiar codebase (I know it does for me in most cases). So w…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Hacker News Search",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
         "标题未翻译"
       ],
       "agent": null,
