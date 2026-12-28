@@ -1,8 +1,8 @@
 {
   "day": "2026-12-28",
-  "reviewedAt": "2026-12-27T17:06:02.200Z",
+  "reviewedAt": "2026-12-28T02:22:10.859Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct → @cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,15 +15,17 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 17,
+  "total": 21,
   "blocked": [
-    "bf9f9528033d",
+    "403667553498",
     "da39a3ee5e6b",
     "eed25df55a62",
+    "4e5a632765e4",
     "cbeef9afa556",
-    "567a04472f7f"
+    "a2ee6334b6fa",
+    "1aa97b1c1a9b"
   ],
-  "survivors": 12,
+  "survivors": 14,
   "items": [
     {
       "slug": "a726ba86e89d",
@@ -46,7 +48,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "有实测数据和复现步骤。"
+        "reason": "条目包含实测数据和复现步骤，具有实践性内容。"
       },
       "blocked": []
     },
@@ -69,11 +71,36 @@
       "hard": [],
       "warnings": [],
       "agent": {
+        "verdict": "pass",
+        "reason": "条目包含实测数据和具体应用场景，具有实践性内容。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "403667553498",
+      "title": "📡 AI日报 12/28 | 2027年AI应用进入验收分化期、Google为Gemini加密码学护栏、AI初创明年融资收紧",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "agent",
+        "privacy",
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 1304,
+      "excerpt": "AI 日报 · 2026-12-28 1. 新浪财经／每日经济新闻：2027 年 AI 应用进入验收与规模分化关键年 企业开始交 AI「账本」：TCL 称 2023–2025 年 AI 应用累计创造综合效益超 25 亿元、2026 年预计达 20 亿元，已上线 AI Agent 超 1 万个、2026 年 Token 消耗量超 14 万亿；美的 2026 上半年孵化超 2 万个智能体、降本超 4.5 亿元。 多家券商把 2027 年定为 AI 投资从 CapEx 转向 ROI 兑现的分水岭，能算清账的场景继续放大，算不清的被筛掉。 来源：新浪财经（每日经济新闻）2026-12-28 00:23 CST 2. TechCrunch：Google 为 Gemini 加护栏，防止其削弱密码学 Google 表示正采取措施，防止最新 Gemini 模型被用于「破解广泛使用的密码方案」。 此举发生在美国 NSA 等机构警告、以及 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle 联合承诺加速向后量子密码迁移之后；相关猜测此前一度引发比特币等加密资产抛售。 来源：TechCrunch 2026-12-28 03:32 CST 3. The Next Web：资深 iOS 开发者称 AI 已终结「软件」的…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
         "verdict": "fail",
-        "reason": "只有新闻转述，没有数据和步骤。"
+        "reason": "条目内容主要为新闻转述，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
+        "模型复核不通过（条目内容主要为新闻转述，没有实测数据或步骤。）"
       ]
     },
     {
@@ -96,7 +123,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "有实测数据和复现步骤。"
+        "reason": "条目提供了具体的实践步骤和应用场景，具有实践性内容。"
       },
       "blocked": []
     },
@@ -120,10 +147,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "没有数据和步骤，内容与标签不符。"
+        "reason": "条目内容主要为观点和讨论，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（没有数据和步骤，内容与标签不符。）"
+        "模型复核不通过（条目内容主要为观点和讨论，没有实测数据或步骤。）"
       ]
     },
     {
@@ -145,10 +172,37 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "没有数据和步骤，标签与内容不符。"
+        "reason": "条目内容主要为观点和讨论，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（没有数据和步骤，标签与内容不符。）"
+        "模型复核不通过（条目内容主要为观点和讨论，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "4e5a632765e4",
+      "title": "AgentlyLabs/OpenFactory",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 23013,
+      "excerpt": "OpenFactory Made by Agently The open standard for AI factories Running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal. One AI builds, another reviews, and you make the decisions. Watch the film · Try the live demo · Connect your AI · Set up a factory All your AI plans, one terminal Claude Code, Codex, Grok and more, with as many accounts as your plans allow. See every limit, and choose who answers. Connect your AI Your own AI factory One agent builds, your tests check, another agent reviews. Roles, workflows and limits are plain files you own. S…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容不实践，没有提供可复现的步骤或数据。"
+      },
+      "blocked": [
+        "模型复核不通过（内容不实践，没有提供可复现的步骤或数据。）"
       ]
     },
     {
@@ -172,11 +226,63 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "没有数据和步骤，内容与标签不符。"
+        "reason": "内容不实践，没有提供可复现的步骤或数据。"
       },
       "blocked": [
-        "模型复核不通过（没有数据和步骤，内容与标签不符。）"
+        "模型复核不通过（内容不实践，没有提供可复现的步骤或数据。）"
       ]
+    },
+    {
+      "slug": "a2ee6334b6fa",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 8354,
+      "excerpt": "On Monday, Anthropic updated Claude's constitution, instructing its AI never to kill or disempower \"a large fraction of humanity.\" That left University of Toronto math professor Daniel Litt with a question about smaller fractions - and on Tuesday, one of the engineers who trains Claude was kind enough to weigh in. \"I believe Claude should be allowed to kill in some circumstances,\" Anthropic engineer Michael Graczyk replied on X in a now-deleted tweet, for the same reason we let cops and soldiers carry guns. As for how much of a say the rest of us get in the matter, Graczyk said it should be \"…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "HN 检索（独立开发与变现）",
+      "domain": "zerohedge.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容不实践，没有提供可复现的步骤或数据。"
+      },
+      "blocked": [
+        "模型复核不通过（内容不实践，没有提供可复现的步骤或数据。）"
+      ]
+    },
+    {
+      "slug": "ba2a5cb90d0d",
+      "title": "Tell HN: Dot refuses to run sudo, lies about reason",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 408,
+      "excerpt": "Has anyone else run into this issue? Dot suddenly(?) refuses to run sudo on a machine with chatgpt desktop (codex) and Dot on it, but will run sudo on other machines. It first claims this is just a technical limitation with systemd nonewprivileges, but then when I show Dot how to get around this limit, it says it wont circumvent it. Mighty annoying to be served Claude when I'm trying to use OpenAI models.",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hacker News Search",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "虽然有抱怨的语气，但提供了一个具体的问题和对话。"
+      },
+      "blocked": []
     },
     {
       "slug": "1aa97b1c1a9b",
@@ -197,10 +303,12 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "pass",
-        "reason": "文章提供了一个实践性内容，讲述了如何在 single-card RTX 4080 SUPER 32G 上部署 Strata 0.2.41 和 Qwen4-35B-A3B Ultra 模型，包括实测基线和 10 个坑。"
+        "verdict": "fail",
+        "reason": "内容不实践，没有提供可复现的步骤或数据。"
       },
-      "blocked": []
+      "blocked": [
+        "模型复核不通过（内容不实践，没有提供可复现的步骤或数据。）"
+      ]
     },
     {
       "slug": "b8961725b413",
@@ -223,7 +331,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "文章提供了实践性内容，讲述了单卡 RTX 3090 如何把 15 秒视频拉到 60 秒，包括 4 种长片拼接方法的耗时、色偏和翻车实测。"
+        "reason": "提供了具体的硬件配置、部署方案和实测结果。"
       },
       "blocked": []
     },
@@ -246,10 +354,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章提供了实践性内容，讲述了在 4060 8G 笔记本电脑上为一段文字生成配音、视频和字幕的折腾过程，包括 Basalt 和 Qwen4-35B-A3B-orcarouter-abl-STQ-2.25bpw 的使用。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -271,10 +376,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章提供了实践性内容，讲述了 1080P 30 秒视频一次生成的过程，包括硬件配置、生成参数和实际运算表现。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -296,10 +398,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "文章提供了实践性内容，讲述了 llama.cpp b13732 的发布，包括 CUDA 的 mul_mat kernels 的添加和 gemv16 的优化。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -321,13 +420,8 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "文章没有提供实践性内容，只是发布了一个更新日志，没有任何实测数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（文章没有提供实践性内容，只是发布了一个更新日志，没有任何实测数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "43dfdd262810",
