@@ -1,0 +1,528 @@
+{
+  "day": "2026-12-29",
+  "reviewedAt": "2026-12-28T21:00:55.416Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 21,
+  "blocked": [
+    "f124b0f0159e",
+    "1fca884ab7f7",
+    "8005376fa2ea",
+    "3b9cac4dbfec",
+    "9d9c3ebaaada",
+    "b0f0ccea46a7"
+  ],
+  "survivors": 15,
+  "items": [
+    {
+      "slug": "ce48efb31d90",
+      "title": "【分享】RTX 5070 本地 Qwen4-35B-A3B：飞书当 GUI 的私人管钱助手 a3Assistant 全流程",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "local",
+        "benchmark",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 3751,
+      "excerpt": "这次分享应用版：我给一台 Ubuntu 台式机（RTX 5070）上的本地 LLM 提的需求很朴素——「帮我记账」：开支、定期存款、信用卡还款、资产购置、收入、笔记、任务，全部用自然语言（粤语/英文混写）说一声就行。成品 a3Assistant 以 Lark Messenger（iPhone）为 GUI ，Spring Boot 后端处理消息， 本地 Qwen4-35B-A3B 负责理解 ，数据落 Lark Base ——没有 PostgreSQL、没有前端、没有 RabbitMQ。分享架构、关键提示词、复现命令和实测数据。 运行环境： LLM：本地 Qwen4-35B-A3B（NVFP4 量化，basalt 引擎承载，RTX 5070 12 GB + 91 GB 系统内存，Ubuntu 26.10），OpenAI 兼容 API（ :8003 ），推理全程本地； 后端：Java 25 + Spring Boot 4.2（a3Assistant，仅绑定 127.0.0.1:8081 ）； GUI + 存储：Lark Messenger（iPhone，WebSocket 长连接收消息）+ Lark Base（Bitable 两张表： records + fx_rates ，外加 settings 表）。 工作流（M1–M6 全部完成，20 个 commit，15 个测试类）： 消息管…",
+      "quality": 9,
+      "practical": 9,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实践性内容，有实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "304eba530ae8",
+      "title": "本地AI能正经干活了！",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "local",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 4236,
+      "excerpt": "最近几天，我是密集部署和测试了本地以及在线的一些AI大模型。尤其是昨天和前天，我测试了两个本地模型，一个是Agent-Venus-125B A6B，另外一个就是HY4.1 Flash。这个模型的总参是220B，然后主干MoE部分是155B，它还带了一个60G左右的N-gram知识表。那么这个模型，我认为能力相当强了。然后我评论区的，我也不知道有些智障是怎么回事，他们总是说：“你怎么这个大模型还在测网页？”第一，我是测了简单的网页，但是我是放在视频的后部分，而且我也测试了Three.js这种，就是带有一定3D能力的这么一个测试场景。而且我在开头就提到了，我已经用这个东西来做AI视频了。它要调用音频API，或者说我本地的AI音频服务，然后调用我本地的H3-Image，再生成H3视频，再自动检查，最后把它组装成一个合格的视频。你们的工作任务都比我难吗？就这样的测试难度还不够吗？ 你要知道，我有网站、有APP，我连网站和APP的代码，现在都不怎么去测试它们了。因为在我的测试中，这些模型达到Qwen 3.8 27B这个智力之后，只要我用在线的大模型，比如说用DeepSeek，比如说用GPT，把框架打好之后，它们在编码过程中都已经完全合格了。从Qwen 3.8 27B，你再测试这种东西就没有意义了，就它的能力已经足够强了。那现在我们测试的Three.js，就是模拟一些3D场景，然后compu…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实践性内容，描述了本地AI模型的测试和应用。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "f124b0f0159e",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 11048,
+      "excerpt": "One of the viral music hits of 2026 was an AI-generated song. By the third quarter, 18 of the 20 most-watched titles on paid microdrama apps were AI-generated. And Netflix spent a reported $587 million acquiring an AI filmmaking startup. Generative media is starting to become an entertainment business in its own right. With tools like Suno, Seedance, Nano Banana, and Kling , we're beginning to see which creative formats lend themselves well to AI production. Short-form, serialized, and remix-driven entertainment have emerged as potentially popular applications, where rapid iteration and flexi…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或复现步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或复现步骤。）"
+      ]
+    },
+    {
+      "slug": "1fca884ab7f7",
+      "title": "AI自我进化，RSI中国落后了吗？",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 5251,
+      "excerpt": "最近AI圈子里比较流行一个术语，叫做递归自我改进，RSI，recursive self-improvement，就非常拗口。像我们这种英语一般的人练起来，可能要练习好几次才能把它给练通。这个是什么意思呢？就是说现在大模型可以用自身来改进下一代，来自我递归、自我改进。甚至像OpenAI这些前沿公司，它的GPT-Ada就不会对我们公众开放，它是优先向自己的合作伙伴开放，用来干什么呢？来设计和改进底层的芯片，改进底层的硬件架构。然后据说是什么效率提升了多少倍，就是什么成本又降低了80%、90%。我们也可以从Anthropic最近的动态中看到一些风向，就说Anthropic已经公告，禁止使用Claude Opus 5.6之后更新的模型来研究大模型的训练。这个决定可以说是激怒了整个硅谷，激怒了整个开源社区，像马斯克也好、黄仁勋也好，这些科技大佬都是表示反对。 那么最近几天，好像老黄、马斯克都有新的动作。马斯克就公开说，自家的大模型团队通过星链的相关技术研究，找到了能够大大减少大模型训练时间的这么一个工程路径，而且在下一代大模型的训练上就要把它应用。然后老黄也表示，要联合开源社区，包括Mistral这样的欧洲企业，或者说是美国本土的开源AI大模型企业，然后推出廉价的，甚至说是接近免费的大模型推理服务，让AI成为公共基础设施，不会说被Anthropic等少数公司所垄断。然后达里奥·阿莫代伊在接…",
+      "quality": 7,
+      "practical": 4,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或复现步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或复现步骤。）"
+      ]
+    },
+    {
+      "slug": "7bac3c0b2068",
+      "title": "Show HN: Temp Transfer – Private File Sharing with AES-256-GCM Encryption",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 336,
+      "excerpt": "Temp Transfer is a free file-sharing tool for private, temporary file transfers. Files are encrypted in the browser using AES-256-GCM before upload. No account or email required. Download links expire after 30 minutes. https://temp-transfer.com/ Comments URL: https://news.ycombinator.com/item?id=51087979 Points: 20 # Comments: 0",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "Show HN (AI)",
+      "domain": "temp-transfer.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实践性内容，介绍了一个文件分享工具的使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "8005376fa2ea",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 3339,
+      "excerpt": "The Apple Watch Series 12 is on sale in multiple colors and sizes. | Image: The Verge If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon , Best Buy , and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price to date. The 46mm version is also on sale for $349 ($100 off) at Amazon , Best Buy , and Target . Apple Watch Series 12 Where to Buy: $399 $299 at Amazon (42mm, GPS) $399 $299 at Best Buy (42mm, GPS) $399 $29…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或复现步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或复现步骤。）"
+      ]
+    },
+    {
+      "slug": "ad8984bf11d1",
+      "title": "【分享】MacBook M5 Pro 本地 YuE2-3B：AI Agent 把《海阔天空》做成哼唱版翻唱的全流程",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "local",
+        "benchmark",
+        "agent",
+        "lowspec"
+      ],
+      "bodyChars": 6378,
+      "excerpt": "这次分享音乐生成版：我给本地 LLM Agent 提的需求是\"用女声翻唱《海阔天空》、旋律要对得上原版、粤语唱不准就改成哼唱\"，Agent 在我的 MacBook 上把整条流水线自己跑通，最后输出 32 步母带的哼唱版翻唱。分享流程、安装命令和实测数据。 运行环境： LLM：本地 Qwen4-35B-A3B（RTX 5070，Ubuntu），全程离线推理； Agent 宿主 + 音乐生成：MacBook Pro（Apple M5 Pro，48 GB 统一内存，macOS 27.3.1）+ DSH； 音乐模型：YuE2-3B（m-a-p 开源，权重 CC BY-NC），Apple Silicon MLX 移植版 mlx-Yue，运行时不依赖 PyTorch。 工作流（下面这些步骤全部由 Agent 执行，我只提供素材和做决策）： 环境勘察与安装计划 ：Agent 自查芯片/内存/系统版本/磁盘和工具链（uv、Xcode、brew），产出可执行安装计划（mlx-Yue 仓库 + uv 环境 + 预转换权重 + 硬链接拆分 + doctor 校验门），我确认后按计划执行； 初稿生成 ：Agent 写请求 JSON（style 提示词 + 歌词 + cot=full），8 步 8bit 草稿。听感不错，但 旋律是模型自己新作曲的 ，和原版完全对不上——不喂乐谱时 YuE2 会自己规划旋律…",
+      "quality": 12,
+      "practical": 10,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "8cae2ab4e99e",
+      "title": "AliSharjeell/BUADive",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "agent",
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 24630,
+      "excerpt": "BUA Dive A Ultra Fast Computer Use Agent for Windows, macOS and Linux, built in Rust. Completely free to use with your existing subscriptions. BUA Dive adds no subscription fee or per-task charge. Speak while it works. Change your mind mid-task. See every move. [Windows](#install-on-windows-x64) · [macOS](#install-on-macos) · [Linux](#install-on-linux) · [Model Guide](MODELS.md) · [How it works](#how-it-works) · [Build from source](#developer-quick-start) · [Benchmarks](#benchmarks) · [Dive 4 Roadmap](DIVE4.md) Recorded with Gemini Pro Helium Low. The montage includes cuts, but all footage pl…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "48e64bbc8283",
+      "title": "paipiange2/ai-minigame-publisher",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 4691,
+      "excerpt": "AI 小游戏多平台一键发布 Skill ( ai-minigame-publisher ) 简体中文 | [English](./README.en.md) | 在线预览 / 平台选择器 | Linux.do ![License: MIT ](./LICENSE) ![Node ](#环境要求与安全说明) ![Online ](https://paipiange2.github.io/ai-minigame-publisher/) ![Community: Linux.do ](https://linux.do/t/topic/3433653) 装完这个 Skill，就能让你的 AI Agent（Antigravity、Claude Code、Codex、Cursor 等） 一键发布 或 按需勾选发布 AI 小游戏到 13 个主流国内外平台 ——自动识别工程、一键补装缺失的官方 CLI、批量打合规包、CLI/API 自动直发，并为无 CLI 的网页平台自动生成本地可视化一键发布台（ launchpad.html ）。 --- 10 秒安装（直接发一句话给 AI Agent） 不想开终端？把下面这句话 直接复制发给你的 AI Agent （Antigravity、Claude Code、Codex、Cursor 等），它会自动识别你的系统并装好： 帮我安装 GitHub 仓库 ht…",
+      "quality": 10,
+      "practical": 5,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "3b9cac4dbfec",
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "local",
+        "agent",
+        "benchmark",
+        "hardware"
+      ],
+      "bodyChars": 6066,
+      "excerpt": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务 henry 2026-12-28 13:51:57 来源： 量子位 通过一条可以持续数月的主对话，最多同时推进20项独立任务。 原本我以为，Claude Code之父Boris Cherny能一次性同时盯6个任务会话，就已经是高手了。 没想到，6个只是人类的极限，不是AI的。 最近，MiniMax Code工程师ShiJie Xie在一篇技术长文里，分享了自家AI工作管家Bunny的核心机制—— 通过一条可以持续数月的主对话，最多同时推进20项独立任务。 在这条主对话中，用户只管提需求、在关键节点拍板，验收经Bunny初审和汇总后的成果，再据此下达新任务。 这也就意味着，以前咱们并行推进多个任务，得来回切窗口、翻记录、重捋上下文、挨个跟进Agent的进度。 现在，这些协调工作直接交给一个Super Agent就行。 于是乎，人被占用的注意力少了，能并行的任务数也就上来了。 按MiniMax的模拟评测，在3～5项任务并行的场景下，这套机制相比人工管理多个独立会话，能把人的注意力开销降低约 20%～68% 。 值得一提的是，随着Agent越来越能干，怎么把人这点有限的带宽用好，已经成了几家头部厂商共同面对的产品设计问题。 除了MiniMax，北美御三家Anthropic、OpenAI、谷歌，也都开始把原本需要人…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
+      ]
+    },
+    {
+      "slug": "9d9c3ebaaada",
+      "title": "知名种子站 EZTV 遭入侵：抽查 500 条下载链接，498 条指向恶意软件",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "money",
+        "tutorial",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 1191,
+      "excerpt": "如果你最近使用过 EZTV 下载美剧，请检查一下下载的文件。例如原本应该是视频的文件变成了 ZIP 压缩包，千万不要运行里面的程序。 这家拥有约 20 年历史的知名影视种子站 EZTV 遭遇黑客入侵，大量磁力链接被替换，甚至连 2016 年发布的《权力的游戏》种子也未能幸免。 12 月 25 日，有用户在 EZTV 官方论坛发出警告：他尝试下载了 5 部不同的剧集，每部都测试了多个磁力链接，结果全部指向包含 EXE 可执行程序的 ZIP 压缩包。 12 月 26 日，TorrentFreak 通过 EZTV 的公开 API 抽查了 500 条剧集下载记录，其中 498 条指向 ZIP 文件，异常比例高达 99.6%。 而剩下两条看似正常的记录都是刚刚上传的种子。然而几分钟后，当 TorrentFreak 将其中一个链接添加到 BT 下载工具时，它也变成了 ZIP 文件。 这些恶意压缩包使用用户原本想要下载的剧集名称，里面包含一个带有数字签名的 Windows 程序和一份说明文件。 根据 VirusTotal 的自动分析结果，压缩包中的隐藏代码会从远程服务器下载并运行另一个文件，目前尚不清楚其最终用途。 而在 TorrentFreak 对早期版本恶意文件的检测中，64 个安全厂商的检测引擎，仅有 6 个报毒。 12 月 27 日，土耳其科技媒体 ShiftDelete 再次抽查了最…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
+      ]
+    },
+    {
+      "slug": "b0f0ccea46a7",
+      "title": "华为鸿蒙生态能繁荣吗？",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "lowspec",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 5829,
+      "excerpt": "华为终端BG CEO何刚在接受采访的时候，他就表示说，华为现在的生态做得已经不错了。它的手机生态，由于终端数量已经达到了以亿为单位，就是多少亿这个级别，那么它可能说体验跟成熟的安卓和iOS系统相比，有个八九十分的体验。但是在PC领域，总体发货量，因为去年才开始搞嘛，大概是130万台，所以说可能要到500万台左右，才能够形成一个比较完整的初始PC生态系统。如果说出海的话，他认为可能从现在开始算，要五年左右的时间，才能够站稳脚跟，在海外有一席之地。就这个采访片段，我看在国内的互联网平台上有很多人在讨论。有很多人是希望华为把国产的鸿蒙生态给做大做强，然后也有一些人，就是冷嘲热讽，表达了不同的意见，他们是比较看衰华为的鸿蒙。 其实大家都知道，我在过往的视频中一直都是强调，就说华为跟DeepSeek是两家对于中国科技生态至关重要的企业。它们就是中国科技企业、中美AI战争中，中国这边的排头兵。我肯定是希望这两家企业能够发展得越来越好，越做越大、越做越强，这个对于我们个人，对于整个国家，都是有好处的。但是在终端这件事情上面，在华为鸿蒙生态这件事情上，我的看法却是不同的。本期视频我就讲一下，为什么我不太认同当下鸿蒙的这种发展模式。就是我之前不是讲过吗，我也买过一个鸿蒙的笔记本，然后后来我是把它转手给了朋友。最重要的就是因为我需要一个类似于苹果生态的这种命令行终端，它实际上就是标准的Linux终端…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
+      ]
+    },
+    {
+      "slug": "011b773f477d",
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 757,
+      "excerpt": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work. I am done with the MVP which I think I can start piloting to customers. But coming from an engineering background its difficult for me to do sales , marketing , GTM etc. Founders coming from tech background how you handled sales and marketing without getting a co-founder. Or I also don't mind a co-founder but I wasn't able to find a suitable match in my circle. I want tip…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Show HN (AI)",
+      "domain": "chord.xerus.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "3faf9252ee29",
+      "title": "【分享】本地 Qwen4-35B-A3B + Blender：AI Agent 从一张参考图到工业风 Loft 的 Cycles 渲染全流程",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 2028,
+      "excerpt": "刚装好 Blender 的新手，扔了一张工业风 Loft 参考图给 AI Agent，让它用 Python 脚本程序化建模 + Cycles 渲染，一路迭代下来效果意外地好，分享下流程、提示词和实测数据。 运行环境： LLM：本地 Qwen4-35B-A3B，RTX 5070（Linux，Basalt 环境），全程离线推理； Agent 宿主 + Blender/Cycles 渲染：MacBook Pro（Apple M5 Pro GPU，Metal 后端）+ DSH。 本会话 TPS 实测 （从 .dsh 会话日志统计，57 次带用量的 LLM 调用）： 单步解码平均约 211 tok/s，中位数 216 tok/s，峰值约 381 tok/s（长文本步），短步约 88–104 tok/s； 工作流： 让 AI 分析参考图，列出关键物件（夹层、钢框玻璃幕、砖柱、餐区、pouf、绿植、复古风扇…）； AI 生成 Blender Python 脚本：程序化搭几何（梁、楼板、楼梯、窗格、家具），后台命令行渲染； 逐物件\"zoom 对齐\"：把参考图裁切放大，对照调整材质——地板/天花用 Blender 官方免费贴图库的 plank 贴图，植物用扫描叶片贴图做 UV 叶片卡，沙发/坐墩用织纹/皮革贴图； 调光：太阳主光（能量 20、0.5° 锐利投影）+ 窗格投影 + 暖色反弹光，压暗环…",
+      "quality": 13,
+      "practical": 8,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "36e2268cf83f",
+      "title": "华南 X99 双卡 PCIe 通道实测：X99-CD3 GAMING / X99-TF / X99-T8 与 E5-2666 v3 排查",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "benchmark"
+      ],
+      "bodyChars": 2118,
+      "excerpt": "双卡本地部署大模型时，不少人担心华南 X99 主板“外观两条 x16 长槽，实际会不会是 x16+x8 / x16+x4 甚至走 PCH”。今天把手里两台在用的华南 X99 机器直接用 Linux Root Port 实测了一遍，顺便核对了 X99-T8 和 E5-2666 v3 的通道账本。 一、两台在用机器实测结果 1. X99-CD3 GAMING （ 2.9 ，CPU： E5-2666 v3 ） Root Port 挂载 电气规格 当前设备 / 状态 00:02.0 CPU 直连 PCIe 3.0 x16 （ 8.0 GT/s x16 ） RTX 4090 D （空闲降频 Gen1，满宽 x16 ） 00:03.0 CPU 直连 PCIe 3.0 x16 （ 8.0 GT/s x16 ） 空闲 ，可满速直插第二张显卡 00:01.1 CPU 直连 PCIe 3.0 x4 （ 8.0 GT/s x4 ） NVMe SSD MAP1202 （满速 x4 ） 00:01.0 CPU 直连 PCIe 3.0 x4 （ 8.0 GT/s x4 ） 空闲，可再加 1 根 NVMe 00:1c.5 PCH 芯片组 PCIe 2.0 x1 RTL8111 千兆网卡 2. HUANANZHI X99-TF （ 2.13 ） Root Port 挂载 电气规格 当前设备 / 状态 00:02…",
+      "quality": 9,
+      "practical": 6,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c861efbdf298",
+      "title": "gianlucamazza/xllama",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local",
+        "free",
+        "benchmark"
+      ],
+      "bodyChars": 19711,
+      "excerpt": "xllama xllama is a free, MIT-licensed open-source project for running local language models on Xbox Series X|S. It comes in two editions: a reduced edition on the Microsoft Store for Xbox , and a Developer Mode app you sideload from this repository ([editions.md](docs/editions.md) has the split). The Developer Mode edition includes chat, an OpenAI-compatible API on your local network, and image generation. Inference runs on the console. Once a model is on the console, the app only goes online to download a model you don't have yet. No model ships in the app: LFM2.5-350M is recommended, and th…",
+      "quality": 9,
+      "practical": 6,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cd9958e929ca",
+      "title": "micz/ThunderAI",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 16580,
+      "excerpt": "![ThunderAI icon](images/icon-32px.png \"ThunderAI\") ThunderAI *Use ChatGPT, Google Gemini, Claude or Ollama to enhance your emails!* ![Latest release ](https://github.com/micz/ThunderAI/releases/latest) ![Latest pre-release ](https://github.com/micz/ThunderAI/releases) ![Development version ](https://github.com/micz/ThunderAI/tree/dev) ![Thunderbird Add-ons ](https://addons.thunderbird.net/thunderbird/addon/thunderai/) ![Thunderbird 140.0+ ](https://www.thunderbird.net/) ![License: GPL v3 ](LICENSE) ThunderAI is a Thunderbird add-on that brings AI directly into your mailbox: analyse, write, c…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9077f78836cd",
+      "title": "Doomerism is more exhausting than AI",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 2767,
+      "excerpt": "Over the last week the HN frontpage has been absolutely full to the brim with negativity. People mourning the perceived loss of their careers, people giving up on the things that have brought them happiness and satisfaction for decades, \"I'm exhausted\", \"I give up\", \"AI is the worst invention of mankind\", \"Open source is broken\", \"A funeral for coding\". It's endless, and it's endlessly depressing. I've been on this site for more than 17 years, and I've never seen such hopelessness. This should be the most exciting time to be a software developer. We have a new primitive in our toolbox, one th…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e0bbd10e1aa1",
+      "title": "AlbionDevTeam/albion-security-disclosure",
+      "category": "money",
+      "subcategory": "client",
+      "tags": [],
+      "bodyChars": 2435,
+      "excerpt": "Albion Online — Authorized Memory Research via BYOVD (Bug Bounty) This repository outlines the rules for security researchers reporting vulnerabilities that involve reading the memory of the Albion Online client using the BYOVD (Bring Your Own Vulnerable Driver) technique. Authorization and Scope The following is permitted: Using BYOVD to read the memory of the Albion Online client process, provided it is done using your own account and within a controlled environment. Testing and documenting any discovered vulnerabilities. Using AI as an aid for analysis, hypothesis generation, creating test…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "27694174afbf",
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "tutorial",
+        "local",
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 7349,
+      "excerpt": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本 思邈 2026-12-28 15:02:16 来源： 量子位 成本节省率最高达66.5% 允中 发自 凹非寺 量子位 | 公众号QbitAI openJiuwen的JiuwenRouter系列近日在两个公开模型路由评测中取得领先成绩。 在LLMRouterBench性能与成本榜， JiuwenRouter 每轮任务平均分66.25%，不低于榜上最强单模型的65.96%，每轮费用从125.60美元降至 42.03美元 ，成本节省率 66.54%，排名第一 ； 质量优先档平均分最高，达到 69.77% ，相对最强单模型提升5.78%。 △图1 LLMRouterBench官网榜单（2026-12-22截图）：JiuwenRouter在性能与成本榜中排名第一，榜单首行为其质量优先档：平均分69.77%、每轮费用119.50美元；在平均分不低于最强单模型的前提下，其成本节省率最高达66.5%、帕累托距离约0.000。 在TwinRouterBench动态榜，面向编程Agent的 JiuwenRouterV3 在SWE-bench Verified固定100题中解出 80题 ，解决率在6个上榜条目中最高；按榜单锁价，记录的模型费用 17.80美元 ，为该榜最低。 △图2 TwinRouter…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "eda3be58b43b",
+      "title": "17年后，还有人找他要这款 Windows 小工具，他干脆开源了｜壁纸月历",
+      "category": "bench",
+      "subcategory": "selection",
+      "tags": [
+        "free",
+        "tutorial"
+      ],
+      "bodyChars": 1740,
+      "excerpt": "这个故事有点久：17 年前，青小蛙介绍过一款叫 壁纸月历 的小软件。 没想到，这些年，作者还会时不时回到小众软件，看看那篇文章下面有没有新的留言。 上周六，青小蛙收到了他发来的邮件，标题是《壁纸月历重出江湖》。 您还记得壁纸月历吗？ 十年前，我在小众软件上先后发表了两个版本的壁纸月历，很多用户也是因此而得知这款软件。 https://www.appinn.com/desktopwallpaper/ https://www.appinn.com/desktopwallpaper-3/ 如今，随着网易博客停服、Google 退出中国，用户已经难以联系到我这个作者；我也步入中年，为家庭奔波，个人爱好的优先级只能放到最低。不过，我仍然不时到小众软件上去看看，有没有新的留言。 直到前几天，我无意打开尘封已久的 Gmail，看到几封索要软件的邮件，才发现居然还有人想要使用、但又找不到。 于是我把壁纸月历的源代码找出来，又适配了 Win11，第一时间发给了用户。随后，为了方便用户交流、也为了让很多人享受到这款软件带来的便利，我已在gitee上开源： https://gitee.com/zmr689/wallpapercalendar 同时，我也在小众软件论坛的发现频道发布了最新的壁纸月历： https://meta.appinn.net/t/topic/99244 ， 希望您能把它发布在小众软…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
