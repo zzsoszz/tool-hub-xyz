@@ -1,0 +1,752 @@
+{
+  "day": "2026-12-30",
+  "reviewedAt": "2026-12-29T18:15:23.411Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 31,
+  "blocked": [
+    "1f623620ceb3",
+    "0ca21b4f2af5",
+    "135fee978ebc",
+    "c20a6a058030",
+    "150ae7a612fa",
+    "ce9614e5a400",
+    "c34a8d40c449"
+  ],
+  "survivors": 24,
+  "items": [
+    {
+      "slug": "1f623620ceb3",
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [
+        "tutorial",
+        "lowspec",
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 3026,
+      "excerpt": "用iPhone直接开发App，OpenAI新功能把Mac省了 henry 2026-12-29 12:56:02 来源： 量子位 OpenAI又把编程门槛打下来了！ 2026年最后一个「苹果」结果，还真给OpenAI摘到了。 刚刚，OpenAI给Codex上新了一个相当实用的功能—— 直接在iPhone上开发、实时预览和修改iPhone应用。 全程不用打开电脑，甚至连苹果自家的开发工具Xcode都不用自己安装配置。 只需要掏出手机，告诉Codex想要一个什么样的App。 接下来，Codex就会在云端把应用搭建起来，直接在聊天窗口旁边给出一个可以实时交互的预览。 然后就可以在手机上不断地优化应用，就像在电脑上开发一样。 整个过程，一部手机就能搞定。 消息一出，已经有网友开始替苹果的App Store审核团队担心了： 到这周五，他们恐怕就要收到9000个习惯打卡App了。 App Store审核团队：人已麻。 在手机上手搓App 有一说一，上面那个说9000个的网友还是保守了。 因为哥们已经光速抢先vibe了一个习惯打卡APP，耗时不到2分钟。 （以前以为自己是执行力不够，现在发现想法也就那么回事） 整个过程异常丝滑。你就直接打开手机版的GPT，在最右边那一栏找到Codex，点进去，选择Cloud。 然后，直接许愿式编程就完事了。 原本我还以为得提前配置点什么，甚至专门问了一嘴GPT…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤，内容主要是新闻转述。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤，内容主要是新闻转述。）"
+      ]
+    },
+    {
+      "slug": "0ca21b4f2af5",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "local",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 6545,
+      "excerpt": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重 衡宇 2026-12-29 14:47:36 来源： 量子位 国产算力快速适配 衡宇 发自 凹非寺 量子位 | 公众号 QbitAI 2026年还剩两天，国产AI视频的开源阵营又添一员猛将！ 今天，专注视频生成基础模型的创业公司 Sand.ai正式开源旗下旗舰视频生成模型MAGI-2 ，向全球开发者开放基础模型权重及推理代码。 这是一款已经在全球AI视频第一梯队站稳脚跟的国产模型。 一个月前 （11月25日） ，Sand.ai正式发布MAGI-2，集全模态参考、原生音画同步生成以及精准的多镜头调度于一身。 △ 图片由AI生成 开源首日，MAGI-2即获得国内外多个主流开源社区及十余家产业合作伙伴的适配支持，覆盖底层芯片、算力基础设施、推理框架及上层视频创作应用等多个环节。 △ 部分合作伙伴已完成适配，其余适配工作即将完成 按照Sand.ai给出的参考配置，生成540P、25FPS的有声视频，用到了8张配备约288GB显存的GPU。单卡推理峰值显存占用就有210GB。 Sand.ai开源这么一个庞然大物，正是 为了降低前沿视频生成技术的研发门槛 。 对于研究视频模型推理加速的实验室而言，过去想在一款全球第一梯队的视频模型上验证自己的技术，光是从头训练出这样一款模型，可能就已经花光了全部研发预算。 如今，这笔钱可以…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤，内容主要是新闻转述。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤，内容主要是新闻转述。）"
+      ]
+    },
+    {
+      "slug": "13d976cc9f91",
+      "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 1555,
+      "excerpt": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit, writing each compound as a tree of operators; with its character-level counterpart SWPC-BNF, it gives Chinese a recursive representation that is interpretable and computable. We present the complete v2.2 formalism, with 29 operators in four layers. In earlier work, commercial LLMs applied the gram…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "135fee978ebc",
+      "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1480,
+      "excerpt": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training sequences does not reliably improve long-context capabilities. In this work, we introduce the Frequency-band Selection Gain (FSG), a distance-resolved measure that quantifies how individual RoPE frequency bands contribute to distinguishing attended keys from other keys at the same relative distanc…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "标签与内容不符，内容主要是学术研究。"
+      },
+      "blocked": [
+        "模型复核不通过（标签与内容不符，内容主要是学术研究。）"
+      ]
+    },
+    {
+      "slug": "c20a6a058030",
+      "title": "Efficient Serving of LLM Agents on MoE Models",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [],
+      "bodyChars": 1270,
+      "excerpt": "With the widespread adoption of LLM agents, cloud inference engines increasingly serve agentic workflows on Mixture-of-Experts (MoE) models. However, since prior work addresses agentic workflows and MoE serving optimization separately, serving systems typically handle their bottleneck of expert data movement without exploiting higher-level agentic workflow behavior. We introduce the slice, an abstraction of an LLM request's role in an agentic workflow, and show that each slice prefers to activate its own block of experts. As the serving engine knows the slices of each request before generatio…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "标签与内容不符，内容主要是学术研究。"
+      },
+      "blocked": [
+        "模型复核不通过（标签与内容不符，内容主要是学术研究。）"
+      ]
+    },
+    {
+      "slug": "150ae7a612fa",
+      "title": "Revisiting Execution and Persistence Granularity for Hybrid LLM Prefill",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1489,
+      "excerpt": "Prefill-decode (PD) disaggregation eliminates interference between prefill and decode, improving the overall throughput of online serving systems. Meanwhile, executing prefill and decode on heterogeneous hardware to meet SLAs reduces inference cost. For prefill on PCIe-only GPU clusters, pipeline parallelism reduces communication and improves throughput compared with tensor parallelism, but introduces pipeline bubbles. Splitting long prompts into chunks can reduce these bubbles, but overly small chunks lead to queuing under heavy load. Therefore, the chunk size is critical yet difficult to ch…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "标签与内容不符，内容主要是学术研究。"
+      },
+      "blocked": [
+        "模型复核不通过（标签与内容不符，内容主要是学术研究。）"
+      ]
+    },
+    {
+      "slug": "259d9464a670",
+      "title": "andrew-babo/gflow4ai",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "agent",
+        "free",
+        "tutorial"
+      ],
+      "bodyChars": 15929,
+      "excerpt": "GFlow4AI GFlow for AI Agents. GFlow4AI is a free, open-source Windows app that turns your own Google Flow accounts into a creative studio — a prompt box, a durable queue and a local library — and lets Claude, ChatGPT, Cursor or any MCP or REST agent make images and videos with it. Website · Features · Download · Guide · For agents · [Changelog](CHANGELOG.md) · [Tiếng Việt](docs/README-vi.md) ! license MIT ! version 0.5.15 · public beta ! Windows 10 / 11 x64 ![CI ](https://github.com/andrew-babo/gflow4ai/actions/workflows/ci.yml) ! MCP 14 tools ! tests 700+ ! interface English · Tiếng Việt > G…",
+      "quality": 10,
+      "practical": 6,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "776e7c4d486b",
+      "title": "HHAKOBIAN/claudus",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "agent",
+        "free",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 13303,
+      "excerpt": "Claudus A desktop editor for Claude Code. See what Claude Code does, and work faster with it: follow each step, agent and subagent, check every change, answer questions right away, and start the next task meanwhile. Claudus is a free, open-source app with a graphical interface (GUI) for Claude Code on macOS, Windows and Linux. ![Claudus](docs/screenshot.png) Early version (0.1). Claudus runs the Claude Code you already have. It is an independent project, not made or endorsed by Anthropic. Install You need git and Claude Code . If Claude Code is missing, the setup guide installs it with Anthro…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "6eda4b3f5861",
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "agent",
+        "free",
+        "hardware"
+      ],
+      "bodyChars": 3056,
+      "excerpt": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！ 一水 2026-12-29 11:17:30 来源： 量子位 教机器人新本领，只需三步 允中 发自 凹非寺 量子位 | 公众号QbitAI 机器人并不是一个非常复杂的东西。 一块电路板驱动几个电机，带着几个机械关节运动，这就是一台机器人最基本的构成了。 可真要指挥得动它，哪怕只是让它打个招呼，也得一路打穿控制器、感知、操作、规控、标定等诸多关卡。 想教机器人一招，自己得先学会十招。 这样看来，在桌子上吃灰，或许是很多机器人的宿命。 然而，RoboScience机器科学 （下称“机器科学”） 希望机器人能够活过来，能听懂指挥，更重要的是，能学会人教给它的东西。 机器科学相信，每个人都有关于机器人的奇思妙想， 创造一个机器人技能，应该和向朋友描述想法一样简单。 今天，机器科学正式发布Dodopod咚咚包， 一个面向所有人的机器人技能创作平台 。 现在，用户拿起手边的SO ARM，只需点击几下鼠标，就可以将它接入Dodopod咚咚包平台，解锁一系列有趣的玩法。 比如，让它跟着节奏跳舞： 比如，让它陪着下棋： 比如，让它模仿人的动作： 当然，这些只是机器科学能想到的玩法，至于机器人还能学会什么，机器科学更期待用户的想象。 现在就访问： https://agent.models.robosci.c…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "ded3abdcd786",
+      "title": "《仙剑奇侠传 98 柔情版》第三方高清重制版｜Windows",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial",
+        "free",
+        "money"
+      ],
+      "bodyChars": 543,
+      "excerpt": "前几天推荐的《 28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩 》之后，意料之中大家反馈最多的就是：为什么一款 PC 游戏的高清重制版不支持 Windows？ 但是啊，现在没有什么事情是 AI 搞不定的，哦不！没有什么事是万能的网友搞不定的。 来自论坛的 yeppfox 同学 连问带答 ： 于是，就有了这个： 那，青小蛙能干的事情，就是让他快点放出来，大家一起玩耍： 于是，在分离了资源中，现在有了这个： 并且，还有一个在线版本，对于想要怀旧的同学，可以直接 下载资源包 之后加载，不用折腾： 因为，Windows 版本需要自己编译啊： 大概30分钟左右，就搞定了。 青小蛙这里编译后，占用了 3.7GB 磁盘空间，运行正常： 在 B 站观看 获取 原版 （目前也支持 Windows 了） 分支 （20MB，需自行编译） 搬运 （3.6GB，带高清重制资源包） 原文：https://www.appinn.com/pal98-hd-windows/ [ 点击前往获取链接 ] © 2026 青小蛙 for 小众软件 | 加入我们 | 投稿 | 订阅指南 点击这里留言、和原作者一起评论",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "包含实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "ce9614e5a400",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1739,
+      "excerpt": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "c34a8d40c449",
+      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1884,
+      "excerpt": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D geometry and kinematics inside their weights and degrade under spatial perturbations. Frontier-model agents incur high API costs and latency. Compact vision-language model (VLM) agents rely on external SAM 3 detectors and auxiliary VLAs, or discretize outputs into coarse step tokens. We introduce PodeRUA, a robot-use agent (RUA) built on code at every stag…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "2ca7f2981306",
+      "title": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1275,
+      "excerpt": "The context of a large language model (LLM) agent grows with every tool response. A serving system can free memory by removing the responses the agent has acted on from the key-value (KV) cache. The cache entries of the agent's own messages stay, and they still depend on what was removed. We introduce a method that replays single LLM calls with different cache contents and measures how the agent's next action changes, and apply it to three open-weight LLMs on a coding and a search benchmark. Removing up to 81.4% of the context from the cache changes the agent's next action at least 83.7% less…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "21e4fa691657",
+      "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1264,
+      "excerpt": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Probabilistic Reasoning Over Visual Evidence), a training-free neuro-symbolic framework for compositional visual question answering that adaptively collects uncertain visual evidence. PROVE preserves perc…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "12dbdd0ff760",
+      "title": "双7900XTX 深度调优Hy4.1-Flash（Radiance + RDNA3 ）：8K Prefill 3197 , Decode 40–51 tok/s，256K 双路并发实战复刻指南",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 13932,
+      "excerpt": "双7900 XTX 深度调优腾讯混元 Hy4.1-Flash（Radiance + RDNA3 原生 W4A8I8）：8K 3,197 / 16K 3,056 / 60K 2,638 tok/s，Decode 40–51 tok/s，256K 双路并发实战复刻指南 致谢与来源 折腾完这轮，最先要真心感谢几位引路人和开源项目，没有这些现成经验我们绝对走不到今天的数字： 特别感谢 lcz.me/topic/4275 帖主 fcys ：是这篇帖子彻底点醒了我们—— RDNA3（ gfx1100 ）没有原生 FP8 矩阵单元，必须全链路转向 W4 int4 + i8/fwht128 ，而且 Prefill 和 Decode 必须彻底分账，每走一步先算清算力账、带宽账、显存账 。虽然帖主是双 W7900 48GB（总 96GB 全驻留），我们是消费级双 RX 7900 XTX 24GB（总 48GB 分层卸载），但把这套思路吃透后，老 7900 XTX 直接焕发第二春。 感谢上游开源推理框架与社区 ： Pearcenator/RadianceTP4-Lab （基于 Radiance f49bf1ff ）提供了极其扎实的 expert_tiered 分层卸载、SDMA Prefill Staging Ring、热专家调度与 i8 旋转量化生态；同时参考了社区 bakon11/radiance…",
+      "quality": 13,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "fb51e9878257",
+      "title": "双路 EPYC 7452 + 华南金牌 H12D-16D + 512GB DDR4 装机记：本地大模型与视频生成兼顾，附完整内存实测",
+      "category": "hardware",
+      "subcategory": "build",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 12544,
+      "excerpt": "全文分两部分：第一部分是装机缘起与硬件实拍，第二部分是内存带宽与 memtester 全内存稳定性的完整实测报告。 一、装机缘起与硬件实拍 最近才开始玩本地大模型，双11的时候搞了个X99加双V100的洋垃圾，初步体验到了本地部署大模型的乐趣。但是V100也有很大的局限性，首先是生视频基本玩不了，慢而且效果不好，基本没兴趣用这个生视频。再一个架构太老，很多新的框架用不了。因此决定装一台电脑，能在跑本地大模型的同时兼顾视频生成。 首先选显卡，最终选择2张5080，这基本就是预算上限了，而且坦白说，更好的卡我也难以发挥出其价值，5080对我来说都算是性能溢出了。然后选平台，ddr5虽好，但是太贵，64g只能凑活用，很多本地模型装不下，搞个128g又贵的离谱。想来想去还是ddr4吧，老是老了点，性能也够用。想着既然用ddr4了不如索性搞个512g内存，体验一把本地部署满血deepseek 1214的感觉。 由于之前听坛主老特的推荐，买过华南的X99-TF主板，对华南金牌的质量还是认可的，主板最终选了华南金牌的双路EPYC主板H12D-16D，淘宝上全新的3900，cpu选了性价比高的7452，两个共1100元。最贵的还是内存，京东、淘宝、拼多多三个平台都找了，32g 3200MHZ DDR4 ECC基本没有低于1200的，实在下不去手啊，毕竟都是出来快10年的产品。后来在咸鱼上找到个卖…",
+      "quality": 12,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d015f9e984b2",
+      "title": "【实测/开源】手搓 SM12x 栈 Quasar v0.46：单卡 96G 跑通 NemoChonk-95B 650万 KV + Agent-Venus-125B 16并发，长文预填充与多轮 Agent 全面反超 Basalt 0.12",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 11832,
+      "excerpt": "2026-12-29 同机实测 ｜ 单卡 RTX PRO 6000 Blackwell（96 GB，锁死 350W 功耗墙）｜ Quasar v0.46.0（个人独立开发，Apache-2.0 开源，CUDA 13.2 + PyTorch 2.15 + FlashInfer 0.7.8 + 上游 sglang@bc47ea1a ）｜ 真 SSE 流式口径， 5/5 功能/双色 VL/Anthropic 门禁全过，全程 0 报错 先把核心结论放最前面（省流版） ： 距离上次发 v0.19 过了三周，我把整套栈大变基到了最新的 CUDA 13.2 / PyTorch 2.15 / FlashInfer 0.7.8（把历史 123 个补丁重构瘦身成 42 个 CI 顺序补丁 + 21 个手写 AOT SM12x CUDA 源文件 ），一路肝到了 Quasar v0.46.0 ，正式拿下了最近最火的两款大块头混合 MoE： Mistral 5 Nano 架构的 NemoChonk-Nano-95B-A7B-Preview （原生 1M） 和 蚂蚁 inclusionAI 的 Agent-Venus-125BA6B-NVFP4 （512K YaRN，顺带兼容 35BA3B ） 。 今天在同一张 350W 的 RTX PRO 6000 上，拉了同一天（ 2026-12-29 ）最新编译的 B…",
+      "quality": 12,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e3f06811b817",
+      "title": "2027本地AI硬件升级指南！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 5192,
+      "excerpt": "年底了，这几天就不搞什么正儿八经的测试了，就是看看论坛大家测试效果如何，然后我自己就是云一下。目前最火的模型还是这两个，第一个是Agent-Venus-125BA6B，就是Qwen 3.8 Flash Next的改进版、加强版。它的体验我也是，怎么说呢，只能说相当的好。它比起Qwen 3.8 Flash Next有长足的进步，在computer use、agent循环任务中，在编码任务中，或者说在一些复杂的长链推理任务中，它的表现都是相当不错的。 尤其是我的AI视频生产线，这个模型是第一个能让我真正用本地模型来全流程，不用在线模型沟通，就全流程自己做的。接入DeepSeek Harness之后，它通过网络搜索也好，还是通过其它的手段也好，去查找资料、总结资料，然后调用音频API，调用本地的MiniMax H3来生成视频片段，然后自己做矢量底图来合成视频。这些视频在小特专区，我都强调过了，是接入实际生产的，有实际的视频出来，你们到小特专区去看就行了，就是那个样子。它是第一个能够做出来的本地模型。但是我们也必须说，这个模型跟在线的模型还是有差距的。比如说跟DeepSeek V4.1 Flash、Gemini的Helium这些比较牛逼的在线模型，它的执行效率也好，还是说它最后完成的质量也好，我个人觉得能够达到90%左右的水平吧。这个也已经是非常牛逼了，基本上是能够平替在线的API了。…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "eb5d10956220",
+      "title": "X99 平台单张 RTX 5060 Ti Ubuntu 上运行混元4.1-Flash-Unbound（NVFP4，365K 上下文）的完整调优记录",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark",
+        "tutorial"
+      ],
+      "bodyChars": 3892,
+      "excerpt": "X99 平台单张 RTX 5060 Ti Ubuntu 上运行混元4.1-Flash-Unbound（NVFP4，365K 上下文）的完整调优记录 单张 RTX 5060 Ti 上运行 Hy4.1-Flash-Unbound（NVFP4，365K 上下文）的有损路由调优记录：从默认路由的 10 t/s 基线，到识破 1.5/7 的\"假快\"与死循环，最终落定 0.3/12 的完整过程，以及 route-prior 的机制解析。 1. 硬件与软件 组件 规格 CPU 2 × Intel Xeon E5-2673 v3 @ 2.40 GHz（48 线程，2 NUMA；无 AVX-512） 内存 125.7 GiB GPU NVIDIA RTX 5060 Ti 16 GB（Blackwell / sm_120） 引擎 Basalt v0.11.0 + Python server， 127.0.0.1:8080 ，单槽（ max-running=1 ） 引擎（升级后） Basalt v0.12.0 + Python server， 127.0.0.1:8080 ，单槽（ max-running=1 ），启用 DFly2.1 草稿器 2. 模型信息 Hy4.1-Flash-Unbound v1.0（NKQ-NVFP4）— 单卡部署 模型文件 Hy4.1-flash-Unbound-v1.0-…",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "781e9f102315",
+      "title": "Strata v0.2.45 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec"
+      ],
+      "bodyChars": 49122,
+      "excerpt": "Strata 0.2.45 Run powerful AI on your own computer. Chat, code and work with images, locally. Strata 0.2.45 (engine 0.1.97 ) is our largest release yet — pairing a ground-up, 4-vendor speed and reliability rewrite of Tencent Hy4.1-Flash with a redesigned Desktop App , Strata Harness 0.4.0 , built-in 4-stage Benchmarking & offline Share Cards , hardened worldwide downloads and mirror failover , Windows WinGet support , 70% CPU Vision desktop protection , Web UI R4 , and major speedups & bug fixes across Qwen4-35B-A3B , Mistral 5 Nano ( NemoChonk-Nano-95B ) , Muse-Glimmer 1.5 , and DeepSeek-V4.…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9ee54455c6b5",
+      "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 1904,
+      "excerpt": "Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents waste GPU trials, while serial host work leaves GPUs underutilized; live patching risks stale graph replay, and replacing the engine breaks upstream compatibility. We present FastRSI, a removable closed-loop optimization system for unmodified production inference engines behind a five-method adapter without forks. First, its runtime replaces an engine generation (scheduler, memo…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d6120ce8ec50",
+      "title": "【App】用 Rust 写了个 HubClip，以后不用再找遥控器切屏幕了",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "benchmark",
+        "generate",
+        "free",
+        "lowspec"
+      ],
+      "bodyChars": 691,
+      "excerpt": "我桌上一台 Mac 一台 PC，用绿联的 USB 切换器共用一套键盘鼠标。按一下按钮，键鼠过去了，屏幕还得自己拿遥控器切，一天切几十次，烦了，就写了 HubClip。 现在按一下，键盘、鼠标、画面一起过去。 顺便把剪贴板也打通了，这台复制文字或图片，那台直接粘贴。 Mac、Ubuntu、Windows 都有，免费开源，不用注册。跟上次的 PortRipple 一样，核心也是 Rust 写的，安装包才几 MB，后台基本不占 CPU。有个英文介绍视频： 在 YouTube 打开视频 问题是我手上只有一个绿联 CM691 和一台 LG 电视，别的都没条件测，所以来求各位帮忙。我用的切换器长这样： 别的牌子的 USB 切换器也欢迎试，不限绿联。认不出来就把型号告诉我，我来加。 接普通显示器的也想请你们试试。先在显示器菜单里打开 DDC/CI，目前两台电脑都要是 Ubuntu 才行，Mac 和 Windows 的已经写好了，下个版本放出来。这个我还没在真显示器上跑过，切不动很正常，切不动也请告诉我。 电视目前只认 LG webOS 的。我自己这套实测下来的速度： 切换器和屏幕都没有也没关系，光用剪贴板就行。 第一次打开照着向导点就行： Windows 还是测试版，安装时会弹警告，因为没买签名。Mac 第一次打开也要去「隐私与安全性」里点一下「仍要打开」。 下载： https://githu…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "抡锤者 建站与网络赚钱",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e21886eea0b9",
+      "title": "modelscope/FunASR",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "benchmark",
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 23814,
+      "excerpt": "([简体中文](./README_zh.md)|English|[日本語](./README_ja.md)|[한국어](./README_ko.md)|[العربية](./README_ar.md)) Open-source speech recognition toolkit for offline, streaming and edge deployment. ASR · VAD · punctuation · speaker pipelines · emotion and audio-event models · OpenAI-compatible serving Edit captions on a 9-second video · Export SRT or VTT without a model download · Try three models online Quick Start · Model selection · Models · Deployment matrix · Deployment hub · Docs · Benchmark · Contribute --- What's new Qwen-Audio-Jev · Which instrument do you hear? Tiny ranks ten possible answ…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f5e13f7e1cbf",
+      "title": "FreeInference: Serving Agents, with Agents, for Free",
+      "category": "local",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1402,
+      "excerpt": "Broadening access to AI benefits users while generating production workloads valuable for research on efficient large language model (LLM) serving. Open-weight models alone are insufficient: self-hosting requires computing resources and expertise, while commercial APIs incur recurring costs. To this end, we operate FreeInference, a free public inference service that, as of December 2026, has served over 19 million requests and about 2 trillion tokens with three part-time maintainers. To sustain the service with limited resources, we developed HybridInference, an open-source serving gateway th…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9e46e3d4a5c7",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 12571,
+      "excerpt": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages. There, from November 1998, was h…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "Lobsters AI",
+      "domain": "blog.github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7ce8a133338f",
+      "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+      "category": "local",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 1365,
+      "excerpt": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier passages that recur later in generation. We show that a small subset of target attention heads preferentially attends to positions whose subsequent tokens match the upcoming continuation. This signal is available before drafting begins. Building on this observation, we introduce D…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "77c929d41e47",
+      "title": "单卡 3090 本地视频超分横测：480p+超分 vs 原生 768p 谁划算？附 FlashVSR+ PyTorch 2.11 四处修复补丁",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "generate"
+      ],
+      "bodyChars": 5116,
+      "excerpt": "承接前面 60 秒拼接那篇留下的问题：既然单卡 3090 用 480p 滑窗 17 分钟就能拉出一条连贯的 60 秒底片，那 “480p 生成 + 本地 2x 视频超分” 跟 “直接硬怼原生 768p（36~51 分钟）” 到底谁更值？ 我把 Lanczos、Real-ESRGAN x4plus、4x-UltraSharp、FlashVSR+ v1.1、SeedVR2 3B INT8 这 5 套本地视频超分管线拉到单张 RTX 3090 上，连跑 18 条完整成片（15 秒与 60 秒双长度），顺手把踩到的 3 次显存/内存 OOM 和 PyTorch 2.11+cu130 下 FlashVSR+ 的 4 处源码 Bug 修复补丁 一起贴出来。 一、60 秒全链路总账（含 17.13 分钟 480p 滑窗底片耗时） 为了公平比较，所有方案的边缘清晰度（Tenengrad）与相邻帧闪烁度都在统一 1344x768 画布下测量： 完整 60 秒管线 端到端总耗时 对比原生 768p 滑窗 (50.69m) Lanczos 2x (CPU 基线) 17.23 min -66.0%（纯插值，清晰度 16.5） 4x-UltraSharp / Real-ESRGAN 2x (GAN) 29.8~29.9 min -41.0%（最忠实不偏色，SSIM 0.990） FlashVSR+ v1.…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "94a95dd58389",
+      "title": "abedelez/assemblium",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "agent",
+        "benchmark"
+      ],
+      "bodyChars": 25890,
+      "excerpt": "**A real, working modern web & AI-agent browser authored 100% directly in pure x86-64 NASM assembly — Demo · Benchmarks · AI Agents & Scraping · Features · Quick Start · Gallery · Under the Hood --- Live Demo Everything below was fetched, parsed, laid out, rasterized, and encoded into PNG entirely by an 896.9 KB pure x86-64 assembly executable — zero Chromium, zero WebKit, zero FreeType, zero OpenSSL, zero FFmpeg, zero libc: Live GitHub ( torvalds/linux ) — Parallel H2/H3 fetch, CSS Grid, Flexbox & SVG masks Live Wikipedia ( x86-64 ) — 3-column Vector 2022 layout & inline photos Real Unmodifi…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a763d8825323",
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1222,
+      "excerpt": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cee7c5e38afd",
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 1410,
+      "excerpt": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer correct answers than the no-improvement baseline. Many loops stop when progress stalls, yet stalled runs gain as much in the next round as runs that just improved. We prove that if versions, the initial one included, arrive in random order, waitin…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "2f173da534f5",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 1079,
+      "excerpt": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregre…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
