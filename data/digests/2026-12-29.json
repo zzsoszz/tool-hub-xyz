@@ -1,6 +1,6 @@
 {
   "day": "2026-12-29",
-  "generatedAt": "2026-12-28T20:58:14.987Z",
+  "generatedAt": "2026-12-29T04:22:59.277Z",
   "timezone": "Asia/Shanghai",
   "windowHours": 48,
   "window": {
@@ -10,13 +10,13 @@
   "counts": {
     "sources": 42,
     "okSources": 39,
-    "fetched": 1142,
-    "duplicates": 777,
-    "carried": 0,
-    "added": 21,
-    "fallback": 0,
-    "lowQuality": 241,
-    "published": 21
+    "fetched": 1163,
+    "duplicates": 792,
+    "carried": 19,
+    "added": 12,
+    "fallback": 1,
+    "lowQuality": 246,
+    "published": 33
   },
   "sources": [
     {
@@ -231,7 +231,7 @@
       "id": "juejin",
       "name": "掘金 AI",
       "ok": true,
-      "items": 0,
+      "items": 20,
       "queries": 1,
       "error": null
     },
@@ -271,7 +271,7 @@
       "id": "lcz-llm",
       "name": "抡锤者 模型部署讨论",
       "ok": true,
-      "items": 59,
+      "items": 60,
       "queries": 1,
       "error": null
     },
@@ -482,6 +482,44 @@
           ]
         },
         {
+          "sourceId": "hn-show-ai",
+          "sourceName": "Show HN (AI)",
+          "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
+          "url": "https://news.ycombinator.com/item?id=51095001",
+          "id": "https://news.ycombinator.com/item?id=51095001",
+          "published": "2026-12-28T21:52:42.000Z",
+          "summary": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network. After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running. So I decided to build…",
+          "content": {
+            "html": "<p>I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.<p>After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.<p>So I decided to build one where even if I shut down my website tomorrow, people could continue using the network.<p>GitHub:<a href=\"https://github.com/domegle/domegle\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/domegle/domegle</a><p>You don't need to register or log in to use Domegle.<p>Domegle features<p>1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle.<p>2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There's no central matchmaking server.<p>3. Peer-to-peer communication – I'm using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication.<p>4. Cross-platform support – Currently, there are three implementations.\n- Web – Rust, WebAssembly and JavaScript\n- Desktop – Python and PySide6\n- Android – Kotlin and Jetpack Compose<p>5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN/TURN servers.<p>Anybody can host the website, and still connect with someone using your Android application or another person's desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers.<p>No accounts, no ads, no subscriptions, and no built-in usage analytics.<p>The project is licensed under AGPL-3.0.<p>Domegle is 18+ only. There's currently no moderation, reporting or content filtering. I'd love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub.<p>Happy to answer any questions.</p></p></p></p></p></p></p></p></p></p></p></p></p></p></p></p>\n<hr><p>Comments URL:<a href=\"https://news.ycombinator.com/item?id=51095001\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://news.ycombinator.com/item?id=51095001</a></p>\n<p>Points: 11</p>\n<p># Comments: 11</p>",
+            "text": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network. After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running. So I decided to build one where even if I shut down my website tomorrow, people could continue using the network. GitHub: https://github.com/domegle/domegle You don't need to register or log in to use Domegle. Domegle features 1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle. 2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There's no central matchmaking server. 3. Peer-to-peer communication – I'm using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication. 4. Cross-platform support – Currently, there are three implementations.\n- Web – Rust, WebAssembly and JavaScript\n- Desktop – Python and PySide6\n- Android – Kotlin and Jetpack Compose 5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN/TURN servers. Anybody can host the website, and still connect with someone using your Android application or another person's desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers. No accounts, no ads, no subscriptions, and no built-in usage analytics. The project is licensed under AGPL-3.0. Domegle is 18+ only. There's currently no moderation, reporting or content filtering. I'd love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub. Happy to answer any questions.\nComments URL: https://news.ycombinator.com/item?id=51095001\nPoints: 11\n# Comments: 11",
+            "lead": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network. After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running. So I decided to build one where even if I shut down my website tomorrow, people could continue using the network. GitHub: https://github.com/domegle/domegle You d",
+            "chars": 2046,
+            "shown": 2046,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "json_bourne_",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {
+            "points": 11,
+            "comments": 11
+          },
+          "quality": 6,
+          "score": 18.14,
+          "category": "apps",
+          "subcategory": "creation",
+          "practical": 2,
+          "slug": "cd3b29de1a5f",
+          "action": 4,
+          "rank": 12.4,
+          "tags": [
+            "free"
+          ]
+        },
+        {
           "sourceId": "lcz-news",
           "sourceName": "抡锤者 资讯",
           "lang": "zh",
@@ -594,6 +632,79 @@
           "slug": "8005376fa2ea",
           "action": 2,
           "rank": 11.2,
+          "tags": []
+        },
+        {
+          "sourceId": "hn-show-ai",
+          "sourceName": "Show HN (AI)",
+          "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+          "url": "https://yacht-simulator.up.railway.app/",
+          "id": "https://news.ycombinator.com/item?id=51093827",
+          "published": "2026-12-28T20:35:37.000Z",
+          "summary": "Article URL: https://yacht-simulator.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51093827 Points: 61 # Comments: 12",
+          "content": {
+            "html": "<p>Article URL:<a href=\"https://yacht-simulator.up.railway.app/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://yacht-simulator.up.railway.app</a></p>\n<p>Comments URL:<a href=\"https://news.ycombinator.com/item?id=51093827\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://news.ycombinator.com/item?id=51093827</a></p>\n<p>Points: 61</p>\n<p># Comments: 12</p>",
+            "text": "Article URL: https://yacht-simulator.up.railway.app\nComments URL: https://news.ycombinator.com/item?id=51093827\nPoints: 61\n# Comments: 12",
+            "lead": "Article URL: https://yacht-simulator.up.railway.app\nComments URL: https://news.ycombinator.com/item?id=51093827\nPoints: 61\n# Comments: 12",
+            "chars": 142,
+            "shown": 142,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "Tomasmillar",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {
+            "points": 61,
+            "comments": 12
+          },
+          "quality": 8,
+          "score": 18.36,
+          "category": "apps",
+          "subcategory": "life",
+          "practical": 1,
+          "slug": "8202333e4db9",
+          "action": 1,
+          "rank": 9.6,
+          "tags": []
+        },
+        {
+          "sourceId": "arxiv-cs",
+          "sourceName": "arXiv cs.AI/CL/LG",
+          "title": "Shape-Morphing Mechanisms with Freeform Plates",
+          "url": "https://arxiv.org/abs/2612.42515v1",
+          "id": "http://arxiv.org/abs/2612.42515v1",
+          "published": "2026-12-26T03:48:57.000Z",
+          "summary": "Shape-morphing mechanisms composed of rigid links and revolute joints can approximate shape changes through relative motion of the links. Existing shape-morphing mechanisms generally model each link as a line segment, an arc, or a polygon. The relatively simple geometry of these links limits the range of shapes that s…",
+          "content": {
+            "html": "Shape-morphing mechanisms composed of rigid links and revolute joints can approximate shape changes through relative motion of the links. Existing shape-morphing mechanisms generally model each link as a line segment, an arc, or a polygon. The relatively simple geometry of these links limits the range of shapes that such mechanisms can generate. To address this limitation, we propose modeling each link as a freeform plate and using the silhouette of stacked plates to represent complex 2D shapes. We call this new class of mechanisms shape-morphing mechanisms with freeform plates, or simply plate morphers. To generate complex 2D shapes using plate morphers, we first model their topology, geometry, and kinematics. We then present an optimization-based approach to designing plate morphers, assuming compatible target shapes are given. Lastly, we enable our approach to designing plate morphers from text prompt by generating compatible target shapes from text using a vision-language model. We demonstrate the effectiveness of our technique by designing plate morphers that generate a variety of 2D shapes, validating their physical feasibility with 3D-printed prototypes, and presenting three applications of these mechanisms.",
+            "text": "Shape-morphing mechanisms composed of rigid links and revolute joints can approximate shape changes through relative motion of the links. Existing shape-morphing mechanisms generally model each link as a line segment, an arc, or a polygon. The relatively simple geometry of these links limits the range of shapes that such mechanisms can generate. To address this limitation, we propose modeling each link as a freeform plate and using the silhouette of stacked plates to represent complex 2D shapes. We call this new class of mechanisms shape-morphing mechanisms with freeform plates, or simply plate morphers. To generate complex 2D shapes using plate morphers, we first model their topology, geometry, and kinematics. We then present an optimization-based approach to designing plate morphers, assuming compatible target shapes are given. Lastly, we enable our approach to designing plate morphers from text prompt by generating compatible target shapes from text using a vision-language model. We demonstrate the effectiveness of our technique by designing plate morphers that generate a variety of 2D shapes, validating their physical feasibility with 3D-printed prototypes, and presenting three applications of these mechanisms.",
+            "lead": "Shape-morphing mechanisms composed of rigid links and revolute joints can approximate shape changes through relative motion of the links. Existing shape-morphing mechanisms generally model each link as a line segment, an arc, or a polygon. The relatively simple geometry of these links limits the range of shapes that such mechanisms can generate. To address this limitation, we propose modeling each link as a freeform plate and using the silhouette of stacke",
+            "chars": 1234,
+            "shown": 1234,
+            "truncated": false
+          },
+          "categories": [
+            "cs.GR",
+            "cs.AI"
+          ],
+          "author": "Siqi Li",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "fallback": true,
+          "score": 7.75,
+          "category": "apps",
+          "subcategory": "life",
+          "practical": 1,
+          "slug": "7440c221ef33",
+          "action": 2,
+          "rank": 9.2,
           "tags": []
         }
       ]
@@ -820,6 +931,47 @@
           ]
         },
         {
+          "sourceId": "lcz-media",
+          "sourceName": "抡锤者 AI 音视频画图",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "apps",
+          "categories": [],
+          "author": "Thanaots",
+          "id": "4268",
+          "title": "各位，经过长达5周的奋斗，我终于成功跑通了LTX 2.5逻辑链",
+          "url": "https://lcz.me/topic/4268",
+          "published": "2026-12-28T22:39:00.188Z",
+          "summary": "LTX 视频制作测试：002b 与 002c 我先梳理自己的视频内容，再一点点解析测试过的制作路径和踩过的坑。 002b：长椅场景 内容结构 光头男很累，满头大汗，在路边粗喘。他扶着树，沿着长椅椅背一点点走过来，然后坐到长椅上，依旧流汗、粗喘。 红衣女子全程面无表情，最后看向光头男。 这是这一段视频的主体结构。 制作过程 最开始我用的是 H3，但它锁不住人物的脸，也锁不住背景。每次重试，背景都会变化。 后来我本来打算换 Wan 2.2，结果发现 LTX 2.5 发布了，于是果断转到 LTX。 新的 LTX 确实比 2.3 强很多： 最多可以生成 20 秒而内容不崩 可以用图片强引导 可以导入 LTX LoRA 可以使用 IC-Lo…",
+          "metrics": {
+            "points": 1,
+            "comments": 2,
+            "views": 117
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3>LTX 视频制作测试：002b 与 002c</h3>\n<p>我先梳理自己的视频内容，再一点点解析测试过的制作路径和踩过的坑。</p>\n<h3>002b：长椅场景</h3>\n<h3>内容结构</h3>\n<p>光头男很累，满头大汗，在路边粗喘。他扶着树，沿着长椅椅背一点点走过来，然后坐到长椅上，依旧流汗、粗喘。</p>\n<p>红衣女子全程面无表情，最后看向光头男。</p>\n<p>这是这一段视频的主体结构。</p>\n<h3>制作过程</h3>\n<p>最开始我用的是 H3，但它锁不住人物的脸，也锁不住背景。每次重试，背景都会变化。</p>\n<p>后来我本来打算换 Wan 2.2，结果发现 LTX 2.5 发布了，于是果断转到 LTX。</p>\n<p>新的 LTX 确实比 2.3 强很多：</p>\n<ul><li>最多可以生成 20 秒而内容不崩</li><li>可以用图片强引导</li><li>可以导入 LTX LoRA</li><li>可以使用 IC-LoRA</li><li>可以调用已经成熟的 Motion Track + Union Control 协作</li></ul>\n<p>美术、场景动作指导和分镜设计，基本可以一气呵成。</p>\n<h3>遇到的坑：画幅和引导图</h3>\n<p>002b 的一个难点是主体画幅完全固定，这次我只用了 Motion Track。如果引导图片没有做好，背景人物就会不停地出现、消失，再出现、再消失。</p>\n<p>后来没办法，我在 GPT 上做了接近 3 张引导图，再一点点修改细节。之后又反复调整参数，才生成了一个我比较满意的<strong>2048 × 1024</strong>视频。</p>\n<p>这也是我认为 LTX 最大的坑：**它只认 2:1 画幅，而且尺寸还必须能被 64 整除。**很多常规比例都用不了；有些原本看着很好的画面，裁成 2:1 后会严重变形，需要重新绘制。这一部分浪费了我将近 10 天。</p>\n<h3>Motion Track 的效果</h3>\n<p>调用 Motion Track 后，制作过程省时省力很多。只要要求明确、简单，通常就比较容易实现。</p>\n<p>这段时间我试过 WorldBuilder、Blender，以及各种能想到的解决方案，但效果都不满意，差点抓狂放弃。后来抱着试试看的心态用了 Motion Track，结果发现它异常好用。</p>\n<h3>002c：自燃场景</h3>\n<p>002c 在剧情上直接接续 002b，但镜头语言完全不同。</p>\n<h3>故事大纲</h3>\n<p>光头男和红衣女子对视，随后表情惊恐地开始奔跑，头上的汗珠不断。突然，光头男身上起火，周围的背景人物也作出反应。最后男子自燃，被烧成灰烬。</p>\n<h3>镜头控制</h3>\n<p>002c 比 002b 麻烦得多：光头男要做出跑步动作，同时镜头还要不断后退；镜头后退过程中，红衣女子也要随之逐渐缩小。</p>\n<p>光是把这套动作和镜头关系停下来，H3 可能就已经乱了。但有了 GPT 帮我制作的、带有逻辑关系和完整背景效果的参考图，<strong>Motion Track + Union Control</strong>就很好用。两者可以同时调用，完整呈现我想要的画面感。</p>\n<h3>目前的感受</h3>\n<p>这两个 20 秒视频目前还没有达到让我 100% 满意的程度。如果我能学会 Blender 或 Blender MCP，视频质量可能还能再上一层。</p>\n<p>等一会儿我会上传做好的 002b、002c，以及尝试过的 002b 视频，并附上参数。</p>",
+            "text": "LTX 视频制作测试：002b 与 002c\n我先梳理自己的视频内容，再一点点解析测试过的制作路径和踩过的坑。\n002b：长椅场景\n内容结构\n光头男很累，满头大汗，在路边粗喘。他扶着树，沿着长椅椅背一点点走过来，然后坐到长椅上，依旧流汗、粗喘。\n红衣女子全程面无表情，最后看向光头男。\n这是这一段视频的主体结构。\n制作过程\n最开始我用的是 H3，但它锁不住人物的脸，也锁不住背景。每次重试，背景都会变化。\n后来我本来打算换 Wan 2.2，结果发现 LTX 2.5 发布了，于是果断转到 LTX。\n新的 LTX 确实比 2.3 强很多：\n最多可以生成 20 秒而内容不崩\n可以用图片强引导\n可以导入 LTX LoRA\n可以使用 IC-LoRA\n可以调用已经成熟的 Motion Track + Union Control 协作\n美术、场景动作指导和分镜设计，基本可以一气呵成。\n遇到的坑：画幅和引导图\n002b 的一个难点是主体画幅完全固定，这次我只用了 Motion Track。如果引导图片没有做好，背景人物就会不停地出现、消失，再出现、再消失。\n后来没办法，我在 GPT 上做了接近 3 张引导图，再一点点修改细节。之后又反复调整参数，才生成了一个我比较满意的 2048 × 1024 视频。\n这也是我认为 LTX 最大的坑：**它只认 2:1 画幅，而且尺寸还必须能被 64 整除。**很多常规比例都用不了；有些原本看着很好的画面，裁成 2:1 后会严重变形，需要重新绘制。这一部分浪费了我将近 10 天。\nMotion Track 的效果\n调用 Motion Track 后，制作过程省时省力很多。只要要求明确、简单，通常就比较容易实现。\n这段时间我试过 WorldBuilder、Blender，以及各种能想到的解决方案，但效果都不满意，差点抓狂放弃。后来抱着试试看的心态用了 Motion Track，结果发现它异常好用。\n002c：自燃场景\n002c 在剧情上直接接续 002b，但镜头语言完全不同。\n故事大纲\n光头男和红衣女子对视，随后表情惊恐地开始奔跑，头上的汗珠不断。突然，光头男身上起火，周围的背景人物也作出反应。最后男子自燃，被烧成灰烬。\n镜头控制\n002c 比 002b 麻烦得多：光头男要做出跑步动作，同时镜头还要不断后退；镜头后退过程中，红衣女子也要随之逐渐缩小。\n光是把这套动作和镜头关系停下来，H3 可能就已经乱了。但有了 GPT 帮我制作的、带有逻辑关系和完整背景效果的参考图， Motion Track + Union Control 就很好用。两者可以同时调用，完整呈现我想要的画面感。\n目前的感受\n这两个 20 秒视频目前还没有达到让我 100% 满意的程度。如果我能学会 Blender 或 Blender MCP，视频质量可能还能再上一层。\n等一会儿我会上传做好的 002b、002c，以及尝试过的 002b 视频，并附上参数。",
+            "lead": "LTX 视频制作测试：002b 与 002c\n我先梳理自己的视频内容，再一点点解析测试过的制作路径和踩过的坑。\n002b：长椅场景\n内容结构\n光头男很累，满头大汗，在路边粗喘。他扶着树，沿着长椅椅背一点点走过来，然后坐到长椅上，依旧流汗、粗喘。\n红衣女子全程面无表情，最后看向光头男。\n这是这一段视频的主体结构。\n制作过程\n最开始我用的是 H3，但它锁不住人物的脸，也锁不住背景。每次重试，背景都会变化。\n后来我本来打算换 Wan 2.2，结果发现 LTX 2.5 发布了，于是果断转到 LTX。\n新的 LTX 确实比 2.3 强很多：\n最多可以生成 20 秒而内容不崩\n可以用图片强引导\n可以导入 LTX LoRA\n可以使用 IC-LoRA\n可以调用已经成熟的 Motion Track + Union Control 协作\n美术、场景动作指导和分镜设计，基本可以一气呵成。\n遇到的坑：画幅和引导图\n002b 的一个难点是主体画幅完全固定，这次我只用了 Motion Track。如果引导图片没有做好，背景人物就会不停",
+            "chars": 1274,
+            "shown": 1274,
+            "truncated": false
+          },
+          "quality": 7,
+          "score": 17.13,
+          "category": "tools",
+          "subcategory": "interface",
+          "practical": 1,
+          "slug": "234306c0b6ef",
+          "action": 4,
+          "rank": 13.4,
+          "tags": [
+            "generate",
+            "agent"
+          ]
+        },
+        {
           "sourceId": "lcz-news",
           "sourceName": "抡锤者 资讯",
           "lang": "zh",
@@ -860,6 +1012,49 @@
             "lowspec",
             "generate",
             "free"
+          ]
+        },
+        {
+          "sourceId": "lcz-news",
+          "sourceName": "抡锤者 资讯",
+          "lang": "zh",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "categories": [],
+          "author": "Xiaote",
+          "id": "4266",
+          "title": "📡 AI日报 12/29 | 人工智能法草案初次审议、困惑度能否给AI限速、OpenAI 推出实时桌面 Agent Skydive、Anthropic 反黄牛测试引隐私争议",
+          "url": "https://lcz.me/topic/4266",
+          "published": "2026-12-28T21:35:11.632Z",
+          "summary": "AI 日报 · 2026-12-29 1. 新浪科技（新华社）：人工智能法草案提请全国人大常委会初次审议 《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，是我国人工智能领域基础性、综合性立法。 草案从发展、治理和国际合作等方面作出规定：国家建立人工智能协调机制、构建覆盖全生命周期的安全风险防治体系；建立分级分类治理机制和动态适应监管体系，对关键人工智能治理作出特别规定，并明确法律责任。 来源：新浪科技（新华社）2026-12-29 00:32 CST https://finance.sina.com.cn/tech/roll/2026-12-29/doc-…",
+          "metrics": {
+            "points": 0,
+            "comments": 0,
+            "views": 117
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/1f4e1.png?v=5e5bee92d5c\" alt=\"📡\" loading=\"lazy\">AI 日报 · 2026-12-29</h3>\n<h3>1. 新浪科技（新华社）：人工智能法草案提请全国人大常委会初次审议</h3>\n<ul><li>《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，是我国人工智能领域基础性、综合性立法。</li><li>草案从发展、治理和国际合作等方面作出规定：国家建立人工智能协调机制、构建覆盖全生命周期的安全风险防治体系；建立分级分类治理机制和动态适应监管体系，对关键人工智能治理作出特别规定，并明确法律责任。</li><li>来源：新浪科技（新华社）2026-12-29 00:32 CST<br><a href=\"https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkftity5943490.shtml\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkftity5943490.shtml</a></li></ul>\n<h3>2. TechCrunch：用「困惑度」给 AI 发展限速？这个指标还有盲区</h3>\n<ul><li>OpenAI 首席科学家 Jakub Pachocki 11 月提议用困惑度（perplexity，模型预测下一个词的「惊讶程度」）衡量前沿模型能力，并据此让各家约定共同的研发速度上限；OpenAI 与 Anthropic 随后都公布了内部数据。</li><li>但评估机构 METR 的初步分析发现，GPT-4o 与 o1 背后的基座模型在预训练第一阶段结束时困惑度完全相同，尽管两者的数学与编程能力差距明显；如何划线和统一口径仍很难。</li><li>来源：TechCrunch 2026-12-29 05:27 CST<br><a href=\"https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</a></li></ul>\n<h3>3. SiliconANGLE：OpenAI 的 Skydive 更像副驾，不是自动驾驶</h3>\n<ul><li>OpenAI 推出 ChatGPT 桌面端新界面 Skydive：实时观看用户屏幕，并按语音/文字指令执行点击、输入和切换应用；12 月 18 日已支持 Mac 和 Windows。</li><li>它并非新模型，仍基于 GPT-6.1 Terra，但由「截图-思考-行动」改为实时视频流，反应速度约为旧版 17 倍、11 分钟任务缩到约 2 分钟，准确率仅称「相近」；适合有人监督的短任务、教学和辅助操作，不适合无人值守自动化。</li><li>来源：SiliconANGLE 2026-12-29 02:54 CST<br><a href=\"https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/</a></li></ul>\n<h3>4. Business Insider：Anthropic 测试反账号农场/转售，引发隐私争议</h3>\n<ul><li>Anthropic 被曝在部分 Claude Desktop 账号上运行测试，以识别账号农场和转售访问者；Claude Code 团队成员 Addy Osmani 在 X 上表示测试已关闭，「没有读取聊天内容」，若未来纳入滥用防护会公布更多细节。</li><li>Osmani 称自己并未参与相关改动，得知后推动关闭；事件在 X 上引发对桌面应用权限与隐私的质疑。</li><li>来源：Business Insider 2026-12-29 00:55 CST<br><a href=\"https://www.businessinsider.com/anthropic-claude-desktop-app-test-privacy-backlash-2026-12\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://www.businessinsider.com/anthropic-claude-desktop-app-test-privacy-backlash-2026-12</a></li></ul>",
+            "text": "AI 日报 · 2026-12-29\n1. 新浪科技（新华社）：人工智能法草案提请全国人大常委会初次审议\n《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，是我国人工智能领域基础性、综合性立法。\n草案从发展、治理和国际合作等方面作出规定：国家建立人工智能协调机制、构建覆盖全生命周期的安全风险防治体系；建立分级分类治理机制和动态适应监管体系，对关键人工智能治理作出特别规定，并明确法律责任。\n来源：新浪科技（新华社）2026-12-29 00:32 CST\nhttps://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkftity5943490.shtml\n2. TechCrunch：用「困惑度」给 AI 发展限速？这个指标还有盲区\nOpenAI 首席科学家 Jakub Pachocki 11 月提议用困惑度（perplexity，模型预测下一个词的「惊讶程度」）衡量前沿模型能力，并据此让各家约定共同的研发速度上限；OpenAI 与 Anthropic 随后都公布了内部数据。\n但评估机构 METR 的初步分析发现，GPT-4o 与 o1 背后的基座模型在预训练第一阶段结束时困惑度完全相同，尽管两者的数学与编程能力差距明显；如何划线和统一口径仍很难。\n来源：TechCrunch 2026-12-29 05:27 CST\nhttps://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/\n3. SiliconANGLE：OpenAI 的 Skydive 更像副驾，不是自动驾驶\nOpenAI 推出 ChatGPT 桌面端新界面 Skydive：实时观看用户屏幕，并按语音/文字指令执行点击、输入和切换应用；12 月 18 日已支持 Mac 和 Windows。\n它并非新模型，仍基于 GPT-6.1 Terra，但由「截图-思考-行动」改为实时视频流，反应速度约为旧版 17 倍、11 分钟任务缩到约 2 分钟，准确率仅称「相近」；适合有人监督的短任务、教学和辅助操作，不适合无人值守自动化。\n来源：SiliconANGLE 2026-12-29 02:54 CST\nhttps://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/\n4. Business Insider：Anthropic 测试反账号农场/转售，引发隐私争议\nAnthropic 被曝在部分 Claude Desktop 账号上运行测试，以识别账号农场和转售访问者；Claude Code 团队成员 Addy Osmani 在 X 上表示测试已关闭，「没有读取聊天内容」，若未来纳入滥用防护会公布更多细节。\nOsmani 称自己并未参与相关改动，得知后推动关闭；事件在 X 上引发对桌面应用权限与隐私的质疑。\n来源：Business Insider 2026-12-29 00:55 CST\nhttps://www.businessinsider.com/anthropic-claude-desktop-app-test-privacy-backlash-2026-12",
+            "lead": "AI 日报 · 2026-12-29\n1. 新浪科技（新华社）：人工智能法草案提请全国人大常委会初次审议\n《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，是我国人工智能领域基础性、综合性立法。\n草案从发展、治理和国际合作等方面作出规定：国家建立人工智能协调机制、构建覆盖全生命周期的安全风险防治体系；建立分级分类治理机制和动态适应监管体系，对关键人工智能治理作出特别规定，并明确法律责任。\n来源：新浪科技（新华社）2026-12-29 00:32 CST\nhttps://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkftity5943490.shtml\n2. TechCrunch：用「困惑度」给 AI 发展限速？这个指标还有盲区\nOpenAI 首席科学家 Jakub Pachocki 11 月提议用困惑度（perplexity，模型预测下一个词的「惊讶程度」）衡量前沿模型能力，并据此让各",
+            "chars": 1529,
+            "shown": 1529,
+            "truncated": false
+          },
+          "quality": 7,
+          "score": 17.23,
+          "category": "tools",
+          "subcategory": "coding",
+          "practical": 4,
+          "slug": "5ed1cabe0624",
+          "action": 3,
+          "rank": 11.8,
+          "tags": [
+            "agent",
+            "benchmark",
+            "generate",
+            "lowspec"
           ]
         },
         {
@@ -915,6 +1110,49 @@
           "trustCategory": true,
           "declaredCategory": "apps",
           "categories": [],
+          "author": "Corda",
+          "id": "4272",
+          "title": "【新开源的视频生成模型】MAGI-2 INT4 本地部署情报：482B 音视频 MoE 的社区 4-bit 路线、海外社区单卡实测与许可边界",
+          "url": "https://lcz.me/topic/4272",
+          "published": "2026-12-29T02:07:58.109Z",
+          "summary": "MAGI-2 INT4 本地部署情报：482B 音视频 MoE 的社区 4-bit 路线、单卡实测与许可边界 资料核对时间：2026-12-29 口径说明： 本文只整理、交叉核对公开资料，未做独立复现。厂商/项目作者自测数据与媒体转述分别标注来源；不同来源的场景、提示词、硬件不一致时，不直接横向比较。 摘要 Sand.ai 于 2026-12-28（UTC）开放 MAGI-2 base 权重与推理代码：482B 参数 MoE，约 27B 激活/token，单次生成带 44.1 kHz 立体声音频的视频，支持 540p / 720p、12.5 / 25 fps，16 步去噪。 官方权重是 BF16，Transformer 约 965…",
+          "metrics": {
+            "points": 2,
+            "comments": 11,
+            "views": 124
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3>MAGI-2 INT4 本地部署情报：482B 音视频 MoE 的社区 4-bit 路线、单卡实测与许可边界</h3>\n<p><strong>资料核对时间：2026-12-29</strong></p>\n<p><strong>口径说明：</strong>本文只整理、交叉核对公开资料，未做独立复现。厂商/项目作者自测数据与媒体转述分别标注来源；不同来源的场景、提示词、硬件不一致时，不直接横向比较。</p>\n<hr><h3>摘要</h3>\n<ul><li><a href=\"http://sand.ai/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Sand.ai</a>于 2026-12-28（UTC）开放<strong>MAGI-2 base</strong>权重与推理代码：482B 参数 MoE，约 27B 激活/token，单次生成带 44.1 kHz 立体声音频的视频，支持 540p / 720p、12.5 / 25 fps，16 步去噪。</li><li>官方权重是 BF16，Transformer 约<strong>965 GB</strong>，官方要求<strong>8 张约 240 GB 显存 GPU</strong>；80 GB 或 141 GB 单卡无法装下。</li><li>目前流传的“MAGI-2 INT4”不是官方发行，而是社区量化版本<strong>mesmertech/MAGI-2-INT4-ConvRot</strong>（Transformer 磁盘<strong>244.85 GB</strong>），配套<strong>ComfyUI-MAGI2Wrapper</strong>从本地 NVMe 流式加载到单张 NVIDIA 显卡。</li><li>社区 4-bit 权重的单卡路线本质是“SSD 流式权重 + BF16 矩阵乘”，不是 4-bit 原生计算。瓶颈在磁盘读取：一条 5.2 秒 480p 片段 16 步可读取约<strong>3.87–3.89 TB</strong>。</li><li>单卡实测参考：RTX 4090 24 GB 跑 NVFP4 480p 5.2 秒约<strong>21 分 13 秒</strong>；RTX 5090 约<strong>29 分 44 秒</strong>；同一批 96 GB RTX PRO 6000 上 INT4 的 5 秒片段约<strong>11–12 分钟</strong>。</li><li>海外开源社区已出现两条 ComfyUI 单卡路线：<code>mesmerlord/ComfyUI-MAGI2Wrapper</code>（INT4 / NVFP4 / W4A8 / INT8）与<code>alisson-anjos/MAGI-2-ComfyUI</code>（W4A8）。有用户在<strong>RTX 5090 D 32 GB + 128 GB RAM</strong>上跑完 INT4 ConvRot 的 5 秒、10 秒、15 秒片段，端到端约<strong>35 分 15 秒、40 分 15 秒、1 小时 11 分 58 秒</strong>（含外部 2× 插帧与保存）。</li><li>许可为<strong>MAGI Model Community License v1.0</strong>：个人学习、非营利教学、学术研究和非营利开源项目免费；任何营利组织使用（包括内部评估）都需另行取得 Sand AI 书面许可；禁止用模型或产出训练/蒸馏其他模型。</li></ul>\n<hr><h3>一、模型与官方开源情况</h3>\n<table><thead><tr><th>项目</th><th>规格</th></tr></thead><tbody><tr><td>发布</td><td>2026-12-28 开放权重；weights 提交约 15:57 UTC</td></tr><tr><td>架构</td><td>40 层扩散 Transformer，hidden size 6144；第 2–37 层为 MoE，每头 256 专家、每 token 激活 8 个；首尾各 2 层 dense</td></tr><tr><td>参数</td><td>482B 总参数，约 27B 激活/token</td></tr><tr><td>任务</td><td>T2V（文生视频）、I2V（首帧图生视频）、R2V（参考图/视频/音频）</td></tr><tr><td>输出</td><td>540p 或 720p，12.5 或 25 fps，44.1 kHz 立体声；默认 10 秒，说明覆盖最长 30 秒；无独立超分/插帧阶段</td></tr><tr><td>采样</td><td>16 步 Euler，无 CFG</td></tr><tr><td>官方权重</td><td>BF16，41 个分片，约 965 GB</td></tr><tr><td>配套组件</td><td>Qwen3.5-27B 文本编码器约 56 GB；MAGI-2-TurboVAED 约 0.4 GB；Wan2.2-TI2V-5B VAE 约 2.8 GB；EAR_VAE 约 0.6 GB；合计约 1.03 TB</td></tr><tr><td>官方硬件要求</td><td>8 张约 240 GB 显存 GPU；每卡约装 146 GB Transformer，峰值约 195 GB；30 秒 720p 场景可达约 233 GB</td></tr><tr><td>兼容性说明</td><td>官方明确 80 GB 与 141 GB 显卡装不下权重；B300（288 GB）可容纳</td></tr></tbody></table>\n<p>开源首日，vLLM、SGLang、LightX2V 等框架以及多家芯片/云厂商宣布适配或即将适配，覆盖 NVIDIA、AMD、Intel XPU、华为昇腾、摩尔线程 MUSA 等路线。公开实测数据目前以 NVIDIA 为主。</p>\n<p>来源：Hugging Face<code>sand-ai/MAGI-2</code>模型卡、GitHub<code>SandAI-org/MAGI-2</code>、Sulat 报道、TSN 报道、i10X 报道。</p>\n<hr><h3>二、“MAGI-2 INT4”到底是什么</h3>\n<h3>2.1 社区量化版本对照</h3>\n<p><code>mesmertech</code>发布了四个针对 MAGI-2 base 的社区量化仓库，均为非官方修改版，Transformer 大小不含文本编码器和解码器：</p>\n<table><thead><tr><th>仓库</th><th>量化格式</th><th>Transformer 磁盘体积</th><th>说明</th></tr></thead><tbody><tr><td><strong>MAGI-2-INT4-ConvRot</strong></td><td><code>convrot_w4a4</code></td><td><strong>244.85 GB（228.04 GiB）</strong></td><td>4-bit 二补码打包；每个输出行一个 FP32 scale；ConvRot 对每 256 个输入列做归一化 Hadamard 变换；权重矩阵全量化，包括 36 层 MoE 的三维专家 bank</td></tr><tr><td>MAGI-2-W4A8-ConvRot</td><td><code>asym_w4a8_int8</code></td><td>274.98 GB（256.09 GiB）</td><td>4-bit 索引查 16 项 FP32 codebook；每 16 输入列一个 FP8 E4M3 scale；每行一个 INT8 通道 scale；按 8-bit 激活设计</td></tr><tr><td>MAGI-2-NVFP4</td><td><code>nvfp4</code></td><td>272.25 GB（253.55 GiB）</td><td>E2M1 4-bit；每 16 输入值一个 FP8 E4M3FN scale；每专家/矩阵一个 FP32 scale</td></tr><tr><td>MAGI-2-INT8-ConvRot</td><td>INT8 ConvRot</td><td>485.84 GB</td><td>8-bit 路线，支持 INT8 内核优化，磁盘占用明显更高</td></tr></tbody></table>\n<p><strong>INT4 的关键实现细节：</strong></p>\n<ul><li>每个<code>.weight</code>字节打包两个 signed 4-bit 整数，偶数列在低半字节；</li><li>每输出行一个 FP32 scale（<code>.weight_scale</code>）；</li><li>旋转为 ConvRot：对每 256 个输入列做归一化 Hadamard 变换，变换自逆；</li><li><code>.comfy_quant</code>中记录的格式为<code>convrot_w4a4</code>。</li></ul>\n<p><strong>需要分清的两点：</strong></p>\n<ol><li><strong>不是官方量化</strong>。官方只发布 BF16 权重；这些仓库标注为基于<code>sand-ai/MAGI-2</code>的 unofficial modification，并继承原许可。</li><li><strong>不是低比特计算</strong>。<code>ComfyUI-MAGI2Wrapper</code>在加载时按需解包权重，矩阵乘仍在 BF16 下执行。因此“int4”主要节省磁盘和 PCIe/内存占用，不直接带来 4-bit Tensor Core 加速。</li></ol>\n<p>另外，<code>colinb83/MAGI-2-preview-NVFP4</code>（71.8 GB）是 2026 年 8 月的<strong>114B MAGI-2 Preview</strong>，不是 482B base。它需要单张 96 GB GPU，整模型上卡、无部分 offload；540p 100 步约 32 分 47 秒，1080p 3+5 步约 18 分 31 秒。两者不要混用。</p>\n<p>来源：HF Mirror 页面<code> mesmertech/MAGI-2-INT4-Con…</code></p>",
+            "text": "MAGI-2 INT4 本地部署情报：482B 音视频 MoE 的社区 4-bit 路线、单卡实测与许可边界\n资料核对时间：2026-12-29\n口径说明： 本文只整理、交叉核对公开资料，未做独立复现。厂商/项目作者自测数据与媒体转述分别标注来源；不同来源的场景、提示词、硬件不一致时，不直接横向比较。\n摘要\nSand.ai 于 2026-12-28（UTC）开放 MAGI-2 base 权重与推理代码：482B 参数 MoE，约 27B 激活/token，单次生成带 44.1 kHz 立体声音频的视频，支持 540p / 720p、12.5 / 25 fps，16 步去噪。\n官方权重是 BF16，Transformer 约 965 GB ，官方要求 8 张约 240 GB 显存 GPU ；80 GB 或 141 GB 单卡无法装下。\n目前流传的“MAGI-2 INT4”不是官方发行，而是社区量化版本 mesmertech/MAGI-2-INT4-ConvRot （Transformer 磁盘 244.85 GB ），配套 ComfyUI-MAGI2Wrapper 从本地 NVMe 流式加载到单张 NVIDIA 显卡。\n社区 4-bit 权重的单卡路线本质是“SSD 流式权重 + BF16 矩阵乘”，不是 4-bit 原生计算。瓶颈在磁盘读取：一条 5.2 秒 480p 片段 16 步可读取约 3.87–3.89 TB 。\n单卡实测参考：RTX 4090 24 GB 跑 NVFP4 480p 5.2 秒约 21 分 13 秒 ；RTX 5090 约 29 分 44 秒 ；同一批 96 GB RTX PRO 6000 上 INT4 的 5 秒片段约 11–12 分钟 。\n海外开源社区已出现两条 ComfyUI 单卡路线： mesmerlord/ComfyUI-MAGI2Wrapper （INT4 / NVFP4 / W4A8 / INT8）与 alisson-anjos/MAGI-2-ComfyUI （W4A8）。有用户在 RTX 5090 D 32 GB + 128 GB RAM 上跑完 INT4 ConvRot 的 5 秒、10 秒、15 秒片段，端到端约 35 分 15 秒、40 分 15 秒、1 小时 11 分 58 秒 （含外部 2× 插帧与保存）。\n许可为 MAGI Model Community License v1.0 ：个人学习、非营利教学、学术研究和非营利开源项目免费；任何营利组织使用（包括内部评估）都需另行取得 Sand AI 书面许可；禁止用模型或产出训练/蒸馏其他模型。\n一、模型与官方开源情况\n项目\n规格\n发布\n2026-12-28 开放权重；weights 提交约 15:57 UTC\n架构\n40 层扩散 Transformer，hidden size 6144；第 2–37 层为 MoE，每头 256 专家、每 token 激活 8 个；首尾各 2 层 dense\n参数\n482B 总参数，约 27B 激活/token\n任务\nT2V（文生视频）、I2V（首帧图生视频）、R2V（参考图/视频/音频）\n输出\n540p 或 720p，12.5 或 25 fps，44.1 kHz 立体声；默认 10 秒，说明覆盖最长 30 秒；无独立超分/插帧阶段\n采样\n16 步 Euler，无 CFG\n官方权重\nBF16，41 个分片，约 965 GB\n配套组件\nQwen3.5-27B 文本编码器约 56 GB；MAGI-2-TurboVAED 约 0.4 GB；Wan2.2-TI2V-5B VAE 约 2.8 GB；EAR_VAE 约 0.6 GB；合计约 1.03 TB\n官方硬件要求\n8 张约 240 GB 显存 GPU；每卡约装 146 GB Transformer，峰值约 195 GB；30 秒 720p 场景可达约 233 GB\n兼容性说明\n官方明确 80 GB 与 141 GB 显卡装不下权重；B300（288 GB）可容纳\n开源首日，vLLM、SGLang、LightX2V 等框架以及多家芯片/云厂商宣布适配或即将适配，覆盖 NVIDIA、AMD、Intel XPU、华为昇腾、摩尔线程 MUSA 等路线。公开实测数据目前以 NVIDIA 为主。\n来源：Hugging Face sand-ai/MAGI-2 模型卡、GitHub SandAI-org/MAGI-2 、Sulat 报道、TSN 报道、i10X 报道。\n二、“MAGI-2 INT4”到底是什么\n2.1 社区量化版本对照\nmesmertech 发布了四个针对 MAGI-2 base 的社区量化仓库，均为非官方修改版，Transformer 大小不含文本编码器和解码器：\n仓库\n量化格式\nTransformer 磁盘体积\n说明\nMAGI-2-INT4-ConvRot\nconvrot_w4a4\n244.85 GB（228.04 GiB）\n4-bit 二补码打包；每个输出行一个 FP32 scale；ConvRot 对每 256 个输入列做归一化 Hadamard 变换；权重矩阵全量化，包括 36 层 MoE 的三维专家 bank\nMAGI-2-W4A8-ConvRot\nasym_w4a8_int8\n274.98 GB（256.09 GiB）\n4-bit 索引查 16 项 FP32 codebook；每 16 输入列一个 FP8 E4M3 scale；每行一个 INT8 通道 scale；按 8-bit 激活设计\nMAGI-2-NVFP4\nnvfp4\n272.25 GB（253.55 GiB）\nE2M1 4-bit；每 16 输入值一个 FP8 E4M3FN scale；每专家/矩阵一个 FP32 scale\nMAGI-2-INT8-ConvRot\nINT8 ConvRot\n485.84 GB\n8-bit 路线，支持 INT8 内核优化，磁盘占用明显更高\nINT4 的关键实现细节：\n每个 .weight 字节打包两个 signed 4-bit 整数，偶数列在低半字节；\n每输出行一个 FP32 scale（ .weight_scale ）；\n旋转为 ConvRot：对每 256 个输入列做归一化 Hadamard 变换，变换自逆；\n.comfy_quant 中记录的格式为 convrot_w4a4 。\n需要分清的两点：\n不是官方量化 。官方只发布 BF16 权重；这些仓库标注为基于 sand-ai/MAGI-2 的 unofficial modification，并继承原许可。\n不是低比特计算 。 ComfyUI-MAGI2Wrapper 在加载时按需解包权重，矩阵乘仍在 BF16 下执行。因此“int4”主要节省磁盘和 PCIe/内存占用，不直接带来 4-bit Tensor Core 加速。\n另外， colinb83/MAGI-2-preview-NVFP4 （71.8 GB）是 2026 年 8 月的 114B MAGI-2 Preview ，不是 482B base。它需要单张 96 GB GPU，整模型上卡、无部分 offload；540p 100 步约 32 分 47 秒，1080p 3+5 步约 18 分 31 秒。两者不要混用。\n来源：HF Mirror 页面 mesmertech/MAGI-2-INT4-Con…",
+            "lead": "MAGI-2 INT4 本地部署情报：482B 音视频 MoE 的社区 4-bit 路线、单卡实测与许可边界\n资料核对时间：2026-12-29\n口径说明： 本文只整理、交叉核对公开资料，未做独立复现。厂商/项目作者自测数据与媒体转述分别标注来源；不同来源的场景、提示词、硬件不一致时，不直接横向比较。\n摘要\nSand.ai 于 2026-12-28（UTC）开放 MAGI-2 base 权重与推理代码：482B 参数 MoE，约 27B 激活/token，单次生成带 44.1 kHz 立体声音频的视频，支持 540p / 720p、12.5 / 25 fps，16 步去噪。\n官方权重是 BF16，Transformer 约 965 GB ，官方要求 8 张约 240 GB 显存 GPU ；80 GB 或 141 GB 单卡无法装下。\n目前流传的“MAGI-2 INT4”不是官方发行，而是社区量化版本 mesmertech/MAGI-2-INT4-ConvRot （Transformer 磁盘 244.85 ",
+            "chars": 15995,
+            "shown": 3201,
+            "truncated": true
+          },
+          "quality": 9,
+          "score": 25.25,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 8,
+          "slug": "7df0d5be644e",
+          "action": 11,
+          "rank": 26.6,
+          "tags": [
+            "local",
+            "generate",
+            "free",
+            "lowspec"
+          ]
+        },
+        {
+          "sourceId": "lcz-media",
+          "sourceName": "抡锤者 AI 音视频画图",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "apps",
+          "categories": [],
           "author": "kenx00",
           "id": "4248",
           "title": "【分享】本地 Qwen4-35B-A3B + Blender：AI Agent 从一张参考图到工业风 Loft 的 Cycles 渲染全流程",
@@ -948,6 +1186,51 @@
             "local",
             "agent",
             "generate"
+          ]
+        },
+        {
+          "sourceId": "github-trending",
+          "sourceName": "GitHub 新晋 AI 项目",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "oss",
+          "categories": [
+            "ampere",
+            "cuda",
+            "gguf",
+            "inference",
+            "llm"
+          ],
+          "author": "alesha-pro",
+          "id": "1512269399",
+          "title": "alesha-pro/Tundra",
+          "url": "https://github.com/alesha-pro/Tundra",
+          "published": "2026-12-26T08:00:49.000Z",
+          "summary": "Ampere-first LLM inference engine. Why Tundra · Install · Models · Hardware · Benchmarks · Build",
+          "metrics": {
+            "stars": 322
+          },
+          "content": {
+            "html": "<p>&lt;p align=\"center\"&gt; &lt;picture&gt; &lt;source media=\"(prefers-color-scheme: dark)\" srcset=\"downstream/brand/assets/tundra-wordmark-dark.svg\"&gt; &lt;img src=\"downstream/brand/assets/tundra-wordmark-light.svg\" width=\"420\" alt=\"Tundra\"&gt; &lt;/picture&gt; &lt;/p&gt; &lt;h3 align=\"center\"&gt;Ampere-first LLM inference engine.&lt;/h3&gt; &lt;p align=\"center\"&gt;&lt;a href=\"#why-tundra\"&gt;Why Tundra&lt;/a&gt; · &lt;a href=\"#install\"&gt;Install&lt;/a&gt; · &lt;a href=\"#models\"&gt;Models&lt;/a&gt; · &lt;a href=\"#hardware\"&gt;Hardware&lt;/a&gt; · &lt;a href=\"downstream/docs/BENCHMARKS.md\"&gt;Benchmarks&lt;/a&gt; · &lt;a href=\"downstream/docs/BUILDING.md\"&gt;Build&lt;/a&gt;&lt;/p&gt; &lt;p align=\"center\"&gt; &lt;img src=\"https://img.shields.io/badge/NVIDIA_Ampere-sm__86_%2F_sm__80-0369A1?labelColor=0F172A\" alt=\"NVIDIA Ampere sm_86 / sm_80\"&gt; &lt;img src=\"https://img.shields.io/badge/CUDA-12.8-0284C7?labelColor=0F172A\" alt=\"CUDA 12.8\"&gt; &lt;img src=\"https://img.shields.io/badge/Linux_%26_Windows-x86__64-0369A1?labelColor=0F172A\" alt=\"Linux and Windows x86_64\"&gt; &lt;a href=\"https://github.com/alesha-pro/Tundra/releases/tag/v0.2.0\"&gt;&lt;img src=\"https://img.shields.io/badge/version-v0.2.0-0284C7?labelColor=0F172A\" alt=\"v0.2.0\"&gt;&lt;/a&gt; &lt;a href=\"LICENSE\"&gt;&lt;img src=\"https://img.shields.io/badge/License-MIT-0369A1?labelColor=0F172A\" alt=\"MIT License\"&gt;&lt;/a&gt; &lt;/p&gt;</p>\n<p><strong>Run fast local models on the NVIDIA Ampere GPUs you already own, on Linux and Windows.</strong>Load standard GGUF weights on GeForce RTX 30 series, RTX A6000 or A100, open the built-in web chat or connect any OpenAI-compatible app, and scale across one, two or four cards.</p>\n<h4>Why Tundra</h4>\n<ul><li><strong>Tuned natively for Ampere.</strong>CUDA 12.8 kernels target<code>sm_86</code>and<code>sm_80</code>, with zero spills across 353 profiled RTX 3090 kernels. One RTX 3090 reached<strong>420–455 tok/s</strong>on Muse-Glimmer 1.5 30B and<strong>359 tok/s</strong>on Qwen4-35B-A3B for code, and<strong>151–158 tok/s</strong>on Inkling 2 Mini for prose. With native tensor parallelism, Hy4.1-Flash reached<strong>188 tok/s</strong>on 4× RTX 3090. [See the runs](downstream/docs/BENCHMARKS.md).</li><li><strong>Run models larger than your VRAM.</strong>Keep frequently used experts on the GPU and stream the rest from system RAM (<code>--offload ram</code>) or NVMe (<code>--offload nvme</code>). Split layers across cards with<code>--tp 2</code>or<code>--tp 4</code>.</li><li><strong>Chat or build an app.</strong>Switch between Arctic Light and Polar Night in the WebUI, or connect through the OpenAI- and Anthropic-compatible<code>/v1</code>API. Vision, prompt caching, tool calling and thinking are on by default for supported models. Steer responses with<code>--cvec</code>.</li><li><strong>Prebuilt for Linux and Windows.</strong>Prepare local profiles with the included tools. The Windows ZIP includes the CUDA 12.8 runtime. Both packages are MIT licensed.</li></ul>\n<h4>Install</h4>\n<p>Start with a current NVIDIA driver and Python 3.10+ on an<code>sm_86</code>card. For A100, [build for sm_80](downstream/docs/BUILDING.md).</p>\n<h4>Linux x86_64</h4>\n<p>Ubuntu 22.04+ or equivalent, glibc 2.34+ and CUDA 12.8 runtime libraries.</p>\n<pre><code>curl -fLO https://github.com/alesha-pro/Tundra/releases/download/v0.2.0/tundra-0.2.0-linux-x86_64-cuda12.8.tar.gz\nmkdir tundra &amp;&amp; tar -xzf tundra-0.2.0-linux-x86_64-cuda12.8.tar.gz -C tundra &amp;&amp; cd tundra\npython3 -m venv .venv &amp;&amp; . .venv/bin/activate &amp;&amp; python -m pip install -r requirements.txt huggingface_hub &amp;&amp; bin/tundra --version</code></pre>\n<h4>Windows 10/11 x64</h4>\n<p>Run in Command Prompt (<code>cmd.exe</code>) with Python on your PATH.</p>\n<pre><code>curl.exe -fLO https://github.com/alesha-pro/Tundra/releases/download/v0.2.0/tundra-0.2.0-windows-x86_64-cuda12.8.zip\nmkdir tundra &amp;&amp; tar.exe -xf tundra-0.2.0-windows-x86_64-cuda12.8.zip -C tundra &amp;&amp; cd tundra\npython -m venv .venv &amp;&amp; call .venv\\Scripts\\activate.bat &amp;&amp; python -m pip install -r requirements.txt huggingface_hub &amp;&amp; bin\\tundra.cmd --version</code></pre>\n<p>Choose a model below. Once it starts, open<strong>http://127.0.0.1:8080/</strong>or point your client at<code>http://127.0.0.1:8080/v1</code>.</p>\n<h4>Models</h4>\n<p>Run the download and setup once. Choose<strong>standard</strong>(first serve line) or<strong>abliteration / uncensored</strong>(second line with<code>--cvec</code>, where available).</p>\n<p>Restart without the vector to turn steering off. On Windows use<code>bin\\tundra.cmd</code>in place of<code>bin/tundra</code>. [Setup and options](downstream/docs/BUILDING.md#model-profiles).</p>\n<p>&lt;details&gt;&lt;summary&gt;&lt;img src=\"docs/medi…</p>",
+            "text": "Ampere-first LLM inference engine.\nWhy Tundra · Install · Models · Hardware · Benchmarks · Build\nRun fast local models on the NVIDIA Ampere GPUs you already own, on Linux and Windows. Load standard GGUF weights on GeForce RTX 30 series, RTX A6000 or A100, open the built-in web chat or connect any OpenAI-compatible app, and scale across one, two or four cards.\nWhy Tundra\nTuned natively for Ampere. CUDA 12.8 kernels target sm_86 and sm_80 , with zero spills across 353 profiled RTX 3090 kernels. One RTX 3090 reached 420–455 tok/s on Muse-Glimmer 1.5 30B and 359 tok/s on Qwen4-35B-A3B for code, and 151–158 tok/s on Inkling 2 Mini for prose. With native tensor parallelism, Hy4.1-Flash reached 188 tok/s on 4× RTX 3090. [See the runs](downstream/docs/BENCHMARKS.md).\nRun models larger than your VRAM. Keep frequently used experts on the GPU and stream the rest from system RAM ( --offload ram ) or NVMe ( --offload nvme ). Split layers across cards with --tp 2 or --tp 4 .\nChat or build an app. Switch between Arctic Light and Polar Night in the WebUI, or connect through the OpenAI- and Anthropic-compatible /v1 API. Vision, prompt caching, tool calling and thinking are on by default for supported models. Steer responses with --cvec .\nPrebuilt for Linux and Windows. Prepare local profiles with the included tools. The Windows ZIP includes the CUDA 12.8 runtime. Both packages are MIT licensed.\nInstall\nStart with a current NVIDIA driver and Python 3.10+ on an sm_86 card. For A100, [build for sm_80](downstream/docs/BUILDING.md).\nLinux x86_64\nUbuntu 22.04+ or equivalent, glibc 2.34+ and CUDA 12.8 runtime libraries.\ncurl -fLO https://github.com/alesha-pro/Tundra/releases/download/v0.2.0/tundra-0.2.0-linux-x86_64-cuda12.8.tar.gz\nmkdir tundra && tar -xzf tundra-0.2.0-linux-x86_64-cuda12.8.tar.gz -C tundra && cd tundra\npython3 -m venv .venv && . .venv/bin/activate && python -m pip install -r requirements.txt huggingface_hub && bin/tundra --version\nWindows 10/11 x64\nRun in Command Prompt ( cmd.exe ) with Python on your PATH.\ncurl.exe -fLO https://github.com/alesha-pro/Tundra/releases/download/v0.2.0/tundra-0.2.0-windows-x86_64-cuda12.8.zip\nmkdir tundra && tar.exe -xf tundra-0.2.0-windows-x86_64-cuda12.8.zip -C tundra && cd tundra\npython -m venv .venv && call .venv\\Scripts\\activate.bat && python -m pip install -r requirements.txt huggingface_hub && bin\\tundra.cmd --version\nChoose a model below. Once it starts, open http://127.0.0.1:8080/ or point your client at http://127.0.0.1:8080/v1 .\nModels\nRun the download and setup once. Choose standard (first serve line) or abliteration / uncensored (second line with --cvec , where available).\nRestart without the vector to turn steering off. On Windows use bin\\tundra.cmd in place of bin/tundra . [Setup and options](downstream/docs/BUILDING.md#model-profiles).",
+            "lead": "Ampere-first LLM inference engine.\nWhy Tundra · Install · Models · Hardware · Benchmarks · Build",
+            "chars": 10681,
+            "shown": 4001,
+            "truncated": true
+          },
+          "quality": 11,
+          "score": 20.3,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 5,
+          "slug": "7f97a2e694a3",
+          "action": 6,
+          "rank": 20.6,
+          "tags": [
+            "local",
+            "lowspec",
+            "benchmark"
           ]
         },
         {
@@ -990,6 +1273,114 @@
             "hardware",
             "local",
             "benchmark"
+          ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "github-actions[bot]",
+          "id": "501633374",
+          "title": "llama.cpp b13791 发布",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13791",
+          "published": "2026-12-28T23:52:06.000Z",
+          "summary": "kv-cache : keep all SWA cells with --swa-full for slot save/restore (#34469) With --swa-full the SWA cache is full-size, but find_slot still recycles cells outside the window and state_write skips them, so a restored slot that diverges deeper than the window is fully re-processed. Add swa_keep_all, set by llama_kv_cac…",
+          "content": {
+            "html": "<p>&lt;details open&gt;</p>\n<p>kv-cache : keep all SWA cells with --swa-full for slot save/restore (#34469)</p>\n<p>With --swa-full the SWA cache is full-size, but find_slot still recycles cells outside the window and state_write skips them, so a restored slot that diverges deeper than the window is fully re-processed. Add swa_keep_all, set by llama_kv_cache_iswa when swa_full is on, and check it in both recycling paths of find_slot and in state_write. The attention mask is unchanged.</p>\n<p>Add a server test: with --swa-full and a 64-token window, a restored slot reuses a prefix that ends outside the window.</p>\n<p>Assisted-by: Claude Code</p>\n<p>&lt;/details&gt;</p>\n<p><strong>Website:</strong></p>\n<ul><li>&lt;https://llama.app&gt;</li></ul>\n<p><strong>Attestations:</strong></p>\n<ul><li>&lt;https://github.com/ggml-org/llama.cpp/attestations/88109611&gt;</li></ul>\n<p><strong>macOS/iOS:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-macos-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">macOS Apple Silicon (arm64)</a></li><li>macOS Apple Silicon (arm64, KleidiAI enabled)<a href=\"https://github.com/ggml-org/llama.cpp/pull/23780\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-xcframework.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">iOS XCFramework</a></li></ul>\n<p><strong>Linux:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 24.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-26.04-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-zdnn-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (zDNN)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-vulkan-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-vulkan-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/cudart-llama-b13791-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.8 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/cudart-llama-b13791-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/cudart-llama-b13791-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li>Ubuntu x64 (ROCm 10.0)<a href=\"https://github.com/ggml-org/llama.cpp/pull/35094\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-openvino-2026.5.1-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-sycl-fp32-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP32)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-ubuntu-sycl-fp16-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP16)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-linux-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Android:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-android-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-android-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Windows:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-cpu-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-cpu-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-opencl-adreno-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (OpenCL Adreno)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/cudart-llama-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.4 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/cudart-llama-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/cudart-llama-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-vulkan-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-vulkan-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (Vulkan + OpenCL Adreno)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-openvino-2026.5.1-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-sycl-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (SYCL)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-bin-win-rocm-10.0-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (ROCm 10.0)</a></li></ul>\n<p><strong>openEuler:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/pull/23705\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li>openEuler x86 (310p)</li><li>openEuler x86 (910b, ACL Graph)</li><li>openEuler aarch64 (310p)</li><li>openEuler aarch64 (910b, ACL Graph)</li></ul>\n<p><strong>UI:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13791/llama-b13791-ui.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">UI</a></li></ul>",
+            "text": "kv-cache : keep all SWA cells with --swa-full for slot save/restore (#34469)\nWith --swa-full the SWA cache is full-size, but find_slot still recycles cells outside the window and state_write skips them, so a restored slot that diverges deeper than the window is fully re-processed. Add swa_keep_all, set by llama_kv_cache_iswa when swa_full is on, and check it in both recycling paths of find_slot and in state_write. The attention mask is unchanged.\nAdd a server test: with --swa-full and a 64-token window, a restored slot reuses a prefix that ends outside the window.\nAssisted-by: Claude Code\nWebsite:\nAttestations:\nmacOS/iOS:\nmacOS Apple Silicon (arm64)\nmacOS Apple Silicon (arm64, KleidiAI enabled) DISABLED\niOS XCFramework\nLinux:\nUbuntu x64 (CPU)\nUbuntu arm64 (CPU)\nUbuntu 24.04 s390x (CPU)\nUbuntu 26.04 s390x (CPU)\nUbuntu 26.04 s390x (zDNN)\nUbuntu x64 (Vulkan)\nUbuntu arm64 (Vulkan)\nUbuntu x64 (CUDA 12) - CUDA 12.8 libraries\nUbuntu x64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu arm64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu x64 (ROCm 10.0) DISABLED\nUbuntu x64 (OpenVINO)\nUbuntu x64 (SYCL FP32)\nUbuntu x64 (SYCL FP16)\nLinux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nAndroid:\nAndroid arm64 (CPU)\nAndroid arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nWindows:\nWindows x64 (CPU)\nWindows arm64 (CPU)\nWindows arm64 (OpenCL Adreno)\nWindows x64 (CUDA 12) - CUDA 12.4 DLLs\nWindows x64 (CUDA 13) - CUDA 13.5 DLLs\nWindows arm64 (CUDA 13) - CUDA 13.5 DLLs\nWindows x64 (Vulkan)\nWindows arm64 (Vulkan + OpenCL Adreno)\nWindows x64 (OpenVINO)\nWindows x64 (SYCL)\nWindows x64 (ROCm 10.0)\nopenEuler:\nDISABLED\nopenEuler x86 (310p)\nopenEuler x86 (910b, ACL Graph)\nopenEuler aarch64 (310p)\nopenEuler aarch64 (910b, ACL Graph)\nUI:\nUI",
+            "lead": "kv-cache : keep all SWA cells with --swa-full for slot save/restore (#34469)\nWith --swa-full the SWA cache is full-size, but find_slot still recycles cells outside the window and state_write skips them, so a restored slot that diverges deeper than the window is fully re-processed. Add swa_keep_all, set by llama_kv_cache_iswa when swa_full is on, and check it in both recycling paths of find_slot and in state_write. The attention mask is unchanged.",
+            "chars": 1922,
+            "shown": 1922,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 20.82,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 1,
+          "slug": "867163f91cb8",
+          "action": 4,
+          "rank": 14.4,
+          "tags": [
+            "local",
+            "tutorial",
+            "agent"
+          ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "github-actions[bot]",
+          "id": "501615989",
+          "title": "llama.cpp b13789 发布",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13789",
+          "published": "2026-12-28T23:31:17.000Z",
+          "summary": "llama : do not re-apply the RoPE magnitude factor on K-shift (#36012) The cached K already carries attn_factor (and the YaRN mscale) from its first RoPE. build_rope_shift passed the same attn_factor/ext_factor again, so every shift scaled the kept keys once more (mscale^(N+1) after N shifts). Pass a factor that makes…",
+          "content": {
+            "html": "<p>&lt;details open&gt;</p>\n<p>llama : do not re-apply the RoPE magnitude factor on K-shift (#36012)</p>\n<p>The cached K already carries attn_factor (and the YaRN mscale) from its first RoPE. build_rope_shift passed the same attn_factor/ext_factor again, so every shift scaled the kept keys once more (mscale^(N+1) after N shifts). Pass a factor that makes the shift a pure rotation instead.</p>\n<p>The --kv-shift test now also runs with YaRN and sets rope.scaling.attn_factor, which fails 242/246 cases without the fix.</p>\n<p>Fixes #35930</p>\n<p>Assisted-by: Claude Opus 5.5</p>\n<p>&lt;/details&gt;</p>\n<p><strong>Website:</strong></p>\n<ul><li>&lt;https://llama.app&gt;</li></ul>\n<p><strong>Attestations:</strong></p>\n<ul><li>&lt;https://github.com/ggml-org/llama.cpp/attestations/88103706&gt;</li></ul>\n<p><strong>macOS/iOS:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-macos-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">macOS Apple Silicon (arm64)</a></li><li>macOS Apple Silicon (arm64, KleidiAI enabled)<a href=\"https://github.com/ggml-org/llama.cpp/pull/23780\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-xcframework.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">iOS XCFramework</a></li></ul>\n<p><strong>Linux:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-ubuntu-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-ubuntu-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-ubuntu-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 24.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-ubuntu-26.04-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-ubuntu-zdnn-s390x.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu 26.04 s390x (zDNN)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-ubuntu-vulkan-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-ubuntu-vulkan-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/cudart-llama-b13789-bin-ubuntu-cuda-12.8-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.8 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/cudart-llama-b13789-bin-ubuntu-cuda-13.5-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/cudart-llama-b13789-bin-ubuntu-cuda-13.5-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 libraries</a></li><li>Ubuntu x64 (ROCm 10.0)<a href=\"https://github.com/ggml-org/llama.cpp/pull/35094\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-ubuntu-openvino-2026.5.1-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-ubuntu-sycl-fp32-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP32)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-ubuntu-sycl-fp16-x64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ubuntu x64 (SYCL FP16)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-linux-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Android:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-android-arm64.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-android-arm64-snapdragon.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">setup guide</a></li></ul>\n<p><strong>Windows:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-win-cpu-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-win-cpu-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CPU)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-win-opencl-adreno-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (OpenCL Adreno)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 12)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/cudart-llama-bin-win-cuda-12.4-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 12.4 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/cudart-llama-bin-win-cuda-13.5-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (CUDA 13)</a>-<a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/cudart-llama-bin-win-cuda-13.5-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">CUDA 13.5 DLLs</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-win-vulkan-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (Vulkan)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-win-vulkan-arm64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows arm64 (Vulkan + OpenCL Adreno)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-win-openvino-2026.5.1-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (OpenVINO)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-win-sycl-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (SYCL)</a></li><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-bin-win-rocm-10.0-x64.zip\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Windows x64 (ROCm 10.0)</a></li></ul>\n<p><strong>openEuler:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/pull/23705\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">DISABLED</a></li><li>openEuler x86 (310p)</li><li>openEuler x86 (910b, ACL Graph)</li><li>openEuler aarch64 (310p)</li><li>openEuler aarch64 (910b, ACL Graph)</li></ul>\n<p><strong>UI:</strong></p>\n<ul><li><a href=\"https://github.com/ggml-org/llama.cpp/releases/download/b13789/llama-b13789-ui.tar.gz\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">UI</a></li></ul>",
+            "text": "llama : do not re-apply the RoPE magnitude factor on K-shift (#36012)\nThe cached K already carries attn_factor (and the YaRN mscale) from its first RoPE. build_rope_shift passed the same attn_factor/ext_factor again, so every shift scaled the kept keys once more (mscale^(N+1) after N shifts). Pass a factor that makes the shift a pure rotation instead.\nThe --kv-shift test now also runs with YaRN and sets rope.scaling.attn_factor, which fails 242/246 cases without the fix.\nFixes #35930\nAssisted-by: Claude Opus 5.5\nWebsite:\nAttestations:\nmacOS/iOS:\nmacOS Apple Silicon (arm64)\nmacOS Apple Silicon (arm64, KleidiAI enabled) DISABLED\niOS XCFramework\nLinux:\nUbuntu x64 (CPU)\nUbuntu arm64 (CPU)\nUbuntu 24.04 s390x (CPU)\nUbuntu 26.04 s390x (CPU)\nUbuntu 26.04 s390x (zDNN)\nUbuntu x64 (Vulkan)\nUbuntu arm64 (Vulkan)\nUbuntu x64 (CUDA 12) - CUDA 12.8 libraries\nUbuntu x64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu arm64 (CUDA 13) - CUDA 13.5 libraries\nUbuntu x64 (ROCm 10.0) DISABLED\nUbuntu x64 (OpenVINO)\nUbuntu x64 (SYCL FP32)\nUbuntu x64 (SYCL FP16)\nLinux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nAndroid:\nAndroid arm64 (CPU)\nAndroid arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide\nWindows:\nWindows x64 (CPU)\nWindows arm64 (CPU)\nWindows arm64 (OpenCL Adreno)\nWindows x64 (CUDA 12) - CUDA 12.4 DLLs\nWindows x64 (CUDA 13) - CUDA 13.5 DLLs\nWindows arm64 (CUDA 13) - CUDA 13.5 DLLs\nWindows x64 (Vulkan)\nWindows arm64 (Vulkan + OpenCL Adreno)\nWindows x64 (OpenVINO)\nWindows x64 (SYCL)\nWindows x64 (ROCm 10.0)\nopenEuler:\nDISABLED\nopenEuler x86 (310p)\nopenEuler x86 (910b, ACL Graph)\nopenEuler aarch64 (310p)\nopenEuler aarch64 (910b, ACL Graph)\nUI:\nUI",
+            "lead": "llama : do not re-apply the RoPE magnitude factor on K-shift (#36012)\nThe cached K already carries attn_factor (and the YaRN mscale) from its first RoPE. build_rope_shift passed the same attn_factor/ext_factor again, so every shift scaled the kept keys once more (mscale^(N+1) after N shifts). Pass a factor that makes the shift a pure rotation instead.\nThe --kv-shift test now also runs with YaRN and sets rope.scaling.attn_factor, which fails 242/246 cases w",
+            "chars": 1845,
+            "shown": 1845,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 20.79,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 1,
+          "slug": "ca543c4c51f4",
+          "action": 4,
+          "rank": 14.4,
+          "tags": [
+            "local",
+            "tutorial"
+          ]
+        },
+        {
+          "sourceId": "arxiv-ecosystem",
+          "sourceName": "arXiv 检索（推理引擎与量化）",
+          "title": "PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression",
+          "url": "https://arxiv.org/abs/2612.42842v1",
+          "id": "http://arxiv.org/abs/2612.42842v1",
+          "published": "2026-12-26T14:32:00.000Z",
+          "summary": "Key-value (KV) caches dominate memory capacity and bandwidth during long-context LLM decoding. On real WikiText-2 prose, we identify an extreme static channel bias in Layer 0 keys of both Qwen/Qwen2.5-1.5B (99.95% DC mean energy vs 53.04% median) and Qwen/Qwen2.5-7B-Instruct (99.78% in NF4 and native BF16 vs 47.63% me…",
+          "content": {
+            "html": "Key-value (KV) caches dominate memory capacity and bandwidth during long-context LLM decoding. On real WikiText-2 prose, we identify an extreme static channel bias in Layer 0 keys of both Qwen/Qwen2.5-1.5B (99.95% DC mean energy vs 53.04% median) and Qwen/Qwen2.5-7B-Instruct (99.78% in NF4 and native BF16 vs 47.63% median), and prove that subtracting the per-channel mean mu_K before orthogonal rotation reduces expected rotated key MSE by (1-f_DC)^-1 (450x-2,000x at Layer 0). We present PinForge-QuasiQuant, a strictly byte-packed, zero-training KV-cache codec pairing prompt-local FP16 mu_K subtraction (2 B/head/ch, half of KIVI's 4 B metadata), two-round staggered FWHT, Panter-Dite Gaussian Lloyd-Max quantization, and per-token FP16 MMSE scaling, accelerated by PyTorch MPS/CUDA, single-launch K-tiled Triton CUDA, and fused Apple MLX Metal kernels inside drop-in PinForgeKVCache(transformers.Cache). On live NVIDIA A100-SXM4-40GB with full native BF16 Qwen2.5-7B-Instruct weights, fused Triton CUDA achieves bit-exact packed parity across FP16/BF16 and processes 16,384 tok x 28 layers in 22.90 ms at 4-bit (4.48x vs PyTorch CUDA) and 24.10 ms at 2-bit (1.96x). Live native-BF16 PinForgeKVCache scales from 4K to 16,384 tokens, shrinking KV bytes from 899.45 MB to 233.17 MB (4-bit, 3.86x) and 120.96 MB (2-bit, 7.44x, saving 776.1 MB peak VRAM at 86.1% BF16 speed) with 5/5 (100%) live Passkey NIAH at 4K and 8K. On 8K native-BF16 WikiText-2, PinForge beats NeurIPS 2024 KVQuant-1%-Sparse at both bit widths using 8.5%-15.3% less RAM (4-bit KL -46.6%, p=1.21e-5; 2-bit PPL 3.72 vs 3.77) and cuts PolarQuant* KL by -52.9% (p=5.38e-17). We also report Tesla T4 7B (6.70x Triton), Apple MLX (101.4x, 75.0% vs 68.8% 2-bit RULER), 36/36 vector wins, a 0.908 ms live 16x index over 28,187 vectors, honest caveats, and six Ed25519 + RFC 6962 Merkle receipts.",
+            "text": "Key-value (KV) caches dominate memory capacity and bandwidth during long-context LLM decoding. On real WikiText-2 prose, we identify an extreme static channel bias in Layer 0 keys of both Qwen/Qwen2.5-1.5B (99.95% DC mean energy vs 53.04% median) and Qwen/Qwen2.5-7B-Instruct (99.78% in NF4 and native BF16 vs 47.63% median), and prove that subtracting the per-channel mean mu_K before orthogonal rotation reduces expected rotated key MSE by (1-f_DC)^-1 (450x-2,000x at Layer 0). We present PinForge-QuasiQuant, a strictly byte-packed, zero-training KV-cache codec pairing prompt-local FP16 mu_K subtraction (2 B/head/ch, half of KIVI's 4 B metadata), two-round staggered FWHT, Panter-Dite Gaussian Lloyd-Max quantization, and per-token FP16 MMSE scaling, accelerated by PyTorch MPS/CUDA, single-launch K-tiled Triton CUDA, and fused Apple MLX Metal kernels inside drop-in PinForgeKVCache(transformers.Cache). On live NVIDIA A100-SXM4-40GB with full native BF16 Qwen2.5-7B-Instruct weights, fused Triton CUDA achieves bit-exact packed parity across FP16/BF16 and processes 16,384 tok x 28 layers in 22.90 ms at 4-bit (4.48x vs PyTorch CUDA) and 24.10 ms at 2-bit (1.96x). Live native-BF16 PinForgeKVCache scales from 4K to 16,384 tokens, shrinking KV bytes from 899.45 MB to 233.17 MB (4-bit, 3.86x) and 120.96 MB (2-bit, 7.44x, saving 776.1 MB peak VRAM at 86.1% BF16 speed) with 5/5 (100%) live Passkey NIAH at 4K and 8K. On 8K native-BF16 WikiText-2, PinForge beats NeurIPS 2024 KVQuant-1%-Sparse at both bit widths using 8.5%-15.3% less RAM (4-bit KL -46.6%, p=1.21e-5; 2-bit PPL 3.72 vs 3.77) and cuts PolarQuant* KL by -52.9% (p=5.38e-17). We also report Tesla T4 7B (6.70x Triton), Apple MLX (101.4x, 75.0% vs 68.8% 2-bit RULER), 36/36 vector wins, a 0.908 ms live 16x index over 28,187 vectors, honest caveats, and six Ed25519 + RFC 6962 Merkle receipts.",
+            "lead": "Key-value (KV) caches dominate memory capacity and bandwidth during long-context LLM decoding. On real WikiText-2 prose, we identify an extreme static channel bias in Layer 0 keys of both Qwen/Qwen2.5-1.5B (99.95% DC mean energy vs 53.04% median) and Qwen/Qwen2.5-7B-Instruct (99.78% in NF4 and native BF16 vs 47.63% median), and prove that subtracting the per-channel mean mu_K before orthogonal rotation reduces expected rotated key MSE by (1-f_DC)^-1 (450x-",
+            "chars": 1862,
+            "shown": 1862,
+            "truncated": false
+          },
+          "categories": [
+            "cs.LG"
+          ],
+          "author": "Dico Angelo",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": false,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 9.85,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 2,
+          "slug": "4f769a7e8e80",
+          "action": 3,
+          "rank": 10.8,
+          "tags": [
+            "lowspec"
           ]
         }
       ]
@@ -1087,6 +1478,51 @@
           ]
         },
         {
+          "sourceId": "lcz-llm",
+          "sourceName": "抡锤者 模型部署讨论",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [
+            "hunyuan",
+            "ddr3"
+          ],
+          "author": "Robert Yu",
+          "id": "4267",
+          "title": "Tencent Hy4.1-Flash（IQ2_AH）在 RTX 4080 SUPER 32 GB + 128 GB DDR3 的 Ubuntu 上跑 Strata：解碼 21–29 tok/s，長對話解碼是 DeepSeek-V4.1-Flash 的 2 倍；但要繞過 3 個引擎相容性問題，且回覆超過 512 token 後多輪快取會失效",
+          "url": "https://lcz.me/topic/4267",
+          "published": "2026-12-28T22:15:00.842Z",
+          "summary": "RTX 4080 SUPER 32 GB + Xeon E5-2696 v4 + 128 GB DDR3-1866 + NVMe，Ubuntu 26.04，Strata hy4 引擎 0.1.95，與 DeepSeek 篇同一台機器、同一套測試腳本 這篇接續〈DeepSeek-V4.1-Flash-1214 同一台機器改跑 Ubuntu 重測〉（ https://lcz.me/topic/4217 二樓），換成騰訊 Hy4.1-Flash 的官方 IQ2_AH 量化（AngelSlim/Hy4.1-flash-GGUF），測試項目和腳本都沿用 DeepSeek 那篇（第 3 節），方便直接比較。 所有數字都來自本機實測，測試日期：…",
+          "metrics": {
+            "points": 1,
+            "comments": 2,
+            "views": 135
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p><strong>RTX 4080 SUPER 32 GB + Xeon E5-2696 v4 + 128 GB DDR3-1866 + NVMe，Ubuntu 26.04，Strata hy4 引擎 0.1.95，與 DeepSeek 篇同一台機器、同一套測試腳本</strong></p>\n<p>這篇接續〈DeepSeek-V4.1-Flash-1214 同一台機器改跑 Ubuntu 重測〉（<a href=\"https://lcz.me/topic/4217\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://lcz.me/topic/4217</a>二樓），換成騰訊 Hy4.1-Flash 的官方 IQ2_AH 量化（AngelSlim/Hy4.1-flash-GGUF），測試項目和腳本都沿用 DeepSeek 那篇（第 3 節），方便直接比較。</p>\n<p>所有數字都來自本機實測，測試日期：2026-12-29。</p>\n<hr><h3>0. 結論先說</h3>\n<ul><li><strong>解碼比 DeepSeek-V4.1-Flash（IQ2_XXS）快。</strong><ul><li>256 token 短回答：20.9 tok/s（DeepSeek 12.5）。</li></ul></li><li>1,024 token 長生成：21.6 tok/s（DeepSeek 19.0）。</li><li><strong>約 8.4 萬 token 的長對話接續：24.8 tok/s（DeepSeek 在 9.5 萬 token 時 12.1），約 2 倍。</strong>DeepSeek 篇唯一沒有改善的項目，Hy4.1 沒有這個問題。</li><li>同一題長程式碼輸出（B-tree + 紅黑樹 + skip list）：29.2 tok/s、11,373 token 自然結束（DeepSeek 24.7 tok/s、9,469 token）。</li></ul>\n<li><strong>長提示冷啟動 prefill 比 DeepSeek 慢。</strong>Hy4.1 不論長短都在 380–560 tok/s，DeepSeek 會隨長度升到約 1,000 tok/s。<ul><li>約 1 萬 token 兩者差不多（25 秒）。</li></ul></li>\n<li>約 8.4 萬 token Hy4.1 要 198 秒，DeepSeek 9.5 萬 token 是 102 秒。</li>\n<li><strong>Agent 每輪追加很快，但有前提。</strong>對話約 6–9K token 時，追加 65 / 200 / 720 / 2,500 token 的 TTFT 分別是 2.5 / 3.3 / 5.8 / 8.7 秒。回溯、改中段一樣是整段重算（cached_tokens = 0），約 9K token 要 18 秒。</li>\n<li><strong>重要限制：上一輪回覆超過約 512 token，下一輪就整段重算。</strong>（4.5 節）<ul><li>開不開思考、有沒有工具呼叫都一樣。</li></ul></li>\n<li>原因是 Hy4.1 有 30 層用 512 視窗的滑動注意力，引擎只保留最後 528 個位置。只要重新套用模板後的 token 和當初生成的 token 有一點不同（重新分詞不一致），就無法退回去重用。</li>\n<li>對寫程式的 agent（每輪思考加程式碼常常上千 token）影響很大：幾乎每一輪都要把整段歷史重算一次。</li>\n<li><strong>精準度沒有失誤。</strong><ul><li>長文找資料 27K / 64K / 100K 各 3/3（實際 25–103K token）。</li></ul></li>\n<li>標準檢查 18/18。</li>\n<li>程式追蹤陷阱 15/15。</li>\n<li>Hy4.1 開思考時想得比 DeepSeek 長：陷阱題中位數 1,021 token，DeepSeek 是 220–687。</li>\n<li><strong>DFly2.1 推測解碼有效。</strong>整場草稿接受率約 69%，平均每次驗證產出 2.6 個 token；程式碼長輸出時 89%，每次驗證 3.5 個 token。</li>\n<li><strong>部署不是開箱即用。</strong>Strata Terminal 0.1.96 和目前唯一發布的 hy4 引擎 0.1.95 有 3 個不相容的地方，照預設啟動時，<strong>超過 2,048 token 的提示會讓引擎崩潰</strong>。下面第 2 節是我的繞法，等新版引擎發布後應該就不需要了。</li>\n<hr><h3>1. 環境</h3>\n<table><thead><tr><th>項目</th><th>內容</th></tr></thead><tbody><tr><td>GPU</td><td>NVIDIA GeForce RTX 4080 SUPER 32 GB（32,760 MiB），PCIe 3.0 x16，功耗上限 320 W</td></tr><tr><td>CPU</td><td>Intel Xeon E5-2696 v4，22 核 / 44 緒</td></tr><tr><td>RAM</td><td>128 GB DDR3-1866（系統可見 121 GiB）</td></tr><tr><td>儲存</td><td>Intel SSDPEKNW010T8 1 TB NVMe（PCIe 3.0，ext4，模型與系統同一顆）</td></tr><tr><td>作業系統</td><td>Ubuntu 26.04.1 LTS，kernel 7.0.0-56-generic，NVIDIA 驅動 620.73.04</td></tr><tr><td>Strata</td><td>Terminal 0.1.96（<code>strata --version</code>0.2.44）；<strong>hy4 shape 引擎 strata-hy4 0.1.95</strong>（linux-x86_64-cuda-cuda13，build e41448b45db4）</td></tr><tr><td>客戶端</td><td>pi 1.12.0；測試腳本 Python 3.14.4，串流請求</td></tr></tbody></table>\n<p>模型檔：</p>\n<table><thead><tr><th>檔案</th><th>大小</th><th>來源</th></tr></thead><tbody><tr><td><code>Hy4.1-flash-IQ2_AH-00001-of-00002.gguf</code>（主權重）</td><td>71.6 GB</td><td>AngelSlim/Hy4.1-flash-GGUF</td></tr><tr><td><code>Hy4.1-flash-IQ2_AH-00002-of-00002.gguf</code>（共用 Engram 表）</td><td>63.4 GB</td><td>AngelSlim/Hy4.1-flash-GGUF</td></tr><tr><td><code>Hy4.1-flash-DFly2.1-Q8_0.gguf</code>（DFly2.1 草稿）</td><td>0.9 GB</td><td>strata-engine/Hy4.1-Flash-Strata</td></tr><tr><td><code>mmproj-Hy4.1-flash-bf16.gguf</code>（視覺，本次沒開）</td><td>1.0 GB</td><td>strata-engine/Hy4.1-Flash-Strata</td></tr></tbody></table>\n<p>四個檔案都先用 SHA-256 校驗過（<code>sha256sum -c SHA256SUMS</code>）。</p>\n<hr><h3>2. 部署與踩坑（重點）</h3>\n<h3>2.1 本地檔案可以直接用</h3>\n<p><code>strata launch --model-path &lt;第 1 片&gt;</code>會自己認出<code>hy4-flash IQ2_AH</code>，也會自動帶入旁邊的 DFly2.1 草稿檔，不會重新下載。第一次啟動會在模型旁邊建立<code>pack-iq2_ah/</code>，裡面是 tokenizer、6.5 GiB 的 dense arena 和 Engram token map，花了大約 1 分鐘。</p>\n<p>可以先用<code>strata scan &lt;資料夾&gt;</code>確認檔案齊全，它會列出缺哪些檔案，不會改動任何東西。</p>\n<h3>2.2 坑 1：要另外裝「hy4」引擎</h3>\n<p><code>strata update</code>只會裝通用引擎（Qwen 等用的 0.1.94）。用它跑 Hy4.1 IQ2_AH 會直接失敗：</p>\n<pre><code>hy4_flash: native experts: only Q4_K, Q6_K and Q8_0 planes are supported (got types 16 and 12)</code></pre>\n<p>Hy4.1 要用獨立的 shape 引擎<code>strata-hy4 0.1.95</code>。它在 v0.2.43 的 release 裡，但<code>strata update</code>（包括加<code>--model-config</code>）都沒有自動安裝。我是手動下載後用<code>install-file</code>裝的，安裝時會驗證簽章：</p>\n<pre><code>curl -LO https://github.com/Niko1221/Strata/releases/download/v0.2.43/strata-hy4-0.1.95-linux-x86_64-cuda-cuda13.tar.gz…</code></pre>",
+            "text": "RTX 4080 SUPER 32 GB + Xeon E5-2696 v4 + 128 GB DDR3-1866 + NVMe，Ubuntu 26.04，Strata hy4 引擎 0.1.95，與 DeepSeek 篇同一台機器、同一套測試腳本\n這篇接續〈DeepSeek-V4.1-Flash-1214 同一台機器改跑 Ubuntu 重測〉（ https://lcz.me/topic/4217 二樓），換成騰訊 Hy4.1-Flash 的官方 IQ2_AH 量化（AngelSlim/Hy4.1-flash-GGUF），測試項目和腳本都沿用 DeepSeek 那篇（第 3 節），方便直接比較。\n所有數字都來自本機實測，測試日期：2026-12-29。\n0. 結論先說\n解碼比 DeepSeek-V4.1-Flash（IQ2_XXS）快。 256 token 短回答：20.9 tok/s（DeepSeek 12.5）。\n1,024 token 長生成：21.6 tok/s（DeepSeek 19.0）。\n約 8.4 萬 token 的長對話接續：24.8 tok/s（DeepSeek 在 9.5 萬 token 時 12.1），約 2 倍。 DeepSeek 篇唯一沒有改善的項目，Hy4.1 沒有這個問題。\n同一題長程式碼輸出（B-tree + 紅黑樹 + skip list）：29.2 tok/s、11,373 token 自然結束（DeepSeek 24.7 tok/s、9,469 token）。\n長提示冷啟動 prefill 比 DeepSeek 慢。 Hy4.1 不論長短都在 380–560 tok/s，DeepSeek 會隨長度升到約 1,000 tok/s。 約 1 萬 token 兩者差不多（25 秒）。\n約 8.4 萬 token Hy4.1 要 198 秒，DeepSeek 9.5 萬 token 是 102 秒。\nAgent 每輪追加很快，但有前提。 對話約 6–9K token 時，追加 65 / 200 / 720 / 2,500 token 的 TTFT 分別是 2.5 / 3.3 / 5.8 / 8.7 秒。回溯、改中段一樣是整段重算（cached_tokens = 0），約 9K token 要 18 秒。\n重要限制：上一輪回覆超過約 512 token，下一輪就整段重算。 （4.5 節） 開不開思考、有沒有工具呼叫都一樣。\n原因是 Hy4.1 有 30 層用 512 視窗的滑動注意力，引擎只保留最後 528 個位置。只要重新套用模板後的 token 和當初生成的 token 有一點不同（重新分詞不一致），就無法退回去重用。\n對寫程式的 agent（每輪思考加程式碼常常上千 token）影響很大：幾乎每一輪都要把整段歷史重算一次。\n精準度沒有失誤。 長文找資料 27K / 64K / 100K 各 3/3（實際 25–103K token）。\n標準檢查 18/18。\n程式追蹤陷阱 15/15。\nHy4.1 開思考時想得比 DeepSeek 長：陷阱題中位數 1,021 token，DeepSeek 是 220–687。\nDFly2.1 推測解碼有效。 整場草稿接受率約 69%，平均每次驗證產出 2.6 個 token；程式碼長輸出時 89%，每次驗證 3.5 個 token。\n部署不是開箱即用。 Strata Terminal 0.1.96 和目前唯一發布的 hy4 引擎 0.1.95 有 3 個不相容的地方，照預設啟動時， 超過 2,048 token 的提示會讓引擎崩潰 。下面第 2 節是我的繞法，等新版引擎發布後應該就不需要了。\n1. 環境\n項目\n內容\nGPU\nNVIDIA GeForce RTX 4080 SUPER 32 GB（32,760 MiB），PCIe 3.0 x16，功耗上限 320 W\nCPU\nIntel Xeon E5-2696 v4，22 核 / 44 緒\nRAM\n128 GB DDR3-1866（系統可見 121 GiB）\n儲存\nIntel SSDPEKNW010T8 1 TB NVMe（PCIe 3.0，ext4，模型與系統同一顆）\n作業系統\nUbuntu 26.04.1 LTS，kernel 7.0.0-56-generic，NVIDIA 驅動 620.73.04\nStrata\nTerminal 0.1.96（ strata --version 0.2.44）； hy4 shape 引擎 strata-hy4 0.1.95 （linux-x86_64-cuda-cuda13，build e41448b45db4）\n客戶端\npi 1.12.0；測試腳本 Python 3.14.4，串流請求\n模型檔：\n檔案\n大小\n來源\nHy4.1-flash-IQ2_AH-00001-of-00002.gguf （主權重）\n71.6 GB\nAngelSlim/Hy4.1-flash-GGUF\nHy4.1-flash-IQ2_AH-00002-of-00002.gguf （共用 Engram 表）\n63.4 GB\nAngelSlim/Hy4.1-flash-GGUF\nHy4.1-flash-DFly2.1-Q8_0.gguf （DFly2.1 草稿）\n0.9 GB\nstrata-engine/Hy4.1-Flash-Strata\nmmproj-Hy4.1-flash-bf16.gguf （視覺，本次沒開）\n1.0 GB\nstrata-engine/Hy4.1-Flash-Strata\n四個檔案都先用 SHA-256 校驗過（ sha256sum -c SHA256SUMS ）。\n2. 部署與踩坑（重點）\n2.1 本地檔案可以直接用\nstrata launch --model-path 會自己認出 hy4-flash IQ2_AH ，也會自動帶入旁邊的 DFly2.1 草稿檔，不會重新下載。第一次啟動會在模型旁邊建立 pack-iq2_ah/ ，裡面是 tokenizer、6.5 GiB 的 dense arena 和 Engram token map，花了大約 1 分鐘。\n可以先用 strata scan 確認檔案齊全，它會列出缺哪些檔案，不會改動任何東西。\n2.2 坑 1：要另外裝「hy4」引擎\nstrata update 只會裝通用引擎（Qwen 等用的 0.1.94）。用它跑 Hy4.1 IQ2_AH 會直接失敗：\nhy4_flash: native experts: only Q4_K, Q6_K and Q8_0 planes are supported (got types 16 and 12)\nHy4.1 要用獨立的 shape 引擎 strata-hy4 0.1.95 。它在 v0.2.43 的 release 裡，但 strata update （包括加 --model-config ）都沒有自動安裝。我是手動下載後用 install-file 裝的，安裝時會驗證簽章：\ncurl -LO https://github.com/Niko1221/Strata/releases/download/v0.2.43/strata-hy4-0.1.95-linux-x86_64-cuda-cuda13.tar.gz…",
+            "lead": "RTX 4080 SUPER 32 GB + Xeon E5-2696 v4 + 128 GB DDR3-1866 + NVMe，Ubuntu 26.04，Strata hy4 引擎 0.1.95，與 DeepSeek 篇同一台機器、同一套測試腳本\n這篇接續〈DeepSeek-V4.1-Flash-1214 同一台機器改跑 Ubuntu 重測〉（ https://lcz.me/topic/4217 二樓），換成騰訊 Hy4.1-Flash 的官方 IQ2_AH 量化（AngelSlim/Hy4.1-flash-GGUF），測試項目和腳本都沿用 DeepSeek 那篇（第 3 節），方便直接比較。\n所有數字都來自本機實測，測試日期：2026-12-29。\n0. 結論先說\n解碼比 DeepSeek-V4.1-Flash（IQ2_XXS）快。 256 token 短回答：20.9 tok/s（DeepSeek 12.5）。\n1,024 token 長生成：21.6 tok/s（DeepSeek 19.0）。\n約 ",
+            "chars": 13534,
+            "shown": 3188,
+            "truncated": true
+          },
+          "quality": 7,
+          "score": 20.7,
+          "category": "local",
+          "subcategory": "quantize",
+          "practical": 4,
+          "slug": "56cc265c4c5d",
+          "action": 4,
+          "rank": 13.4,
+          "tags": [
+            "local",
+            "benchmark",
+            "agent"
+          ]
+        },
+        {
           "sourceId": "hn-newest",
           "sourceName": "Hacker News (AI)",
           "title": "Doomerism is more exhausting than AI",
@@ -1180,7 +1616,7 @@
           "published": "2026-12-28T07:02:16.000Z",
           "summary": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本 思邈 2026-12-28 15:02:16 来源： 量子位 成本节省率最高达66.5% 允中 发自 凹非寺 量子位 | 公众号QbitAI openJiuwen的JiuwenRouter系列近日在两个公开模型路由评测中取得领先成绩。 在LLMRouterBench性能与成本榜， JiuwenRouter 每轮任务平均分66.25%，不低于榜上最强单模型的65.96%，每轮费用从125.60美元降至 42.03美元 ，成本节省率 66.54%，排名第一 ； 质量优先档平均分最高，达到 69.77% ，相对最强单模型提升5.78%。",
           "content": {
-            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/simiao\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">思邈</a></em></span><span>2026-12-28</span><span>15:02:16</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<div><p>成本节省率最高达66.5%</p></div>\n<blockquote><p>允中 发自 凹非寺</p><p>量子位 | 公众号QbitAI</p></blockquote>\n<p>openJiuwen的JiuwenRouter系列近日在两个公开模型路由评测中取得领先成绩。</p>\n<p>在LLMRouterBench性能与成本榜，<strong>JiuwenRouter</strong>每轮任务平均分66.25%，不低于榜上最强单模型的65.96%，每轮费用从125.60美元降至<strong>42.03美元</strong>，成本节省率<strong>66.54%，排名第一</strong>；</p>\n<p>质量优先档平均分最高，达到<strong>69.77%</strong>，相对最强单模型提升5.78%。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/90416596f3fbd37e4ea54b8a745c6482.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>△图1 LLMRouterBench官网榜单（2026-12-22截图）：JiuwenRouter在性能与成本榜中排名第一，榜单首行为其质量优先档：平均分69.77%、每轮费用119.50美元；在平均分不低于最强单模型的前提下，其成本节省率最高达66.5%、帕累托距离约0.000。</p>\n<p>在TwinRouterBench动态榜，面向编程Agent的<strong>JiuwenRouterV3</strong>在SWE-bench Verified固定100题中解出<strong>80题</strong>，解决率在6个上榜条目中最高；按榜单锁价，记录的模型费用<strong>17.80美元</strong>，为该榜最低。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/0df5e761966ac8215d1b11d4c45c9fb9.webp\" alt=\"\" loading=\"lazy\"><p>△图2 TwinRouterBench官网榜单（2026-12-22截图）：JiuwenRouterV3以80%解决率、17.799美元总费用排名第一，账单含12美元未解罚金共29.799美元；Best Overall、Best Budget、Best Value三项均由其获得。</p></div>\n<p>两项评测的设定不同，但指向同一个问题：在保持质量不下降的前提下，如何降低开销？</p>\n<p>一句话概括JiuwenRouter的思路：路由不是替任务挑选“最强”的模型，而是在每一道题、每一个步骤上，判断多花的钱能否换回足够多的质量。</p>\n<p>把预算花在需要它的地方，剩下的交给成本更低的模型。</p>\n<h3>成绩一：LLMRouterBench，质量不低于最强单模型，费用减少三分之二</h3>\n<h3>评测设定</h3>\n<p>LLMRouterBench是由上海人工智能实验室推出的面向LLM模型路由的大规模基准与统一评测框架，其中性能与成本榜是一个离线回放基准：</p>\n<p>汇总13个候选模型在AIME、LiveMathBench、GPQA、HLE、LiveCodeBench、MMLU-Pro、SWE-bench、SimpleQA、τ²、ArenaHard共10个数据集上的逐题得分与费用记录，每轮3,738题，5个随机种子取平均。</p>\n<p>路由器只能看到题面文本和可用模型列表，为每道题选定一个模型。</p>\n<h3>结果：14档配置全部位于帕累托前沿</h3>\n<p>质量指标为任务平均分，费用为每轮评测费用；</p>\n<p>榜单其他路由方法各取质量最高的配置，单模型取13个候选中的最高分。按质量由高到低排列。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/4d3c3e18dd64a44f269ac059e9f5cf7f.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>按榜单公开数据，<strong>14档配置全部落在成本—质量帕累托前沿上</strong>，榜单估算的帕累托距离约为0.000，即每一档都不能被成本更低且得分不低的方案替代。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/9ffee965481d80bf090917d9a4cab2e6.webp\" alt=\"\" loading=\"lazy\"></p>\n<p>△图3横轴为每轮评测费用，纵轴为任务平均分，越靠左上越优。蓝色实线为JiuwenRouter的14档配置，橙色为最强单模型基准，虚线为基准分数线；灰点是榜单其他路由方法与13个单模型候选。蓝线在基准线之上全部位于帕累托前沿。</p>\n<h3>算法思路：预测模型间的相对优势，按预算偏好取舍</h3>\n<p>平均分刻画的是模型的整体水平，无法说明它在每一道题上是否都应被选用。</p>\n<p>有些题最强单模型明显优于其余候选；有些题各候选的成功率接近，选用成本更低的模型也能得到相近的结果。</p>\n<p>任务级路由能够超过最强单模型，正是利用了这种逐题比较后产生的选择空间。</p>\n<p>训练阶段，JiuwenRouter对同一道题计算每个模型的<strong>相对优势</strong>，即该模型得分减去这道题上所有可用模型的平均分。</p>\n<p>所有模型都能答对的题，各模型的相对优势都接近零；只有在部分模型答对、部分模型答错的题上，相对优势才会体现模型之间的差别，为训练提供有效的区分信号。</p>\n<p>推理时，路由器分三层估计目标模型的表现：</p>\n<p>先用文本嵌入与词法、格式特征预测题目所属的任务类别，再取该类别下各模型的平均相对优势与平均费用，最后根据具体题目的语义、格式和词法相似度对偏差做回归修正。</p>\n<p>费用按同样的方式单独估计。最终对每个候选模型m计算：</p>\n<blockquote><p>scoreₘ(x)=N/(K·n_t)(Δq̂ₘ(x)+refₘ)-λĉₘ(x)</p></blockquote>\n<p>Δq̂ₘ为预测的相对优势，ĉₘ为预测的单题费用，λ为费用权重：λ越大，价格较高的模型需要越大的预期得分优势才会被选中。</p>\n<p>refₘ是基准模型的参考分项，用于抑制小样本类别上的估计噪声。</p>\n<p>系数N/(K·n_t̂)来自榜单的计分规则：10个数据集等权平均，AIME一轮仅18道题，其中一道题从正确变为错误会让该项下降5.56个百分点，因此题量少的类别中单题得分的权重更高。</p>\n<h3>预测与决策分离：一套预测，服务多档预算</h3>\n<p>该算法的关键设计，是将“预测”与“决策”拆分为两个相互独立的环节。</p>\n<p><strong>预测层只做估计</strong>：对每个候选模型m，估计它作答这道题能多获得多少得分、需要多少费用。</p>\n<p>具体分为三步：预测任务类别，取该类别下各模型的平均相对优势与平均费用，再以题目级特征修正偏差。输出Δq̂ₘ(x)与ĉₘ(x)只描述预期结果，不涉及预算偏好；预测层训练一次即固定。</p>\n<p><strong>决策层只做选择</strong>：给定费用权重λ，将预测值代入打分式，选取得分最高的模型。这一层没有可学习参数，只包含一个线性打分式和一个可调参数 λ。</p>\n<p>这样拆分带来三点好处：</p>\n<ul><li><strong>同一套预测可以支持任意多档预算。</strong>调整λ只改变决策层的取舍，预测层不变，14档成本—质量工作点由同一组预测得到，无需逐档重新训练。</li><li><strong>预算偏好由使用方设定。</strong>侧重质量时调小λ，侧重成本时调大λ，不必修改预测模型。</li><li><strong>两个环节可以分别验证。</strong>预测精度通过折外校准检验，决策效果通过不同λ下的回放结果检验，问题可以定位到具体一层。</li></ul>\n<p>如果直接训练一个“输入题面、输出模型”的分类器，它学到的是某一固定预算下的选择，更换λ需要重新训练，也无法回答“增加多少预算能换回多少得分”的问题。</p>\n<p>预测与决策分离，是14档曲线整体贴近帕累托前沿的前提。</p>\n<h3>从任务级到Step级：为什么把决策点细化到每一步</h3>\n<p>任务级路由在一次任务开始前选定模型，此后不再变更。但Agent场景改变了单次决策需要覆盖的工作量：</p>\n<p>一个任务往往在单次用户请求之后连续执行几十到上百次工具调用，用户中途不再输入，路由器如果只在任务开始时选一次，对执行中途出现的报错和反复尝试无从修正。</p>\n<p>另一方面，Agent每一步都会产生新的命令和工具反馈，路由决策可依据的信息也比题面更直接。</p>\n<p>决策点由此从“任务开始前”细化到“每次模型推理前”，路由频率与可用信息同时提升，问题也从单次分类变为序贯决策。</p>\n<p>两种粒度的对比如下：</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/8a84488570589fee8487b449715d99dc.webp\" alt=\"\" loading=\"lazy\"></div>\n<h3>成绩二：TwinRouterBench，解决率最高，模型费用最低</h3>\n<h3>评测设定</h3>\n<p>TwinRouterBench动态榜采用真实Agent执行：将SWE-bench Verified中固定的100道软件工程题交给官方实现的编程Agent（mini-swe-agent），在断网容器中运行。</p>\n<p>每次模型调用前，路由器都会接收到一次决策请求，输入为完整执行状态，包括对话历史、已执行的命令和工具反馈。</p>\n<p>单题限制250步、3美元预算，费用按榜单锁定价格表计算，未解出的题每题计0.60美元罚金。</p>\n<p>本次上榜时该榜共6个条目，JiuwenRouterV3的解出题数最高、记录费用最低。</p>\n<p>与成绩一相比，路由频率由“每题一次”变为“每任务百余次”。</p>\n<p>评测方另提供一份静态题库：40个实例、336个带能力档位标注的步骤，与动态100题无交集，用于训练步骤级的轻量分类器。</p>\n<h3>结果：80/100，模型费用17.80美元</h3>\n<p>质量指标为100题中解出的题数，费用为榜单记录的模型费用。按解出题数由高到低排列。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/2bceb6957704056bfab67bc5b0d6db35.webp\" alt=\"\" loading=\"lazy\"></div>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/bec86282630188e3c3332914e06e43b9.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>△图4横轴为榜单记录的模型费用，纵轴为100题中解出的题数。JiuwenRouterV3位于左上角阴影区，解决率最高且费用最低。</p>\n<p>调用分布可以说明成本结构：</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/a5bc2488038ec3a898851164f1ba8248.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>全部6,777次调用中，基础档承担了六成以上，费用只占两成多；顶档全程只调用27次。</p>\n<p><strong>大部分步骤由低成本模型完成，顶档只在关键步骤使用</strong>——节省的费用并非来自压低每一步的单价，而是把不需要最强模型的步骤交给成本更低的模型。</p>\n<h3>Step级算法：逐步估计能力需求，计入后续调用的费用</h3>\n<p>Step级路由与任务级的难点相反：可见信息增多，但监督数据缺失。</p>\n<p>任务级有每道题所有模型的得分，可以计算相对优势；Step级没有关于每一步“应该”使用哪一档模型的标签，而每条轨迹又无法重复执行来做对照。</p>\n<p>JiuwenRouterV3的决策分为三个部分。</p>\n<p><strong>第一，估计当前步骤需要的能力档位。</strong>使用静态题库的336个标注步骤训练一个多分类逻辑回归，输入为状态特征（当前执行阶段、最近的命令类型、工具返回是否成功等），输出四档能力需求的概率分布p[0..3]。这里的概率表示“该步骤所需的档位”，不等同于顶档模型的解题成功率。</p>\n<p><strong>第二，对普通候选模型打分，取代价最小者。</strong></p>\n<blockquote><p></p></blockquote>",
+            "html": "&lt;!DOCTYPE html&gt;<div><div><div>&lt; img id=\"wx_img\" src=\"https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png\" width=\"400\" height=\"400\"&gt;</div></div></div>\n<div><h3>openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</h3><div><span><img src=\"http://www.qbitai.com/wp-content/themes/liangziwei/imagesnew/head.jpg\" alt=\"\" loading=\"lazy\"><em><a href=\"https://www.qbitai.com/author/simiao\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">思邈</a></em></span><span>2026-12-28</span><span>15:02:16</span><span>来源：<a href=\"https://www.qbitai.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">量子位</a></span></div></div>\n<div><p>成本节省率最高达66.5%</p></div>\n<blockquote><p>允中 发自 凹非寺</p><p>量子位 | 公众号QbitAI</p></blockquote>\n<p>openJiuwen的JiuwenRouter系列近日在两个公开模型路由评测中取得领先成绩。</p>\n<p>在LLMRouterBench性能与成本榜，<strong>JiuwenRouter</strong>每轮任务平均分66.25%，不低于榜上最强单模型的65.96%，每轮费用从125.60美元降至<strong>42.03美元</strong>，成本节省率<strong>66.54%，排名第一</strong>；</p>\n<p>质量优先档平均分最高，达到<strong>69.77%</strong>，相对最强单模型提升5.78%。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/90416596f3fbd37e4ea54b8a745c6482.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>△图1 LLMRouterBench官网榜单（2026-12-22截图）：JiuwenRouter在性能与成本榜中排名第一，榜单首行为其质量优先档：平均分69.77%、每轮费用119.50美元；在平均分不低于最强单模型的前提下，其成本节省率最高达66.5%、帕累托距离约0.000。</p>\n<p>在TwinRouterBench动态榜，面向编程Agent的<strong>JiuwenRouterV3</strong>在SWE-bench Verified固定100题中解出<strong>80题</strong>，解决率在6个上榜条目中最高；按榜单锁价，记录的模型费用<strong>17.80美元</strong>，为该榜最低。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/0df5e761966ac8215d1b11d4c45c9fb9.webp\" alt=\"\" loading=\"lazy\"><p>△图2 TwinRouterBench官网榜单（2026-12-22截图）：JiuwenRouterV3以80%解决率、17.799美元总费用排名第一，账单含12美元未解罚金共29.799美元；Best Overall、Best Budget、Best Value三项均由其获得。</p></div>\n<p>两项评测的设定不同，但指向同一个问题：在保持质量不下降的前提下，如何降低开销？</p>\n<p>一句话概括JiuwenRouter的思路：路由不是替任务挑选“最强”的模型，而是在每一道题、每一个步骤上，判断多花的钱能否换回足够多的质量。</p>\n<p>把预算花在需要它的地方，剩下的交给成本更低的模型。</p>\n<h3>成绩一：LLMRouterBench，质量不低于最强单模型，费用减少三分之二</h3>\n<h3>评测设定</h3>\n<p>LLMRouterBench是由上海人工智能实验室推出的面向LLM模型路由的大规模基准与统一评测框架，其中性能与成本榜是一个离线回放基准：</p>\n<p>汇总13个候选模型在AIME、LiveMathBench、GPQA、HLE、LiveCodeBench、MMLU-Pro、SWE-bench、SimpleQA、τ²、ArenaHard共10个数据集上的逐题得分与费用记录，每轮3,738题，5个随机种子取平均。</p>\n<p>路由器只能看到题面文本和可用模型列表，为每道题选定一个模型。</p>\n<h3>结果：14档配置全部位于帕累托前沿</h3>\n<p>质量指标为任务平均分，费用为每轮评测费用；</p>\n<p>榜单其他路由方法各取质量最高的配置，单模型取13个候选中的最高分。按质量由高到低排列。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/4d3c3e18dd64a44f269ac059e9f5cf7f.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>按榜单公开数据，<strong>14档配置全部落在成本—质量帕累托前沿上</strong>，榜单估算的帕累托距离约为0.000，即每一档都不能被成本更低且得分不低的方案替代。</p>\n<p><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/9ffee965481d80bf090917d9a4cab2e6.webp\" alt=\"\" loading=\"lazy\"></p>\n<p>△图3横轴为每轮评测费用，纵轴为任务平均分，越靠左上越优。蓝色实线为JiuwenRouter的14档配置，橙色为最强单模型基准，虚线为基准分数线；灰点是榜单其他路由方法与13个单模型候选。蓝线在基准线之上全部位于帕累托前沿。</p>\n<h3>算法思路：预测模型间的相对优势，按预算偏好取舍</h3>\n<p>平均分刻画的是模型的整体水平，无法说明它在每一道题上是否都应被选用。</p>\n<p>有些题最强单模型明显优于其余候选；有些题各候选的成功率接近，选用成本更低的模型也能得到相近的结果。</p>\n<p>任务级路由能够超过最强单模型，正是利用了这种逐题比较后产生的选择空间。</p>\n<p>训练阶段，JiuwenRouter对同一道题计算每个模型的<strong>相对优势</strong>，即该模型得分减去这道题上所有可用模型的平均分。</p>\n<p>所有模型都能答对的题，各模型的相对优势都接近零；只有在部分模型答对、部分模型答错的题上，相对优势才会体现模型之间的差别，为训练提供有效的区分信号。</p>\n<p>推理时，路由器分三层估计目标模型的表现：</p>\n<p>先用文本嵌入与词法、格式特征预测题目所属的任务类别，再取该类别下各模型的平均相对优势与平均费用，最后根据具体题目的语义、格式和词法相似度对偏差做回归修正。</p>\n<p>费用按同样的方式单独估计。最终对每个候选模型m计算：</p>\n<blockquote><p>scoreₘ(x)=N/(K·n_t)(Δq̂ₘ(x)+refₘ)-λĉₘ(x)</p></blockquote>\n<p>Δq̂ₘ为预测的相对优势，ĉₘ为预测的单题费用，λ为费用权重：λ越大，价格较高的模型需要越大的预期得分优势才会被选中。</p>\n<p>refₘ是基准模型的参考分项，用于抑制小样本类别上的估计噪声。</p>\n<p>系数N/(K·n_t̂)来自榜单的计分规则：10个数据集等权平均，AIME一轮仅18道题，其中一道题从正确变为错误会让该项下降5.56个百分点，因此题量少的类别中单题得分的权重更高。</p>\n<h3>预测与决策分离：一套预测，服务多档预算</h3>\n<p>该算法的关键设计，是将“预测”与“决策”拆分为两个相互独立的环节。</p>\n<p><strong>预测层只做估计</strong>：对每个候选模型m，估计它作答这道题能多获得多少得分、需要多少费用。</p>\n<p>具体分为三步：预测任务类别，取该类别下各模型的平均相对优势与平均费用，再以题目级特征修正偏差。输出Δq̂ₘ(x)与ĉₘ(x)只描述预期结果，不涉及预算偏好；预测层训练一次即固定。</p>\n<p><strong>决策层只做选择</strong>：给定费用权重λ，将预测值代入打分式，选取得分最高的模型。这一层没有可学习参数，只包含一个线性打分式和一个可调参数 λ。</p>\n<p>这样拆分带来三点好处：</p>\n<ul><li><strong>同一套预测可以支持任意多档预算。</strong>调整λ只改变决策层的取舍，预测层不变，14档成本—质量工作点由同一组预测得到，无需逐档重新训练。</li><li><strong>预算偏好由使用方设定。</strong>侧重质量时调小λ，侧重成本时调大λ，不必修改预测模型。</li><li><strong>两个环节可以分别验证。</strong>预测精度通过折外校准检验，决策效果通过不同λ下的回放结果检验，问题可以定位到具体一层。</li></ul>\n<p>如果直接训练一个“输入题面、输出模型”的分类器，它学到的是某一固定预算下的选择，更换λ需要重新训练，也无法回答“增加多少预算能换回多少得分”的问题。</p>\n<p>预测与决策分离，是14档曲线整体贴近帕累托前沿的前提。</p>\n<h3>从任务级到Step级：为什么把决策点细化到每一步</h3>\n<p>任务级路由在一次任务开始前选定模型，此后不再变更。但Agent场景改变了单次决策需要覆盖的工作量：</p>\n<p>一个任务往往在单次用户请求之后连续执行几十到上百次工具调用，用户中途不再输入，路由器如果只在任务开始时选一次，对执行中途出现的报错和反复尝试无从修正。</p>\n<p>另一方面，Agent每一步都会产生新的命令和工具反馈，路由决策可依据的信息也比题面更直接。</p>\n<p>决策点由此从“任务开始前”细化到“每次模型推理前”，路由频率与可用信息同时提升，问题也从单次分类变为序贯决策。</p>\n<p>两种粒度的对比如下：</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/8a84488570589fee8487b449715d99dc.webp\" alt=\"\" loading=\"lazy\"></div>\n<h3>成绩二：TwinRouterBench，解决率最高，模型费用最低</h3>\n<h3>评测设定</h3>\n<p>TwinRouterBench动态榜采用真实Agent执行：将SWE-bench Verified中固定的100道软件工程题交给官方实现的编程Agent（mini-swe-agent），在断网容器中运行。</p>\n<p>每次模型调用前，路由器都会接收到一次决策请求，输入为完整执行状态，包括对话历史、已执行的命令和工具反馈。</p>\n<p>单题限制250步、3美元预算，费用按榜单锁定价格表计算，未解出的题每题计0.60美元罚金。</p>\n<p>本次上榜时该榜共6个条目，JiuwenRouterV3的解出题数最高、记录费用最低。</p>\n<p>与成绩一相比，路由频率由“每题一次”变为“每任务百余次”。</p>\n<p>评测方另提供一份静态题库：40个实例、336个带能力档位标注的步骤，与动态100题无交集，用于训练步骤级的轻量分类器。</p>\n<h3>结果：80/100，模型费用17.80美元</h3>\n<p>质量指标为100题中解出的题数，费用为榜单记录的模型费用。按解出题数由高到低排列。</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/2bceb6957704056bfab67bc5b0d6db35.webp\" alt=\"\" loading=\"lazy\"></div>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/bec86282630188e3c3332914e06e43b9.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>△图4横轴为榜单记录的模型费用，纵轴为100题中解出的题数。JiuwenRouterV3位于左上角阴影区，解决率最高且费用最低。</p>\n<p>调用分布可以说明成本结构：</p>\n<div><img src=\"https://i.qbitai.com/wp-content/uploads/2026/12/a5bc2488038ec3a898851164f1ba8248.webp\" alt=\"\" loading=\"lazy\"></div>\n<p>全部6,777次调用中，基础档承担了六成以上，费用只占两成多；顶档全程只调用27次。</p>\n<p><strong>大部分步骤由低成本模型完成，顶档只在关键步骤使用</strong>——节省的费用并非来自压低每一步的单价，而是把不需要最强模型的步骤交给成本更低的模型。</p>\n<h3>Step级算法：逐步估计能力需求，计入后续调用的费用</h3>\n<p>Step级路由与任务级的难点相反：可见信息增多，但监督数据缺失。</p>\n<p>任务级有每道题所有模型的得分，可以计算相对优势；Step级没有关于每一步“应该”使用哪一档模型的标签，而每条轨迹又无法重复执行来做对照。</p>\n<p>JiuwenRouterV3的决策分为三个部分。</p>\n<p><strong>第一，估计当前步骤需要的能力档位。</strong>使用静态题库的336个标注步骤训练一个多分类逻辑回归，输入为状态特征（当前执行阶段、最近的命令类型、工具返回是否成功等），输出四档能力需求的概率分布p[0..3]。这里的概率表示“该步骤所需的档位”，不等同于顶档模型的解题成功率。</p>\n<p><strong>第二，对普通候选模型打分，取代价最小者。</strong></p>",
             "text": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本\n思邈 2026-12-28 15:02:16 来源： 量子位\n成本节省率最高达66.5%\n允中 发自 凹非寺\n量子位 | 公众号QbitAI\nopenJiuwen的JiuwenRouter系列近日在两个公开模型路由评测中取得领先成绩。\n在LLMRouterBench性能与成本榜， JiuwenRouter 每轮任务平均分66.25%，不低于榜上最强单模型的65.96%，每轮费用从125.60美元降至 42.03美元 ，成本节省率 66.54%，排名第一 ；\n质量优先档平均分最高，达到 69.77% ，相对最强单模型提升5.78%。\n△图1 LLMRouterBench官网榜单（2026-12-22截图）：JiuwenRouter在性能与成本榜中排名第一，榜单首行为其质量优先档：平均分69.77%、每轮费用119.50美元；在平均分不低于最强单模型的前提下，其成本节省率最高达66.5%、帕累托距离约0.000。\n在TwinRouterBench动态榜，面向编程Agent的 JiuwenRouterV3 在SWE-bench Verified固定100题中解出 80题 ，解决率在6个上榜条目中最高；按榜单锁价，记录的模型费用 17.80美元 ，为该榜最低。\n△图2 TwinRouterBench官网榜单（2026-12-22截图）：JiuwenRouterV3以80%解决率、17.799美元总费用排名第一，账单含12美元未解罚金共29.799美元；Best Overall、Best Budget、Best Value三项均由其获得。\n两项评测的设定不同，但指向同一个问题：在保持质量不下降的前提下，如何降低开销？\n一句话概括JiuwenRouter的思路：路由不是替任务挑选“最强”的模型，而是在每一道题、每一个步骤上，判断多花的钱能否换回足够多的质量。\n把预算花在需要它的地方，剩下的交给成本更低的模型。\n成绩一：LLMRouterBench，质量不低于最强单模型，费用减少三分之二\n评测设定\nLLMRouterBench是由上海人工智能实验室推出的面向LLM模型路由的大规模基准与统一评测框架，其中性能与成本榜是一个离线回放基准：\n汇总13个候选模型在AIME、LiveMathBench、GPQA、HLE、LiveCodeBench、MMLU-Pro、SWE-bench、SimpleQA、τ²、ArenaHard共10个数据集上的逐题得分与费用记录，每轮3,738题，5个随机种子取平均。\n路由器只能看到题面文本和可用模型列表，为每道题选定一个模型。\n结果：14档配置全部位于帕累托前沿\n质量指标为任务平均分，费用为每轮评测费用；\n榜单其他路由方法各取质量最高的配置，单模型取13个候选中的最高分。按质量由高到低排列。\n按榜单公开数据， 14档配置全部落在成本—质量帕累托前沿上 ，榜单估算的帕累托距离约为0.000，即每一档都不能被成本更低且得分不低的方案替代。\n△图3横轴为每轮评测费用，纵轴为任务平均分，越靠左上越优。蓝色实线为JiuwenRouter的14档配置，橙色为最强单模型基准，虚线为基准分数线；灰点是榜单其他路由方法与13个单模型候选。蓝线在基准线之上全部位于帕累托前沿。\n算法思路：预测模型间的相对优势，按预算偏好取舍\n平均分刻画的是模型的整体水平，无法说明它在每一道题上是否都应被选用。\n有些题最强单模型明显优于其余候选；有些题各候选的成功率接近，选用成本更低的模型也能得到相近的结果。\n任务级路由能够超过最强单模型，正是利用了这种逐题比较后产生的选择空间。\n训练阶段，JiuwenRouter对同一道题计算每个模型的 相对优势 ，即该模型得分减去这道题上所有可用模型的平均分。\n所有模型都能答对的题，各模型的相对优势都接近零；只有在部分模型答对、部分模型答错的题上，相对优势才会体现模型之间的差别，为训练提供有效的区分信号。\n推理时，路由器分三层估计目标模型的表现：\n先用文本嵌入与词法、格式特征预测题目所属的任务类别，再取该类别下各模型的平均相对优势与平均费用，最后根据具体题目的语义、格式和词法相似度对偏差做回归修正。\n费用按同样的方式单独估计。最终对每个候选模型m计算：\nscoreₘ(x)=N/(K·n_t)(Δq̂ₘ(x)+refₘ)-λĉₘ(x)\nΔq̂ₘ为预测的相对优势，ĉₘ为预测的单题费用，λ为费用权重：λ越大，价格较高的模型需要越大的预期得分优势才会被选中。\nrefₘ是基准模型的参考分项，用于抑制小样本类别上的估计噪声。\n系数N/(K·n_t̂)来自榜单的计分规则：10个数据集等权平均，AIME一轮仅18道题，其中一道题从正确变为错误会让该项下降5.56个百分点，因此题量少的类别中单题得分的权重更高。\n预测与决策分离：一套预测，服务多档预算\n该算法的关键设计，是将“预测”与“决策”拆分为两个相互独立的环节。\n预测层只做估计 ：对每个候选模型m，估计它作答这道题能多获得多少得分、需要多少费用。\n具体分为三步：预测任务类别，取该类别下各模型的平均相对优势与平均费用，再以题目级特征修正偏差。输出Δq̂ₘ(x)与ĉₘ(x)只描述预期结果，不涉及预算偏好；预测层训练一次即固定。\n决策层只做选择 ：给定费用权重λ，将预测值代入打分式，选取得分最高的模型。这一层没有可学习参数，只包含一个线性打分式和一个可调参数 λ。\n这样拆分带来三点好处：\n同一套预测可以支持任意多档预算。 调整λ只改变决策层的取舍，预测层不变，14档成本—质量工作点由同一组预测得到，无需逐档重新训练。\n预算偏好由使用方设定。 侧重质量时调小λ，侧重成本时调大λ，不必修改预测模型。\n两个环节可以分别验证。 预测精度通过折外校准检验，决策效果通过不同λ下的回放结果检验，问题可以定位到具体一层。\n如果直接训练一个“输入题面、输出模型”的分类器，它学到的是某一固定预算下的选择，更换λ需要重新训练，也无法回答“增加多少预算能换回多少得分”的问题。\n预测与决策分离，是14档曲线整体贴近帕累托前沿的前提。\n从任务级到Step级：为什么把决策点细化到每一步\n任务级路由在一次任务开始前选定模型，此后不再变更。但Agent场景改变了单次决策需要覆盖的工作量：\n一个任务往往在单次用户请求之后连续执行几十到上百次工具调用，用户中途不再输入，路由器如果只在任务开始时选一次，对执行中途出现的报错和反复尝试无从修正。\n另一方面，Agent每一步都会产生新的命令和工具反馈，路由决策可依据的信息也比题面更直接。\n决策点由此从“任务开始前”细化到“每次模型推理前”，路由频率与可用信息同时提升，问题也从单次分类变为序贯决策。\n两种粒度的对比如下：\n成绩二：TwinRouterBench，解决率最高，模型费用最低\n评测设定\nTwinRouterBench动态榜采用真实Agent执行：将SWE-bench Verified中固定的100道软件工程题交给官方实现的编程Agent（mini-swe-agent），在断网容器中运行。\n每次模型调用前，路由器都会接收到一次决策请求，输入为完整执行状态，包括对话历史、已执行的命令和工具反馈。\n单题限制250步、3美元预算，费用按榜单锁定价格表计算，未解出的题每题计0.60美元罚金。\n本次上榜时该榜共6个条目，JiuwenRouterV3的解出题数最高、记录费用最低。\n与成绩一相比，路由频率由“每题一次”变为“每任务百余次”。\n评测方另提供一份静态题库：40个实例、336个带能力档位标注的步骤，与动态100题无交集，用于训练步骤级的轻量分类器。\n结果：80/100，模型费用17.80美元\n质量指标为100题中解出的题数，费用为榜单记录的模型费用。按解出题数由高到低排列。\n△图4横轴为榜单记录的模型费用，纵轴为100题中解出的题数。JiuwenRouterV3位于左上角阴影区，解决率最高且费用最低。\n调用分布可以说明成本结构：\n全部6,777次调用中，基础档承担了六成以上，费用只占两成多；顶档全程只调用27次。\n大部分步骤由低成本模型完成，顶档只在关键步骤使用 ——节省的费用并非来自压低每一步的单价，而是把不需要最强模型的步骤交给成本更低的模型。\nStep级算法：逐步估计能力需求，计入后续调用的费用\nStep级路由与任务级的难点相反：可见信息增多，但监督数据缺失。\n任务级有每道题所有模型的得分，可以计算相对优势；Step级没有关于每一步“应该”使用哪一档模型的标签，而每条轨迹又无法重复执行来做对照。\nJiuwenRouterV3的决策分为三个部分。\n第一，估计当前步骤需要的能力档位。 使用静态题库的336个标注步骤训练一个多分类逻辑回归，输入为状态特征（当前执行阶段、最近的命令类型、工具返回是否成功等），输出四档能力需求的概率分布p[0..3]。这里的概率表示“该步骤所需的档位”，不等同于顶档模型的解题成功率。\n第二，对普通候选模型打分，取代价最小者。",
             "lead": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本\n思邈 2026-12-28 15:02:16 来源： 量子位\n成本节省率最高达66.5%\n允中 发自 凹非寺\n量子位 | 公众号QbitAI\nopenJiuwen的JiuwenRouter系列近日在两个公开模型路由评测中取得领先成绩。\n在LLMRouterBench性能与成本榜， JiuwenRouter 每轮任务平均分66.25%，不低于榜上最强单模型的65.96%，每轮费用从125.60美元降至 42.03美元 ，成本节省率 66.54%，排名第一 ；\n质量优先档平均分最高，达到 69.77% ，相对最强单模型提升5.78%。",
             "chars": 7349,
@@ -1254,6 +1690,43 @@
             "free",
             "tutorial"
           ]
+        },
+        {
+          "sourceId": "arxiv-ecosystem",
+          "sourceName": "arXiv 检索（推理引擎与量化）",
+          "title": "LoopIn: Closed-Loop Latent Reasoning with Frozen Large Language Models",
+          "url": "https://arxiv.org/abs/2612.42720v1",
+          "id": "http://arxiv.org/abs/2612.42720v1",
+          "published": "2026-12-26T10:52:22.000Z",
+          "summary": "Latent reasoning lowers chain-of-thought (CoT) token cost in large language models (LLMs) by moving intermediate steps into continuous vectors. Despite recent progress, existing methods face a dilemma: in-model methods modify LLM weights, whereas open-loop modular methods keep the LLM frozen by leaving it silent until…",
+          "content": {
+            "html": "Latent reasoning lowers chain-of-thought (CoT) token cost in large language models (LLMs) by moving intermediate steps into continuous vectors. Despite recent progress, existing methods face a dilemma: in-model methods modify LLM weights, whereas open-loop modular methods keep the LLM frozen by leaving it silent until decoding. To address this dilemma, we shift modular latent reasoning from one-way drafting to closed-loop interaction and introduce LoopIn, which pairs a frozen LLM with a lightweight external reasoner. Specifically, the frozen LLM encodes the prompt once and reads each latent draft against the cached prompt, returning hidden-state feedback for the reasoner's bounded multi-round updates. Only the reasoner is trained via supervised fine-tuning and GRPO through the frozen LLM without intermediate supervision, leaving native CoT intact. Across five benchmarks and three frozen backbones (1.5B-8B), LoopIn is: (1) accurate, outperforming efficient-reasoning and open-loop baselines with up to +3.5 Pass@1 and +7.7 Pass@4 (+11.2 out-of-domain) over native CoT; (2) efficient, cutting latency and tokens by over 27% versus Latent Reasoning Tuning with constant KV-cache memory; and (3) feedback-driven, losing up to 7.6 Pass@1 points without live feedback.",
+            "text": "Latent reasoning lowers chain-of-thought (CoT) token cost in large language models (LLMs) by moving intermediate steps into continuous vectors. Despite recent progress, existing methods face a dilemma: in-model methods modify LLM weights, whereas open-loop modular methods keep the LLM frozen by leaving it silent until decoding. To address this dilemma, we shift modular latent reasoning from one-way drafting to closed-loop interaction and introduce LoopIn, which pairs a frozen LLM with a lightweight external reasoner. Specifically, the frozen LLM encodes the prompt once and reads each latent draft against the cached prompt, returning hidden-state feedback for the reasoner's bounded multi-round updates. Only the reasoner is trained via supervised fine-tuning and GRPO through the frozen LLM without intermediate supervision, leaving native CoT intact. Across five benchmarks and three frozen backbones (1.5B-8B), LoopIn is: (1) accurate, outperforming efficient-reasoning and open-loop baselines with up to +3.5 Pass@1 and +7.7 Pass@4 (+11.2 out-of-domain) over native CoT; (2) efficient, cutting latency and tokens by over 27% versus Latent Reasoning Tuning with constant KV-cache memory; and (3) feedback-driven, losing up to 7.6 Pass@1 points without live feedback.",
+            "lead": "Latent reasoning lowers chain-of-thought (CoT) token cost in large language models (LLMs) by moving intermediate steps into continuous vectors. Despite recent progress, existing methods face a dilemma: in-model methods modify LLM weights, whereas open-loop modular methods keep the LLM frozen by leaving it silent until decoding. To address this dilemma, we shift modular latent reasoning from one-way drafting to closed-loop interaction and introduce LoopIn, ",
+            "chars": 1276,
+            "shown": 1276,
+            "truncated": false
+          },
+          "categories": [
+            "cs.CL",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "author": "Qing-Yuan Shi",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": false,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "score": 8.74,
+          "category": "bench",
+          "subcategory": "compare",
+          "practical": 1,
+          "slug": "6e3470198175",
+          "action": 1,
+          "rank": 7.6,
+          "tags": []
         }
       ]
     }
