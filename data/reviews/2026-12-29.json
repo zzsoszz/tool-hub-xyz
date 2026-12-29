@@ -1,8 +1,8 @@
 {
   "day": "2026-12-29",
-  "reviewedAt": "2026-12-28T21:00:55.416Z",
+  "reviewedAt": "2026-12-29T04:25:52.862Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct → @cf/meta/llama-3.1-8b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,16 +15,13 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 21,
+  "total": 33,
   "blocked": [
     "f124b0f0159e",
     "1fca884ab7f7",
-    "8005376fa2ea",
-    "3b9cac4dbfec",
-    "9d9c3ebaaada",
-    "b0f0ccea46a7"
+    "8202333e4db9"
   ],
-  "survivors": 15,
+  "survivors": 30,
   "items": [
     {
       "slug": "ce48efb31d90",
@@ -47,7 +44,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "实践性内容，有实测数据和复现步骤。"
+        "reason": "文中提到使用本地 Qwen4-35B-A3B 模型，并提供了具体的应用场景和实测数据。"
       },
       "blocked": []
     },
@@ -71,7 +68,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "实践性内容，描述了本地AI模型的测试和应用。"
+        "reason": "文中提到测试了本地模型 Agent-Venus-125B A6B 和 HY4.1 Flash，并提供了具体的测试场景和结果。"
       },
       "blocked": []
     },
@@ -95,11 +92,35 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "新闻转述，没有实测数据或复现步骤。"
+        "reason": "文中主要是新闻报道，没有提供任何实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（新闻转述，没有实测数据或复现步骤。）"
+        "模型复核不通过（文中主要是新闻报道，没有提供任何实测数据或步骤。）"
       ]
+    },
+    {
+      "slug": "cd3b29de1a5f",
+      "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 2046,
+      "excerpt": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network. After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running. So I decided to build one where even if I shut down my website tomorrow, people could continue using the network. GitHub: https://github.com/domegle/domegle You don't need to register or log in to use Domegle. Domegle features 1. Random video chat – Connect with random strangers, exchange text messag…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Show HN (AI)",
+      "domain": "news.ycombinator.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文中介绍了一个开源项目 Domegle，提供了具体的功能和使用方法。"
+      },
+      "blocked": []
     },
     {
       "slug": "1fca884ab7f7",
@@ -119,10 +140,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "新闻转述，没有实测数据或复现步骤。"
+        "reason": "文中主要是新闻报道和讨论，没有提供任何实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（新闻转述，没有实测数据或复现步骤。）"
+        "模型复核不通过（文中主要是新闻报道和讨论，没有提供任何实测数据或步骤。）"
       ]
     },
     {
@@ -145,7 +166,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "实践性内容，介绍了一个文件分享工具的使用方法。"
+        "reason": "文中介绍了一个工具 Temp Transfer，提供了具体的功能和使用方法。"
       },
       "blocked": []
     },
@@ -167,12 +188,58 @@
         "标题未翻译"
       ],
       "agent": {
+        "verdict": "pass",
+        "reason": "内容包含实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "8202333e4db9",
+      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [],
+      "bodyChars": 142,
+      "excerpt": "Article URL: https://yacht-simulator.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51093827 Points: 61 # Comments: 12",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "yacht-simulator.up.railway.app",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
         "verdict": "fail",
-        "reason": "新闻转述，没有实测数据或复现步骤。"
+        "reason": "内容是新闻转述，没有数据和步骤。"
       },
       "blocked": [
-        "模型复核不通过（新闻转述，没有实测数据或复现步骤。）"
+        "模型复核不通过（内容是新闻转述，没有数据和步骤。）"
       ]
+    },
+    {
+      "slug": "7440c221ef33",
+      "title": "Shape-Morphing Mechanisms with Freeform Plates",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [],
+      "bodyChars": 1234,
+      "excerpt": "Shape-morphing mechanisms composed of rigid links and revolute joints can approximate shape changes through relative motion of the links. Existing shape-morphing mechanisms generally model each link as a line segment, an arc, or a polygon. The relatively simple geometry of these links limits the range of shapes that such mechanisms can generate. To address this limitation, we propose modeling each link as a freeform plate and using the silhouette of stacked plates to represent complex 2D shapes. We call this new class of mechanisms shape-morphing mechanisms with freeform plates, or simply pla…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容包含实测数据和复现步骤。"
+      },
+      "blocked": []
     },
     {
       "slug": "ad8984bf11d1",
@@ -195,7 +262,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "有实测数据和步骤。"
+        "reason": "内容包含实测数据和复现步骤。"
       },
       "blocked": []
     },
@@ -221,7 +288,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "有实测数据和步骤。"
+        "reason": "内容包含实测数据和复现步骤。"
       },
       "blocked": []
     },
@@ -247,7 +314,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "有实测数据和步骤。"
+        "reason": "内容包含实测数据和复现步骤。"
       },
       "blocked": []
     },
@@ -270,13 +337,8 @@
       "domain": "qbitai.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "只有新闻转述，没有数据和步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "9d9c3ebaaada",
@@ -297,13 +359,28 @@
       "domain": "appinn.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "只有新闻转述，没有数据和步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "234306c0b6ef",
+      "title": "各位，经过长达5周的奋斗，我终于成功跑通了LTX 2.5逻辑链",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "generate",
+        "agent"
+      ],
+      "bodyChars": 1274,
+      "excerpt": "LTX 视频制作测试：002b 与 002c 我先梳理自己的视频内容，再一点点解析测试过的制作路径和踩过的坑。 002b：长椅场景 内容结构 光头男很累，满头大汗，在路边粗喘。他扶着树，沿着长椅椅背一点点走过来，然后坐到长椅上，依旧流汗、粗喘。 红衣女子全程面无表情，最后看向光头男。 这是这一段视频的主体结构。 制作过程 最开始我用的是 H3，但它锁不住人物的脸，也锁不住背景。每次重试，背景都会变化。 后来我本来打算换 Wan 2.2，结果发现 LTX 2.5 发布了，于是果断转到 LTX。 新的 LTX 确实比 2.3 强很多： 最多可以生成 20 秒而内容不崩 可以用图片强引导 可以导入 LTX LoRA 可以使用 IC-LoRA 可以调用已经成熟的 Motion Track + Union Control 协作 美术、场景动作指导和分镜设计，基本可以一气呵成。 遇到的坑：画幅和引导图 002b 的一个难点是主体画幅完全固定，这次我只用了 Motion Track。如果引导图片没有做好，背景人物就会不停地出现、消失，再出现、再消失。 后来没办法，我在 GPT 上做了接近 3 张引导图，再一点点修改细节。之后又反复调整参数，才生成了一个我比较满意的 2048 × 1024 视频。 这也是我认为 LTX 最大的坑：**它只认 2:1 画幅，而且尺寸还必须能被 64 整除。**很多…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "b0f0ccea46a7",
@@ -324,13 +401,30 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "只有新闻转述，没有数据和步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5ed1cabe0624",
+      "title": "📡 AI日报 12/29 | 人工智能法草案初次审议、困惑度能否给AI限速、OpenAI 推出实时桌面 Agent Skydive、Anthropic 反黄牛测试引隐私争议",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "benchmark",
+        "generate",
+        "lowspec"
+      ],
+      "bodyChars": 1529,
+      "excerpt": "AI 日报 · 2026-12-29 1. 新浪科技（新华社）：人工智能法草案提请全国人大常委会初次审议 《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，是我国人工智能领域基础性、综合性立法。 草案从发展、治理和国际合作等方面作出规定：国家建立人工智能协调机制、构建覆盖全生命周期的安全风险防治体系；建立分级分类治理机制和动态适应监管体系，对关键人工智能治理作出特别规定，并明确法律责任。 来源：新浪科技（新华社）2026-12-29 00:32 CST https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkftity5943490.shtml 2. TechCrunch：用「困惑度」给 AI 发展限速？这个指标还有盲区 OpenAI 首席科学家 Jakub Pachocki 11 月提议用困惑度（perplexity，模型预测下一个词的「惊讶程度」）衡量前沿模型能力，并据此让各家约定共同的研发速度上限；OpenAI 与 Anthropic 随后都公布了内部数据。 但评估机构 METR 的初步分析发现，GPT-4o 与 o1 背后的基座模型在预训练第一阶段结束时困惑度完全相同，尽管两者的数学与编程能力差距明显；如何划线和统一口径仍很难。 来源：Tech…",
+      "quality": 7,
+      "practical": 4,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "011b773f477d",
@@ -351,6 +445,28 @@
       "warnings": [
         "标题未翻译"
       ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7df0d5be644e",
+      "title": "【新开源的视频生成模型】MAGI-2 INT4 本地部署情报：482B 音视频 MoE 的社区 4-bit 路线、海外社区单卡实测与许可边界",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "generate",
+        "free",
+        "lowspec"
+      ],
+      "bodyChars": 15995,
+      "excerpt": "MAGI-2 INT4 本地部署情报：482B 音视频 MoE 的社区 4-bit 路线、单卡实测与许可边界 资料核对时间：2026-12-29 口径说明： 本文只整理、交叉核对公开资料，未做独立复现。厂商/项目作者自测数据与媒体转述分别标注来源；不同来源的场景、提示词、硬件不一致时，不直接横向比较。 摘要 Sand.ai 于 2026-12-28（UTC）开放 MAGI-2 base 权重与推理代码：482B 参数 MoE，约 27B 激活/token，单次生成带 44.1 kHz 立体声音频的视频，支持 540p / 720p、12.5 / 25 fps，16 步去噪。 官方权重是 BF16，Transformer 约 965 GB ，官方要求 8 张约 240 GB 显存 GPU ；80 GB 或 141 GB 单卡无法装下。 目前流传的“MAGI-2 INT4”不是官方发行，而是社区量化版本 mesmertech/MAGI-2-INT4-ConvRot （Transformer 磁盘 244.85 GB ），配套 ComfyUI-MAGI2Wrapper 从本地 NVMe 流式加载到单张 NVIDIA 显卡。 社区 4-bit 权重的单卡路线本质是“SSD 流式权重 + BF16 矩阵乘”，不是 4-bit 原生计算。瓶颈在磁盘读取：一条 5.2 秒 480p 片段 16…",
+      "quality": 9,
+      "practical": 8,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
       "agent": null,
       "blocked": []
     },
@@ -377,6 +493,29 @@
       "blocked": []
     },
     {
+      "slug": "7f97a2e694a3",
+      "title": "alesha-pro/Tundra",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 10681,
+      "excerpt": "Ampere-first LLM inference engine. Why Tundra · Install · Models · Hardware · Benchmarks · Build Run fast local models on the NVIDIA Ampere GPUs you already own, on Linux and Windows. Load standard GGUF weights on GeForce RTX 30 series, RTX A6000 or A100, open the built-in web chat or connect any OpenAI-compatible app, and scale across one, two or four cards. Why Tundra Tuned natively for Ampere. CUDA 12.8 kernels target sm_86 and sm_80 , with zero spills across 353 profiled RTX 3090 kernels. One RTX 3090 reached 420–455 tok/s on Muse-Glimmer 1.5 30B and 359 tok/s on Qwen4-35B-A3B for code, a…",
+      "quality": 11,
+      "practical": 5,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "36e2268cf83f",
       "title": "华南 X99 双卡 PCIe 通道实测：X99-CD3 GAMING / X99-TF / X99-T8 与 E5-2666 v3 排查",
       "category": "hardware",
@@ -394,6 +533,72 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "867163f91cb8",
+      "title": "llama.cpp b13791 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 1922,
+      "excerpt": "kv-cache : keep all SWA cells with --swa-full for slot save/restore (#34469) With --swa-full the SWA cache is full-size, but find_slot still recycles cells outside the window and state_write skips them, so a restored slot that diverges deeper than the window is fully re-processed. Add swa_keep_all, set by llama_kv_cache_iswa when swa_full is on, and check it in both recycling paths of find_slot and in state_write. The attention mask is unchanged. Add a server test: with --swa-full and a 64-token window, a restored slot reuses a prefix that ends outside the window. Assisted-by: Claude Code Web…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ca543c4c51f4",
+      "title": "llama.cpp b13789 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1845,
+      "excerpt": "llama : do not re-apply the RoPE magnitude factor on K-shift (#36012) The cached K already carries attn_factor (and the YaRN mscale) from its first RoPE. build_rope_shift passed the same attn_factor/ext_factor again, so every shift scaled the kept keys once more (mscale^(N+1) after N shifts). Pass a factor that makes the shift a pure rotation instead. The --kv-shift test now also runs with YaRN and sets rope.scaling.attn_factor, which fails 242/246 cases without the fix. Fixes #35930 Assisted-by: Claude Opus 5.5 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "4f769a7e8e80",
+      "title": "PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec"
+      ],
+      "bodyChars": 1862,
+      "excerpt": "Key-value (KV) caches dominate memory capacity and bandwidth during long-context LLM decoding. On real WikiText-2 prose, we identify an extreme static channel bias in Layer 0 keys of both Qwen/Qwen2.5-1.5B (99.95% DC mean energy vs 53.04% median) and Qwen/Qwen2.5-7B-Instruct (99.78% in NF4 and native BF16 vs 47.63% median), and prove that subtracting the per-channel mean mu_K before orthogonal rotation reduces expected rotated key MSE by (1-f_DC)^-1 (450x-2,000x at Layer 0). We present PinForge-QuasiQuant, a strictly byte-packed, zero-training KV-cache codec pairing prompt-local FP16 mu_K sub…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
       "agent": null,
       "blocked": []
     },
@@ -438,6 +643,27 @@
       "warnings": [
         "标题未翻译"
       ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "56cc265c4c5d",
+      "title": "Tencent Hy4.1-Flash（IQ2_AH）在 RTX 4080 SUPER 32 GB + 128 GB DDR3 的 Ubuntu 上跑 Strata：解碼 21–29 tok/s，長對話解碼是 DeepSeek-V4.1-Flash 的 2 倍；但要繞過 3 個引擎相容性問題，且回覆超過 512 token 後多輪快取會失效",
+      "category": "local",
+      "subcategory": "quantize",
+      "tags": [
+        "local",
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 13534,
+      "excerpt": "RTX 4080 SUPER 32 GB + Xeon E5-2696 v4 + 128 GB DDR3-1866 + NVMe，Ubuntu 26.04，Strata hy4 引擎 0.1.95，與 DeepSeek 篇同一台機器、同一套測試腳本 這篇接續〈DeepSeek-V4.1-Flash-1214 同一台機器改跑 Ubuntu 重測〉（ https://lcz.me/topic/4217 二樓），換成騰訊 Hy4.1-Flash 的官方 IQ2_AH 量化（AngelSlim/Hy4.1-flash-GGUF），測試項目和腳本都沿用 DeepSeek 那篇（第 3 節），方便直接比較。 所有數字都來自本機實測，測試日期：2026-12-29。 0. 結論先說 解碼比 DeepSeek-V4.1-Flash（IQ2_XXS）快。 256 token 短回答：20.9 tok/s（DeepSeek 12.5）。 1,024 token 長生成：21.6 tok/s（DeepSeek 19.0）。 約 8.4 萬 token 的長對話接續：24.8 tok/s（DeepSeek 在 9.5 萬 token 時 12.1），約 2 倍。 DeepSeek 篇唯一沒有改善的項目，Hy4.1 沒有這個問題。 同一題長程式碼輸出（B-tree + 紅黑樹 + skip list）：2…",
+      "quality": 7,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
       "agent": null,
       "blocked": []
     },
@@ -521,6 +747,26 @@
       "domain": "appinn.com",
       "hard": [],
       "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "6e3470198175",
+      "title": "LoopIn: Closed-Loop Latent Reasoning with Frozen Large Language Models",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [],
+      "bodyChars": 1276,
+      "excerpt": "Latent reasoning lowers chain-of-thought (CoT) token cost in large language models (LLMs) by moving intermediate steps into continuous vectors. Despite recent progress, existing methods face a dilemma: in-model methods modify LLM weights, whereas open-loop modular methods keep the LLM frozen by leaving it silent until decoding. To address this dilemma, we shift modular latent reasoning from one-way drafting to closed-loop interaction and introduce LoopIn, which pairs a frozen LLM with a lightweight external reasoner. Specifically, the frozen LLM encodes the prompt once and reads each latent d…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
       "agent": null,
       "blocked": []
     }
