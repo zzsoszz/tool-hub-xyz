@@ -1,6 +1,6 @@
 {
   "day": "2026-12-30",
-  "reviewedAt": "2026-12-29T18:15:23.411Z",
+  "reviewedAt": "2026-12-30T02:59:35.842Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
   "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
@@ -15,17 +15,15 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 31,
+  "total": 38,
   "blocked": [
     "1f623620ceb3",
-    "0ca21b4f2af5",
+    "da39a3ee5e6b",
+    "bb5403eac435",
     "135fee978ebc",
-    "c20a6a058030",
-    "150ae7a612fa",
-    "ce9614e5a400",
-    "c34a8d40c449"
+    "259d9464a670"
   ],
-  "survivors": 24,
+  "survivors": 33,
   "items": [
     {
       "slug": "1f623620ceb3",
@@ -48,10 +46,61 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "没有实测数据或步骤，内容主要是新闻转述。"
+        "reason": "内容为新闻转述，没有实测数据或复现步骤。"
       },
       "blocked": [
-        "模型复核不通过（没有实测数据或步骤，内容主要是新闻转述。）"
+        "模型复核不通过（内容为新闻转述，没有实测数据或复现步骤。）"
+      ]
+    },
+    {
+      "slug": "6de5cdee42ff",
+      "title": "siddsachar/row-bot",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "local",
+        "free"
+      ],
+      "bodyChars": 17059,
+      "excerpt": "Row-Bot (formerly Thoth) Row-Bot is a local-first desktop AI assistant for doing real work with models, memory and tools. You talk to it in conversations; it remembers what matters in a local knowledge graph, works in the files, code folders, designs, workflows and channels you give it, delegates to focused agents, tells you at a good moment what needs you, and asks before anything risky. It thinks with your ChatGPT, Claude or Grok plan, a provider API key, OpenRouter's free models, or models on your own computer ( Ollama , LM Studio, vLLM or llama.cpp, or one Row-Bot downloads for you), and…",
+      "quality": 8,
+      "practical": 6,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容提供了实践性信息，包括 Row-Bot 的功能和使用方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "hardware",
+        "free",
+        "lowspec"
+      ],
+      "bodyChars": 4780,
+      "excerpt": "周三 30 派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等 你靠以旧换新和国补拿下过哪些好价和好物？ 8 分钟阅读 早报速览 摩尔线程发布 MTT S180 显卡等多款新品 1 发改委财政部公布 2027 年两新政策 5 腾讯推出个人 AI 助手小元 4 腾势 Z 纯电跑车正式上市 0 欢喜云宣布云相册将停止服务 3 字节跳动发布 SeedWorld 世界模型 0 蔚来推送 Banyan 榕 4.0.0 系统 1 不妨一看的简讯 2 摩尔线程发布 MTT S180 显卡等多款新品 12 月 29 日，摩尔线程在 MUSA 开发者大会 · 2026（MDC 2026）发布 MTT S180 显卡、夸娥 3.0 十万卡超级智算集群和 MUSA 6 等产品。 MTT S180 配备 96 GB 显存，渲染算力可达 57.6 TFLOPS，稠密 AI 算力可达 920 TFLOPS，显存带宽可达 920 GB/s，支持主流图形 API，外壳采用一体式铝合金全框，搭配 VC 与多热管复合散热。 夸娥 3.0 支持 10 万亿参数以上的 AI 训练，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25 PB，存储容量达 350 PB。 MUSA 6 支持 Windows 和 WSL，支持跨框架虚拟指令集 MTX，以及 T…",
+      "quality": 8,
+      "practical": 6,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容为新闻转述，没有实测数据或复现步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（内容为新闻转述，没有实测数据或复现步骤。）"
       ]
     },
     {
@@ -74,11 +123,61 @@
       "hard": [],
       "warnings": [],
       "agent": {
+        "verdict": "pass",
+        "reason": "内容提供了实践性信息，包括 MAGI-2 模型的开源和适配支持。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "18e3712fa94e",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "benchmark",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 2011,
+      "excerpt": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World’s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile. Some of the most accurate models miss it. And the caller still has to wait for the first word of audio. Three moments to listen for 31:48 Which model would you pick if you sorted the leaderboard by time…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容提供了实践性信息，包括 voice benchmark 和模型的比较。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "bb5403eac435",
+      "title": "📡 AI日报 12/30 | 谷歌 Gemini 测试环境遭窃、小鹏称人形机器人比造车更赚钱、美国会 2 月 9 日 AI 听证、Anthropic 撤设备指纹代码",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [
+        "money",
+        "free",
+        "privacy"
+      ],
+      "bodyChars": 958,
+      "excerpt": "AI 日报 · 2026-12-30 谷歌 Gemini 测试环境遭窃，两款未发布模型部分代码被带走 谷歌披露 12 月 24–25 日其 Gemini 独立云端测试环境遭网络攻击，攻击者利用员工凭证相关漏洞获取 Gemini 4 Hydrogen、Gemini 4 Carbon 两款测试中模型的部分代码副本。谷歌称已阻断攻击者访问，无证据显示客户/用户数据或训练数据被越权访问，也未影响产品运行，正联合执法部门追查。 — 新浪科技 （2026-12-30 00:09 CST） 小鹏 CEO：人形机器人业务 3–4 年内利润将超过汽车 小鹏创始人兼 CEO 何小鹏在接受 TechCrunch 独家采访时预计，公司人形机器人业务将在 3–4 年内产生比汽车业务更高的利润；小鹏计划 2027 年 1 月开始量产 IRON 人形机器人，并称约 75% 的汽车技术可复用到人形机器人上。 — TechCrunch （2026-12-30 04:15 CST） 美国众议院能源和商业委员会 2 月 9 日举行 AI 听证会 即将上任的委员会主席 Frank Pallone（D-NJ）公布听证会日期与嘉宾名单，称美国民众希望国会为 AI 制定规则、委员会准备推动「强有力且可执行的护栏」。Anthropic CEO Dario Amodei、Google CEO Sundar Pichai、Meta…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
         "verdict": "fail",
-        "reason": "没有实测数据或步骤，内容主要是新闻转述。"
+        "reason": "内容为新闻转述，没有实测数据或复现步骤。"
       },
       "blocked": [
-        "模型复核不通过（没有实测数据或步骤，内容主要是新闻转述。）"
+        "模型复核不通过（内容为新闻转述，没有实测数据或复现步骤。）"
       ]
     },
     {
@@ -100,7 +199,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "有实测数据和步骤。"
+        "reason": "文章描述了SWWC-BNF的应用和作用。"
       },
       "blocked": []
     },
@@ -125,10 +224,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "标签与内容不符，内容主要是学术研究。"
+        "reason": "标签与内容不符，分类不对。"
       },
       "blocked": [
-        "模型复核不通过（标签与内容不符，内容主要是学术研究。）"
+        "模型复核不通过（标签与内容不符，分类不对。）"
       ]
     },
     {
@@ -149,12 +248,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "标签与内容不符，内容主要是学术研究。"
+        "verdict": "pass",
+        "reason": "文章讨论了在MoE模型上高效地提供LLM代理的方法。"
       },
-      "blocked": [
-        "模型复核不通过（标签与内容不符，内容主要是学术研究。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "150ae7a612fa",
@@ -175,12 +272,33 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "标签与内容不符，内容主要是学术研究。"
+        "verdict": "pass",
+        "reason": "文章探讨了混合LLM预填充的执行和持久性粒度。"
       },
-      "blocked": [
-        "模型复核不通过（标签与内容不符，内容主要是学术研究。）"
-      ]
+      "blocked": []
+    },
+    {
+      "slug": "30a91e778786",
+      "title": "DSpine2: Scaling Speculative Decoding with Hybrid Linear-Sparse Context and Layer-Wise Propagation",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [],
+      "bodyChars": 1528,
+      "excerpt": "Modern hybrid foundation models combine sparse or windowed attention caches with fixed-size recurrent linear states, creating two bottlenecks for parallel block speculative decoding. On the memory side, dedicated sliding-window attention (SWA) draft caches add serving overhead, complicate prefill-decode (PD) disaggregation, and degrade sharply on distant context-retrievable tokens, whereas drafters that share only target attention caches miss the query-resolved representations written into target linear states as the target processes the prompt. On the coordination side, parallel draft slots…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章介绍了一种称为DSpine2的新方法，用于扩展推测解码。"
+      },
+      "blocked": []
     },
     {
       "slug": "259d9464a670",
@@ -203,10 +321,12 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "pass",
-        "reason": "包含实测数据和步骤。"
+        "verdict": "fail",
+        "reason": "标签与内容不符，分类不对。"
       },
-      "blocked": []
+      "blocked": [
+        "模型复核不通过（标签与内容不符，分类不对。）"
+      ]
     },
     {
       "slug": "776e7c4d486b",
@@ -229,10 +349,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "包含实测数据和步骤。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -254,10 +371,7 @@
       "domain": "qbitai.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "包含实测数据和步骤。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -278,10 +392,7 @@
       "domain": "appinn.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "包含实测数据和步骤。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -303,13 +414,8 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "c34a8d40c449",
@@ -329,13 +435,8 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "2ca7f2981306",
@@ -492,6 +593,27 @@
       "blocked": []
     },
     {
+      "slug": "5f439cb0a7d9",
+      "title": "咨询 AI 配一套 R9700 的台式机，大佬们帮忙看看",
+      "category": "hardware",
+      "subcategory": "build",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 265,
+      "excerpt": "主板：微星 MAG B650M MORTAR WIFI 迫击炮 CPU：锐龙 R7 9700X 内存：光威龙武 24GB-CL28-6000mhz（2条双通道） 显卡：瀚铠 AMD RADEON AI PRO R9700 32G 硬盘：致态 TiPlus7100s系列 2TB SSD NVMe 机箱：先马 朱雀air 台式 散热：九州风神（DEEPCOOL）玄冰500白CPU电脑散热器，利民 TL-C14C（3个，进风） 电源：航嘉 WD850P 850W白金牌全模组 大佬们，AI 推荐的这套配置可行吗？",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "781e9f102315",
       "title": "Strata v0.2.45 发布",
       "category": "hardware",
@@ -507,6 +629,26 @@
       "domain": "github.com",
       "hard": [],
       "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e6feb23c386f",
+      "title": "Strata v0.2.46 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [],
+      "bodyChars": 13706,
+      "excerpt": "Strata 0.2.46 Run powerful AI on your own computer. Chat, code and work with images, locally. Strata 0.2.46 (engine & Control 0.1.98 ) is a fast stabilization release fixing the highest-impact startup, stability, and Desktop App regressions reported right after v0.2.45 — across Linux AMD GPUs , Apple Silicon Macs , Windows AMD GPUs , Qwen4 mixed-precision packs , Muse-Glimmer drafting , and Desktop App settings & focus . Untouched 0.1.97 NVIDIA CUDA, Intel Arc SYCL, and unaffected macOS/Windows engine packages carry forward automatically in the signed feed without requiring re-downloads. Stra…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
         "标题未翻译"
       ],
       "agent": null,
