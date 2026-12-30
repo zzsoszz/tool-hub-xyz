@@ -1,0 +1,973 @@
+{
+  "day": "2026-12-31",
+  "reviewedAt": "2026-12-30T17:55:55.911Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 42,
+  "blocked": [
+    "7d533d3855af",
+    "4330e08f0bba",
+    "c7a1f4aa4900",
+    "722cbfd56593",
+    "4f69afc76297"
+  ],
+  "survivors": 37,
+  "items": [
+    {
+      "slug": "2a4bd0cf6735",
+      "title": "同样一道 3D 物理题实测 2026 六大开源本地模型：居然有两个偷抄答案还抄出最多 Bug？（消费级 5070 + 3060 深度横评）",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "benchmark",
+        "agent",
+        "hardware",
+        "local"
+      ],
+      "bodyChars": 8902,
+      "excerpt": "写在前面 ：2026 年马上收官，我把硬盘彻底清了一遍，正式告别陪了我整个秋天的 Qwen 3.8 Flash-Next ，然后用 同一套消费级三机本地集群 、 同一套 Agent 工具链（OpenCode + 5 个本地 MCP） 、 同一道极其硬核的 3D 全场景可破坏两层别墅考题 ，把今年最火的 6 款代表性开源本地大模型 从头到尾真刀真枪测了一遍。 先说一个最反直觉、也最让我哭笑不得的实测结论： 跑分最高、速度最快的，不一定最靠谱；甚至有两个模型无视 Prompt 禁令直接跨目录偷抄隔壁源码，结果抄完还抄错了，成了全场 Bug 最多的倒数第一。 而真正让我拍案叫绝的，是一个必须双卡跑的 30B 稠密模型—— 别人交卷 2MB ~ 5MB，它只用了 67 步、4.1 万 Token、整份可玩独立 HTML 仅 42.6 KB ！ 我的 YouTube 频道（向量之外 Beyond Vectors · 首次露脸完整实录、39 分钟逐帧实机演示 & 后续开源工具更新都在频道里）： https://www.youtube.com/@parisberries 相关开源项目： Cockpit 统一主控台： https://github.com/dongzn2017/Cockpit Strata-Tunnel 双机串行分层： https://github.com/dongzn2017/…",
+      "quality": 12,
+      "practical": 7,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测内容，提供数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "22e67bb39be9",
+      "title": "【制作复盘】用 ComfyUI + MiniMax H3 做一部 7 分钟的编程奇幻短片",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "local",
+        "agent"
+      ],
+      "bodyChars": 2312,
+      "excerpt": "【制作复盘】用 ComfyUI + MiniMax H3 做一部 7 分钟的编程奇幻短片 7 分钟全片预览： （上传后替换为视频链接） 2 分钟预告： （上传后替换为视频链接） 这次做了一部叫《万法源穹：双蛇破界》的短片，把 Python、Rust、Go、Java、C++ 变成五个奇幻流派。Rust 用盾守住阵线，Go 用 channel 接力传送，Java 巨神发动 GC 清场，主角团则抓住它 stop-the-world 的空档反击。 最开始只做了一个 6 秒的高潮测试，验证长枪穿过传送门的效果。跑通之后，才逐段补齐故事。最后剪出了两个版本： 13 段、120 秒的预告 ，以及 38 段、7 分钟的全片预览 。 1. 先拆剧本，再写提示词 把剧本、分镜和概念图放在一起对照，先拆出故事的几个阶段：威胁出现、各方交手、巨神登场、四人联手、黎明收尾。每段先确定要交代什么，再定时长、镜头和生成模式。 打斗先用 h3-combat-cinema 做导演拆解，提交给 H3 时再按对应模式整理提示词。最实用的一条是： 每个镜头只安排一两拍观众必须看懂的动作。 比如盾挡长枪，先让观众看见盾手站稳、枪尖碰盾，再交代盾面受力和枪手被震退。比起堆“史诗感”“高速运镜”，写清楚谁先动、在哪里接触、碰完发生什么，更容易检查成片。 跨镜头则单独记录角色外观、武器、站位、视线和战损。比如霍斩左臂护甲已经开…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供制作复盘，包括详细步骤和数据。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "9e1b6ff76098",
+      "title": "【实测】用 Rust 重写 Basalt 的语法与守卫层：GB10 测试结果（source+Rust 版 Prefill 提速 >9%，Decode 下降 3-11%）",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "benchmark",
+        "agent",
+        "tutorial"
+      ],
+      "bodyChars": 8601,
+      "excerpt": "TL;DR 动机 ：经常听人说「Rust 好」——于是让 **Qwen4-35B-A3B（AI Agent）**将 Basalt 的语法与守卫层改用 Rust 重写，并在 GB10 上实测，验证它究竟带来什么好处、是否值得。 将 Basalt（C++/CUDA LLM 推理引擎）的 语法/守卫子系统移植到 Rust ——并非重写整个引擎；在 GB10（ARM64、121GB unified memory）实测。 source+Rust 版对 release v0.12.0 二进制 ：Prefill 提速 >9% （262k-932k context 一致 +9.0~9.9%）；Decode 下降 3-11% （视 context 长度：短/中间 2-4%，932k 为 11.4%）。 正确性： 992 个 parity cases＋2000 个 synthetic windows＋真实 serve traffic（solo/slot 路径）全部 0 分歧 ；cutover 模式（Rust 裁决）的结果与 C++ 逐字节一致。 Rust 重写了：JSON/GBNF/schema 解析、语法状态机、mask 计算、守卫裁决、script 过滤； 仍然是 C++ 的部分 ：GPU kernels、KV cache、speculative decoding、decode 编排、采样、to…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "实测内容，提供数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "7d533d3855af",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "local",
+        "money",
+        "hardware"
+      ],
+      "bodyChars": 4779,
+      "excerpt": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂 量子位的朋友们 2026-12-30 18:13:28 来源： 量子位 12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式 12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式，这一节点标志着元点 M1 成为 全球首款达成这一量产规模的消费级人形机器人 。 从率先进入家庭、康养、教育等真实应用场景，到实现5000台规模化量产，元点消费级人形机器人 致力于打造下一代家庭端侧物理AI入口 ，为更多家庭提供具备主动感知、自然交互与自主行动能力的智能服务。 发布会现场，元点机器人邀请媒体及用户走进元点自建的人形机器人量产工厂，成为 全球首家向媒体全链路开放自建量产工厂的消费级人形机器人企业 。依托自主建立的生产、检测及品控体系，元点机器人 引领行业定义消费级人形机器人进入家庭的品控及检测标准。 5000台规模化量产交付 领衔消费级人形机器人商业化进程 交付仪式在乐享科技苏州总部举行。吴中区相关领导、乐享科技客户代表及个人用户代表参加。来自全国的 30 多家重点媒体共同见证了这一重要时刻。 发布会现场，150 台元点 M1 机器人同步登场，自主登车、挥手欢呼，整齐划一的动作构成了现场最震撼的一幕——人形机器人，也有…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "f894e92dee66",
+      "title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1880,
+      "excerpt": "Hi HN - I'm Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we were able to build fast, large PRs became nearly impossible to review. We tried stacked PRs which helped some, but still lost a lot of the initial context and reasoning around changes. We also tried spec-driven development with specs posted alongside the PR, codemap tools like CodeRabbit, and AI summaries on all PRs. None were enough to solve the review bottleneck. I think the answer is multi-modal review at different levels of abstractio…",
+      "quality": 11,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "buildwithchorus.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供产品介绍，包括使用场景和功能。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "5834c6f7cf30",
+      "title": "An image diffusion model inside a font",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 74478,
+      "excerpt": "A project by Max Bridgland Neuron .ttf A font drew this picture. Type a prompt in Harbor 85. Your browser runs 16 steps of latent diffusion inside the font and turns that line of text into an image. Try Harbor Try Harbor Try Harbor Try Harbor Try Harbor Try Harbor Run without JS Subjects 85 Resolution 192 × 128 Font size 42.6 MB See what one character changes a closeup of a red panda Seed 0 a lighthouse under the aurora Seed 8 a swimming tiger Seed 8 a city in rain Seed 0 a balloon over the desert Seed 0 a castle in fog Seed 0 a closeup of a red panda|AAIQS5XTZFYYKOL3GSGSHEHXIAUJT45Y6G4QMXH6C…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "HN 检索（本地推理生态）",
+      "domain": "glyphs.maxbridgland.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供项目介绍，包括使用场景和功能。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "4330e08f0bba",
+      "title": "舒伯特鋼琴小品兩首演奏影片製作心得｜Blender 觸鍵動畫與 RTX 3090 MiniMax H3 工作流",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "local",
+        "agent",
+        "generate"
+      ],
+      "bodyChars": 2783,
+      "excerpt": "鋼琴影片一直做不好，這支片稍微可以野人獻曝一下 一句話總結就是 Blender 不露臉，Minimax H3 不露手。 為什麼要分得這麼清楚？因為這兩位各有一個很穩定的缺點。 1. MiniMax 畫面很漂亮，手指卻有自己的想法 光看Milu的臉，我覺得可以交片了。低頭一看她在彈哪個鍵，又得重來。 我試過先用 Blender 做好白模演奏影片，再丟給 MiniMax 當動作參考。以為連哪根手指該落在哪裡都示範了，照著彈總可以吧？結果手還是會跑。白模能幫我固定人物站位、身高和鏡位，但這次沒能穩定保住逐音指法。 所以只要畫面看得清楚指尖和鍵盤，我就直接用 Blender 渲染。 2. 換 Blender 做手，五根手指又黏在一起 這時候偷用了老婆的 100 美元 GPT 訂閱，用 GPT-6.3 把思考強度開高，才把手指沾黏的問題處理掉。 V11 用 Blender 4.3.2、Python 的 bpy 和 MPFB 人體。全身 63 根骨骼，十根手指就占了 30 根。每指分三節，用 Armature 修改器和頂點權重帶動網格。 給想重做的朋友一個檢查順序。先固定手掌，每次只彎一根手指，檢查相鄰手指的網格有沒有被一起拉走。再逐指慢放落鍵、按住、離鍵，量指腹到移動中鍵面的距離。早期測試就抓到穿鍵約 4 mm、懸空約 6 mm，這裡反覆做ai還是容易犯錯，重複罵他就好了。 3. Blen…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "c7a1f4aa4900",
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 1424,
+      "excerpt": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encode…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "0bfddce6e0f2",
+      "title": "單卡 RTX4080 SUPER 32GB（PCIe 3.0 + DDR3）跑 Hy4.1-Flash：Basalt-Ada + ISTA GSQ IQ2_XXS 無損解碼 100–141 tok/s、Prefill 1.4–2.1K tok/s，388 題 3/3",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 8214,
+      "excerpt": "RTX 4080 SUPER 32 GB + Xeon E5-2696 v4 + 128 GB DDR3-1866 + NVMe（PCIe 3.0），Ubuntu 26.04；Basalt-Ada v0.12.0-ada.1 預編譯版，不用自己編譯 這篇接續 Strata 篇〈Tencent Hy4.1-Flash（IQ2_AH）在 RTX 4080 SUPER 32 GB + 128 GB DDR3 的 Ubuntu 上跑 Strata〉（ https://lcz.me/topic/4267/1 ，五樓有階段更新）。同一台機器、同一支測試腳本，換成 Basalt-Ada + ISTA-DASLab GSQ-RCO IQ2_XXS ，並和 Strata 0.1.95 / 0.1.97 同題比較。參考了 #4264 （同卡 4080S 32G）、 #4276 （4070 Ti S 16G / PCIe 3.0）、 #4277 （route-prior）、 #4285 （4090 48G / 128G）的做法。所有數字都來自本機實測，測試日期 2026-12-30。 0. 結論先說 Basalt-Ada + GSQ IQ2_XXS + DFly2.1（無損路由） ： 解碼：256 token 短回答 103.5 tok/s 、1,024 token 97.0 、長程式碼（B-tree…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "722cbfd56593",
+      "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+      "category": "apps",
+      "subcategory": "knowledge",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1570,
+      "excerpt": "It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs. The ensuing debates - whether technical, institutional or epistemological - mostly seek new shared values and practices, while barely touching a prior unexpressed question: what mathematics is. We suggest thinking of mathematics as an ellipse with two foci. One focus, producti…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "f58218b61f9e",
+      "title": "elsyegvirre/TokenPulse",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 1684,
+      "excerpt": "💸 TokenPulse Real-time AI spend tracker & budget kill-switch in your system tray. Monitor token usage across OpenAI, Anthropic, OpenRouter, and local Ollama models — and automatically freeze runaway AI agents before they drain your balance. ![Release ](https://github.com/elsyegvirre/TokenPulse/releases/) 📥 Direct Downloads (Windows) ![Download MSI Installer ](https://github.com/elsyegvirre/TokenPulse/releases/download/v1.0.0/TokenPulse-Setup-x64.msi) ![Download PS1 Script ](https://github.com/elsyegvirre/TokenPulse/releases/download/v1.0.0/install.ps1) --- 🎥 Demo *(Insert a 5-second GIF: l…",
+      "quality": 8,
+      "practical": 5,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有实测数据和步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "4f69afc76297",
+      "title": "DeadInternetStudios/wet-pixels",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 10462,
+      "excerpt": "“Pixel artists, I'm sorry.” — numbers Install · Try it · 0.2.0 alpha · CLI · Light Real 2D pixel art on your canvas. The same pixels act as smart objects in your game engine. Make any kind of pixel art game in Godot or any other engine with the Wet Pixels AI skill. In Godot, control real-time 3D lighting, weather and time of day across the entire scene. To install, just point your agent to this page. Then type /pixel XXX in Claude Code or $pixel XXX in Codex. For best results, we recommend Astra 6.3 , Opus 5.6 or Sonnet 5.6 . What we’re tackling Inconsistent art · Mixed pixel sizes Sliding fe…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "1f59c6ff22ef",
+      "title": "anomalyco/bleed",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 9835,
+      "excerpt": "Bleed A design tool in your browser. Layout, photo editing, live shaders, and code share one canvas. People and agents can work on the same file. Open the editor · Website · Agent docs · Report an issue Bleed is free and needs no account. Your files stay on your computer, in browser storage, a folder, or a .bleed file. It is written in Blood (~88% of the repo, ~285k lines; compiled to WebAssembly for the web and native binaries for desktop). Desktop (alpha). Native builds for macOS (Apple silicon), Windows (x64), and Linux (x64), with the bleed command included. See Releases for signing and i…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f160babae4fa",
+      "title": "交作业X99xd3/4*16DDR3 1600/E5-2666V3/3070TI8G",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "generate"
+      ],
+      "bodyChars": 293,
+      "excerpt": "不知道该如何形容我此时的兴奋 21号购买X99到货后拆了自己的2台电脑拼装成现在这台 研究了几天始终不得要领 今天狠下心来对豆包各种辱骂终于布置成功并让鹈鹕骑上了自行车 分割线--------------------------------------------------- 第一次用时184秒生成了彩色的图片很拉 分割线线------------------------------------------------- 第二次找到了某抖同样的提示词：用SVG画一只正在骑自行车的鹈鹕，尽情发挥你的能力，我看一下有多强 在运行75秒后生成了动态图",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f32ac18a63d3",
+      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1316,
+      "excerpt": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models. Hence, this paper presents Federated Inference Guardrail (FIG), a framew…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "541272816514",
+      "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1611,
+      "excerpt": "Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory-context trade-off: O(1) sliding-window drafters discard long-range evidence, whereas full-history drafters maintain an O(L) key-value (KV) cache that crowds out concurrent GPU requests or requires host offloading. To resolve this trade-off, we introduce BIFOCAL, which keeps an O(1) private ring for nearby tokens and reads distant KV directly from the target cache using one ta…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "71d9636cf14c",
+      "title": "Grounding Video Understanding in 4D Motion Evidence",
+      "category": "tools",
+      "subcategory": "prompt",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1612,
+      "excerpt": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds video understanding in motion evidence from a frozen 4D perception model. Our query grounding localizes the relevant objects over time, while object-initialized point tracking establishes correspondences across frames. These correspondences s…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "64d61eeeb533",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 1209,
+      "excerpt": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feed…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "d0bcb09c3898",
+      "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [],
+      "bodyChars": 985,
+      "excerpt": "Robot-use agents (RUAs) reduce latency through speculative decoding or by overlapping inference with motion. Yet they may still plan the same task from scratch each time. Instant-RUA shifts the focus from faster reasoning to less reasoning. It reuses successful programs by aligning each contact independently and calls a language model when transfer or local repair fails. With a fixed library and geometric skills, it achieves 4.81x-19.02x speedups over Fast-RUA* across six simulation suites (8.44x pooled) and raises success from 82.6% to 95.9%. On LIBERO, it delivers 2.70x-32.14x speedups over…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1996d0e5a5e6",
+      "title": "【实测】单张 Intel Arc Pro B70 32G 跑 Hy4.1-flash：从 16 t/s 到 45–57 t/s，45.8GB 内存强制开启 W-TinyLFU 动态专家缓存的完整调优记录",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "benchmark",
+        "hardware",
+        "local"
+      ],
+      "bodyChars": 7327,
+      "excerpt": "【实测】单张 Intel Arc Pro B70 32G 跑 Hy4.1-flash：从 16 t/s 到 45–57 t/s，45.8GB 内存强制开启 W-TinyLFU 动态专家缓存的完整调优记录 标签：#Intel #B70 #Hy4.1-flash #B-Line #本地模型 #量化 #投机解码 测试机不是 64GB 内存的甜点配置，只有 i5-11500 + 45.8GB DDR4 + 单张 B70 32GB + SATA SSD 。记录从双 P100 失败路线切到 B70，再到 B-Line 单卡跑出 40+ 的全过程，配置可直接抄。 0. 结论先行 项目 结果 硬件 i5-11500 6C/12T，45.8GiB RAM，1× Intel Arc Pro B70 32GB（BMG-G31 / 8086:e223 ），SATA SSD 引擎 B-Line v1.5.12（ /home/px/b-line ， bline-server ） 模型 nxtlvltech/Tencent-Hy4.1-Flash-B-Line → 2xB60-48GB-IQ2XXS-Mix （45.98GiB） 配套 Engram-FP8 （61.47GiB，pread 0 显存）、 DBlaze-V3 （草稿器）、 Vision-SigLIP2-Q8 关键开关 XEN_HY41_DYN_H…",
+      "quality": 11,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f777e608836a",
+      "title": "双路 E5-2630 v3 + 单张 RTX 5080 16G：混元 4.1 NVFP4 实测 52–78 tok/s",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 7307,
+      "excerpt": "这是看了版主的贴子 在一台十年前的双路主板上跑官方混元 4.1 NVFP4 的记录。第一次发贴，完全由ai写的，写得不好，先说结论： 模型文件如果放在机械盘上，Engram 按行查表会被机械盘拖住。同题 400 字，解码只有 6.1 tok/s，加载要 386.1 秒。 挪到系统盘 NVMe 后，加载降到 31.2 秒。同题冷态 59.2 tok/s，一条 550 字工程题长输出 52.0 tok/s，一条生成 26,463 token 的真实请求平均 77.7 tok/s。 老主板配新 5080，高负载时会刷 PCIe 可纠正错包。加上 pcie_aspm=off 重启后，同类日志从重启前快照的 1299 行变成 0 行。 这些速度是在 有损路由参数 route-prior 0.3、route-tail-skip 12 下测的。引擎启动时自己会警告：这两个参数会影响模型精度。速度不能直接当成智商。 参考帖是 X99 + 单张 RTX 5060 Ti 跑混元 4.1-Flash-Unbound 的调优记录。那边启用 DFly2.1 后，decode 中位 45.6 tok/s。本机显卡是 5080，模型包是官方 Hy4.1-flash-NVFP4，不是 Unbound，硬件和包都不一样，下面的对比只作参照。 硬件与软件 下面各项是当天在机器上用 dmidecode、lscpu、l…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "83339f276f5f",
+      "title": "【MV】泰西CP演绎《期待与抱怨》OneTake MinimaxH3 RTX 3090",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "generate",
+        "benchmark",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 3368,
+      "excerpt": "制作泰西CP视频MV演绎《期待与抱怨》OneTake MinimaxH3 RTX 3090 一句话结论 ：Minimax H3 OneTake skill制作泰西CP《期待与抱怨》MV 1. 技术要点 使用 OneTake skill RTX 3090 24GB 单卡完成 用 Krea2 出舞台底图 Qwen2.1 处理头像 H3 character-assets 出四视图 音频驱动自动规划分镜提示词 根据结果反馈手动调整迭代21次 2. 成片展示 在 YouTube 打开视频 3. 项目与成片概览 OneTake 流水线的一部 AI Live MV 132 秒左右的原曲被拆成 42 个镜头 暗场开场 2 镜 逐句对口型 20 句 9 条 CP 互动插入 3 条 B-roll 指标 数值 分辨率 / 帧率 1920×1080 / 24 fps 镜头数 / 总帧数 42 镜 / 5846 帧 时长 243.600 s 视频编码 H.264（preset medium, crf 17）+ AAC 192k 音轨 原曲整轨 0 dB 直通（不重混、不换 BGM） 4. 硬件与软件环境 部件 配置 说明 CPU Intel Xeon E5-2666 v3，10 核 20 线程 @ 2.90 GHz 宿主推理调度/ffmpeg 多线程 内存 125 GiB Reg-ECC DDR3 宿主缓…",
+      "quality": 8,
+      "practical": 6,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "34ab78cc5df4",
+      "title": "HY4.1 Flash本地优化汇总 A卡/N卡/苹果大提速！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "benchmark",
+        "generate"
+      ],
+      "bodyChars": 4305,
+      "excerpt": "最近几天最火的模型，毫无疑问是HY4.1 Flash。它的各种版本、量化版本、各种部署方案，论坛都已经……看看，光设置为精华的帖子就这么多。每一个帖子都是有贡献的，我才会把它设置为精华，包括我们的超级版主。这里唯一一个没被设精华的，是我自己的帖子，因为我是抄作业。其实论坛有很多新的项目都不是我发起的，都是论坛的大神发起的。我一般抄作业，我也不好意思，我跟超级版主都说了，我发的帖子就不要设精华、加优秀之类的。如果说我认为我的某些帖子比较重要，或者说大家认为比较重要，自然就会顶到精华。 那么什么样的帖子会被设置为精华？我们这个叫干翻OA的大神，就这老哥，人家在论坛发的很多帖子都是开创性的。就是HY4.1 Flash，或者说HY4 Flash刚开始的时候，人家就在发帖，在搞这个事情。你看，这个格式整理得好不好？重点是不是都突出了？该补充的都补充了。美中不足的是他没有加入图片，但是这个价值也非常高了，而且这个硬件是RTX Pro 6000，我们论坛需要这些真实的硬件。也包括他还有4090 48G，我们并不是因为别人的硬件贵而给别人加精。但是有些硬件，我们如果说自己去获取，门槛比较高，有人愿意发真实的测试数据，你比如说四个DGX Spark、M5 Ultra 256G、512G，那这些硬件有人愿意发，我们就要给别人精华或者优秀，要不然人家有什么动力来跟你分享呢？买得起这些硬件的人，别人缺钱…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cd8ebac55574",
+      "title": "xuan v0.5.2 更新：R9700 32GB 纯 C++/HIP 跑 MiniMax-H3，210W 静音墙最高 3.13× ComfyUI，补齐双阶段 ControlNet、潜变量续写与 5 秒/张 H3-Image",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "generate",
+        "free",
+        "hardware"
+      ],
+      "bodyChars": 6353,
+      "excerpt": "GitHub 开源仓库（Apache-2.0， v0.5.2 已推送）： https://github.com/yixuzang01-design/xuan 前情回顾（ v0.2.0 发帖）： topic/4062 先报个总结论：从上次发 v0.2.0 到现在连推了几个版本， xuan 已经到了 v0.5.2 。不光把单卡 R9700 32GB 在 210W 静音功耗墙 下的 1088p 长片速度从 1.75× 顶到了 2.25× （纯无损默认）/ 3.13× （UniPC 高阶求解器）ComfyUI ，而且之前挂在路线图里的 双阶段原生 Fun-ControlNet Union 2.0、20 秒超长镜真滑窗、任意非 2× 分辨率双采、路线 B 免 VAE 潜变量续写、以及完整 MiniMax-H3-Image （常驻连抽 ~5.2 秒/张 + 局部蒙版重绘 + 视频/生图同进程热切） 全部落地并实测闭环，同时在 v0.5.2 做了一轮全仓稳定性与安全排雷。 免责声明：以下全部数据均为本机单卡单队列串行实测，仅代表当前机器、驱动与版本，不建议跨平台外推。 一、测试环境与底线说明 硬件 ：AMD Ryzen 7 9700X（8C/16T）/ 64GB DDR5-6000 / AMD Radeon AI PRO R9700 32GB（ gfx1201 / 0x7551 ） 功耗墙与内…",
+      "quality": 11,
+      "practical": 5,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cbd86d1e525c",
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec",
+        "benchmark"
+      ],
+      "bodyChars": 8479,
+      "excerpt": "国产GPU高光时刻：这片晶圆，纯国产的！ 十三 2026-12-30 19:51:56 来源： 量子位 10余款新品齐发，开发者突破100万 金磊 发自 凹非寺 量子位 | 公众号 QbitAI 这，是属于 国产GPU 的高光时刻。 因为 摩尔线程 创始人、董事长兼CEO 张建中 ，在自家MUSA开发者大会（MDC 2026）的舞台上，亲手掏出了一片 晶圆 。 划个重点， 全国产 的。 而为了让这片晶圆出现在今天的舞台上，摩尔线程联合国内好几百家上下游合作伙伴，前前后后忙活了三年。 直到今天，张建中终于正式揭晓了这项工程的名字—— 庐山 。 从芯片设计、晶圆制造、封装测试，到模组与加速卡、整机服务器，再到超节点及智算集群，摩尔线程宣布，已经打通先进算力的全链条国产化。 这也意味着，从一片晶圆开始，一路造出一台能够训练前沿大模型的超级计算机，国内半导体产业链已经有了自己的完整方案。 那么，基于国产GPU，咱们究竟能把大模型训练到多大？ 张建中在现场直接给出了的答案： 10万亿参数。 为此，摩尔线程一口气发布了新一代旗舰级GPU S6000、智算服务器、C256超节点，以及一整套十万卡级智算集群方案。 其中，新一代旗舰GPU S6000的AI算力做到了上一代的3倍，由16 颗芯片集成的SGX6000H，同配置对比下，整机训练性能更是达到了上一代SGX5000的5倍。 而且现场还有一位…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a6c487e86a79",
+      "title": "jasonacox/TinyLLM",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 12694,
+      "excerpt": "TinyLLM TinyLLM? Yes, the name is a bit of a contradiction, but it means well. It's all about putting a large language model (LLM) on a tiny system that still delivers acceptable performance. This project helps you build a small locally hosted LLM with a ChatGPT-like web interface using consumer grade hardware. To read more about my research with llama.cpp and LLMs, see [research.md](research.md). Table of Contents [Key Features](#key-features) [Hardware Requirements](#hardware-requirements) [Manual Setup](#manual-setup) [Run a Local LLM](#run-a-local-llm) [Ollama Server (Option 1)](#ollama-s…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a9345dd89bc9",
+      "title": "RTX 5070 Ti 16G + 4060 Ti 16G 双卡 Basalt 跑 Hy4.1-Flash（NVFP4，365K FP8 KV）翻倍提速实测：105~150 t/s",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "tutorial",
+        "hardware"
+      ],
+      "bodyChars": 2871,
+      "excerpt": "看到论坛 San Han 大佬的精华调优帖 #4277 （单张 RTX 5060 Ti 16G 靠 fp8 KV + route-prior 0.3 / route-tail-skip 12 + DFly2.1 跑到中位 45.6 t/s 、实测 189K 长文本），马上在自己 2.15 机器（ RTX 5070 Ti 16G + RTX 4060 Ti 16G peer 双卡 + 91G DDR5 ）上照着做了一轮干净的同条件 A/B 实测。 结论： 解码速度直接翻倍到 105.1 ~ 150.2 tok/s ， 164.6K 大海捞针精确命中 BASALT-FP8-7731 ，预填充 1,931 ~ 2,006 tok/s ，而且 165K 跑完主卡还剩 1,173 MiB 显存！ 一、硬件与权重精确分布 机器 ：RTX 5070 Ti 16G（主卡 GPU 0 ）+ RTX 4060 Ti 16G（副卡 GPU 1 ， peer 模式）+ 91 GiB DDR5 + NVMe SSD 模型 ： Hy4.1-flash-NVFP4.basalt （磁盘总大小 148 GiB ，热加载 85.4 GiB ，耗时 18.4 s ） 引擎 ： Basalt （编译自 main ，自带 DFly2.1 草稿器， images=on ） 位置 分配内容 实测占用 / 余量 GPU 0…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a76d97fcbbae",
+      "title": "破解 RTX 20 和 40 系显卡，不刷 VBIOS 就能开核，提升算力｜nv-uefi-unlocker",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "generate",
+        "free",
+        "lowspec"
+      ],
+      "bodyChars": 2106,
+      "excerpt": "一直以来，英伟达都会对部分消费级显卡人为设置算力限制，一些 AI 运算的理论吞吐量，甚至只有硬件所能达到的一半。而你花钱买回来的显卡里，可能还藏着一些被屏蔽、却能正常工作的 CUDA 核心。 最近，开源工具 nv-uefi-unlocker 实现了通过软件开启这些隐藏的核心（目前已实现 RTX 20系和 40系），无需刷写显卡 VBIOS，就能提升显卡算力。 此前，青小蛙一直在关注开源显卡算力解锁项目 gpu-unlock ，以及对应的 Windows 分支项目 ，还用自己显卡参与过测试，可惜中断好久了。 现在，新的进展来了。今天介绍的 nv-uefi-unlocker ，正是在这一项目及其他社区研究成果的基础上开发的。不仅让显卡算力解锁变得更加容易，现在甚至实现了给显卡开核。 nv-uefi-unlocker 免费给显卡开核 所谓开核，就是让显卡里原本被屏蔽的计算单元重新参与工作。 nv-uefi-unlocker 通过解锁被屏蔽的 TPC 单元，增加显卡可用的 CUDA 核心数量。对于 RTX 系列显卡，还能增加 Tensor Core 的数量。 根据开发者公布的消息，对于体质较好的显卡： RTX 2060、2060M、2070 SUPER：最多解锁 20% 额外的 TPC 单元 RTX 2080 Ti：有机会达到 TITAN RTX 的核心数量 RTX 4080、4090、…",
+      "quality": 8,
+      "practical": 7,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "be9d0fa814ff",
+      "title": "llama.cpp b13833 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 2245,
+      "excerpt": "[SYCL][Refactor] Merge fp32 & fp16 code path in one built package (#35351) fix conflict of fattn-tile/vec.hpp fix format errro rm matrix.build Update .github/workflows/release.yml Co-authored-by: Sigbjørn Skjæret Update .github/workflows/release.yml Co-authored-by: Sigbjørn Skjæret Update .github/workflows/release.yml Co-authored-by: Sigbjørn Skjæret Update .github/workflows/release.yml Co-authored-by: Sigbjørn Skjæret Update .github/workflows/build-sycl.yml Co-authored-by: Sigbjørn Skjæret Update .github/workflows/build-sycl.yml Co-authored-by: Sigbjørn Skjæret update the link, keep one for…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "e205ad3eeb4c",
+      "title": "llama.cpp b13837 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1921,
+      "excerpt": "CUDA: do not read misaligned MUL_MAT views in pairs (#36267) The float MUL_MAT kernels load two elements at a time. A view that starts at an odd element makes these loads misaligned, and the process aborts with \"CUDA error: misaligned address\". mm_small_m checked the row strides but not the data pointers MMVF checked src0 but not src1 MMF checked the src0 strides but no data pointer Check the pointers and strides of both sources. Misaligned inputs now take a kernel that can read them or cuBLAS, aligned inputs keep their kernel. Add MUL_MAT and MUL_MAT_ID tests with odd view offsets. Assisted-…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "359dc77daf1b",
+      "title": "Basalt-ROCm 我把Basalt移植到A卡了 第一版",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "agent",
+        "hardware"
+      ],
+      "bodyChars": 1807,
+      "excerpt": "[分享] Basalt ROCm：16GB 的 AMD 顯卡追上N卡 有用的請給我讚 我真的沒睡覺把這項目盯著搞出來 之前有看我的文都知道，我都是用Strata下去優化RDNA的效能，玩到後面發現我為啥要在一個大便架構上面繼續搞 現在Basalt的生態還比較好，Basalt-Ada、Basalt-Ampere、Basalt-Touring、Basalt-Volta都搞出來了， 連V100都可以搞，那A卡也行啦!! 我只要去把Basalt的Cuda路徑再搞成ROCm算子就好啦， 以後模型跟著Basalt版釋出的權重還比較穩 TMD移植過程真的很痛苦 兩邊差異有夠大 Basalt 是 jesdga95 開發的 MoE 推論引擎，原版只支援 NVIDIA NVFP4。我做了一個 fork，把它移植到 AMD ROCm，並針對 RDNA4 重新調校。 項目： https://github.com/dardeaw/basalt-rocm Beta版： https://github.com/dardeaw/basalt-rocm/releases/tag/rocm-v0.1.0 這是給誰用的 手上是 AMD RDNA4 顯卡，不想為了跑模型換 NVIDIA 的人， 我RX7800XT賣了，RDNA3希望有人能協助。 目前在 RX 9070（gfx1201）上實測過， 若是RX9070XT、R…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9b981b32eb7c",
+      "title": "Strata v0.2.47 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec"
+      ],
+      "bodyChars": 28919,
+      "excerpt": "Strata 0.2.47 Run powerful AI on your own computer. Chat, code and work with images, locally. Strata 0.2.47 (engine & Control 0.1.99 ) is our largest feature, speed, and polish release yet — bringing Universal ALL-GPU Dynamic Vision (from 8 GB cards to 96 GB workstations and Unified Memory), a clean Windows Antivirus / Defender architecture with zero background PowerShell spawns, major speed and long-context upgrades across Qwen4-35B-A3B , Mistral 5 Nano , Hy4.1-Flash , DeepSeek-V4.1 , Muse-Glimmer-1.5 , and Inkling-2-Mini , plus 90 merged community commits from more than 60 contributors acro…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "cf859a3e79df",
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "lowspec",
+        "free"
+      ],
+      "bodyChars": 1614,
+      "excerpt": "Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes. At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by argument, and easily enough to use, at least easier than vulkan. I really think exiting GPU programming model always ask users to determine something they don't need. VG is tring to make programmer just focus on algorithms, other questions like where needs sync and which datas should keep in VRAM,…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Show HN (AI)",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a385ebd45cb1",
+      "title": "【技术挑战/共建活动】xuan 引擎 RX 7900 XTX (gfx1100) 24GB 适配与提速挑战：离线准备已就绪，最优版本合入官方分支 + GitHub 贡献者",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "generate",
+        "local",
+        "benchmark",
+        "agent"
+      ],
+      "bodyChars": 5282,
+      "excerpt": "GitHub 独立分支（Apache-2.0，零污染 main ）： https://github.com/yixuzang01-design/xuan/tree/7900xtx 前篇 v0.5.2 R9700 实测数据帖： topic/4315 项目简介： xuan （宣）是什么？ 定位与用途 ：Apache-2.0 开源、零 Python、纯原生 C++20 / HIP 编写的 MiniMax-H3 本地推理引擎，一站式支持文/图生音画视频、首尾帧、参考视频、双阶段 Fun-ControlNet、无损 .latent 续写，以及 6 步 PDD H3-Image 生图与局部重绘。 核心方向 ：专为 AMD 单卡玩家打造——绕开 Python/PyTorch 框架开销与有损 INT4 妥协，靠手写 Wave32 WMMA 内核与流式显存调度，让本地单卡 100% 无损、高速度 跑完整 34.04 GB 未剪枝权重。 当前进度与本次目标 ：RDNA4（R9700 32GB · 210W 静音墙）已稳定跑到 ComfyUI 的 3.13× （详见前篇 topic/4315 ）；我手上没有 RX 7900 XTX 真卡，因此把无真卡能做的全部底层适配离线过闸后切出独立 7900xtx （RDNA3 / 24GB） 分支，发起本次社区实测与提速挑战，欢迎手握 7900 XTX + 闲置…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0f45ef162cbd",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "free",
+        "lowspec"
+      ],
+      "bodyChars": 1508,
+      "excerpt": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.) The size includes the engine, dictionary and rules. Kanti models have no memory allocation, plain C99, 24 kHz output. You can try both models on our website (processes t…",
+      "quality": 10,
+      "practical": 2,
+      "sourceName": "Show HN (AI)",
+      "domain": "kantiai.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "ff7a65347c05",
+      "title": "elsyegvirre/ClipBrain",
+      "category": "local",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 1729,
+      "excerpt": "📋 ClipBrain Smart clipboard history & instant offline AI text actions. Press Ctrl + Shift + V to search everything you've copied, strip formatting, extract emails/JSON, or rewrite text using a built-in local micro-LLM. ![Release ](https://github.com/elsyegvirre/ClipBrain/releases/) 📥 Direct Downloads (Windows) ![Download MSI Installer ](https://github.com/elsyegvirre/ClipBrain/releases/download/v1.0.0/ClipBrain-Setup-x64.msi) ![Download PS1 Script ](https://github.com/elsyegvirre/ClipBrain/releases/download/v1.0.0/install.ps1) --- 🎥 Demo *(Insert a 5-second GIF: copying messy text, hitting…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "334535a49acf",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "category": "local",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 1751,
+      "excerpt": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve defensive disruption. We run an exact local simulation of layer-sharded inference on two open-weight…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "a3c704680e39",
+      "title": "【年终小结】单卡7900XTX - 三引擎 x 三模型 近期实测总览 - 20261230",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "agent"
+      ],
+      "bodyChars": 12928,
+      "excerpt": "单卡 7900 XTX 本地推理总结：三引擎 × 三模型家族近期实测 机器 ：E5-2686 v4（仅 AVX2）+ RX 7900 XTX 24G（gfx1100 / RDNA3）+ 128G RAM，单卡，PCIe Gen3 x16 满宽，ROCm 10.1，全程无 root。 引擎 ：Strata 0.1.97（自编译 HIP 臂）· Radiance 2.12.0（HIP/gfx1100 臂）· Pyroclast 0.7.1（Rust）。 模型家族 ：Qwen3.8-Flash-Next（下称 qfn）· Qwen4-35B-A3B（下称 qwen4，含 swift / unc / unbound / Agent-Venus 微调臂）· Muse Glimmer 1.5（下称Glimmer，30B dense）。 适用范围 ：本文全部数据与结论只对应上述这台机器的软硬件组合，换 CPU、换卡、换引擎版本都可能不成立，不具备普遍代表性，仅供参考。 〇、太长不看版 Strata ：单路高速，GGUF 原生；qfn 在这张卡上只有它能高速跑。 Radiance ：prefill 与并发之王；红利偏双卡/RDNA4，RDNA3 单卡打折扣； .rad 私有格式生态窄。 Pyroclast ：GGUF 直入、可选模型面宽、真并发；但不成熟，速度居中，长文并发退化严重。 qfn ：…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "05f768809468",
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "category": "bench",
+      "subcategory": null,
+      "tags": [
+        "benchmark",
+        "local",
+        "tutorial",
+        "generate"
+      ],
+      "bodyChars": 5173,
+      "excerpt": "这款空间相机抢先打入硅谷供应链，数据荒有解了！ 杰西卡 2026-12-30 21:32:06 来源： 量子位 鸡蛋大小，5毫米精度，30米测距不衰减 杰西卡 发自 凹非寺 量子位 | 公众号 QbitAI 临近年末，AI圈的空气明显紧绷起来。 短短十天， GPT-6.3 Astra、Skydive、GPT-Ada 接连亮相，通用大模型看着实时视频流就能指挥双臂机器人旋开药瓶、用钥匙开锁……不少押注专用小模型的具身团队坐不住了，纷纷重新审视手头的技术路线。 但真机实测也很快暴露了问题。2D视频缺失 深度信息 ，Skydive在三维空间推理上表现受限；GPT-Ada从3D打印机里取出倾斜花瓶，更是磨蹭了73分钟，中途不得不抬起另一只手腕上的摄像头，反复确认位置。 可见， 真实三维数据的缺口远未填平 。事实上，早在这轮模型热潮之前，一场从互联网烧向现实工厂的采数竞赛就已经打响。 11月，英伟达披露， GR00T 2 预训练用上了超过40万小时的人类第一视角视频，约为机器人遥操作数据时长的17倍。国内，京东也把物流、零售、家政等业务纳入采集计划，目标是两年拿下超过 1000万小时 的人类真实场景视频。 下游对真实高质量数据的强烈渴求，最先在 供应链 上激起了回响。 硅谷多家顶尖AI企业、头部大模型公司，乃至全球领先的人形机器人厂商 ，已经悄然向同一款 空间相机 下了单。 接住这批订单的…",
+      "quality": 11,
+      "practical": 4,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9a2a493fdc61",
+      "title": "Anthropic未经用户许可在Claude客户端植入监控模块、偷传数据，劣迹斑斑却想当人类导师，遭开源社区集体抵制！",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "money",
+        "agent",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 5220,
+      "excerpt": "Anthropic在没有告知用户的情况下，在Claude客户端中集成了一个叫做Umber Finch的模块。这个模块就是收集用户的硬件信息，建立指纹系统。就是说你这个用户，你的操作系统是什么，你的处理器是什么，你的硬件环境，Anthropic可能说要进行追踪，甚至连用户点击鼠标的频率、次数，它都要统计。那么作为一个AI大模型和agent企业，你要收集的数据，肯定是用户比如说我用了你的agent，用了你的模型，有些数据可以说在双方有明确协议的情况下，你可以合法地收集。像这些跟你这个大模型完全没有关系的事情，这些数据你怎么能够随意地去收集呢？我相信这不仅仅是违反企业道德的问题，这在绝大多数国家绝对是违法的事情，但是Anthropic就敢这么明目张胆。或许它在美国有强大的势力，即便这些用户知道了、不满了，去告它，可能也告不动它。像欧洲，像日本、韩国这些国家，可能说也无所谓，甚至它们也知道，你想要去告赢这样的企业，可能说就很难。 然后Anthropic官方也做了解释，说这个事情其实非常不好意思，它们就是做了一个小小的测验，还不是在所有的客户端中都内置了这个模块。然后这个数据收集，主要是为了防止有人倒卖它的账号。说白了，就是要针对中国用户，可能说中国用户通过各种渠道去批量注册账号，然后倒卖，或者共同使用一个比较大的订阅计划，那么这样的事情它们是不允许的。那么既然这个模块，大家本身非常反感，…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c8648ad9b254",
+      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 1330,
+      "excerpt": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectives across different types of sequential data. We introduce a benchmark spanning 12 datasets, four domains, and 42 dataset-task settings. Using this benchmark, we evaluate seven SSL methods alongside two types of non-pretrained baselines, using one multi-objective hyperparameter s…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "3ee577f7b000",
+      "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 1824,
+      "excerpt": "Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting accuracy. However, aggregating sensitive data for centralized model training raises privacy concerns. Federated learning (FL) addresses this challenge by enabling model training across distributed clients without sharing raw data. Nevertheless, heterogeneity in client data distributions often leads to slow convergence…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
