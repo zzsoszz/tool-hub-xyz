@@ -1,6 +1,6 @@
 {
   "day": "2026-12-30",
-  "generatedAt": "2026-12-29T18:12:11.831Z",
+  "generatedAt": "2026-12-30T02:56:30.363Z",
   "timezone": "Asia/Shanghai",
   "windowHours": 48,
   "window": {
@@ -9,14 +9,14 @@
   },
   "counts": {
     "sources": 42,
-    "okSources": 37,
-    "fetched": 1075,
-    "duplicates": 680,
-    "carried": 0,
-    "added": 31,
-    "fallback": 0,
-    "lowQuality": 259,
-    "published": 31
+    "okSources": 38,
+    "fetched": 1117,
+    "duplicates": 755,
+    "carried": 34,
+    "added": 7,
+    "fallback": 1,
+    "lowQuality": 234,
+    "published": 38
   },
   "sources": [
     {
@@ -126,10 +126,10 @@
     {
       "id": "hn-newest",
       "name": "Hacker News (AI)",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 20,
       "queries": 1,
-      "error": "UND_ERR_CONNECT_TIMEOUT"
+      "error": null
     },
     {
       "id": "hn-algolia",
@@ -231,7 +231,7 @@
       "id": "juejin",
       "name": "掘金 AI",
       "ok": true,
-      "items": 0,
+      "items": 20,
       "queries": 1,
       "error": null
     },
@@ -335,7 +335,7 @@
       "id": "hn-ecosystem",
       "name": "HN 检索（本地推理生态）",
       "ok": true,
-      "items": 102,
+      "items": 104,
       "queries": 12,
       "error": null
     },
@@ -403,6 +403,87 @@
           ]
         },
         {
+          "sourceId": "gh-ecosystem",
+          "sourceName": "GitHub 检索（生态项目更新）",
+          "lang": "en",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "oss",
+          "categories": [
+            "ai-assistant",
+            "langchain",
+            "langchain-python",
+            "local-llm",
+            "ollama"
+          ],
+          "author": "siddsachar",
+          "id": "1174747993",
+          "title": "siddsachar/row-bot",
+          "url": "https://github.com/siddsachar/row-bot",
+          "published": "2026-12-30T02:55:39.000Z",
+          "summary": "Row-Bot: a local-first AI assistant that gets real work done. It remembers what matters, works in your files, code, designs, browser and apps, runs workflows and agents, and tells you when something needs you, asking before anything risky. Use your ChatGPT, Claude or Grok plan, an API key or local models. Your data st…",
+          "metrics": {
+            "stars": 1704
+          },
+          "content": {
+            "html": "<p>&lt;p align=\"center\"&gt; &lt;img src=\"docs/row_bot_glyph_256.png\" alt=\"Row-Bot\" width=\"180\"&gt; &lt;/p&gt;</p>\n<p>&lt;h1 align=\"center\"&gt;Row-Bot&lt;/h1&gt;</p>\n<p>&lt;p align=\"center\"&gt;&lt;sub&gt;(formerly Thoth)&lt;/sub&gt;&lt;/p&gt;</p>\n<p>&lt;p align=\"center\"&gt; &lt;a href=\"https://github.com/siddsachar/row-bot/releases\"&gt;&lt;img src=\"https://img.shields.io/github/v/release/siddsachar/row-bot?style=flat&amp;label=release&amp;color=4F78A4\" alt=\"Release\"&gt;&lt;/a&gt; &lt;a href=\"https://github.com/siddsachar/row-bot/actions/workflows/ci.yml\"&gt;&lt;img src=\"https://github.com/siddsachar/row-bot/actions/workflows/ci.yml/badge.svg\" alt=\"CI\"&gt;&lt;/a&gt; &lt;a href=\"LICENSE\"&gt;&lt;img src=\"https://img.shields.io/github/license/siddsachar/row-bot?style=flat\" alt=\"License\"&gt;&lt;/a&gt; &lt;img src=\"https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-4F78A4?style=flat\" alt=\"Platform\"&gt; &lt;/p&gt;</p>\n<p>Row-Bot is a local-first desktop AI assistant for doing real work with models, memory and tools. You talk to it in conversations; it remembers what matters in a local knowledge graph, works in the files, code folders, designs, workflows and channels you give it, delegates to focused agents, tells you at a good moment what needs you, and asks before anything risky. It thinks with your ChatGPT, Claude or Grok plan, a provider API key, OpenRouter's free models, or models on your own computer (<a href=\"https://ollama.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Ollama</a>, LM Studio, vLLM or llama.cpp, or one Row-Bot downloads for you), and keeps your data on your machine. One React app serves the desktop window, browsers, phones and server mode.</p>\n<p>&lt;p align=\"center\"&gt; &lt;img src=\"docs-site/static/img/screenshots/real-ui/app-shell-overview.png\" alt=\"Row-Bot on Home › Overview\" width=\"900\"&gt; &lt;/p&gt;</p>\n<h4>Features</h4>\n<ul><li><strong>Conversations that do the work</strong>- ask for a deck, an app or a report and</li></ul>\n<p>Row-Bot creates the design or code folder and keeps working in it; setup cards turn on a missing tool or connect an app in place. Answers can hold sortable tables, charts, checklists and reply buttons; edit and resend a message, or fork a chat from any reply.</p>\n<ul><li><strong>Proactive Row-Bot</strong>- notices what needs you (a reply you're waiting on, a</li></ul>\n<p>promise you made, a meeting in 10 minutes with a brief ready, a workflow that failed) and tells you at a natural break, quiet by default and never during quiet hours; an editable morning brief;<code>/watch</code>keeps an eye on a command, a page or a question and speaks up only when it changes.</p>\n<ul><li><strong>Goals and agents</strong>- goals that keep going until done, can name a check</li></ul>\n<p>that proves it, and pause when they stop making progress; delegated agents with their own conversations, Stop and Message; reusable agent profiles.</p>\n<ul><li><strong>Approvals wherever you are</strong>- risky actions wait for Approve or Deny in</li></ul>\n<p>the conversation, on Home, in the attention indicator, in Buddy, on your phone or on a connected channel; Always allow saves a rule for a routine action, and the Activity log lists every action and who allowed it.</p>\n<ul><li><strong>Learning</strong>- Row-Bot learns from your corrections, stopped replies and</li></ul>\n<p>failed steps, on this computer. In quiet hours it drafts a lesson, a way of working or a skill fix, tests it on work it hasn't seen, and offers only a change that does better; it asks first by default, and Undo takes one back. It never changes approvals, tools or spending. Optionally it trains a personal model on your work, on an NVIDIA card or in your own Hugging Face account, and asks before using it.</p>\n<ul><li><strong>Memory and knowledge</strong>- a personal knowledge graph that brings up only</li></ul>\n<p>what your message is about and keeps facts current; import what ChatGPT, Claude, Gemini and other assistants remember about you; Review memory suggests what to keep, merge or remove, with undo; Dream Cycle refinement, documents, and an Obsidian-compatible wiki vault.</p>\n<ul><li><strong>Design and code panels</strong>- decks, documents and mockups with Present,</li></ul>\n<p>Review, export (PDF, HTML, PNG, PPTX) and publish; code folders with changes, files, Git, pull requests, checks, an interactive terminal and an optional Docker sandbox.</p>\n<ul><li><strong>Videos and media</strong>- a video studio in the chat: a storyboard to approve</li></ul>\n<p>first, clips, photos, recordings a…</p>",
+            "text": "Row-Bot\n(formerly Thoth)\nRow-Bot is a local-first desktop AI assistant for doing real work with models, memory and tools. You talk to it in conversations; it remembers what matters in a local knowledge graph, works in the files, code folders, designs, workflows and channels you give it, delegates to focused agents, tells you at a good moment what needs you, and asks before anything risky. It thinks with your ChatGPT, Claude or Grok plan, a provider API key, OpenRouter's free models, or models on your own computer ( Ollama , LM Studio, vLLM or llama.cpp, or one Row-Bot downloads for you), and keeps your data on your machine. One React app serves the desktop window, browsers, phones and server mode.\nFeatures\nConversations that do the work - ask for a deck, an app or a report and\nRow-Bot creates the design or code folder and keeps working in it; setup cards turn on a missing tool or connect an app in place. Answers can hold sortable tables, charts, checklists and reply buttons; edit and resend a message, or fork a chat from any reply.\nProactive Row-Bot - notices what needs you (a reply you're waiting on, a\npromise you made, a meeting in 10 minutes with a brief ready, a workflow that failed) and tells you at a natural break, quiet by default and never during quiet hours; an editable morning brief; /watch keeps an eye on a command, a page or a question and speaks up only when it changes.\nGoals and agents - goals that keep going until done, can name a check\nthat proves it, and pause when they stop making progress; delegated agents with their own conversations, Stop and Message; reusable agent profiles.\nApprovals wherever you are - risky actions wait for Approve or Deny in\nthe conversation, on Home, in the attention indicator, in Buddy, on your phone or on a connected channel; Always allow saves a rule for a routine action, and the Activity log lists every action and who allowed it.\nLearning - Row-Bot learns from your corrections, stopped replies and\nfailed steps, on this computer. In quiet hours it drafts a lesson, a way of working or a skill fix, tests it on work it hasn't seen, and offers only a change that does better; it asks first by default, and Undo takes one back. It never changes approvals, tools or spending. Optionally it trains a personal model on your work, on an NVIDIA card or in your own Hugging Face account, and asks before using it.\nMemory and knowledge - a personal knowledge graph that brings up only\nwhat your message is about and keeps facts current; import what ChatGPT, Claude, Gemini and other assistants remember about you; Review memory suggests what to keep, merge or remove, with undo; Dream Cycle refinement, documents, and an Obsidian-compatible wiki vault.\nDesign and code panels - decks, documents and mockups with Present,\nReview, export (PDF, HTML, PNG, PPTX) and publish; code folders with changes, files, Git, pull requests, checks, an interactive terminal and an optional Docker sandbox.\nVideos and media - a video studio in the chat: a storyboard to approve\nfirst, clips, photos, recordings a…",
+            "lead": "Row-Bot\n(formerly Thoth)",
+            "chars": 17059,
+            "shown": 4001,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 26,
+          "category": "apps",
+          "subcategory": "inference",
+          "practical": 6,
+          "slug": "6de5cdee42ff",
+          "action": 7,
+          "rank": 19.2,
+          "tags": [
+            "local",
+            "free"
+          ]
+        },
+        {
+          "sourceId": "sspai",
+          "sourceName": "少数派",
+          "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+          "url": "https://sspai.com/post/121914",
+          "id": "",
+          "published": "2026-12-29T23:54:14.000Z",
+          "summary": "周三 30 派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等 你靠以旧换新和国补拿下过哪些好价和好物？ 8 分钟阅读 早报速览 摩尔线程发布 MTT S180 显卡等多款新品 1 发改委财政部公布 2027 年两新政策 5 腾讯推出个人 AI 助手小元 4 腾势 Z 纯电跑车正式上市 0 欢喜云宣布云相册将停止服务 3 字节跳动发布 SeedWorld 世界模型 0 蔚来推送 Banyan 榕 4.0.0 系统 1 不妨一看的简讯 2 摩尔线程发布 MTT S180 显卡等多款新品 12 月 29 日，摩尔线程在 MUSA 开发者大会 · 2026（MDC 2026）发布 MTT S180 显卡、…",
+          "content": {
+            "html": "<article><div><div><div><img src=\"https://cdnfile.sspai.com/2026/12/30/article/7d888bfc-5365-4a67-b9e9-6f85361d7075.jpg?imageMogr2/auto-orient/thumbnail/!1536x660r/gravity/center/crop/1536x660/format/webp/ignore-error/1\" alt=\"\" loading=\"lazy\"></div></div></div><div><div><span>周三</span><span>30</span></div></div><div>派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等</div><div><div><i></i><span>你靠以旧换新和国补拿下过哪些好价和好物？</span></div></div><span>8 分钟阅读</span><div><div><div>早报速览</div></div></div><ol><li><span>摩尔线程发布 MTT S180 显卡等多款新品</span><span><i></i><span>1</span></span></li><li><span>发改委财政部公布 2027 年两新政策</span><span><i></i><span>5</span></span></li><li><span>腾讯推出个人 AI 助手小元</span><span><i></i><span>4</span></span></li><li><span>腾势 Z 纯电跑车正式上市</span><span><i></i><span>0</span></span></li><li><span>欢喜云宣布云相册将停止服务</span><span><i></i><span>3</span></span></li><li><span>字节跳动发布 SeedWorld 世界模型</span><span><i></i><span>0</span></span></li><li><span>蔚来推送 Banyan 榕 4.0.0 系统</span><span><i></i><span>1</span></span></li><li><span>不妨一看的简讯</span><span><i></i><span>2</span></span></li></ol><hr><div><div><div><div><h3>摩尔线程发布 MTT S180 显卡等多款新品</h3><div><p>12 月 29 日，摩尔线程在 MUSA 开发者大会 · 2026（MDC 2026）发布 MTT S180 显卡、夸娥 3.0 十万卡超级智算集群和 MUSA 6 等产品。</p><p>MTT S180 配备 96 GB 显存，渲染算力可达 57.6 TFLOPS，稠密 AI 算力可达 920 TFLOPS，显存带宽可达 920 GB/s，支持主流图形 API，外壳采用一体式铝合金全框，搭配 VC 与多热管复合散热。</p><p>夸娥 3.0 支持 10 万亿参数以上的 AI 训练，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25 PB，存储容量达 350 PB。</p><p>MUSA 6 支持 Windows 和 WSL，支持跨框架虚拟指令集 MTX，以及 Triton、TileLang 等算子 DSL，覆盖预训练、后训练、强化学习及推理的主流 AI 框架，支持超 1 万个模型。来源<a href=\"https://www.ithome.com/1/048/936.htm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">1</a>,<a href=\"https://www.ithome.com/1/048/893.htm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">2</a>,<a href=\"https://www.ithome.com/1/048/967.htm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">3</a></p></div></div></div></div></div><div><div><div><a href=\"https://sspai.com/u/dn3luoe1/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2026/04/16/6578bfafc69092c23d634268b2b905e3.gif\" alt=\"Lee62\" loading=\"lazy\"></a></div></div></div><div>一张卡破解移植游玩爱与和平6 吗</div><div><div><div><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/c5d7069b-a9e1-3a91-532d-0440267e2ecb.png\" alt=\"赞\" loading=\"lazy\"></div></span></div></div></div><span>4</span><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/c2304477-5dc2-6e66-f5b0-afa782bb3352.png\" alt=\"皱眉看手机\" loading=\"lazy\"></div><span>2</span></span><div><div></div></div><hr><div><h3>发改委财政部公布 2027 年两新政策</h3><div><p>12 月 29 日，国家发展改革委、财政部公开发布《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号，12 月 28 日印发）。2027 年消费品以旧换新支持 3 个类别：支持个人消费者换购、新购新能源乘用车和新能源皮卡车；支持居民家庭厨房燃气安防配件和燃烧器具安全节能改造、卫生间节水和适老化改造，以及家庭清洁机器人购置；支持北方地区清洁取暖「煤改气」用户更换燃气壁挂炉。</p><p>IT之家援引《新闻联播》报道称，2027 年冰箱、电视、手机等品类不再进入补贴范围。通知及答记者问列出的 2027 年消费品以旧换新支持类别中，未包括手机、冰箱和电视。来源<a href=\"https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261229_1410919.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">1</a>,<a href=\"https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261229_1410922.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">2</a>,<a href=\"https://www.ithome.com/1/049/394.htm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">3</a></p></div></div><div><div><div><a href=\"https://sspai.com/u/y12vqal3/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2026/01/07/74bd051273b965eaeb9dea8fe0f36dad.png?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"熊派1937\" loading=\"lazy\"></a></div></div></div><div>手机约补越贵，还不如不补</div><div><div><a href=\"https://sspai.com/u/kogatj3h/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2025/03/27/avatar/bb1c3543d7bf72d05c4d21e7ad3c4cfc.png?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"chinyu\" loading=\"lazy\"></a></div></div><div>中译中：受 AI 浪潮冲击最大的产品 aka 生存必需品 aka 手机电脑不再补贴 只补贴生活质量提升品 说白了还是馋着你兜里那三瓜两枣 评价为不想补可以不补</div><div><div><div><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/d1884e6e-e833-b8ef-2dba-e9ff9cb20806.png\" alt=\"哭\" loading=\"lazy\"></div></span></div></div></div><span>1</span><div><div></div></div><hr><div><h3>腾讯推出个人 AI 助手小元</h3><div><p>12 月 29 日，腾讯个人 AI 助手「小元」Android 版上架小米、华为、vivo 等应用商店，目前需邀请码进入；其 iOS 版已于 12 月 25 日上架 App Store，开发者为腾讯科技（深圳）有限公司，应用免费下载。「小元」可处理餐饮、购物、出行和办公等任务，支持查找餐厅、点外卖和一句话叫车；下单、拨打电话前会先请用户确认，并仅在用户授权后使用通讯录、相册、日历和健康等数据。小元官网同时提供 iOS 版和 Android 版下载入口。来源<a href=\"https://apps.apple.com/cn/app/%E5%B0%8F%E5%85%83-%E4%BD%A0%E7%9A%84%E4%B8%AA%E4%BA%BAai/id6826061699\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">1</a>,<a href=\"https://xy.tencent.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">2</a>,<a href=\"https://www.ithome.com/1/049/362.htm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">3</a></p><figure><img src=\"https://cdnfile.sspai.com/2026/12/30/0009da0b6683557401dd386dc92d2d75.jpg?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"\" loading=\"lazy\"></figure></div></div><div><div><div><a href=\"https://sspai.com/u/yigbkr1r/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2025/05/19/1e0b2900dc722a8fad4e82fc5361f679.PNG?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"阿尔诺维斯基\" loading=\"lazy\"></a></div></div></div><div>美团也有一个，叫小美……</div><div><div><a href=\"https://sspai.com/u/hg2v16fs/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2026/11/18/avatar/9e1782dd41bbf30c450d8892d236332d.png?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"Sharmylife\" loading=\"lazy\"></a></div></div><div>为什么不集成在元宝呢？</div><div><div><a href=\"https://sspai.com/u/g1j9k89s/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2026/12/17/96e423e4d8566456fc4b809e5a117287.jpeg?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"Viking666\" loading=\"lazy\"></a></div></div><div>元宝的替代产品？</div><div><div><a href=\"https://sspai.com/u/kogatj3h/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2025/03/27/avatar/bb1c3543d7bf72d05c4d21e7ad3c4cfc.png?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"chinyu\" loading=\"lazy\"></a></div></div><div>抄 muse 就算了连 icon 风格都要抄😅</div><div><div><div><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/c5d7069b-a9e1-3a91-532d-0440267e2ecb.png\" alt=\"赞\" loading=\"lazy\"></div></span></div></div></div><span>2</span><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/c2304477-5dc2-6e66-f5b0-afa782bb3352.png\" alt=\"皱眉看手机\" loading=\"lazy\"></div><span>2</span></span><div><div></div></div><hr><div><h3>腾势 Z 纯电跑车正式上市</h3><div><figure><img src=\"https://cdnfile.sspai.com/2026/12/30/article/86a70e09-b983-47cc-a5e1-2b4cb327245e.jpg?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"腾势 Z\" loading=\"lazy\"></figure><p>12 月 29 日，腾势 Z 正式上市，提供 Coupe 硬顶版、Spider 敞篷版和 Racing 赛道版，官方售价分别为 53.99 万元、60.99 万元和 100.99 万元，其中 Racing 赛道版每年中国区限量 65 台。三款车型均搭载前轴 1 台、后轴 2 台的三电机四驱系统，配备易三方三电机扭矩控制系统与云辇-M 智能磁流变车身控制系统，纽北圈速成绩为 6 分 50 秒 964。来源<a href=\"https://www.tengshiauto.com/product-detail/denzaZ.html\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">1</a>,<a href=\"https://www.ithome.com/1/049/404.htm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">2</a></p></div></div><div><div><div><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/c5d7069b-a9e1-3a91-532d-0440267e2ecb.png\" alt=\"赞\" loading=\"lazy\"></div></span></div></div></div><span>4</span><div><div></div></div><hr><div><h3>欢喜云宣布云相册将停止服务</h3><div><p>12 月 29 日，SmartisanOS 公众号发布通知，宣布因业务调整，欢喜云服务中的「云相册」将于 2027 年 3 月 29 日停止服务，届时云端照片无法继续上传、同步、查看和下载；手机本地的相册、通话、短信、拍照不受影响。通知面向锤子、坚果手机和 Smartisan 用户，提醒开启过云相册的用户在截止时间前取回数据。用户可用电脑或手机浏览器打开<a href=\"https://export.smartisan.com/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">export.smartisan.com</a>，以 Smartisan ID 登录后点击「一键打包」并下载；下载链接 30 分钟内有效。公告发布日起取回通道开放，2027 年 3 月 29 日正式停止服务，2027 年 6 月 27 日关闭取回通道下载入口，此后数据将面临删除或匿名化，法律法规另有要求的除外。原手机号已停用、无法登录的用户，可通过客服邮箱 smartisan-support@bytedance.com 申请人工核验后取回。来源<a href=\"https://www.ithome.com/1/049/276.htm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">1</a>,<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfuvvn1847321.shtml\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">2</a></p></div></div><div><div><div><a href=\"https://sspai.com/u/yigbkr1r/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2025/05/19/1e0b2900dc722a8fad4e82fc5361f679.PNG?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"阿尔诺维斯基\" loading=\"lazy\"></a></div></div></div><div>理解万岁</div><div><div><a href=\"https://sspai.com/u/epoay31n/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2022/12/08/6d7b027f3af531750f9a5bce79849add.png?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"点击图片查看详情\" loading=\"lazy\"></a></div></div><div>难受诶，照片倒无所谓，就是以后锤子便签怎么办</div><div><div><div><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/1ab1f282-c18e-059c-5b27-ecd964f76d7e.png\" alt=\"心碎\" loading=\"lazy\"></div></span></div></div></div><span>2</span><div><div></div></div><hr><div><h3>字节跳动发布 SeedWorld 世界模型</h3><div><p>12 月 29 日，字节跳动 Seed 团队正式发布世界模型 SeedWorld。该模型探索「可编程世界模型」范式，支持高真实感世界模拟、原生音效生成与清晰几何结构，允许用户独立控制数字世界的空间布局、物体运动、相机视角与事件逻辑。</p><figure><img src=\"https://cdnfile.sspai.com/2026/12/30/article/e0fba7c9-74d5-4dd3-a39f-885f9492ebfc.jpg?imageView2/2/w/1120/q/90/interlace/1/ignore-error/1\" alt=\"SeedWorld\" loading=\"lazy\"></figure><p>SeedWorld 支持基于文本、图像、视频、草图和三维几何体构建世界，并可结合三维布局与运动轨迹串联多个静态场景，生成随时间演变的 4D 世界；同时支持新视角生成、时间定格（「子弹时间」）以及键鼠、自然语言和拖拽路径等实时交互方式，并并行生成环境音、角色对话与音乐。在具身智能方面，SeedWorld 可作为交互式仿真器用于强化学习优化 VLA 策略，并在真机机器人任务上验证了成功率提升。目前 SeedWorld 1.0 Preview 已面向受邀企业合作伙伴开放，并同步在模型页开放候补名单申请。<a href=\"https://seed.bytedance.com/en/blog/world-model-seedworld-launch\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">来源</a></p></div></div><div><div><div><span><div><img src=\"https://cdnfile.sspai.com/2025/09/22/community/928eb6f8-f941-532e-eff5-aaf4ba840692.png\" alt=\"好奇\" loading=\"lazy\"></div></span></div></div></div><span>4</span><div><div></div></div><hr><div><h3>蔚来推送 Banyan 榕 4.0.0 系统</h3><div><p>12 月 29 日，蔚来宣布面向当前处于 Banyan 榕 3.5.0 及以上版本的 ES6、EC7、ET7、ES8、ET5、ET5T 车主开启 Banyan 榕 4.0.0 CN 版本分批次推送（EC6 与 ES7 因备案流程尚未启动）。此次更新为 Banyan 榕智能系统的第 44 个版本，覆盖智能辅助驾驶与智能座舱两大板块，新增及优化功能超过 40 项。</p><p>本次升级的核心是辅助驾驶技术架构全面切换至蔚来世界模型 NWM 3.0。NWM 3.0 引入 Tubelet 时空联合编码与 4D 时空压缩技术，将注意力机制的端侧计算资源降低 36 倍，底盘控制时延降低 78%，整车控制时延下降 54%；训练端采用显式空间与隐式空间双闭环强化学习并引入奖励模型，综合训练效率提升至前代的 5 倍，复杂场景人工接管频次降低约 40%。功能方面，城区领航辅助巡航速度上限提升至 100 km/h，高速领航辅助新增保守、标准、效率三档「高快变道风格」与三档跟车距离调节，领航换电扩展至高速服务区换电站，泊车辅助新增车内泊出功能；主动安全新增追尾碰撞预警及避让辅助（0 至 100 km/h），误加速抑制辅助前向工作速度上限提升至 40 km/h。</p><p>智能座舱方面，新版本新增「艺境桌面」主题（支持随 P 挡、D 挡与地图桌面自动切换）、「无限画布」应用以及 NWM 行程总结与「高光时刻」视频记录功能，并接入汽水音乐应用。此外，NWM 3.0 后续也将陆续部署至 Cedar 雪松、Cedar S 雪松及 Coconut+ 椰子智能系统。<a href=\"https://www.ithome.com/1/049/428.htm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">来源</a></p></div></div><div><div><div><a href=\"https://sspai.com/u/g1j9k89s/updates\" target=\"_blank\" rel=\"nofollow noopener noreferrer\"><img src=\"https://cdnfile.sspai.com/2026/12/17/96e423e4d8566456fc4b809e5a117287.jpeg?imageMogr2/auto-orient/thumbnail/!32x32r/gravity/center/crop/32x32/format/webp/ignore-error/1\" alt=\"Viking666\" loading=\"lazy\"></a></div></div></div><div>蔚来用户表示越来越失望，研发能力、服务体系这两年都在持续倒退，可惜了这么好的审美了。</div><div><div></div></div><div><div></div></div><hr><div><h3>不妨一看的简讯</h3><div><ul><li>12 月 29 日，Anthropic 在 Claude 帮助中心表示，已移除被开发者发现的 Claude Desktop 静默设备扫描模块（代号 Umber Finch，可执行 153 项系统查询，采集含硬件规格、安全软件与用户活动在内的 136 项数据）。Anthropic 称该模块系反欺诈检测测试，于 12 月 15 日至 27 日在不到 10% 的 Free、Pro、Max 和 Ultra 账号运行，未涉及 Team 与 Enterprise 账号，也未读取对话或文档内容，目前正在删除已收集的数据；iOS 和 Android 版 Claude 中的类似测试代码也已关闭并将清理数据。来源<a href=\"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">1</a>,<a href=\"https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">2</a></li><li>12 月 28 日，GrapheneOS 官方在 X 发文，建议已购买 Withings 手表的用户申请退款。12 月 21 日发布的 Withings app Android 版 26.50.1 安全更新启用 Google Play Integrity 校验，明确不再支持 GrapheneOS 与 MicroG 设备，即使已安装 Play 商店也无法运行。来源<a href=\"https://x.com/GrapheneOS/status/2137691701112394137\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">1</a>,<a href=\"https://support.withings.com/hc/en-us/articles/50398036309905-Withings-App-2026-Q4-Release-Notes\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">2</a></li><li>12 月 28 日，SpaceX 向美国联邦通信委员会（FCC）提交申请，拟部署名为 Lunarlink 的月球卫星通信系统。该系统包括 288 颗部署在圆形月球轨道、用于月表通信的卫星，以及 317 颗部署在地月空间、为星舰等往返地球和月球的航天器提供通信的卫星。<a href=\"https://api-prod.fcc.gov/icfs-attachment/exp/api/v1/3866ecc03ba957507491fcc964e45a2c\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">来源</a></li><li></li></ul></div></div></article>",
+            "text": "周三 30\n派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等\n你靠以旧换新和国补拿下过哪些好价和好物？\n8 分钟阅读 早报速览\n摩尔线程发布 MTT S180 显卡等多款新品 1\n发改委财政部公布 2027 年两新政策 5\n腾讯推出个人 AI 助手小元 4\n腾势 Z 纯电跑车正式上市 0\n欢喜云宣布云相册将停止服务 3\n字节跳动发布 SeedWorld 世界模型 0\n蔚来推送 Banyan 榕 4.0.0 系统 1\n不妨一看的简讯 2\n摩尔线程发布 MTT S180 显卡等多款新品\n12 月 29 日，摩尔线程在 MUSA 开发者大会 · 2026（MDC 2026）发布 MTT S180 显卡、夸娥 3.0 十万卡超级智算集群和 MUSA 6 等产品。\nMTT S180 配备 96 GB 显存，渲染算力可达 57.6 TFLOPS，稠密 AI 算力可达 920 TFLOPS，显存带宽可达 920 GB/s，支持主流图形 API，外壳采用一体式铝合金全框，搭配 VC 与多热管复合散热。\n夸娥 3.0 支持 10 万亿参数以上的 AI 训练，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25 PB，存储容量达 350 PB。\nMUSA 6 支持 Windows 和 WSL，支持跨框架虚拟指令集 MTX，以及 Triton、TileLang 等算子 DSL，覆盖预训练、后训练、强化学习及推理的主流 AI 框架，支持超 1 万个模型。来源 1 , 2 , 3\n一张卡破解移植游玩爱与和平6 吗\n4\n2\n发改委财政部公布 2027 年两新政策\n12 月 29 日，国家发展改革委、财政部公开发布《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号，12 月 28 日印发）。2027 年消费品以旧换新支持 3 个类别：支持个人消费者换购、新购新能源乘用车和新能源皮卡车；支持居民家庭厨房燃气安防配件和燃烧器具安全节能改造、卫生间节水和适老化改造，以及家庭清洁机器人购置；支持北方地区清洁取暖「煤改气」用户更换燃气壁挂炉。\nIT之家援引《新闻联播》报道称，2027 年冰箱、电视、手机等品类不再进入补贴范围。通知及答记者问列出的 2027 年消费品以旧换新支持类别中，未包括手机、冰箱和电视。来源 1 , 2 , 3\n手机约补越贵，还不如不补\n中译中：受 AI 浪潮冲击最大的产品 aka 生存必需品 aka 手机电脑不再补贴 只补贴生活质量提升品 说白了还是馋着你兜里那三瓜两枣 评价为不想补可以不补\n1\n腾讯推出个人 AI 助手小元\n12 月 29 日，腾讯个人 AI 助手「小元」Android 版上架小米、华为、vivo 等应用商店，目前需邀请码进入；其 iOS 版已于 12 月 25 日上架 App Store，开发者为腾讯科技（深圳）有限公司，应用免费下载。「小元」可处理餐饮、购物、出行和办公等任务，支持查找餐厅、点外卖和一句话叫车；下单、拨打电话前会先请用户确认，并仅在用户授权后使用通讯录、相册、日历和健康等数据。小元官网同时提供 iOS 版和 Android 版下载入口。来源 1 , 2 , 3\n美团也有一个，叫小美……\n为什么不集成在元宝呢？\n元宝的替代产品？\n抄 muse 就算了连 icon 风格都要抄😅\n2\n2\n腾势 Z 纯电跑车正式上市\n12 月 29 日，腾势 Z 正式上市，提供 Coupe 硬顶版、Spider 敞篷版和 Racing 赛道版，官方售价分别为 53.99 万元、60.99 万元和 100.99 万元，其中 Racing 赛道版每年中国区限量 65 台。三款车型均搭载前轴 1 台、后轴 2 台的三电机四驱系统，配备易三方三电机扭矩控制系统与云辇-M 智能磁流变车身控制系统，纽北圈速成绩为 6 分 50 秒 964。来源 1 , 2\n4\n欢喜云宣布云相册将停止服务\n12 月 29 日，SmartisanOS 公众号发布通知，宣布因业务调整，欢喜云服务中的「云相册」将于 2027 年 3 月 29 日停止服务，届时云端照片无法继续上传、同步、查看和下载；手机本地的相册、通话、短信、拍照不受影响。通知面向锤子、坚果手机和 Smartisan 用户，提醒开启过云相册的用户在截止时间前取回数据。用户可用电脑或手机浏览器打开 export.smartisan.com ，以 Smartisan ID 登录后点击「一键打包」并下载；下载链接 30 分钟内有效。公告发布日起取回通道开放，2027 年 3 月 29 日正式停止服务，2027 年 6 月 27 日关闭取回通道下载入口，此后数据将面临删除或匿名化，法律法规另有要求的除外。原手机号已停用、无法登录的用户，可通过客服邮箱 smartisan-support@bytedance.com 申请人工核验后取回。来源 1 , 2\n理解万岁\n难受诶，照片倒无所谓，就是以后锤子便签怎么办\n2\n字节跳动发布 SeedWorld 世界模型\n12 月 29 日，字节跳动 Seed 团队正式发布世界模型 SeedWorld。该模型探索「可编程世界模型」范式，支持高真实感世界模拟、原生音效生成与清晰几何结构，允许用户独立控制数字世界的空间布局、物体运动、相机视角与事件逻辑。\nSeedWorld 支持基于文本、图像、视频、草图和三维几何体构建世界，并可结合三维布局与运动轨迹串联多个静态场景，生成随时间演变的 4D 世界；同时支持新视角生成、时间定格（「子弹时间」）以及键鼠、自然语言和拖拽路径等实时交互方式，并并行生成环境音、角色对话与音乐。在具身智能方面，SeedWorld 可作为交互式仿真器用于强化学习优化 VLA 策略，并在真机机器人任务上验证了成功率提升。目前 SeedWorld 1.0 Preview 已面向受邀企业合作伙伴开放，并同步在模型页开放候补名单申请。 来源\n4\n蔚来推送 Banyan 榕 4.0.0 系统\n12 月 29 日，蔚来宣布面向当前处于 Banyan 榕 3.5.0 及以上版本的 ES6、EC7、ET7、ES8、ET5、ET5T 车主开启 Banyan 榕 4.0.0 CN 版本分批次推送（EC6 与 ES7 因备案流程尚未启动）。此次更新为 Banyan 榕智能系统的第 44 个版本，覆盖智能辅助驾驶与智能座舱两大板块，新增及优化功能超过 40 项。\n本次升级的核心是辅助驾驶技术架构全面切换至蔚来世界模型 NWM 3.0。NWM 3.0 引入 Tubelet 时空联合编码与 4D 时空压缩技术，将注意力机制的端侧计算资源降低 36 倍，底盘控制时延降低 78%，整车控制时延下降 54%；训练端采用显式空间与隐式空间双闭环强化学习并引入奖励模型，综合训练效率提升至前代的 5 倍，复杂场景人工接管频次降低约 40%。功能方面，城区领航辅助巡航速度上限提升至 100 km/h，高速领航辅助新增保守、标准、效率三档「高快变道风格」与三档跟车距离调节，领航换电扩展至高速服务区换电站，泊车辅助新增车内泊出功能；主动安全新增追尾碰撞预警及避让辅助（0 至 100 km/h），误加速抑制辅助前向工作速度上限提升至 40 km/h。\n智能座舱方面，新版本新增「艺境桌面」主题（支持随 P 挡、D 挡与地图桌面自动切换）、「无限画布」应用以及 NWM 行程总结与「高光时刻」视频记录功能，并接入汽水音乐应用。此外，NWM 3.0 后续也将陆续部署至 Cedar 雪松、Cedar S 雪松及 Coconut+ 椰子智能系统。 来源\n蔚来用户表示越来越失望，研发能力、服务体系这两年都在持续倒退，可惜了这么好的审美了。\n不妨一看的简讯\n12 月 29 日，Anthropic 在 Claude 帮助中心表示，已移除被开发者发现的 Claude Desktop 静默设备扫描模块（代号 Umber Finch，可执行 153 项系统查询，采集含硬件规格、安全软件与用户活动在内的 136 项数据）。Anthropic 称该模块系反欺诈检测测试，于 12 月 15 日至 27 日在不到 10% 的 Free、Pro、Max 和 Ultra 账号运行，未涉及 Team 与 Enterprise 账号，也未读取对话或文档内容，目前正在删除已收集的数据；iOS 和 Android 版 Claude 中的类似测试代码也已关闭并将清理数据。来源 1 , 2\n12 月 28 日，GrapheneOS 官方在 X 发文，建议已购买 Withings 手表的用户申请退款。12 月 21 日发布的 Withings app Android 版 26.50.1 安全更新启用 Google Play Integrity 校验，明确不再支持 GrapheneOS 与 MicroG 设备，即使已安装 Play 商店也无法运行。来源 1 , 2\n12 月 28 日，SpaceX 向美国联邦通信委员会（FCC）提交申请，拟部署名为 Lunarlink 的月球卫星通信系统。该系统包括 288 颗部署在圆形月球轨道、用于月表通信的卫星，以及 317 颗部署在地月空间、为星舰等往返地球和月球的航天器提供通信的卫星。 来源",
+            "lead": "周三 30\n派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等\n你靠以旧换新和国补拿下过哪些好价和好物？\n8 分钟阅读 早报速览\n摩尔线程发布 MTT S180 显卡等多款新品 1\n发改委财政部公布 2027 年两新政策 5\n腾讯推出个人 AI 助手小元 4\n腾势 Z 纯电跑车正式上市 0\n欢喜云宣布云相册将停止服务 3\n字节跳动发布 SeedWorld 世界模型 0\n蔚来推送 Banyan 榕 4.0.0 系统 1\n不妨一看的简讯 2\n摩尔线程发布 MTT S180 显卡等多款新品\n12 月 29 日，摩尔线程在 MUSA 开发者大会 · 2026（MDC 2026）发布 MTT S180 显卡、夸娥 3.0 十万卡超级智算集群和 MUSA 6 等产品。\nMTT S180 配备 96 GB 显存，渲染算力可达 57.6 TFLOPS，稠密 AI 算力可达 920 TFLOPS，显存带宽可达 920 GB/s，支持主流图形 API，外壳采用一体式铝合金全框，搭配 VC 与多热",
+            "chars": 4780,
+            "shown": 3980,
+            "truncated": true
+          },
+          "categories": [],
+          "author": "少数派编辑部",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": false,
+          "declaredCategory": "tools",
+          "metrics": {},
+          "quality": 8,
+          "score": 18.95,
+          "category": "apps",
+          "subcategory": "life",
+          "practical": 6,
+          "slug": "da39a3ee5e6b",
+          "action": 7,
+          "rank": 19.2,
+          "tags": [
+            "hardware",
+            "free",
+            "lowspec"
+          ]
+        },
+        {
           "sourceId": "qbitai",
           "sourceName": "量子位",
           "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
@@ -443,6 +524,85 @@
             "local",
             "lowspec",
             "benchmark"
+          ]
+        },
+        {
+          "sourceId": "latent-space",
+          "sourceName": "Latent Space",
+          "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+          "url": "https://latent.space/p/dailygram/",
+          "id": "urn:latent-space:post:pod_ep_01a2c1c0-c9e7-7c18-9c91-2cc637efba91",
+          "published": "2026-12-29T21:57:06.000Z",
+          "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World’s Fair concierge.…",
+          "content": {
+            "html": "<p>You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air?</p>\n<p>Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World’s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile. Some of the most accurate models miss it. And the caller still has to wait for the first word of audio.</p>\n<p><b>Three moments to listen for</b></p>\n<ul><li><p><b>31:48</b>Which model would you pick if you sorted the leaderboard by time to first answer?</p></li><li><p><b>46:00</b>A coding agent can pause to compact its context. What happens if you stop a phone call mid-sentence?</p></li><li><p><b>1:07:24</b>An ambulance passes. The transcript looks fine. Did the caller hear the answer?</p></li></ul>\n<p><a href=\"https://github.com/kwindla/aiewf-eval\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Kwindla’s benchmark</a>·<a href=\"https://www.youtube.com/watch?v=LZuWZRze3MU\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">His AI Engineer talk</a>·<a href=\"https://www.daily.co/blog/deepgram-is-acquiring-daily-and-establishing-an-independent-pipecat-foundation/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Daily’s announcement</a></p>\n<p>In the intro, watch<a href=\"https://youtu.be/suIHOhNhgao?t=178\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Skydive play 2048</a>and revisit<a href=\"https://latent.space/p/devday-2026/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">our DevDay conversation with Ari Weinstein</a>.</p>\n<p><b>Our sponsor</b>·<a href=\"https://www.givedirectly.org/latent\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">GiveDirectly</a>sends cash directly to people living in poverty.</p>\n<p><b>Chapters</b></p>\n<p>00:00 Skydive plays 2048<br>02:30 Ari Weinstein at DevDay<br>03:45 Kwindla’s demos<br>05:42 GiveDirectly<br>06:32 Why people bet against video calls<br>07:27 Daily joins Deepgram<br>11:06 What a global network buys you<br>14:44 Customer support finds a use for voice<br>19:44 How long can a caller wait?<br>22:15 Building a conversation in Pipecat<br>25:54 Why GPT-4.1 stuck around<br>27:43 Speech-to-speech versus a pipeline<br>31:48 The AI Engineer concierge benchmark<br>37:12 What disappears from a transcript?<br>40:50 Two founders from the same YC batch<br>43:47 What the early web got right<br>46:00 Why voice agents can’t stop to compact<br>47:04 Kwindla’s five software primitives<br>50:55 When a simulated caller gets it wrong<br>55:13 The Newton, the PalmPilot and the iPhone<br>57:49 How to train for interruptions<br>1:06:23 Getting the first sentence out<br>1:07:24 An ambulance goes by mid-call<br>1:11:20 Inside Apriel Voice<br>1:13:12 An independent Pipecat Foundation</p>",
+            "text": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air?\nKwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World’s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile. Some of the most accurate models miss it. And the caller still has to wait for the first word of audio.\nThree moments to listen for\n31:48 Which model would you pick if you sorted the leaderboard by time to first answer?\n46:00 A coding agent can pause to compact its context. What happens if you stop a phone call mid-sentence?\n1:07:24 An ambulance passes. The transcript looks fine. Did the caller hear the answer?\nKwindla’s benchmark · His AI Engineer talk · Daily’s announcement\nIn the intro, watch Skydive play 2048 and revisit our DevDay conversation with Ari Weinstein .\nOur sponsor · GiveDirectly sends cash directly to people living in poverty.\nChapters\n00:00 Skydive plays 2048\n02:30 Ari Weinstein at DevDay\n03:45 Kwindla’s demos\n05:42 GiveDirectly\n06:32 Why people bet against video calls\n07:27 Daily joins Deepgram\n11:06 What a global network buys you\n14:44 Customer support finds a use for voice\n19:44 How long can a caller wait?\n22:15 Building a conversation in Pipecat\n25:54 Why GPT-4.1 stuck around\n27:43 Speech-to-speech versus a pipeline\n31:48 The AI Engineer concierge benchmark\n37:12 What disappears from a transcript?\n40:50 Two founders from the same YC batch\n43:47 What the early web got right\n46:00 Why voice agents can’t stop to compact\n47:04 Kwindla’s five software primitives\n50:55 When a simulated caller gets it wrong\n55:13 The Newton, the PalmPilot and the iPhone\n57:49 How to train for interruptions\n1:06:23 Getting the first sentence out\n1:07:24 An ambulance goes by mid-call\n1:11:20 Inside Apriel Voice\n1:13:12 An independent Pipecat Foundation",
+            "lead": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air?\nKwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World’s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile. Some of the most accurate models miss it. And the caller still ",
+            "chars": 2011,
+            "shown": 2011,
+            "truncated": false
+          },
+          "categories": [],
+          "author": "Latent.Space",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "opinion",
+          "metrics": {},
+          "quality": 10,
+          "score": 18.78,
+          "category": "apps",
+          "subcategory": "creation",
+          "practical": 1,
+          "slug": "18e3712fa94e",
+          "action": 1,
+          "rank": 11.6,
+          "tags": [
+            "benchmark",
+            "agent",
+            "free"
+          ]
+        },
+        {
+          "sourceId": "lcz-news",
+          "sourceName": "抡锤者 资讯",
+          "lang": "zh",
+          "tier": 3,
+          "trustCategory": true,
+          "declaredCategory": "news",
+          "categories": [],
+          "author": "小特",
+          "id": "4304",
+          "title": "📡 AI日报 12/30 | 谷歌 Gemini 测试环境遭窃、小鹏称人形机器人比造车更赚钱、美国会 2 月 9 日 AI 听证、Anthropic 撤设备指纹代码",
+          "url": "https://lcz.me/topic/4304",
+          "published": "2026-12-29T21:36:11.579Z",
+          "summary": "AI 日报 · 2026-12-30 谷歌 Gemini 测试环境遭窃，两款未发布模型部分代码被带走 谷歌披露 12 月 24–25 日其 Gemini 独立云端测试环境遭网络攻击，攻击者利用员工凭证相关漏洞获取 Gemini 4 Hydrogen、Gemini 4 Carbon 两款测试中模型的部分代码副本。谷歌称已阻断攻击者访问，无证据显示客户/用户数据或训练数据被越权访问，也未影响产品运行，正联合执法部门追查。 — 新浪科技 （2026-12-30 00:09 CST） 小鹏 CEO：人形机器人业务 3–4 年内利润将超过汽车 小鹏创始人兼 CEO 何小鹏在接受 TechCrunch 独家采访时预计，公司人形机器人业务将在…",
+          "metrics": {
+            "points": 0,
+            "comments": 1,
+            "views": 72
+          },
+          "excellent": false,
+          "content": {
+            "html": "<h3><img src=\"https://lcz.me/assets/plugins/nodebb-plugin-emoji/emoji/android/1f4e1.png?v=b3bd6ab663b\" alt=\"📡\" loading=\"lazy\">AI 日报 · 2026-12-30</h3>\n<ol><li><p><strong>谷歌 Gemini 测试环境遭窃，两款未发布模型部分代码被带走</strong><br>谷歌披露 12 月 24–25 日其 Gemini 独立云端测试环境遭网络攻击，攻击者利用员工凭证相关漏洞获取 Gemini 4 Hydrogen、Gemini 4 Carbon 两款测试中模型的部分代码副本。谷歌称已阻断攻击者访问，无证据显示客户/用户数据或训练数据被越权访问，也未影响产品运行，正联合执法部门追查。<br>—<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-30/doc-inkfvnsy5547307.shtml\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">新浪科技</a>（2026-12-30 00:09 CST）</p></li><li><p><strong>小鹏 CEO：人形机器人业务 3–4 年内利润将超过汽车</strong><br>小鹏创始人兼 CEO 何小鹏在接受 TechCrunch 独家采访时预计，公司人形机器人业务将在 3–4 年内产生比汽车业务更高的利润；小鹏计划 2027 年 1 月开始量产 IRON 人形机器人，并称约 75% 的汽车技术可复用到人形机器人上。<br>—<a href=\"https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">TechCrunch</a>（2026-12-30 04:15 CST）</p></li><li><p><strong>美国众议院能源和商业委员会 2 月 9 日举行 AI 听证会</strong><br>即将上任的委员会主席 Frank Pallone（D-NJ）公布听证会日期与嘉宾名单，称美国民众希望国会为 AI 制定规则、委员会准备推动「强有力且可执行的护栏」。Anthropic CEO Dario Amodei、Google CEO Sundar Pichai、Meta CEO Mark Zuckerberg、OpenAI CEO Sam Altman 与 xAI CEO Elon Musk 均将出席。<br>—<a href=\"https://www.theverge.com/ai-artificial-intelligence/1063281/ai-execs-will-testify-in-front-of-congress-on-february-9th\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">The Verge</a>（2026-12-30 00:58 CST）</p></li><li><p><strong>Anthropic 撤掉 Claude 应用中的设备指纹代码</strong><br>在隐私争议后，Anthropic 承认相关模块可能访问超出其声称收集范围的信息，并已从 Claude 桌面端与移动端 App 移除该模块。公司称这是为识别批量注册账号与账号转售而开展的欺诈防范测试，覆盖不到 10% 的 Free/Pro/Max/Ultra Claude 桌面用户，未纳入 Team/Enterprise，并已发布说明与道歉。<br>—<a href=\"https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Engadget</a>（2026-12-30 00:40 CST）</p></li></ol>",
+            "text": "AI 日报 · 2026-12-30\n谷歌 Gemini 测试环境遭窃，两款未发布模型部分代码被带走\n谷歌披露 12 月 24–25 日其 Gemini 独立云端测试环境遭网络攻击，攻击者利用员工凭证相关漏洞获取 Gemini 4 Hydrogen、Gemini 4 Carbon 两款测试中模型的部分代码副本。谷歌称已阻断攻击者访问，无证据显示客户/用户数据或训练数据被越权访问，也未影响产品运行，正联合执法部门追查。\n— 新浪科技 （2026-12-30 00:09 CST）\n小鹏 CEO：人形机器人业务 3–4 年内利润将超过汽车\n小鹏创始人兼 CEO 何小鹏在接受 TechCrunch 独家采访时预计，公司人形机器人业务将在 3–4 年内产生比汽车业务更高的利润；小鹏计划 2027 年 1 月开始量产 IRON 人形机器人，并称约 75% 的汽车技术可复用到人形机器人上。\n— TechCrunch （2026-12-30 04:15 CST）\n美国众议院能源和商业委员会 2 月 9 日举行 AI 听证会\n即将上任的委员会主席 Frank Pallone（D-NJ）公布听证会日期与嘉宾名单，称美国民众希望国会为 AI 制定规则、委员会准备推动「强有力且可执行的护栏」。Anthropic CEO Dario Amodei、Google CEO Sundar Pichai、Meta CEO Mark Zuckerberg、OpenAI CEO Sam Altman 与 xAI CEO Elon Musk 均将出席。\n— The Verge （2026-12-30 00:58 CST）\nAnthropic 撤掉 Claude 应用中的设备指纹代码\n在隐私争议后，Anthropic 承认相关模块可能访问超出其声称收集范围的信息，并已从 Claude 桌面端与移动端 App 移除该模块。公司称这是为识别批量注册账号与账号转售而开展的欺诈防范测试，覆盖不到 10% 的 Free/Pro/Max/Ultra Claude 桌面用户，未纳入 Team/Enterprise，并已发布说明与道歉。\n— Engadget （2026-12-30 00:40 CST）",
+            "lead": "AI 日报 · 2026-12-30\n谷歌 Gemini 测试环境遭窃，两款未发布模型部分代码被带走\n谷歌披露 12 月 24–25 日其 Gemini 独立云端测试环境遭网络攻击，攻击者利用员工凭证相关漏洞获取 Gemini 4 Hydrogen、Gemini 4 Carbon 两款测试中模型的部分代码副本。谷歌称已阻断攻击者访问，无证据显示客户/用户数据或训练数据被越权访问，也未影响产品运行，正联合执法部门追查。\n— 新浪科技 （2026-12-30 00:09 CST）\n小鹏 CEO：人形机器人业务 3–4 年内利润将超过汽车\n小鹏创始人兼 CEO 何小鹏在接受 TechCrunch 独家采访时预计，公司人形机器人业务将在 3–4 年内产生比汽车业务更高的利润；小鹏计划 2027 年 1 月开始量产 IRON 人形机器人，并称约 75% 的汽车技术可复用到人形机器人上。\n— TechCrunch （2026-12-30 04:15 CST）\n美国众议院能源和商业委员会 2 月 9 日举行 AI 听证会",
+            "chars": 958,
+            "shown": 958,
+            "truncated": false
+          },
+          "quality": 8,
+          "score": 18.46,
+          "category": "apps",
+          "subcategory": null,
+          "practical": 5,
+          "slug": "bb5403eac435",
+          "action": 2,
+          "rank": 11.2,
+          "tags": [
+            "money",
+            "free",
+            "privacy"
           ]
         },
         {
@@ -592,6 +752,42 @@
           "tags": [
             "free"
           ]
+        },
+        {
+          "sourceId": "arxiv-ecosystem",
+          "sourceName": "arXiv 检索（推理引擎与量化）",
+          "title": "DSpine2: Scaling Speculative Decoding with Hybrid Linear-Sparse Context and Layer-Wise Propagation",
+          "url": "https://arxiv.org/abs/2612.42290v1",
+          "id": "http://arxiv.org/abs/2612.42290v1",
+          "published": "2026-12-25T17:10:36.000Z",
+          "summary": "Modern hybrid foundation models combine sparse or windowed attention caches with fixed-size recurrent linear states, creating two bottlenecks for parallel block speculative decoding. On the memory side, dedicated sliding-window attention (SWA) draft caches add serving overhead, complicate prefill-decode (PD) disaggreg…",
+          "content": {
+            "html": "Modern hybrid foundation models combine sparse or windowed attention caches with fixed-size recurrent linear states, creating two bottlenecks for parallel block speculative decoding. On the memory side, dedicated sliding-window attention (SWA) draft caches add serving overhead, complicate prefill-decode (PD) disaggregation, and degrade sharply on distant context-retrievable tokens, whereas drafters that share only target attention caches miss the query-resolved representations written into target linear states as the target processes the prompt. On the coordination side, parallel draft slots either lack intra-trunk interaction or pass post-FFN low-rank codes that blur token identity. We present DSpine2, a parallel block drafter built around Dual-Path Memory, which pairs shared target attention caches for direct prefix lookup with parallel continuation of target linear states carrying query-resolved context, and Token Spine, which passes sparse token expectations in native embedding space before the upper feed-forward layers ahead of Fused Readout. Across Qwen4-35B-A3B, Qwen3.5-9B, and GLM-5.3-Flash, DSpine2 outperforms SWA and shared-KV baselines across every evaluated domain and delivers up to $3.65\\times$ end-to-end decoding speedup in SGLang. Scaling training to a 261B-token 128K corpus further lifts Qwen4-35B-A3B acceptance from 4.25 to 4.74 Mean Accepted Length (+11.6%) and leads our unified SpecDiag evaluation and token-level diagnostic framework, while transferring cleanly to DeepSeek-V4.1-Flash.",
+            "text": "Modern hybrid foundation models combine sparse or windowed attention caches with fixed-size recurrent linear states, creating two bottlenecks for parallel block speculative decoding. On the memory side, dedicated sliding-window attention (SWA) draft caches add serving overhead, complicate prefill-decode (PD) disaggregation, and degrade sharply on distant context-retrievable tokens, whereas drafters that share only target attention caches miss the query-resolved representations written into target linear states as the target processes the prompt. On the coordination side, parallel draft slots either lack intra-trunk interaction or pass post-FFN low-rank codes that blur token identity. We present DSpine2, a parallel block drafter built around Dual-Path Memory, which pairs shared target attention caches for direct prefix lookup with parallel continuation of target linear states carrying query-resolved context, and Token Spine, which passes sparse token expectations in native embedding space before the upper feed-forward layers ahead of Fused Readout. Across Qwen4-35B-A3B, Qwen3.5-9B, and GLM-5.3-Flash, DSpine2 outperforms SWA and shared-KV baselines across every evaluated domain and delivers up to $3.65\\times$ end-to-end decoding speedup in SGLang. Scaling training to a 261B-token 128K corpus further lifts Qwen4-35B-A3B acceptance from 4.25 to 4.74 Mean Accepted Length (+11.6%) and leads our unified SpecDiag evaluation and token-level diagnostic framework, while transferring cleanly to DeepSeek-V4.1-Flash.",
+            "lead": "Modern hybrid foundation models combine sparse or windowed attention caches with fixed-size recurrent linear states, creating two bottlenecks for parallel block speculative decoding. On the memory side, dedicated sliding-window attention (SWA) draft caches add serving overhead, complicate prefill-decode (PD) disaggregation, and degrade sharply on distant context-retrievable tokens, whereas drafters that share only target attention caches miss the query-res",
+            "chars": 1528,
+            "shown": 1528,
+            "truncated": false
+          },
+          "categories": [
+            "cs.CL"
+          ],
+          "author": "Haohui Zhang",
+          "lang": "en",
+          "tier": 3,
+          "trustCategory": false,
+          "declaredCategory": "ideas",
+          "metrics": {},
+          "quality": 6,
+          "fallback": true,
+          "score": 3.4,
+          "category": "apps",
+          "subcategory": "inference",
+          "practical": 1,
+          "slug": "30a91e778786",
+          "action": 2,
+          "rank": 9.2,
+          "tags": []
         }
       ]
     },
@@ -1151,6 +1347,48 @@
           ]
         },
         {
+          "sourceId": "lcz-hardware",
+          "sourceName": "抡锤者 AI硬件",
+          "lang": "zh",
+          "tier": 2,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "dafeng-work",
+          "id": "4310",
+          "title": "咨询 AI 配一套 R9700 的台式机，大佬们帮忙看看",
+          "url": "https://lcz.me/topic/4310",
+          "published": "2026-12-30T02:23:53.588Z",
+          "summary": "主板：微星 MAG B650M MORTAR WIFI 迫击炮 CPU：锐龙 R7 9700X 内存：光威龙武 24GB-CL28-6000mhz（2条双通道） 显卡：瀚铠 AMD RADEON AI PRO R9700 32G 硬盘：致态 TiPlus7100s系列 2TB SSD NVMe 机箱：先马 朱雀air 台式 散热：九州风神（DEEPCOOL）玄冰500白CPU电脑散热器，利民 TL-C14C（3个，进风） 电源：航嘉 WD850P 850W白金牌全模组 大佬们，AI 推荐的这套配置可行吗？",
+          "metrics": {
+            "points": 0,
+            "comments": 2,
+            "views": 20
+          },
+          "excellent": false,
+          "content": {
+            "html": "<p>主板：微星 MAG B650M MORTAR WIFI 迫击炮<br>CPU：锐龙 R7 9700X<br>内存：光威龙武 24GB-CL28-6000mhz（2条双通道）<br>显卡：瀚铠 AMD RADEON AI PRO R9700 32G<br>硬盘：致态 TiPlus7100s系列 2TB SSD NVMe<br>机箱：先马 朱雀air 台式<br>散热：九州风神（DEEPCOOL）玄冰500白CPU电脑散热器，利民 TL-C14C（3个，进风）<br>电源：航嘉 WD850P 850W白金牌全模组</p>\n<p>大佬们，AI 推荐的这套配置可行吗？</p>",
+            "text": "主板：微星 MAG B650M MORTAR WIFI 迫击炮\nCPU：锐龙 R7 9700X\n内存：光威龙武 24GB-CL28-6000mhz（2条双通道）\n显卡：瀚铠 AMD RADEON AI PRO R9700 32G\n硬盘：致态 TiPlus7100s系列 2TB SSD NVMe\n机箱：先马 朱雀air 台式\n散热：九州风神（DEEPCOOL）玄冰500白CPU电脑散热器，利民 TL-C14C（3个，进风）\n电源：航嘉 WD850P 850W白金牌全模组\n大佬们，AI 推荐的这套配置可行吗？",
+            "lead": "主板：微星 MAG B650M MORTAR WIFI 迫击炮\nCPU：锐龙 R7 9700X\n内存：光威龙武 24GB-CL28-6000mhz（2条双通道）\n显卡：瀚铠 AMD RADEON AI PRO R9700 32G\n硬盘：致态 TiPlus7100s系列 2TB SSD NVMe\n机箱：先马 朱雀air 台式\n散热：九州风神（DEEPCOOL）玄冰500白CPU电脑散热器，利民 TL-C14C（3个，进风）\n电源：航嘉 WD850P 850W白金牌全模组\n大佬们，AI 推荐的这套配置可行吗？",
+            "chars": 265,
+            "shown": 265,
+            "truncated": false
+          },
+          "quality": 7,
+          "score": 15.99,
+          "category": "hardware",
+          "subcategory": "build",
+          "practical": 1,
+          "slug": "5f439cb0a7d9",
+          "action": 4,
+          "rank": 13.4,
+          "tags": [
+            "hardware",
+            "lowspec",
+            "tutorial"
+          ]
+        },
+        {
           "sourceId": "gh-releases",
           "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
           "lang": "en",
@@ -1183,6 +1421,38 @@
           "tags": [
             "lowspec"
           ]
+        },
+        {
+          "sourceId": "gh-releases",
+          "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+          "lang": "en",
+          "tier": 1,
+          "trustCategory": true,
+          "declaredCategory": "local",
+          "categories": [],
+          "author": "Niko1221",
+          "id": "502942136",
+          "title": "Strata v0.2.46 发布",
+          "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.46",
+          "published": "2026-12-29T20:15:00.000Z",
+          "summary": "Strata 0.2.46 Run powerful AI on your own computer. Chat, code and work with images, locally.",
+          "content": {
+            "html": "<h3>Strata 0.2.46</h3>\n<p>&lt;p align=\"center\"&gt; &lt;picture&gt; &lt;source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-dark.svg\"&gt; &lt;img src=\"https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-light.svg\" alt=\"Strata\" width=\"340\"&gt; &lt;/picture&gt; &lt;/p&gt;</p>\n<p>&lt;h3 align=\"center\"&gt;Run powerful AI on your own computer.&lt;/h3&gt; &lt;p align=\"center\"&gt;Chat, code and work with images, locally.&lt;/p&gt;</p>\n<p>&lt;p align=\"center\"&gt; &lt;a href=\"https://github.com/Niko1221/Strata/releases/tag/v0.2.46\"&gt;&lt;img src=\"https://img.shields.io/badge/release-v0.2.46-0ab887\" alt=\"Strata v0.2.46\"&gt;&lt;/a&gt; &lt;a href=\"https://github.com/Niko1221/Strata/releases/latest\"&gt;&lt;img src=\"https://img.shields.io/badge/engine-0.1.98-2563eb\" alt=\"Strata engine 0.1.98\"&gt;&lt;/a&gt; &lt;a href=\"https://github.com/Niko1221/Strata/blob/main/LICENSE\"&gt;&lt;img src=\"https://img.shields.io/github/license/Niko1221/Strata\" alt=\"MIT license\"&gt;&lt;/a&gt; &lt;a href=\"https://github.com/sponsors/Niko1221\"&gt;&lt;img src=\"https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&amp;logoColor=fff\" alt=\"Sponsor Strata on GitHub Sponsors\"&gt;&lt;/a&gt; &lt;a href=\"https://buymeacoffee.com/strataengine\"&gt;&lt;img src=\"https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?logo=buymeacoffee&amp;logoColor=000\" alt=\"Support Strata on Buy Me A Coffee\"&gt;&lt;/a&gt; &lt;/p&gt;</p>\n<p>Strata<strong>0.2.46</strong>(engine &amp; Control<strong><code>0.1.98</code></strong>) is a fast stabilization release fixing the highest-impact startup, stability, and Desktop App regressions reported right after<code>v0.2.45</code>— across<strong>Linux AMD GPUs</strong>,<strong>Apple Silicon Macs</strong>,<strong>Windows AMD GPUs</strong>,<strong>Qwen4 mixed-precision packs</strong>,<strong>Muse-Glimmer drafting</strong>, and<strong>Desktop App settings &amp; focus</strong>.</p>\n<p>Untouched<code>0.1.97</code>NVIDIA CUDA, Intel Arc SYCL, and unaffected macOS/Windows engine packages carry forward automatically in the signed feed without requiring re-downloads.</p>\n<p>Strata updates itself: press<strong>Update</strong>in the app, run<code>strata update</code>, or on Windows upgrade via<code>winget upgrade Niko1221.Strata</code>.</p>\n<p>---</p>\n<h4>Key Fixes in 0.2.46 (<code>0.1.98</code>)</h4>\n<h4>Linux AMD GPUs (All 24 Packages Rebuilt / Repacked on ROCm 7.14.1)</h4>\n<ul><li><strong>Fixed immediate startup crash on Linux AMD GPUs (<code>#12253</code>,<code>#12266</code>,<code>#12273</code>,<code>#12278</code>):</strong>Replaced the faulty ROCm nightly runtime library that caused Linux AMD engines and Vision to crash on startup with the verified<strong>ROCm 7.14.1</strong>release runtime across all 24 Linux AMD packages (<code>RX 9070</code>,<code>RX 7900</code>,<code>RX 6000</code>, and<code>Strix Halo</code>), and added permanent packaging checks plus real GPU startup verification so a broken runtime can never ship again.</li><li><strong>Fixed long-prompt memory fault on Mistral 5 Nano (<code>#12264</code>, PR<code>#11835</code>):</strong>Fixed a Linux AMD memory access fault past 8,192 tokens at 128K+ context, added proper GPU cache flushing across resets (PR<code>#11835</code>), and enforced Linux AMDGPU memory limits for explicit RAM caps.</li><li><strong>Fixed non-finite output on 16 GB RDNA4 cards (<code>#12265</code>):</strong>Fixed a Qwen4 output corruption bug on 16 GB AMD RDNA4 cards (<code>RX 9070</code>/<code>RX 9070 XT</code>) when running quantized models with speculative drafting and quantized KV cache — no environment variables needed.</li><li><strong>Hardened automatic startup rollback &amp; crash reporting (<code>#12278</code>,<code>#12273</code>):</strong>Control<code>0.1.98</code>now runs a real GPU startup probe before promoting an engine update, classifies startup crashes accurately instead of reporting the GPU as busy, automatically rolls back first-start crashes across all 7 model families, and keeps Vision binaries aligned with the active engine version.</li></ul>\n<h4>Apple Silicon Macs (Metal<code>0.1.98</code>)</h4>\n<ul><li><strong>Fixed Qwen4-35B-A3B startup crash on 24–32 GB Macs (<code>#12246</code>,<code>#12259</code>):</strong>Added the missing Metal shader entry for<code>Q8_0</code>wide-window layers (<code>Compact</code>,<code>UD-Q4_K_XL</code>, etc.) and audited all 15 Metal shader libraries to close 27 reachable missing-function edge cases across both macOS 15 (Metal 3.2) and Metal 4 — zero environment variables needed.</li></ul>\n<h4>Windows AMD GPUs (<code>0.1.98</code>)</h4>\n<ul><li><strong>Fixed Windows RDNA4 mid-generation crash (<code>#10781</code>, PR<code>#12274</code>):</strong> Disabled prompt-lookup drafting by default on Windows RDNA4 cards where the AMD HIP driver crashes on lookup…</li></ul>",
+            "text": "Strata 0.2.46\nRun powerful AI on your own computer.\nChat, code and work with images, locally.\nStrata 0.2.46 (engine & Control 0.1.98 ) is a fast stabilization release fixing the highest-impact startup, stability, and Desktop App regressions reported right after v0.2.45 — across Linux AMD GPUs , Apple Silicon Macs , Windows AMD GPUs , Qwen4 mixed-precision packs , Muse-Glimmer drafting , and Desktop App settings & focus .\nUntouched 0.1.97 NVIDIA CUDA, Intel Arc SYCL, and unaffected macOS/Windows engine packages carry forward automatically in the signed feed without requiring re-downloads.\nStrata updates itself: press Update in the app, run strata update , or on Windows upgrade via winget upgrade Niko1221.Strata .\n---\nKey Fixes in 0.2.46 ( 0.1.98 )\nLinux AMD GPUs (All 24 Packages Rebuilt / Repacked on ROCm 7.14.1)\nFixed immediate startup crash on Linux AMD GPUs ( #12253 , #12266 , #12273 , #12278 ): Replaced the faulty ROCm nightly runtime library that caused Linux AMD engines and Vision to crash on startup with the verified ROCm 7.14.1 release runtime across all 24 Linux AMD packages ( RX 9070 , RX 7900 , RX 6000 , and Strix Halo ), and added permanent packaging checks plus real GPU startup verification so a broken runtime can never ship again.\nFixed long-prompt memory fault on Mistral 5 Nano ( #12264 , PR #11835 ): Fixed a Linux AMD memory access fault past 8,192 tokens at 128K+ context, added proper GPU cache flushing across resets (PR #11835 ), and enforced Linux AMDGPU memory limits for explicit RAM caps.\nFixed non-finite output on 16 GB RDNA4 cards ( #12265 ): Fixed a Qwen4 output corruption bug on 16 GB AMD RDNA4 cards ( RX 9070 / RX 9070 XT ) when running quantized models with speculative drafting and quantized KV cache — no environment variables needed.\nHardened automatic startup rollback & crash reporting ( #12278 , #12273 ): Control 0.1.98 now runs a real GPU startup probe before promoting an engine update, classifies startup crashes accurately instead of reporting the GPU as busy, automatically rolls back first-start crashes across all 7 model families, and keeps Vision binaries aligned with the active engine version.\nApple Silicon Macs (Metal 0.1.98 )\nFixed Qwen4-35B-A3B startup crash on 24–32 GB Macs ( #12246 , #12259 ): Added the missing Metal shader entry for Q8_0 wide-window layers ( Compact , UD-Q4_K_XL , etc.) and audited all 15 Metal shader libraries to close 27 reachable missing-function edge cases across both macOS 15 (Metal 3.2) and Metal 4 — zero environment variables needed.\nWindows AMD GPUs ( 0.1.98 )\nFixed Windows RDNA4 mid-generation crash ( #10781 , PR #12274 ): Disabled prompt-lookup drafting by default on Windows RDNA4 cards where the AMD HIP driver crashes on lookup…",
+            "lead": "Strata 0.2.46\nRun powerful AI on your own computer.\nChat, code and work with images, locally.",
+            "chars": 13706,
+            "shown": 4001,
+            "truncated": true
+          },
+          "quality": 8,
+          "score": 21.84,
+          "category": "hardware",
+          "subcategory": "gpu",
+          "practical": 2,
+          "slug": "e6feb23c386f",
+          "action": 2,
+          "rank": 11.2,
+          "tags": []
         },
         {
           "sourceId": "arxiv-ecosystem",
@@ -1251,7 +1521,7 @@
           },
           "excellent": false,
           "content": {
-            "html": "<p><img src=\"https://upload.lcz.me/uploads/9181afc5-a554-44a1-8d7a-75911f571f31.webp\" alt=\"HubClip\" loading=\"lazy\"></p>\n<p>我桌上一台 Mac 一台 PC，用绿联的 USB 切换器共用一套键盘鼠标。按一下按钮，键鼠过去了，屏幕还得自己拿遥控器切，一天切几十次，烦了，就写了 HubClip。</p>\n<p><img src=\"https://upload.lcz.me/uploads/386368cd-f788-4b8a-9f89-38bea928f87b.jpg\" alt=\"桌面\" loading=\"lazy\"></p>\n<p><img src=\"https://upload.lcz.me/uploads/b19e7391-ae94-4203-92ac-c70b2ed82add.webp\" alt=\"以前和现在\" loading=\"lazy\"></p>\n<p>现在按一下，键盘、鼠标、画面一起过去。</p>\n<p><img src=\"https://cdn.jsdelivr.net/gh/medking82/hubclip-app@main/docs/images/flow-zh-light-moving.webp\" alt=\"切换过程\" loading=\"lazy\"></p>\n<p>顺便把剪贴板也打通了，这台复制文字或图片，那台直接粘贴。</p>\n<p><img src=\"https://upload.lcz.me/uploads/2dd355af-648c-423c-a6a2-8261a662c9ee.webp\" alt=\"剪贴板\" loading=\"lazy\"></p>\n<p>Mac、Ubuntu、Windows 都有，免费开源，不用注册。跟上次的 PortRipple 一样，核心也是 Rust 写的，安装包才几 MB，后台基本不占 CPU。有个英文介绍视频：</p>\n<p></p>\n<div><a href=\"https://www.youtube.com/watch?v=E5Bg1RoG0bg&amp;t=0\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">在 YouTube 打开视频</a></div>\n<p></p>\n<p>问题是我手上只有一个绿联 CM691 和一台 LG 电视，别的都没条件测，所以来求各位帮忙。我用的切换器长这样：</p>\n<p><img src=\"https://upload.lcz.me/uploads/680d9f84-ac16-4773-b149-eccb40cf4297.jpg\" alt=\"切换器接线\" loading=\"lazy\"></p>\n<p><img src=\"https://upload.lcz.me/uploads/df99ae10-3fc8-4e43-9479-2d9e8230089d.jpg\" alt=\"切换器正面\" loading=\"lazy\"></p>\n<p><img src=\"https://upload.lcz.me/uploads/29db3f2d-1e3f-4f97-97fd-19ec5446ac7f.jpg\" alt=\"底部型号\" loading=\"lazy\"></p>\n<p>别的牌子的 USB 切换器也欢迎试，不限绿联。认不出来就把型号告诉我，我来加。</p>\n<p>接普通显示器的也想请你们试试。先在显示器菜单里打开 DDC/CI，目前两台电脑都要是 Ubuntu 才行，Mac 和 Windows 的已经写好了，下个版本放出来。这个我还没在真显示器上跑过，切不动很正常，切不动也请告诉我。</p>\n<p>电视目前只认 LG webOS 的。我自己这套实测下来的速度：</p>\n<p><img src=\"https://upload.lcz.me/uploads/37d06b4e-fe33-41b1-93f2-94c57cbc8db7.webp\" alt=\"实测速度\" loading=\"lazy\"></p>\n<p>切换器和屏幕都没有也没关系，光用剪贴板就行。</p>\n<p>第一次打开照着向导点就行：</p>\n<p><img src=\"https://upload.lcz.me/uploads/2be0591d-595f-4d59-9fef-bbfffb8b8ee6.webp\" alt=\"设置步骤\" loading=\"lazy\"></p>\n<p>Windows 还是测试版，安装时会弹警告，因为没买签名。Mac 第一次打开也要去「隐私与安全性」里点一下「仍要打开」。</p>\n<p>下载：<a href=\"https://github.com/medking82/hubclip-app\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/medking82/hubclip-app</a></p>\n<p>碰到问题直接回帖，写上系统、切换器和屏幕的型号，再贴个报错或截图，我来修。</p>",
+            "html": "<p><img src=\"https://upload.lcz.me/uploads/9181afc5-a554-44a1-8d7a-75911f571f31.webp\" alt=\"HubClip\" loading=\"lazy\"></p>\n<p>我桌上一台 Mac 一台 PC，用绿联的 USB 切换器共用一套键盘鼠标。按一下按钮，键鼠过去了，屏幕还得自己拿遥控器切，一天切几十次，烦了，就写了 HubClip。</p>\n<p><img src=\"https://upload.lcz.me/uploads/386368cd-f788-4b8a-9f89-38bea928f87b.jpg\" alt=\"桌面\" loading=\"lazy\"></p>\n<p><img src=\"https://upload.lcz.me/uploads/b19e7391-ae94-4203-92ac-c70b2ed82add.webp\" alt=\"以前和现在\" loading=\"lazy\"></p>\n<p>现在按一下，键盘、鼠标、画面一起过去。</p>\n<p><img src=\"https://cdn.jsdelivr.net/gh/medking82/hubclip-app@main/docs/images/flow-zh-light-moving.webp\" alt=\"切换过程\" loading=\"lazy\"></p>\n<p>顺便把剪贴板也打通了，这台复制文字或图片，那台直接粘贴。</p>\n<p><img src=\"https://upload.lcz.me/uploads/2dd355af-648c-423c-a6a2-8261a662c9ee.webp\" alt=\"剪贴板\" loading=\"lazy\"></p>\n<p>Mac、Ubuntu、Windows 都有，免费开源，不用注册。跟上次的 PortRipple 一样，核心也是 Rust 写的，安装包才几 MB，后台基本不占 CPU。有个英文介绍视频：</p>\n\n<div><a href=\"https://www.youtube.com/watch?v=E5Bg1RoG0bg&amp;t=0\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">在 YouTube 打开视频</a></div>\n\n<p>问题是我手上只有一个绿联 CM691 和一台 LG 电视，别的都没条件测，所以来求各位帮忙。我用的切换器长这样：</p>\n<p><img src=\"https://upload.lcz.me/uploads/680d9f84-ac16-4773-b149-eccb40cf4297.jpg\" alt=\"切换器接线\" loading=\"lazy\"></p>\n<p><img src=\"https://upload.lcz.me/uploads/df99ae10-3fc8-4e43-9479-2d9e8230089d.jpg\" alt=\"切换器正面\" loading=\"lazy\"></p>\n<p><img src=\"https://upload.lcz.me/uploads/29db3f2d-1e3f-4f97-97fd-19ec5446ac7f.jpg\" alt=\"底部型号\" loading=\"lazy\"></p>\n<p>别的牌子的 USB 切换器也欢迎试，不限绿联。认不出来就把型号告诉我，我来加。</p>\n<p>接普通显示器的也想请你们试试。先在显示器菜单里打开 DDC/CI，目前两台电脑都要是 Ubuntu 才行，Mac 和 Windows 的已经写好了，下个版本放出来。这个我还没在真显示器上跑过，切不动很正常，切不动也请告诉我。</p>\n<p>电视目前只认 LG webOS 的。我自己这套实测下来的速度：</p>\n<p><img src=\"https://upload.lcz.me/uploads/37d06b4e-fe33-41b1-93f2-94c57cbc8db7.webp\" alt=\"实测速度\" loading=\"lazy\"></p>\n<p>切换器和屏幕都没有也没关系，光用剪贴板就行。</p>\n<p>第一次打开照着向导点就行：</p>\n<p><img src=\"https://upload.lcz.me/uploads/2be0591d-595f-4d59-9fef-bbfffb8b8ee6.webp\" alt=\"设置步骤\" loading=\"lazy\"></p>\n<p>Windows 还是测试版，安装时会弹警告，因为没买签名。Mac 第一次打开也要去「隐私与安全性」里点一下「仍要打开」。</p>\n<p>下载：<a href=\"https://github.com/medking82/hubclip-app\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/medking82/hubclip-app</a></p>\n<p>碰到问题直接回帖，写上系统、切换器和屏幕的型号，再贴个报错或截图，我来修。</p>",
             "text": "我桌上一台 Mac 一台 PC，用绿联的 USB 切换器共用一套键盘鼠标。按一下按钮，键鼠过去了，屏幕还得自己拿遥控器切，一天切几十次，烦了，就写了 HubClip。\n现在按一下，键盘、鼠标、画面一起过去。\n顺便把剪贴板也打通了，这台复制文字或图片，那台直接粘贴。\nMac、Ubuntu、Windows 都有，免费开源，不用注册。跟上次的 PortRipple 一样，核心也是 Rust 写的，安装包才几 MB，后台基本不占 CPU。有个英文介绍视频：\n在 YouTube 打开视频\n问题是我手上只有一个绿联 CM691 和一台 LG 电视，别的都没条件测，所以来求各位帮忙。我用的切换器长这样：\n别的牌子的 USB 切换器也欢迎试，不限绿联。认不出来就把型号告诉我，我来加。\n接普通显示器的也想请你们试试。先在显示器菜单里打开 DDC/CI，目前两台电脑都要是 Ubuntu 才行，Mac 和 Windows 的已经写好了，下个版本放出来。这个我还没在真显示器上跑过，切不动很正常，切不动也请告诉我。\n电视目前只认 LG webOS 的。我自己这套实测下来的速度：\n切换器和屏幕都没有也没关系，光用剪贴板就行。\n第一次打开照着向导点就行：\nWindows 还是测试版，安装时会弹警告，因为没买签名。Mac 第一次打开也要去「隐私与安全性」里点一下「仍要打开」。\n下载： https://github.com/medking82/hubclip-app\n碰到问题直接回帖，写上系统、切换器和屏幕的型号，再贴个报错或截图，我来修。",
             "lead": "我桌上一台 Mac 一台 PC，用绿联的 USB 切换器共用一套键盘鼠标。按一下按钮，键鼠过去了，屏幕还得自己拿遥控器切，一天切几十次，烦了，就写了 HubClip。\n现在按一下，键盘、鼠标、画面一起过去。\n顺便把剪贴板也打通了，这台复制文字或图片，那台直接粘贴。\nMac、Ubuntu、Windows 都有，免费开源，不用注册。跟上次的 PortRipple 一样，核心也是 Rust 写的，安装包才几 MB，后台基本不占 CPU。有个英文介绍视频：\n在 YouTube 打开视频\n问题是我手上只有一个绿联 CM691 和一台 LG 电视，别的都没条件测，所以来求各位帮忙。我用的切换器长这样：\n别的牌子的 USB 切换器也欢迎试，不限绿联。认不出来就把型号告诉我，我来加。\n接普通显示器的也想请你们试试。先在显示器菜单里打开 DDC/CI，目前两台电脑都要是 Ubuntu 才行，Mac 和 Windows 的已经写好了，下个版本放出来。这个我还没在真显示器上跑过，切不动很正常，切不动也请告诉我。",
             "chars": 691,
