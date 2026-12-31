@@ -1,6 +1,6 @@
 {
   "day": "2026-12-31",
-  "reviewedAt": "2026-12-30T17:55:55.911Z",
+  "reviewedAt": "2026-12-31T03:01:00.298Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
   "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
@@ -15,15 +15,15 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 42,
+  "total": 49,
   "blocked": [
+    "2a4bd0cf6735",
+    "8aa7866ff220",
     "7d533d3855af",
-    "4330e08f0bba",
-    "c7a1f4aa4900",
-    "722cbfd56593",
-    "4f69afc76297"
+    "da39a3ee5e6b",
+    "eccf608b38d0"
   ],
-  "survivors": 37,
+  "survivors": 44,
   "items": [
     {
       "slug": "2a4bd0cf6735",
@@ -45,10 +45,12 @@
       "hard": [],
       "warnings": [],
       "agent": {
-        "verdict": "pass",
-        "reason": "实测内容，提供数据和步骤。"
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或步骤。"
       },
-      "blocked": []
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+      ]
     },
     {
       "slug": "22e67bb39be9",
@@ -70,9 +72,65 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "提供制作复盘，包括详细步骤和数据。"
+        "reason": "有具体的制作步骤和实践经验。"
       },
       "blocked": []
+    },
+    {
+      "slug": "ac2e475dfd95",
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "lowspec",
+        "agent",
+        "free",
+        "hardware"
+      ],
+      "bodyChars": 1275,
+      "excerpt": "got tired of apple's native screen sharing and I already had a helper app I built for running local ci/cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably need to dismiss a keychain prompt, notarize something, etc. I also have tried a lot of the other screenshare apps but I hated the subscriptions. so we added native p2p screen sharing to strict. - screen capture via screencapturekit - hw accelerated hevc via videotoolbox (h.264 fallback) - zero copy gpu decode via iosurfac…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "Show HN (AI)",
+      "domain": "strict.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "有具体的实现细节和技术讨论。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "8aa7866ff220",
+      "title": "AbrahamPaulJ/nightmare-mobile",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "local",
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 14687,
+      "excerpt": "Nightmare Mobile: local AI image generation on Android A free Android app for on-device AI image generation, video and music, fully offline. Run Stable Diffusion 1.5, SDXL, Anima, MOSS-Image, FLUX.2, Z-Image, Qwen Image, Ideogram 4.6, Wan 2.2 video and MiniMax H3 video with sound on the Snapdragon NPU: over 110 ready models, plus your own from CivitAI, with ComfyUI-style nodes made for touch. Download a model once: after that, no server, no account, no cloud. No Snapdragon? Stable Diffusion 1.5 also runs on the CPU or GPU of Dimensity, Exynos and Tensor phones. More GPU and NPU support for th…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+      ]
     },
     {
       "slug": "9e1b6ff76098",
@@ -94,7 +152,7 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "实测内容，提供数据和步骤。"
+        "reason": "有具体的实测结果和技术讨论。"
       },
       "blocked": []
     },
@@ -118,10 +176,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "只有新闻转述，没有数据或步骤。"
+        "reason": "新闻转述，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据或步骤。）"
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
       ]
     },
     {
@@ -144,7 +202,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "提供产品介绍，包括使用场景和功能。"
+        "reason": "项目介绍了 Chorus Review 的解决方案，并提供了具体的使用场景。"
       },
       "blocked": []
     },
@@ -167,7 +225,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "提供项目介绍，包括使用场景和功能。"
+        "reason": "项目展示了一个字体内的图像扩散模型，并提供了具体的操作步骤。"
       },
       "blocked": []
     },
@@ -190,11 +248,61 @@
       "hard": [],
       "warnings": [],
       "agent": {
+        "verdict": "pass",
+        "reason": "文章分享了使用 Blender 和 MiniMax H3 创建钢琴演奏视频的经验，并提供了具体的制作步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "da39a3ee5e6b",
+      "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "benchmark",
+        "local",
+        "agent"
+      ],
+      "bodyChars": 3677,
+      "excerpt": "周四 31 派早报：阿里巴巴推出 Qwen 系列新款模型等 今天是二〇二六年的最后一天，这也是二〇二六年的最后一期派早报。少数派编辑部祝你在新的一年里更高效，更智慧，更健康，更快乐。 6 分钟阅读 早报速览 阿里巴巴推出 Qwen 系列新款模型 2 deepin 27 正式版发布 2 Pixel 系列将移除 AI 拍摄指导功能 0 Wooting 公布全配列磁轴键盘 100HE 2 游戏《愤怒的小鸟：经典归来》开启公测 3 阿里巴巴推出 Qwen 系列新款模型 12 月 30 日，阿里巴巴公布新一代 Qwen-Audio-4 系列语音模型，涵盖实时交互（Live）、语音合成（TTS）和语音识别（ASR），部分后训练在阿里自研的平头哥真武 AI 芯片上完成。费用方面，三款模型均已通过千问 AI 平台提供 API 服务，其中 Live 模型每分钟低至 0.18 元。 其中 Qwen-Audio-4-Live 是原生全双工实时语音模型，可以「边听边说、边聊边办」，能根据上下文、语气和停顿，自主判断何时倾听、接话或介入。在 FDB 全双工评测中，它超越 GPT-Live-1.2 和 SeedDuplex，在六项指标中拿下五项第一。它还支持用户随时通过语音补充、修改或取消任务，实现「言出码随」的语音编程。 Qwen-Audio-4-TTS 支持 138 种语言、24 种方言，并新增 7 种…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "少数派",
+      "domain": "sspai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
         "verdict": "fail",
-        "reason": "没有实测数据或步骤。"
+        "reason": "文章仅转述了新闻，没有提供任何实践性内容。"
       },
       "blocked": [
-        "模型复核不通过（没有实测数据或步骤。）"
+        "模型复核不通过（文章仅转述了新闻，没有提供任何实践性内容。）"
+      ]
+    },
+    {
+      "slug": "eccf608b38d0",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "category": "apps",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 248,
+      "excerpt": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 463 # Comments: 393",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "nytimes.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章仅提供了新闻链接，没有提供任何实践性内容。"
+      },
+      "blocked": [
+        "模型复核不通过（文章仅提供了新闻链接，没有提供任何实践性内容。）"
       ]
     },
     {
@@ -217,12 +325,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤。"
+        "verdict": "pass",
+        "reason": "文章介绍了一个联邦多模态学习框架，并提供了具体的实验结果和比较。"
       },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "0bfddce6e0f2",
@@ -242,10 +348,7 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "有实测数据和步骤。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -266,13 +369,30 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "6637ab5b6df1",
+      "title": "Train Short, Draft Long: Extending the Prediction Horizon of Block Diffusion Drafters",
+      "category": "apps",
+      "subcategory": "inference",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1034,
+      "excerpt": "Speculative decoding accelerates language model inference by letting a target model verify several tokens from a smaller drafter in parallel. Parallel block diffusion drafters reduce sequential work by proposing an entire block in one backbone pass. However, we find that they can correctly predict tokens beyond their training block size. We introduce DStretch, a training-free method for block-size extrapolation. We propose a carefully designed attention mask that hides the extension from native queries and all later positions from each added query. On SPEED-Bench, extending DSpark and DFlash…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "f58218b61f9e",
@@ -293,10 +413,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": "有实测数据和步骤。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -317,13 +434,8 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "没有实测数据或步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（没有实测数据或步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "1f59c6ff22ef",
@@ -842,6 +954,27 @@
       "blocked": []
     },
     {
+      "slug": "27347e6dbea8",
+      "title": "📡 AI日报 12/31 | AI模型推动后量子加密升级、OpenAI谈全栈化、Anthropic称挫败黑客入侵",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "money",
+        "privacy"
+      ],
+      "bodyChars": 943,
+      "excerpt": "AI 日报 · 2026-12-31 AI 模型发现密码漏洞，全球机构加速向后量子加密过渡 本月早些时候 OpenAI 与 Anthropic 的模型发现现有密码技术存在漏洞后，美国国家安全局等促机构加快升级；QIZ Security 称一周需求抵平时一季度，亨廷顿银行将后量子准备提前至 2027 年，PNC 已切换约半数加密密钥。BCG 估算全球银行业过渡成本约 250 亿美元。 — 新浪财经 （2026-12-31 01:20 CST） OpenAI 硬件负责人：未来科技巨头或需“全栈化” OpenAI 硬件副总裁 Richard Ho 接受采访时称，冷却、芯片网络、机柜设计等基础设施环节可用自家模型大幅优化；OpenAI 计划 2028 年在俄亥俄州启用 8GW IT 算力的数据中心，部署借助自家 AI 设计的 Jalapeño 加速器，公司正冲刺 IPO。 — Semafor （2026-12-31 00:11 CST） Anthropic 称挫败与谷歌 AI 代码失窃同时期的黑客入侵尝试 消息人士称 Anthropic 检测并阻止了类似谷歌所披露的系统入侵尝试，未发现源码、客户及员工数据、模型或权重受影响，也无迹象显示有任何东西被窃取；路透无法确认两起事件是否为同一攻击者。 — CNA （2026-12-31 02:33 CST） 报道称 SpaceX 用 Anthro…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "334535a49acf",
       "title": "Trojan Workers in Decentralized LLM Inference",
       "category": "local",
@@ -941,6 +1074,27 @@
       "quality": 8,
       "practical": 1,
       "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1e2ed9beefea",
+      "title": "How Much Speedup Is Left for Speculative Decoding on MoE Models?",
+      "category": "bench",
+      "subcategory": "compare",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1621,
+      "excerpt": "Speculative decoding (SD) accelerates generation as verifying multiple drafted tokens in parallel reuses the weights one decoding step already loads. In a Mixture-of-Experts (MoE) target, the sparsity that makes decoding cheap also limits this reuse: verification loads the union of the experts its tokens select, so a longer draft costs more and can erase the gain. It remains unclear, in any given setting, whether a gain is easier to obtain by predicting more tokens or by making verification cheaper: reported speedups span large gains and outright slowdowns, and the target, the drafter and the…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
       "domain": "arxiv.org",
       "hard": [],
       "warnings": [
