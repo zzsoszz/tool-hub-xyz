@@ -1,0 +1,596 @@
+{
+  "day": "2027-01-01",
+  "reviewedAt": "2026-12-31T18:03:19.629Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 24,
+  "blocked": [
+    "a446d0e0eee4",
+    "195a57a1a77a",
+    "90cec9ccc925",
+    "4ae0f04769fc",
+    "a59f9df4448e",
+    "12d934d35621"
+  ],
+  "survivors": 18,
+  "items": [
+    {
+      "slug": "2d29a89f3b38",
+      "title": "aqm857886159/Nomi",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "free",
+        "lowspec",
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 17993,
+      "excerpt": "One product photo, one finished ad Make the shots on a canvas and cut them on a timeline, in one app. No subscription. Pay only for the models you use. Free and open source. Your films are saved on your own computer. Watch the Nomi film · Intel Mac · Install guide 简体中文 · 日本語 · 한국어 · Español · Français · Deutsch · Português · Türkçe Generating the product photo and all three shots cost about $0.33 at 480p. How they were made · Sponsors · What else · Cost · Download · Questions · Community How these films were made The hand cream ad (the one under the download buttons) was really made in Nomi.…",
+      "quality": 7,
+      "practical": 6,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容提供实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "a446d0e0eee4",
+      "title": "llama.cpp v1.3.0 发布",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 44481,
+      "excerpt": "Overview llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a disk-backed host tier, warmup and automatic fitting, and adds BF16 activations, sparse-KV offload and persistent server prompt caching. It also introduces service-backed llama serve , shared-prefix/preemption scheduling, new multimodal and server APIs, a dedicated pre-tokenizer regex engine, broader Jinja/chat parser updates and Llama Chat voice/MCP/settings improvements, with ggml updated to v1.4.0.…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "195a57a1a77a",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 180,
+      "excerpt": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 175 # Comments: 93",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Hacker News (AI)",
+      "domain": "reclaimthenet.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "90cec9ccc925",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [],
+      "bodyChars": 53136,
+      "excerpt": "Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers . They have just released one of the best image models in the world… and the best TTS model period. After the personnel moves of the past year , the future was less certain, but the team continues to show that they can consistently ship at the frontier… just not releasing open weights by default. There’s nothing released on training detail, so just know that there is Images ( tweet , blog , AA ranks # 3 imagen model after OAI and MAI) View post on X ↗ Audio ( tweet , which AA ra…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "4f1138d5f952",
+      "title": "matt-quant-heads-io/spool",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "agent",
+        "tutorial",
+        "free"
+      ],
+      "bodyChars": 19842,
+      "excerpt": "Spool [Spool](#getting-started) is open-source Rust middleware for running AI agent swarms. Define a task in Python and switch protocols in YAML to study how communication affects the answer. [x] Bring your own question, evidence, tools and evaluator. [Task guide](#write-your-own-task) [x] Compare Peer-to-peer, Hierarchical, Debate, Recursive and Committee. [Protocols](#supported-protocols) [x] Control who can send messages and read shared boards. [Permissions](docs/protocols.md#configure-communication) [x] Connect OpenCode, Pi, Hermes or OpenClaw over MCP. [Client setup](#connect-opencode-pi…",
+      "quality": 13,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容提供实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "3a9e5a16d2b5",
+      "title": "【同台实测】飞书远程调用本地 Hy4.1-flash（IQ2_XXS）：/dsh vs /codex 独立沙盒对比",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "benchmark",
+        "lowspec",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 1348,
+      "excerpt": "【同台实测】飞书远程调用本地 Hy4.1-flash （ IQ2_XXS ）： /dsh vs /codex 独立沙盒对比 统一环境：单卡 RTX 4070 Ti SUPER 16G（PCIe 3.0）+ 152 GiB 内存 + Basalt-Ada v0.12.0-ada.2 ，配置为 vram-reserve-mib: 1024 、 route-prior: 0.10 （无 route-tail-skip ）、 ctx=262144 、 kv=fp8 、 vision: dynamic 。 同一提示词：「美国西海岸 1 号公路 10 天自驾游度假路线图（含酒店、餐厅、景点、Outlets）」。 一、时间与产出对比 维度 /dsh （ 14:06 独立跑） /codex （ 14:23 独立沙盒跑） 总耗时 约 8 分钟 仅 2 分 50 秒 （ 170 s ） （快 ~2.8× ） 产出文件 4 个成品： .png ( 2.3M ) + .html ( 449K ) + .pdf ( 326K ) + .docx ( 42K ) 3 个文件： route_map.png ( 429K ) + itinerary.md ( 11K ) + generate_map.py ( 8.4K ) 多模态看图自检 偏固定脚本输出 自主完成 2 轮看图迭代 （ images=1→2 ，单…",
+      "quality": 9,
+      "practical": 4,
+      "sourceName": "抡锤者 Agent 工具",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容提供实测数据和复现步骤。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "4ce62b738a72",
+      "title": "AI 到底破解了什么？P-256、Ed25519 等加密算法首次被点名，敦促尽快迁移",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial",
+        "money",
+        "privacy",
+        "hardware"
+      ],
+      "bodyChars": 1365,
+      "excerpt": "加密算法可能被 AI 破解这件事，有新进展了。 12 月 30 日，美国国家安全局（NSA）网站发布了《 美国政府关于后量子密码学的后续联合声明 》 这一次，终于有了具体的算法名单。 P-256 在列，Ed25519 在列 还记得 12 月初， Google 突然宣布 ，明年 3 月 15 日起，Chrome 将停止信任使用 ECDSA P-256 密钥的证书颁发机构。 当时青小蛙就明知故问：为什么是 P-256？但没人说破，都在猜、都在问。 后来，密码学家 Bruce Schneier 在博客里说，一位他认为可靠的消息人士告诉他， P-256 已经被破解了 。至于怎么破解的，他也不知道。 又过了 25 天，美国政府终于把 P-256 写进了声明里。 哪些算法要赶紧换？ ECDH P-256 ECDSA P-256 Ed25519 DSA 已弃用的 Diffie–Hellman 群组（如 IKE 第 22、23、24 组） 基于椭圆曲线配对的密码技术 现在就要采取防护措施 的是 DSA、已弃用的 Diffie–Hellman 群组，以及基于椭圆曲线配对的密码技术。 要尽快迁移 的是基于素数域椭圆曲线的密码技术，P-384 和 P-521 除外。声明举了三个例子，正是前面提到的 ECDH P-256、ECDSA P-256 和 Ed25519。 一个小心思： 月初，Google 催…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容符合实践性要求。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "7d2597e0451c",
+      "title": "双 R9700 跑 Hy4.1 Flash INT4，简单测了一下",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark",
+        "hardware"
+      ],
+      "bodyChars": 893,
+      "excerpt": "刚把第二张 R9700 装上，顺便试了 Hy4.1，数据放出来给大家参考。 机器：2x R9700（都限 230W，PCIe 4.0 x16，P2P 正常），EPYC 7452，256G DDR4 引擎：radiance 2.14.0 模型：eniga 的 Hy4.1-Flash-INT4，官方 INT4 直接转的，200G 左右 项目 Engram 表放内存 放硬盘 写代码 142 tok/s 141 写文章 78 tok/s 75 读 41K 提示词 3490 tok/s 3200 4 路并发总速度 129-132 tok/s 123-128 Engram 表我最后放内存了，读大概快 9%，写差不多。 代价是多锁 118G，加上其他的一共锁了 174G 左右，256G 的机器放得下。内存不够的话放硬盘也能用。 我的测试文本重复比较多，真实文档的差距可能更大。 下面几项是表放硬盘的时候测的： 138K 长文第一次读要 43 秒，之后追问 1.4 秒左右，12 个查找题全对 3 个小编程任务全对，一共 278 秒 工具调用 17 个对 16 个，看图正常 主要参数： tp 2 / tp-wire exact / kv i8 / 262144 上下文 / 4 slots / host-pool-mib 49152 / ngram-placement ram / 5 个 draft…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容符合实践性要求。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "4ae0f04769fc",
+      "title": "Threat Protection Configuration for AI-Assisted Programming",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [],
+      "bodyChars": 1592,
+      "excerpt": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control over how the AI is used. We investigate how stakeholders can articulate their concerns as threat mo…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "只有新闻转述，没有数据和步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
+      ]
+    },
+    {
+      "slug": "11808f2662fc",
+      "title": "双 RTX 3090 + 96G 实测 Hy4.1 Flash 真 1M 上下文与 321 组 Agent 审计：96G 起步底线、断流 2 秒无损续算与 Agent 可抄部署参数",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "agent",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 5152,
+      "excerpt": "看到站内关于 HY4.1 Flash 本地优化的汇总讨论（ https://lcz.me/topic/4318/1 ）以及 4090 48G 跑真实 Agent 工作流的避坑分享（ https://lcz.me/topic/4285/1 ），大家讨论最多的基本集中在 50 系、4090 48G 和 128G 内存的解码速度。手头刚好有一台 老架构双 RTX 3090（48G 显存 + NV4 NVLink，已解驱动限制）配 96G DDR5 的常驻主力机，前两天干脆补齐了几个目前还没人系统测过的边界问题： 96G 内存到底能不能扛住 220B Hy4.1 Flash 开满 1M 上下文（不靠 128G/256G）？ 老架构 SM86 跑 Hy4.1-Flash-Unbound + DFly2.1，在 321 组真实工具链与浏览器沙盒里，跟速度翻倍的 27B / 125B 拉开多大差距？ 跨网段冷读 100 万 tokens 跑 16 分钟中途遇真实 TCP 断流怎么救？ 先把三套方案的实战部署口径交代清楚（对比的是各自在这台双 3090 机器上的最佳常驻配置，非同引擎单变量跑分）： 方案 模型与量化 运行引擎与槽位 A Twolven Qwen3.8-27B Abliterated (AWQ W4A16 + DFlash2) SGLang TP=2, FP8 KV, 262K,…",
+      "quality": 13,
+      "practical": 8,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容符合实践性要求。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "6469f5613b33",
+      "title": "Strata 0.2.47 发布，8GB 显卡也能用 GPU 读图了｜但我可能要叛变了",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "generate"
+      ],
+      "bodyChars": 2038,
+      "excerpt": "叛变了、叛变了！这可能是青小蛙最后一次追着写 Strata 了。 上次 还在说， Qwen4-35B-A3B 在青小蛙的电脑上能跑到 200 Token/s，是真的快。 但，在换上了 Basalt 之后，我…可能真的要叛变了。 如果你是第一次听说 Strata ，可以先了解一下，它是一款开源的本地大模型运行工具。能够在没有大显卡的情况下，用尽可能低的硬件（但需要大内存），运行尽可能大的模型，比如 Qwen4-35B-A3B、Muse-Glimmer-1.5-30B，甚至在内存足够的情况下，可以运行 DeepSeek-V4.1-Flash-1214、Tencent Hy4.1-Flash。 然后就能和它聊天、写代码、发图片让它看。 8GB 显卡也能用 GPU 读图了 以前在 Strata 在 GPU 上处理图片，得有 24GB 显存，最新版本只需要 8GB 显存就行了。 那显存已经被模型占满了，图片往哪儿放？ 当然是内存替换大法啊。 Strata 的办法是，你发一张图片过去，它就临时把一小部分模型权重搬到系统内存，腾出显存来处理图片。等图片处理完了，再把那部分权重搬回来，接着生成文字。 如果显存本来就够用，Strata 会把读图所需的模型留在显存里，方便你接着发下一张。 另外，Qwen4 这次还改了图片缩放方式，解决了识别密集表格、截图时容易读错数字的问题。 这次又快了多少？ 青小…",
+      "quality": 8,
+      "practical": 8,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容符合实践性要求。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "a59f9df4448e",
+      "title": "Mac内存多大够用？苹果跑AI值得买吗？",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "lowspec",
+        "agent",
+        "generate",
+        "benchmark"
+      ],
+      "bodyChars": 3129,
+      "excerpt": "我们论坛的CC Tgo大神，他发了一个帖子，说感慨几个月用下来，苹果的生态确实慢半拍，有些时候没招了，想要快点用上就得自己动手，想要抄作业几乎是不可能的。然后他举了个例子，说Agent-Venus-125BA6B这个模型刚出来的时候，MLX框架下就没有可用的量化权重，他是自己手动做的量化版本，他也第一时间在论坛分享了。然后说视频生成也会遇到一堆问题，如果想要快速生产，那你得用N卡的成熟工作流，但是苹果有很多就不兼容，差距非常大。他还建议这个生态大有可为，建议我也加入一下，然后论坛来更多的苹果生态大神，他想抄作业。论坛有几个苹果大神，但是真正发帖、真正懂技术的，就是CC Tgo跟Ivan Lan，Ivan Lan大神，就你们两个大神。而且Ivan Lan最近两周也没怎么发帖了，好像都是在潜水，可能是年底工作比较忙。 至于说我，我手里面的Mac mini连Qwen 4 35B A3B都跑不动，我还怎么去给你们搞优化呢？我想加入这个生态，那起步就10万块钱的机器，我买得起吗？你要买这么逼格高的机器，你就要忍受它的缺点。我的回帖中也说了，苹果的设备，它是硬件残疾，你再怎么优化都没用的。它的算力还不如4090，然后你说它的指令集的支持程度、丰富程度，跟5070Ti这种Blackwell架构的卡，甚至说跟Ada架构的、40系列的卡相比，那差很远了。你连INT8的推理链路都没有，这个就是硬性的…",
+      "quality": 8,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "标签与内容不符，分类不对。"
+      },
+      "blocked": [
+        "模型复核不通过（标签与内容不符，分类不对。）"
+      ]
+    },
+    {
+      "slug": "65fbca9d1795",
+      "title": "萌新求助，目前在考虑升级显卡的问题。",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 335,
+      "excerpt": "当前的主机配置 • CPU：AMD Ryzen 7 9700X • 主板：ASUS PRIME B650M-R • 显卡：6950XT超白金 16GB 显存 • 内存：64GB DDR5-6000 CL30 • 存储：2TB WD_BLACK SN770 NVMe SSD • 电源：1000W 想用来写代码，自己瞎折腾了一段时间，从ai那问的思路是显卡换R9700。 问题1，用什么本地模型？Muse Glimmer 1.5 30B？ 问题2，是用kilo code连两个AI，一个付费云端写框架+一个本地ai填补框架？ 问题3，换R9700够用吗？如果不够换什么。 问题4，有段时间没关注显卡市场了，目前的价格溢价很高吗？（非刚需想折腾玩）",
+      "quality": 7,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "12d934d35621",
+      "title": "2080 Ti 跑 LLM：瓶颈不是带宽，是小矩阵延迟",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "hardware",
+        "tutorial"
+      ],
+      "bodyChars": 5095,
+      "excerpt": "先甩成绩和配置 成绩 （双 2080 Ti，单路不并发，全部本机实测） 项目 值 口径 decode 峰值 221.5 tok/s 1340 token / 6.05 s，草稿接受 1153/1227 decode 单次峰值（0.1.99） 215.1 tok/s 354 token / 1.65 s，草稿接受 291/339 预填峰值 5331 tok/s 168689 token 冷提示 长上下文边吃边出 141.8 ~ 151.3 tok/s 16 万 token 提示，同一条请求 decode 中位 146 tok/s 500 token 三跑取中位 7.4K 预填 3989 ~ 4211 tok/s 冷提示 48.8K 长文预填 4026 tok/s BF16_TC 开 八道推理题 8/8 全对 端到端 153 ~ 196 tok/s 配置 （可以直接抄） 项 值 显卡 2× RTX 2080 Ti 22GB（TU102，sm_75，68 SM，L2 只有 5 MB），NVLink 直连 CPU / 内存 2× Xeon E5-2680 v4（28 核 56 线程，AVX2）/ 183 GiB DDR4 存储 NVMe，权重与数据都在上面，不出本机 模型 Qwen4-35B-A3B，40 层 256 专家，每 token 激活 3B 权重 UD-Q4_K_XL，37 G…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [
+        "内容过少（摘要 35 字，要求至少 40 字）"
+      ],
+      "warnings": [],
+      "agent": null,
+      "blocked": [
+        "内容过少（摘要 35 字，要求至少 40 字）"
+      ]
+    },
+    {
+      "slug": "209349a9cc0e",
+      "title": "紧急更新：网络硬件厂商 Ubiquiti 修复 10 个 UniFi OS 安全漏洞｜UBNT",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "local",
+        "hardware",
+        "tutorial"
+      ],
+      "bodyChars": 1673,
+      "excerpt": "使用 UniFi 网络设备的同学，注意检查一下管理后台的版本。 12 月 30 日，知名网络硬件厂商 Ubiquiti 发布第 075 号安全公告，一次性修复旗下 UniFi OS 系统的 10 个安全漏洞，包括 3 个严重漏洞、4 个高危漏洞和 3 个中危漏洞，最高 CVSS 评分达 9.6 分。 部分漏洞可导致攻击者绕过身份验证，未经授权访问设备。 Ubiquiti 就是以前的 UBNT 啦。 哪些设备受影响？ Cloud Key Dream Machine（UDM） Dream Router（UDR） Dream Wall Cloud Gateway（UCG） Enterprise Firewall UniFi Express 系列 UniFi 网络录像机（NVR） UniFi 网络存储设备（NAS） 自托管的 UniFi OS Server 其中，三个严重漏洞分别为： CVE-2026-162355（9.6 分） ：攻击者可获取敏感信息，未经授权修改外部目录服务中的用户账户。 CVE-2026-162356（9.6 分） ：由于缺少授权检查，攻击者可获取敏感信息，并非法修改外部目录服务中的用户账户。 CVE-2026-162357（9.0 分） ：攻击者无需拥有账户权限，在特定条件下即可绕过身份验证，访问宿主设备。 还有一个比较特殊的漏洞 CVE-2026-162362：…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "75939fe8d410",
+      "title": "摩尔线程强势崛起 中国AI再添战将？",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "hardware",
+        "lowspec",
+        "benchmark",
+        "money"
+      ],
+      "bodyChars": 4129,
+      "excerpt": "摩尔线程最近可以说是风头正盛，吸引了不少流量。评论区有不少网友留言，让我谈一谈对于它们的显卡，或者说这家公司的看法。它最近的发布会中，好像是发布了一款桌面级的消费显卡，代号是MTT S180。据说这个性能能够对标5080，然后显存增加到了96G，相当于是5080的六倍。大家可能说这张卡性价比比较高，都比较关注。但是以我个人对于摩尔线程的尿性的观察，我觉得大家可以把期望放低一点，这家公司绝对不可能给你任何机会，占到它一点便宜的。它以往的销售定价，大家可以去看一看，给你的唯一感觉就是，它不想做消费级的业务。你去买它的卡，按照它的官方原价的话，那绝对是智商税。 它的大部分卡之所以能够挂在京东这些电商平台上，最主要的是为了标一个高价，然后利用这个价格作为支撑，去参加政府的采购，去做信创市场。它从来就没有想真正地去做消费市场，它的那些狗屁显卡，讲实话叫做什么，跑分猛如虎，你用来干活或者玩游戏，那就是二百五。我是对它完全不抱希望的，就是狗改不了吃屎这一点我是相信的，最起码短期之内是改不了的。然后它官方还有一些高端的服务器、工作站级别的GPU发布，比如说MTT S6000，据说相比上一代S5000性能提升了好几倍。在C256集群，对标英伟达NVL72机柜，用来训练Kimi K3.1 Pro这个场景中，据说效率能够达到英伟达NVL72的106%。能够碰瓷Blackwell架构，那确实是吹得神乎其…",
+      "quality": 7,
+      "practical": 2,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "eb1bcca884a5",
+      "title": "Strata v0.2.48 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark"
+      ],
+      "bodyChars": 30854,
+      "excerpt": "Strata 0.2.48 Run powerful AI on your own computer. Chat, code and work with images, locally. Strata 0.2.48 (engine & Control 0.1.100 ) is a massive speed, multi-GPU, concurrency, and stability release — delivering automatic 2-GPU Tensor Parallelism ( TP=2 ) , Continuous Text Batching ( --parallel 2..4 ) for NemoChonk-Nano-95B , a 100% bit-exact Blackwell ( RTX 50-Series ) Qwen4 speedup (up to 770.6 tok/s code and 2,457.8 tok/s JSON copy on RTX 5090), 4.3×–4.5× faster 512K–1M long-context reading on NemoChonk, 26×–29× faster Native Apple Metal GPU Vision , 53 GB MXFP4 model streaming on 24 GB…",
+      "quality": 8,
+      "practical": 2,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "79a16957de9b",
+      "title": "toyxyz/Anime-Character-AI-Guide",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "tutorial",
+        "agent"
+      ],
+      "bodyChars": 2077,
+      "excerpt": "Anime Character AI Guide A 3D character modelling guide and the Face Lab fitting toolkit for AI agents. Reference sheet · Finished model · Wireframe Low-poly face fit · Refit after one subdivision · Finished face Get started git clone https://github.com/toyxyz/Anime-Character-AI-Guide.git cd Anime-Character-AI-Guide Open the cloned folder in an AI agent that can read files and run Node.js 20 or later . Attach a front view of your character. Add side and back views if available. Send this prompt to your agent. > Read AGENTS.md and follow the full character workflow using my references. Fit the…",
+      "quality": 11,
+      "practical": 3,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "4bd76d7ef548",
+      "title": "GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs",
+      "category": "local",
+      "subcategory": "runtime",
+      "tags": [
+        "local",
+        "free"
+      ],
+      "bodyChars": 1147,
+      "excerpt": "Quantized GGUF checkpoints are widely used to deploy open-weight large language models (LLMs), yet single-stream autoregressive decoding remains memory-bandwidth-bound by per-token weight reads. Speculative decoding amortizes this cost across candidate blocks, but on modern hybrid architectures, parallel multi-row verification can alter floating-point reductions and corrupt in-place recurrent states upon draft rejection, silently changing outputs. To address this limitation, we present GGUFlash, an open-source CUDA inference engine for fast and strictly lossless speculative decoding on GGUF m…",
+      "quality": 6,
+      "practical": 3,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "0a4e789b0cd6",
+      "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+      "category": "local",
+      "subcategory": null,
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 238,
+      "excerpt": "A review of Free Software philosophy, Copyright, Copyleft, local models and whether such local LLMs are a way to give the same freedoms for people to make computer more accessible to people rather than think about source code. Comments",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "Lobsters AI",
+      "domain": "youtube.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "4117493dbfa3",
+      "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+      "category": "local",
+      "subcategory": null,
+      "tags": [],
+      "bodyChars": 1646,
+      "excerpt": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range. As the number of independent centers grows with fixed proportions of each $(n_i,\\varepsilon_i)$ pair, we maximize local asymptotic power over the transformations and the weights in a weighted-sum test. The op…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "54d8c90033cc",
+      "title": "Learning When to Forget at Long Contexts",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1520,
+      "excerpt": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the model forget distant information, hurting recall at long contexts. At the other extreme, removing the position encoding entirely (NoPE) keeps every token reachable, but without any recency bias language modeling suffers. Neither approach suits every query token: some need local context, others need distant information. Si…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "c266b5723fcf",
+      "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1590,
+      "excerpt": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting the next limits decoding speed, while shortcuts that skip steps or alter the sampler can compromise generation quality. We find that a block's interim predicted token sequence often matches its final output well before step $T$, even as its continuous state continues to evolve. We propose a training-free, algorithmicall…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7bac4505ef3a",
+      "title": "PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 1913,
+      "excerpt": "Transformer-based spatiotemporal forecasting models have demonstrated substantial potential for learning complex physical dynamics, yet their deployment remains constrained by the growing memory and computational costs of key-value (KV) caches during long-horizon autoregressive inference. Existing KV cache compression methods predominantly rely on attention statistics, token recency, or representation redundancy, without explicitly considering underlying physical dynamics. Consequently, they may discard physically informative representations essential for accurate long-term forecasting. We pr…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
