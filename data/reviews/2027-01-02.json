@@ -1,0 +1,634 @@
+{
+  "day": "2027-01-02",
+  "reviewedAt": "2027-01-01T18:26:26.122Z",
+  "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
+  "rules": {
+    "minItems": 3,
+    "minBodyChars": 120,
+    "minSummaryChars": 40,
+    "maxTags": 4,
+    "agentMaxItems": 12,
+    "agentBatch": 6,
+    "agentChars": 900,
+    "agentExcerptChars": 600
+  },
+  "passed": true,
+  "reasons": [],
+  "total": 26,
+  "blocked": [
+    "b0556d65fa1f",
+    "f1c6cfb5c5a9",
+    "c218cb5e4584",
+    "b7e9e89d193e",
+    "560f3fe3e50a"
+  ],
+  "survivors": 21,
+  "items": [
+    {
+      "slug": "acb9fe3f20bb",
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "category": "apps",
+      "subcategory": "agents",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 1385,
+      "excerpt": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights. A workflow graph represents executable steps, transitions, and policy rules. An error-fix graph records typed failures, validated repairs, and their contexts so the agent can assess whether a repair applies…",
+      "quality": 6,
+      "practical": 2,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容涉及 Scoped Error Repair Graph (SERG) 的介绍和应用。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "b0556d65fa1f",
+      "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+      "category": "apps",
+      "subcategory": "office",
+      "tags": [],
+      "bodyChars": 3939,
+      "excerpt": "Tech Anthropic says it 'unintentionally' sent 2 years of user data to outside firm By Tracy Connor You're currently following this author! Click to unsubscribe from email alerts. Samyukta Lakshmi/Bloomberg via Getty Images Rahul Patil, chief technology officer of Anthropic, apologized for undisclosed data collection. 2027-01-01T04:53:16.581Z Save Saved Copy link Email Facebook LinkedIn Read in app Anthropic spent the final hours of 2026 apologizing for anti-fraud testing that critics have compared to spyware — which the company now says affected some Claude users' data going back to 2024. Chi…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "HN 检索（独立开发与变现）",
+      "domain": "businessinsider.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "1b5364aee9cd",
+      "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1494,
+      "excerpt": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We show that a physics simulator can be evolved by minimizing next-frame prediction error on real-world robot videos, with agent swarms in place of gradient descent. The agents reconstruct a 3D world from past frames, unroll the robot's next actio…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容涉及物理模拟器的演化和agent群体的应用。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "34fb5963c6d0",
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 1055,
+      "excerpt": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容涉及世界模型的预训练和标签免费预训练的方法。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "1002091c43ad",
+      "title": "Encoding Is Not Control: Which System-Prompt Rules Do Hybrid LLMs Read from Their Recurrent State?",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [],
+      "bodyChars": 1768,
+      "excerpt": "Hybrid language models keep a KV cache in only a few attention layers and summarise the rest of the context in a fixed-size recurrent state, which makes it tempting to evict old tokens, including the system prompt, from the attention cache and rely on the state. We ask which system-prompt rules a hybrid actually reads from that state. Swapping states between prompts cannot by itself tell whether the state is sufficient, merely necessary, or useful only together with attention. We introduce a factorial form of position-aligned cache surgery: the state and the attention KV each come from a cont…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "内容涉及混合语言模型的系统提示规则和状态的分析。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "f1c6cfb5c5a9",
+      "title": "【避坑】Claude Desktop 更新到最新版，Sift 還在送你的裝置指紋",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "lowspec",
+        "agent",
+        "free",
+        "privacy"
+      ],
+      "bodyChars": 2700,
+      "excerpt": "Claude Desktop 裡先後出現過三個裝置檢查。Umber Finch 和 Glistening Summit 是 Anthropic 自己的，Umber Finch 在 12/28 的版本移除，Glistening Summit 在 12/29 的版本移除。Sift 不一樣，Sift 是做詐欺偵測的公司，Anthropic 在 Claude Desktop 載入 Sift 的 script 辨識裝置，20.10192.1 這個最新版裡 Sift 還在，更新沒有拿掉它，這是 LiteLoaderCC 12/30 實測 Mac 版看到的，不是推論。 LiteLoaderCC 的測法是開登入頁看 Sift 送出什麼，登入前 77 項，登入後 79 項，多出來的是帳號 ID。項目包括螢幕、時區、記憶體、繪圖指紋、聲音指紋、用不用擋廣告、是不是無痕視窗。Kaamel 十月測 Mac 版時 Sift 在登入前就跑，關掉 app 追蹤選項帳號 ID 照送。Team 帳號也跑，Anthropic 供應商清單寫 Sift 用於除政府版外全部產品。 Anthropic 供應商清單有 Sift，cookie 清單有它的 __ssid 存 13 個月 ，用途寫安全，沒寫是誰的，Anthropic 隱私政策沒提 Sift。script 網址 s-cdn.anthropic.com ，實際指向 h…",
+      "quality": 12,
+      "practical": 3,
+      "sourceName": "抡锤者 建站与网络赚钱",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "c218cb5e4584",
+      "title": "新年第一部作品 分段接续+提示词锁定跑通画面无劣化MV",
+      "category": "tools",
+      "subcategory": "workflow",
+      "tags": [
+        "generate",
+        "local",
+        "agent"
+      ],
+      "bodyChars": 10184,
+      "excerpt": "用分段接续 + 提示词锁定人物，画质无劣化，跑完 98 秒竖屏演唱会 MV 视频： 在 哔哩哔哩 打开视频 硬件口径：AMD Radeon AI PRO R9700 32 GiB（gfx1201）+ 130678 MB 内存，Windows 本机，ComfyUI 0.45.0 / Python 3.12.10 / torch 2.14.0+rocm10.1.0 / JZL MiniMax H3 v0.9.05。 工作流口径： H3视频｜MV数字人 分段续接版 v1.1 （ FMH3LVUnified ，mode= singing ， max_seconds / target_seconds 均为 15， director_mode=本地规则 ， audio_processing=直接使用 ， sample_coverage_verified=true ）。 素材口径： 2 张参考图 （ ComfyUI_00110_.png 星空银河演唱会舞台与镶钻立麦 / ComfyUI_00112_.png 鹅黄礼服女歌手正背侧四视图）+ 1 段音频 （《我依然是你的情人+剪愛》人声增强润色版 00:14.8–01:52.9，98.132 s / 48 kHz 立体声）， 无首帧图、无关键帧 。 二采口径： SelfLift 潜空间放大重采 ，出片后直接保存 AV latent 给下一段当参考…",
+      "quality": 7,
+      "practical": 5,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "b7e9e89d193e",
+      "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 43796,
+      "excerpt": "▶ Live Website & HD Demo · ✨ @iishkoai (All Free in TG) · ⚡ iishkoRouter v3.8 · 🏆 Top for Abuz 2.0 · 🤖 @Iishkorouterbot ![Stars ](https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis/stargazers) ![Verified Free ](#-9-departments--full-directory) ![No Card ](providers/no-card.md) ![Keyless ](providers/keyless.md) ![iishkoRouter v3.8 -2563EB?style=flat-square&labelColor=09090B)](iishkorouter/README.md) ![Photo & Media ](departments/04-multimodal-media/README.md) ![Parsing & SERP ](departments/02-parsing-scraping-search/README.md) ![Claude Code ](providers/anthropic-compatible.md) ![Auto…",
+      "quality": 10,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "标签与内容明显不符或标签重复，内容与分类不符。"
+      },
+      "blocked": [
+        "模型复核不通过（标签与内容明显不符或标签重复，内容与分类不符。）"
+      ]
+    },
+    {
+      "slug": "975bf3ff7e16",
+      "title": "Show HN: I built a local-first typesetting studio, Manicule",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "free",
+        "agent"
+      ],
+      "bodyChars": 1912,
+      "excerpt": "Hello HN, FREE & OPEN-SOURCE DOCUMENT EDITOR I am an IBDP high-school student interested in mathematics and science, particularly computer science. I built a side project while trying to explore computer science beyond school. In October 2026, while I was using LaTeX, Google Docs, Word and other tools to write my two math research papers, I encountered repetitive and time-consuming formatting challenges, such as typesetting equations, creating graphs and organising tables. So I just started building my own markup language and CLI app that produces clean, well-formatted PDFs. I originally call…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "HN 检索（独立开发与变现）",
+      "domain": "vnymay.github.io",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "blocked": []
+    },
+    {
+      "slug": "d8e02076fb50",
+      "title": "复古 BASIC：在浏览器里重返 1991 年，写几行代码",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "money",
+        "tutorial",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 753,
+      "excerpt": "还记得蓝底白字的 QBasic 吗？ 对于不少老用户来说，BASIC 是他们接触的第一门编程语言。那时候不需要安装一大堆开发工具，写上几行代码，按下 F5，就能让电脑做点什么。 如今，有开发者将这套 35 年前的编程环境搬进了浏览器，叫作 QBasically。 打开网页就能写代码、画图、播放声音，甚至开发小游戏。 QBasically 保留了经典 QBasic 的操作界面，还内置了 23 节编程课程、帮助文档以及可以直接运行和修改的示例程序。 运行 HELLO.BAS，输入 Appinn，屏幕上就会出现 15 种颜色的问候。 另外，它还增加了一些现代功能，比如全屏运行、真彩色、鼠标操作、图片和音频文件支持。 更有趣的是，QBasically 还提供了一个 1964 年的 BASIC 模式，让你体验 62 年前的编程方式： 每行代码都必须有行号 只能使用大写字母 只能使用数值变量 没有清屏指令 模拟早期电传打字终端的输出效果 1964 年的电传打字终端，输入 RUN 后，纸上打出了 HELLO, APPINN! 从 1964 年的 BASIC，到 1991 年的 QBasic，再到如今直接用自然语言让 AI 编写程序，计算机编程这几十年的变化，还真挺有意思的。 当然，QBasically 目前还无法完全兼容所有历史 QBasic 程序。不过用来怀旧，或者让孩子体验一下当年是如何学…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "blocked": []
+    },
+    {
+      "slug": "560f3fe3e50a",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "category": "tools",
+      "subcategory": "hands-on",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 691,
+      "excerpt": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life . The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 to $1,199, while the 1TB version now costs $350 more, going from $1,449 to $1,799. This marks yet another price increase in the wave of hikes across the tech industry over the past year , as AI demands put a strain on the memory and storage markets. It also makes Google's Pixel 11 lineup even more ex…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "The Verge",
+      "domain": "theverge.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "新闻转述，没有实测数据或步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "5ad9c8e16bd3",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 11312,
+      "excerpt": "Back to Articles Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data Published December 31, 2026 Update on GitHub Upvote 14 shaun smith evalstate Ramanathan V Guha rvguha guest TL;DR: Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a standard way to find and use data. Banyan , a discovery service built on both, covers over 125,000 public variables from publishers like the SEC, the World Bank, Eurostat, and the US Census. It describes data sources in OKF rather than copying the underlying tables, so agents can find the exac…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": ""
+      },
+      "blocked": []
+    },
+    {
+      "slug": "2dfffe508b06",
+      "title": "Unsloth 推出本地 AI 创作工作台：生成图片、视频、音乐，还能克隆声音",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "generate",
+        "lowspec",
+        "local",
+        "free"
+      ],
+      "bodyChars": 1975,
+      "excerpt": "如果你经常在自己的电脑上运行大模型，那么大概率见过 Unsloth 这个名字。 Unsloth 是一个知名的开源 AI 项目，以大模型量化、低显存微调和推理优化著称。我们经常见到的 UD-Q4_K_XL 等 GGUF 量化模型，就来自这个团队。 2026 年 12 月 30 日，Unsloth 推出了一站式本地 AI 创作工作台 Unsloth Creative Studio ，将图片生成、视频生成、音乐创作、声音克隆等功能整合到了同一个桌面应用中。 免费、开源，支持 Windows、Apple 芯片 Mac 和 Linux。 一台电脑，一个软件 以往想在本地体验不同类型的 AI 模型，可能需要安装好几套软件，配置不同的运行环境，还要研究各种模型之间的兼容性。 Unsloth Creative Studio 是 Unsloth Desktop 中的一项新功能，提供了统一的图形界面，可以直接下载、管理和运行不同类型的 AI 模型。 目前支持： 图片生成与编辑 ：文生图、局部修改、扩图、去除背景、放大图片。 视频生成 ：将静态图片变成动态视频，部分模型还能同步生成声音。 音乐生成 ：描述曲风、乐器、情绪，甚至提供歌词，生成歌曲。 声音克隆 ：官方称只需约 10 秒清晰的语音样本，即可生成相似的声音。 播客制作 ：为多人对话分配不同的声音。 音频处理 ：语音转文字、降噪、人声与伴奏分离…",
+      "quality": 8,
+      "practical": 9,
+      "sourceName": "小众软件",
+      "domain": "appinn.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "8534548c7ffe",
+      "title": "双7900XTX 实战调优腾讯混元 Hy4.1-Flash IQ3R-S-V4:16K 3,220 / 64K 3,119 / 128K 3,048 / 256K 2,866 tok/s,完整可复现记录",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 10895,
+      "excerpt": "TL;DR 核心成绩（单路 max-num-seqs: 1 ，双卡 300W 限功，188.46 GiB 模型） Prefill 速度 ：8K 3,165.9 （2.57s）/ 16K 3,220.3 （5.05s）/ 32K 3,166.1 （10.26s）/ 64K 3,119.4 （20.81s）/ 128K 3,047.6 （42.58s）/ 256K 2,865.9 tok/s （ 88.96s ） 相比最初基线 ：256K Prefill 从 331.0 → 2,865.9 tok/s（8.66×，TTFT 从 771s 压进 89s） ，64K 3.94× ，128K 6.07× Decode 速度 ：32K–64K 44.5–45.4 tok/s 、256K 36.8 tok/s （若切换到备选 mbt=4096 配置，16K 峰值可达 50.9 tok/s ） 资源占用 ：峰值总显存 48,324 MiB （ 24,259 + 24,065 ），峰值内存 77.8 GiB ，32K–256K Prefill 平均功耗 588.8–590.3 W / 600 W（吃满 98.4% 功耗墙） 精度校验 ：全流程均通过基础推理测试（ Paris; 391 ，93 tokens，思维链 342 字符无重复/无碎词） 一、软硬件环境 项目 配置 CPU AMD Ryzen…",
+      "quality": 11,
+      "practical": 4,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "013e8477c07f",
+      "title": "不碰主力 Windows 盘：RTX 5070 外接硬盘盒 Linux 双系统踩坑与无头部署实录",
+      "category": "hardware",
+      "subcategory": "machine",
+      "tags": [
+        "local",
+        "hardware",
+        "lowspec",
+        "generate"
+      ],
+      "bodyChars": 5516,
+      "excerpt": "一句话总结 想把 RTX 5070 的 12G 显存完全留给本地 AI 推理，又不想动主力 Windows 游戏盘？我把 Ubuntu 装进了一个普通的 RTL9210 USB-C 外接 NVMe 硬盘盒 里，物理隔离内置 Windows 引导，最后把 Linux 切成了空载 ~0 MiB 显存、待机 ~1 W 的纯无头推理节点。 一路上踩了三个非常反直觉的坑：Windows 压卷只肯给 1–2G、普通 RTL9210 不接 侧向辅助供电 直接红灯掉盘，以及以为 GRUB 炸了结果反转成 同时插了 HDMI 和 DP 两条线 。这篇帖子把每一步清晰拆开，方便你直接抄作业避坑。 1. 硬件环境与核心目标 主力推理节点（ vic5070 ） ：MSI B850M WiFi 6E · RTX 5070 12G · 64 GB DDR5（Linux 下可用约 60 GiB）· 内置双 NVMe。 多机协同背景（一句话带过） ：搭配常开 Windows 小主机 255 做总控/语音入口，以及另一台无桌面 Ubuntu Server 3060 节点（5GbE 直连： 10.77.0.1/30 ↔ 10.77.0.2/30 ，MTU 1500 ）。 核心目标 ： 彻底保住内置 Windows 系统和游戏环境不翻车。 把 Ubuntu 装在外接 256 GB NVMe（RTL9210 硬盘盒）…",
+      "quality": 10,
+      "practical": 6,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "947b79cc2bf5",
+      "title": "【RX 7900 XTX 深度实测｜专题②】Qwen4-35B-A3B 七种部署方案对比｜BF16 Engram、96K KV Cache 与自编译 llama.cpp V5（含 Radiance 160K/512K 实录）",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 7434,
+      "excerpt": "硬件平台 ：Windows 11 · AMD Ryzen 9 9950X3D (AVX-512) · 单卡 AMD Radeon RX 7900 XTX 24 GB ( gfx1100 / RDNA3) · 64 GB DDR5-6000 · Pagefile 64–96 GB。 核心结论 ：在这台 24 GB 显存 + 64 GB 内存的主机上，我们系统评测了 Qwen4-35B-A3B 的 7 种量化/Engram/引擎部署方案 ，并针对 RDNA3 叠加 7 项补丁自编译 llama.cpp V5 + DBlaze-V4 草稿模型，使单次生成峰值吞吐从最初的 51.3 t/s 提升至最高约 287 t/s （约 5.6× ），12K Prefill 达 4,283–4,774 t/s ；在 VeriBench v1 正式 10 种子 250 次任务 中， V5 Unsloth ( 96K + 视觉 ) 拿下 89.4% Macro（ 38.4m ，GUI 96.7% ） ， Radiance 160K 拿下 86.9% Macro（ 25.0m 全场最快，71K 96.7% ） 且支持 512K 超长流式上下文。 一、探索性选型（3 种子 525 局）与正式评测（10 种子 250 局）的完整衔接 我们分两阶段筛选 Qwen4-35B-A3B 的最佳本地部署组合（ 主动披露…",
+      "quality": 10,
+      "practical": 5,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "1af5f4e69b8b",
+      "title": "单卡 RTX 4090 48G + 128G DDR5 同机横评：Hy4.1-Flash (STQ-4.000bpw) vs DeepSeek-V4.1-Flash (STQ-1.750bpw-v2)",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "lowspec",
+        "tutorial"
+      ],
+      "bodyChars": 4514,
+      "excerpt": "一句话结论 ：之前看到帖子里有坛友说 DeepSeek-V4.1-Flash 在同样内存占用下比 Hy4.1-Flash 更快更强，于是专门在自己的 单卡 4090 48G + 9700X + 128G DDR5 上，用同一套 Basalt-Ada 引擎对两者做了同口径实测（含基础基准 + 论坛“老三样”一次成型盲测）。 结果非常明确： 长上下文 Prefill 确实是 DeepSeek 碾压（快 56%），但综合前端审美、工程图绘制、一次交付完整度与日常体验，4-bit 高精度的 Hy4.1-Flash (STQ-4.000bpw) 3 战 3 胜，更适合做 128G 内存机器的主力。 一、测试平台与模型配置 项目 配置详情 硬件平台 AMD Ryzen 7 9700X（8C/16T）+ 128 GB DDR5（可用 123 GiB）+ 单卡 RTX 4090 48G（功耗墙 400W） 系统与驱动 Ubuntu Server 24.04，NVIDIA 驱动 580.196.07 （CUDA 13.0） 推理引擎 Basalt-Ada v0.12.0-ada.2 （针对 Ada sm_89 编译，无损路由 route-prior=off ） 参赛选手 A Hy4.1-Flash-STQ-4.000bpw-exp.basalt （140 GB， kv=fp8 ， --ple-io…",
+      "quality": 12,
+      "practical": 2,
+      "sourceName": "抡锤者 模型部署讨论",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "254b536df1f8",
+      "title": "【实测】单路 X99 跑 DeepSeek 1214｜双 768K 合计与填充 3,182 tok/s，500K 代码解码 34.95 tok/s",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "local"
+      ],
+      "bodyChars": 12308,
+      "excerpt": "我平时用本地编程助手看项目源码。一次塞进 50 万 token，原版 QEngine 要等 298 秒 才开始回复。改完双卡预填充，首字等待降到 149 秒 。后来又加了一张 RTX 3060 Ti，结果打字快了，四道改代码的题却晚交了 4.86 秒。 这篇记录单路 X99 上三轮改动的实测结果。想看装机成本看第 1 节，想复测双会话看第 2 节，想知道草稿卡值不值得加，直接看第 4、5 节。 核心跑分一览 · Benchmark summary 测试 / Workload 输入 / In (tok/s) 输出 / Out (tok/s) 双 768K 冷读合计 / Cold pair 3,182 — 500K 单路代码 / Solo code — 34.95 双路热续写合计 / Warm pair — 27.29 双路热续写复测 / Pair retest — 31.66 冷读按两路总输入除以整轮耗时，包含排队和短回复。单路代码生成关闭思考，原定目标 40 tok/s。 Two chats, one engine. I count the queue because I’m the one sitting there waiting. 3,182 tok/s is input across both chats. After 500K of code, one chat wro…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "543832b268a0",
+      "title": "78 组 1Hz 功耗实测打破 3090 降功耗迷思：锁 200W 反多烧 34% 电、300W 四冠王零失真、SGLang 待机偷吃 129.5W",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "local",
+        "generate",
+        "hardware"
+      ],
+      "bodyChars": 3855,
+      "excerpt": "看到站内关于 2027 本地 AI 硬件升级的指南讨论（ https://lcz.me/topic/4278/1 ）以及大家元旦刚发的双 R9700 / 双 3090 速度实测对比（ https://lcz.me/topic/4379/1 ），很多老哥在算二手 RTX 3090 升级帐时，圈子里还一直流传着一句话：“把 3090 锁到 200W–220W 最省电、最冷静”。我以前也半信半疑，这次干脆在自家双 3090 NVLink 主机上用 nvidia-smi -pl 从 200W、250W、300W、350W 一路测到 450W ，横跨 4 类真实 AI 负载 跑了 78 组实验 + 1,543 条 1Hz 硬件遥测 ，再顺手抓了 3 种真实 24/7 待机状态功耗。 数据一拉出来直接推翻直觉： 锁 200W 根本不省电，单任务耗电量反而比 300W 多烧 20%–34%！ 真正的甜点是一致横扫全部 4 项冠军的 300W ，而且生片、生图输出连 SHA-256 哈希值都比特级一模一样。 一、测试平台与功率统计口径（透明披露） 主机 ：Core Ultra 7 270K Plus (24C) / 96 GB DDR5 / 2x 450W RTX 3090 (NV4 NVLink) / 90% 金牌电源 功率口径 ：所有 GPU 瓦数与瓦时（ Wh ）均为 1Hz nvidia…",
+      "quality": 11,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "bcdc09911adf",
+      "title": "Strata升级报告 v0.2.48：双 3080 20G + 双 2080Ti 22G 实测，这版可以升，老卡 TP=2 先别开",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "tutorial",
+        "agent",
+        "hardware"
+      ],
+      "bodyChars": 2604,
+      "excerpt": "正文 先把结论放前头： v0.2.48 这版值得升 ——端到端总时间基本持平、长输出场景还小赚（3080 机 4K 长文总时间省 4.6%），且这版背着 169 个社区提交和 Node.js 安全补丁，跟住上游的理由比性能更硬；但它主打的 TP=2 自动张量并行在老卡上翻车，我们已经踩完坑绕开了，往下看。 口径交代：同日 A/B——升级前先在旧版上跑基线，升级后同口径复测，每档 3 轮。我们每天跟着 feed 走，有新版本就试、有结论就回来发帖，算是给社区当小白鼠。 机器与配置 机器 显卡 模型 引擎配置 A 机 2× RTX 3080 20G 魔改 Qwen4-35B-A3B UD-IQ4_XS control 0.1.100 + 引擎 0.1.100 + MTP，256K B 机 2× RTX 2080Ti 22G 魔改 Qwen4-35B-A3B UD-IQ4_XS control 0.1.100 + 引擎 0.1.99 + DFlash2，256K 实测数据（t/s，同日 A/B，decode 与 prefill 同表） A 机（3080）： 指标 1K 4K 16K decode 230→232（+0.9%） 222→237（ +6.8% ） 219→223（+1.8%） prefill 2906→2618（-9.9%） 3885→3769（-3.0%） 5951→59…",
+      "quality": 9,
+      "practical": 3,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "82e9eac8bcb1",
+      "title": "【作品 + 全本地音乐管线拆解作业】原创摇滚《抡锤者》：把算力握在自己手里",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "lowspec",
+        "generate",
+        "free"
+      ],
+      "bodyChars": 4550,
+      "excerpt": "【作品 + 全本地音乐管线拆解作业】原创摇滚《抡锤者》：把算力握在自己手里 写给这个聊硬件和本地大模型的论坛。 这篇分两部分： 上半段把整套本地音乐生成管线从零搭建讲清楚（模型、协议、踩过的坑都摊开） 下半段是这次用这条管线做出来的作品《抡锤者》及完整歌词。 一、为什么要搭这条管线 论坛里大家都在折腾显卡、显存、量化、本地推理，但「本地生成一首带人声的歌」没太多人关注：云端 Suno 之类要把歌词和描述传出去，本地 TTS 又只能念不能唱。这次的目标是把 作词、作曲、编曲、演唱、混音 整条链路全部塞进一台 Mac，歌词创作在本机，算力全在本地显卡上烧。 机器：Mac Studio（M5 Ultra，256GB 统一内存，macOS 27.3.1 arm64）。 二、管线总览 歌词 + 风格描述 (prompt) │ ▼ ACE Music V1 Flash v0.4.4 (MLX，四段模型) ├─ Language Model (lm-mlx-4bit) → 出 plan（BPM/调性/配器）+ 音乐 token ├─ DSpark drafter → 投机解码加速 ├─ DiT → music token → latent └─ Audio decoder → latent → 48kHz 立体声 PCM │ ▼ 48kHz stereo FLAC → 320kbps MP3…",
+      "quality": 12,
+      "practical": 6,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "9ce88b214623",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "category": "money",
+      "subcategory": "client",
+      "tags": [
+        "money",
+        "benchmark"
+      ],
+      "bodyChars": 4211,
+      "excerpt": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞 程浅 2026-12-31 16:08:17 来源： 量子位 「我们真是一群弱智。」 程浅 发自 凹非寺 量子位 | 公众号QbitAI 「我们真是一群弱智。人类太蠢了。AI显然比人类更擅长赚钱。」 正带领Meta冲刺超级智能的首席AI官，年方29岁的亚历山大·王如此说道。 刚刚，据《纽约时报》披露，在一场面向创业者的私人活动上，亚历山大·王用45分钟讲了一个骇人听闻的AI未来，期间充满了粗俗的言语和侮辱性词汇。 在他讲述的未来中，AI比人类更会赚钱、更会创业，科技巨头会掏空整个社会和经济。 且Meta这样的巨头会在未来几年让台下这些在AI浪潮间激流勇进的创业者们全部下桌。 报道发出后，亚历山大·王很快道歉，承认自己的措辞不当，同时指责《纽约时报》断章取义。 「我只是在挑战在场者的思维。」 这场闭门讨论究竟说了什么？亚历山大·王口中的那个未来，长什么样？ 「AI就连创业也比你们强」 这是一场由硅谷风投机构Greenoaks（也是 Scale AI投资方） 组织的小范围交流活动，原本约定不公开报道。 据《纽约时报》报道，亚历山大·王一上来，还在夸硅谷的创业者。 △ 亚历山大·王Meta官网照片 在他看来，这些创业者身上最值得欣赏的品质之一，就是 「残酷的实用主义」 （brutal pragmatism）。 世界正…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "abb3125ce4e6",
+      "title": "KinGao294/voicedive",
+      "category": "bench",
+      "subcategory": "cost",
+      "tags": [
+        "agent",
+        "benchmark",
+        "free",
+        "local"
+      ],
+      "bodyChars": 14167,
+      "excerpt": "VoiceDive 开源版 SkyDive · 动口不动手操控你的 Mac 放下鼠标，按一次 Q + Space （按住 Q 点一下空格），之后全程只动嘴。 无需 ChatGPT 会员 ，接上 OpenRouter 就能用，一刻不停连用一小时约一块五； 会开口回话，教过的词记得住，微信也能稳稳操控。 简体中文 | English 直接下载 · 对比官方版 · 四大核心功能 · 成本账单 · 3 分钟安装 · Windows 试用版 · 语音人设与记忆 · 架构与隐私 · FAQ --- 实机录制：说一句「帮我写一首深海的诗」，自动写入文档（中间等待的几秒已剪掉）。 --- 为什么选 VoiceDive OpenAI 推出的 SkyDive 确实惊艳——对着电脑说话，电脑自己打开应用、点按钮、翻网页。但现实很骨感： 绝大多数人根本用不上 ，因为它绑定 ChatGPT Pro / Business Premium 会员；就算买了会员，Pro 100 一周的额度全砸进去也只有约 5 小时 （摊到每天 43 分钟 ，干听不干活也算时长），搞得每次张嘴前还得算计这句话值不值。 VoiceDive 就是为打破这个门槛而生的：纯 Swift 零第三方依赖编写，接上你自己的 OpenRouter 按量付费， 没有月费、没有每周时长上限 ，而且把官方版缺失的体验一次性补齐： | 对比维度 | Vo…",
+      "quality": 10,
+      "practical": 6,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "273dcfc94eb7",
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "category": "bench",
+      "subcategory": "selection",
+      "tags": [],
+      "bodyChars": 1636,
+      "excerpt": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below which switching processors between prefill and decoding reduces end-to-end latency. For a fixed output length and a handoff delay that grows linearly with prompt length, we identify…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7a21cd738723",
+      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "free"
+      ],
+      "bodyChars": 1355,
+      "excerpt": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable benchmark for evaluating persistent personal agents in real computer environments. Built over 46 persistent personal worlds (each seeded with roughly a year of evolving cross-application history across 12+ coupled desktop and web applications), PersonalOSWorld comprises 102 multi-session tasks spanning 4-8 sessions wi…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "4525db54cab1",
+      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [],
+      "bodyChars": 1808,
+      "excerpt": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, LoRA layout, and seed on procedurally generated d-hop directed pointer chasing (d in {2,4,6,8,12,16})…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv cs.AI/CL/LG",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    }
+  ]
+}
