@@ -1,8 +1,8 @@
 {
   "day": "2027-01-01",
-  "reviewedAt": "2026-12-31T18:03:19.629Z",
+  "reviewedAt": "2027-01-01T03:07:36.178Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
-  "note": "cloudflare/@cf/meta/llama-3.1-8b-instruct：复核 12 条，解析到 12 条判定",
+  "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
     "minItems": 3,
     "minBodyChars": 120,
@@ -15,17 +15,44 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 24,
+  "total": 36,
   "blocked": [
-    "a446d0e0eee4",
+    "24a14ddc5f5e",
     "195a57a1a77a",
     "90cec9ccc925",
-    "4ae0f04769fc",
-    "a59f9df4448e",
+    "9727e11fb7bc",
+    "403c6155cdc3",
     "12d934d35621"
   ],
-  "survivors": 18,
+  "survivors": 30,
   "items": [
+    {
+      "slug": "24a14ddc5f5e",
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "category": "apps",
+      "subcategory": "creation",
+      "tags": [
+        "generate",
+        "local",
+        "agent",
+        "free"
+      ],
+      "bodyChars": 2145,
+      "excerpt": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地 量子位的朋友们 2026-12-31 11:16:53 来源： 量子位 让前沿模型真正服务于生产 Sand.ai 于12月19日正式开源新一代 AI 视频生成模型 MAGI-2 。威云创达（思特威全资子公司）携手Sand.ai， 在模型发布当天完成 MAGI-2 在威云™全系列 AI 训推一体机上的适配。 通过一体机标配的自研 AI 影视创作工具织影™，用户可在本地创作环境中直接体验前沿视频生成模型，加速 AI 技术在专业影视创作与企业内容生产场景中的应用。 本次 Sand.ai 开源的 MAGI-2 基础模型支持文生视频（ T2V ）、参考生成（ R2V ）及首帧图生视频（I2V）。创作者可以使用图片、视频和音频作为参考素材，同步生成画面与声音。此外，开源版本采用 全注意力机制（Full Attention） ，支持 16 步采样，可直接输出 540p 或 720p 的有声视频，两种分辨率均支持每秒 25 帧或 12.5 帧。 AI 算力基础设施不仅需要具备高效计算与灵活扩展能力，更需要快速响应大模型的迭代升级。依托自研异构推理软件栈，威云创达可在新模型发布当天完成其在威云™全系列 AI 训推一体机上的适配，并结合自研 WAAG™异构 AI-ASIC 集群互联技术 ，持续优化模型推理表…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "内容无实测数据或步骤，只是宣传信息。"
+      },
+      "blocked": [
+        "模型复核不通过（内容无实测数据或步骤，只是宣传信息。）"
+      ]
+    },
     {
       "slug": "2d29a89f3b38",
       "title": "aqm857886159/Nomi",
@@ -49,7 +76,30 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容提供实测数据和复现步骤。"
+        "reason": "提供了实践性内容，有具体的操作步骤和例子。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "245591d092a6",
+      "title": "indahcajames65/wan-video-cost-comparison",
+      "category": "apps",
+      "subcategory": "video",
+      "tags": [],
+      "bodyChars": 2760,
+      "excerpt": "Wan 2.2 Video Cost Calculator | Text to Video vs Image to Video Compare two generation runs by cost per usable second , accepted clips and total spend. This offline worksheet is for people evaluating Wan workflows, including age-restricted creative projects. The sample scene is safe for work. No model weights, media uploads or API key are needed. [![Wan video cost comparison from AI Companion Explorer](banner.png)](https://aicompanionexplorer.com/) Run it locally Download [index.html](index.html) using GitHub’s Download raw file button and open the saved file in your browser. Select your mode…",
+      "quality": 12,
+      "practical": 1,
+      "sourceName": "GitHub 新晋 AI 项目",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "提供了一个离线工作表，用户可以下载并使用，具有实践性。"
       },
       "blocked": []
     },
@@ -73,12 +123,10 @@
         "标题未翻译"
       ],
       "agent": {
-        "verdict": "fail",
-        "reason": "只有新闻转述，没有数据或步骤。"
+        "verdict": "pass",
+        "reason": "介绍了一个软件更新，增加了新的功能和支持，具有实践性。"
       },
-      "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据或步骤。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "195a57a1a77a",
@@ -100,10 +148,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "只有新闻转述，没有数据或步骤。"
+        "reason": "内容主要是新闻报道，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据或步骤。）"
+        "模型复核不通过（内容主要是新闻报道，没有实测数据或步骤。）"
       ]
     },
     {
@@ -125,10 +173,36 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "只有新闻转述，没有数据或步骤。"
+        "reason": "内容主要是新闻报道，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据或步骤。）"
+        "模型复核不通过（内容主要是新闻报道，没有实测数据或步骤。）"
+      ]
+    },
+    {
+      "slug": "9727e11fb7bc",
+      "title": "Tikhonov Adapters: Backpropagation-Free Adaptation of Large Language Models via Self-Distillation",
+      "category": "apps",
+      "subcategory": "life",
+      "tags": [
+        "free"
+      ],
+      "bodyChars": 941,
+      "excerpt": "Backpropagation makes language model adaptation far costlier than inference in memory and data. Yet many tasks admit self-distillation, where two forward passes of a frozen model yield hidden-state supervision. We propose Tikhonov adapters, lightweight layer-wise residual branches solved in closed form from forward passes alone. Without backpropagation, a single solver applies to any adaptation task expressed as hidden-state differences and keeps memory close to inference. Test performance tracks the spectral coverage of student states rather than raw token count. In context internalization,…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章内容没有提供实践性内容或可复现的步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（文章内容没有提供实践性内容或可复现的步骤。）"
       ]
     },
     {
@@ -153,7 +227,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容提供实测数据和复现步骤。"
+        "reason": "无"
       },
       "blocked": []
     },
@@ -178,9 +252,83 @@
       "warnings": [],
       "agent": {
         "verdict": "pass",
-        "reason": "内容提供实测数据和复现步骤。"
+        "reason": "无"
       },
       "blocked": []
+    },
+    {
+      "slug": "3ed54b86efcc",
+      "title": "双 R9700 / 单 R9700 / 双 3090 / 单 3090 跑几个模型的速度对比",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "agent"
+      ],
+      "bodyChars": 1095,
+      "excerpt": "最近加了第二张 R9700，把手上几个模型都跑了一遍，数据放出来给大家参考。 机器：EPYC 7452，256G DDR4，2x R9700（限 230W）+ 2x 3090（限 250W），全部 PCIe 4.0 x16 引擎：R9700 用 radiance 2.14.0，3090 用 QEngine 2.7 模型 显卡 写代码 写文章 4 路并发总速度 读 40K 左右提示词 3 个编程任务 Mistral 5 Nano 95B MoE (IQ8R) 2x R9700 236-254 215-231 429-432 11793 142 秒 Mistral 5 Nano 95B MoE (IQ8R) 1x R9700 104-114 96-101 没测 6970 没测 Muse Glimmer 1.5 30B (INT4) 2x 3090 525 251 478-513 4877 66 秒 Muse Glimmer 1.5 30B (INT4) 1x 3090 296 140 253-284 2371 119 秒 Muse Glimmer 1.5 30B (6bit) 2x R9700 256 120 246-261 3827 155 秒 Hy4.1 Flash (INT4) 2x R9700 142 78 129-132 3490 278 秒 速度单位都是 tok/s。 8…",
+      "quality": 9,
+      "practical": 2,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "无"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "5aabe7e474cd",
+      "title": "IncarnaMind/IncarnaMind",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "free"
+      ],
+      "bodyChars": 14658,
+      "excerpt": "English · 简体中文 IncarnaMind The artifact layer for any agent: what your AI writes, checked against your files. A free, open-source desktop app for macOS, Windows and Linux. Your own AI writes here: notes, pages, decks, workbooks and Word files. They stay in one place with your files and meetings. Check every sentence and figure against the page it came from, and keep earlier versions. No IncarnaMind account needed. Connect Claude Code or another AI you already use . macOS, Windows and Linux · How the check works · Privacy · Discussions <img src=\"docs/images/demo-agent-en.gif\" width=\"880\" alt=\"…",
+      "quality": 8,
+      "practical": 4,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": {
+        "verdict": "pass",
+        "reason": "无"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "403c6155cdc3",
+      "title": "📡 AI日报 1/1 | AI智能体催生“张量几何”、FAA拟入股AI空管承包商、个人AI Agent安全警示",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "agent",
+        "privacy"
+      ],
+      "bodyChars": 891,
+      "excerpt": "AI 日报 · 2027-01-01 AI 智能体催生“张量几何”，数学家称新方法难以直观理解 《纽约时报》报道称，OpenAI 今秋让 AI 智能体探索数学与计算机科学突破，形成被称为“张量几何”的方法，并宣称解决黎曼猜想；此前 Anthropic 研究员已公布另一条路线的证明，双方就贡献归属存在争论。牛津数学家 James Maynard 等表示，这类由 AI 构建的新理论看起来完全陌生。 — TechCrunch （2027-01-01 03:27 CST） 美国联邦航空管理局（FAA）拟入股 AI 空管技术承包商 美国联邦航空管理局与 Air Space Intelligence 达成协议，获得认股权证，可收购这家 AI 空管工具供应商至多 10% 的股份；该公司成立于 2018 年，2026 年 9 月估值达 30 亿美元。FAA 预计最早周四宣布这一安排。 — 新浪财经 （2027-01-01 03:23 CST） 把数据与银行账户交给个人 AI 智能体前，这些风险要知道 CNBC 指出，个人 AI 智能体虽能代办事务，但隐私、错误与责任归属风险突出；安全专家 Simon Willison 所称“私密数据 + 不可信内容 + 对外通信”的“致命三要素”会放大被攻击风险。摩根大通、花旗、美国银行等已限制未经审核的第三方 AI 智能体登录消费者账户，部分银行明确由用户为智…",
+      "quality": 7,
+      "practical": 1,
+      "sourceName": "抡锤者 资讯",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "fail",
+        "reason": "文章内容主要是新闻转述，没有提供实践性内容或可复现的步骤。"
+      },
+      "blocked": [
+        "模型复核不通过（文章内容主要是新闻转述，没有提供实践性内容或可复现的步骤。）"
+      ]
     },
     {
       "slug": "4ce62b738a72",
@@ -201,10 +349,28 @@
       "domain": "appinn.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容符合实践性要求。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "619da2d61983",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "tutorial"
+      ],
+      "bodyChars": 3829,
+      "excerpt": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) turns the tables on me. Could I do it again with a job title, a conference and a $40K domain? Watch the full episode or jump to the 2026 recap . Show notes · Creating luck 00:00 Our 2026 finale 01:47 Thanks to our sponsor GiveDirectly . Juliano and the $116 he set aside for his father’s tombstone 02:51 The full Pragmatic Engineer interview 03:05 The Coding Career Handbook ,…",
+      "quality": 9,
+      "practical": 1,
+      "sourceName": "Latent Space",
+      "domain": "latent.space",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -224,10 +390,28 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容符合实践性要求。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "5ad9c8e16bd3",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "agent"
+      ],
+      "bodyChars": 11306,
+      "excerpt": "Back to Articles Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data Published December 30, 2026 Update on GitHub Upvote 1 shaun smith evalstate Ramanathan V Guha rvguha guest TL;DR: Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a standard way to find and use data. Banyan , a discovery service built on both, covers over 125,000 public variables from publishers like the SEC, the World Bank, Eurostat, and the US Census. It describes data sources in OKF rather than copying the underlying tables, so agents can find the exact…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hugging Face Blog",
+      "domain": "huggingface.co",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
       "blocked": []
     },
     {
@@ -247,13 +431,50 @@
         "没有命中任何标签",
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "fail",
-        "reason": "只有新闻转述，没有数据和步骤。"
-      },
-      "blocked": [
-        "模型复核不通过（只有新闻转述，没有数据和步骤。）"
-      ]
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "030aeb16c8eb",
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [
+        "local",
+        "agent"
+      ],
+      "bodyChars": 37738,
+      "excerpt": "Optimizing throughput and latency for multi-turn agent inference by balancing cluster load and reusing cached prefixes across turns. With a 95% prefix cache hit rate, why would a request still spend nearly 20 seconds in a queue? We replayed AgentX Full on 16 NVIDIA H20-3e GPUs with 128 concurrent sessions and colocated prefill and decode. The prefix cache hit rate was about 95% with both vLLM-Router 0.1.15 and our experimental build. With 0.1.15, requests spent an average of 19.58 seconds in the engine queue. With the experimental build, we estimate 14.14 seconds of queueing across the gatewa…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "Hacker News Search",
+      "domain": "vllm.ai",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f5c595fdb2c3",
+      "title": "DChord: Schema-Aware Speculative Decoding for Structured Generation",
+      "category": "tools",
+      "subcategory": "coding",
+      "tags": [],
+      "bodyChars": 1618,
+      "excerpt": "Agents and embodied systems increasingly rely on large language models to produce structured generation for information extraction, tool invocation, and action commands. Recurring workloads are widely applied in practical scenarios, where requests from the same task share predefined field names, field order, and serialization, while the model predicts short, input-dependent field values. Recent work has explored speculative decoding to accelerate these structured generation workloads. However, these methods typically draft the complete serialized token sequence, allocating prediction position…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "arXiv 检索（推理引擎与量化）",
+      "domain": "arxiv.org",
+      "hard": [],
+      "warnings": [
+        "没有命中任何标签",
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "11808f2662fc",
@@ -274,10 +495,29 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容符合实践性要求。"
-      },
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "50a022a51317",
+      "title": "【制作复盘】用 MiniMax H3 制作了一部 21 分钟的 AI 动画电影《东海龙王之祸》｜双 RTX PRO 6000 实测，附修脸与原创配乐工作流",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "hardware",
+        "generate",
+        "lowspec"
+      ],
+      "bodyChars": 7216,
+      "excerpt": "昨晚总算把片子传到 YouTube 了。翻了下最后导出的视频，文件名里还写着“476”。这是导演台的版本号，先说清楚，没把全片重做 476 遍（笑）。 观看正片 · YouTube 在 YouTube 打开视频 片子叫《东海龙王之祸》，灵感来自翟东升教授讲的一个寓言。东海国的人今年多织了两成布，织布的阿锦却连半尺都留不下来。女儿的袖口破了，布得先给龙王送去。 片长 21 分 08 秒 （含片尾和花絮）　·　普通话对白　·　简中、繁中、英文字幕 1　导演台是怎么一点点改出来的 开始做这部片子的时候，我就在网上随手找了个能用的导演台，先拿来用。能把分镜排好，挂上参考图，选一镜跑起来，当时觉得就够了。后来片子越做越长，哪一步用着别扭，我就按自己的习惯改一点。等到第 470 版，光核对每一镜到底用了哪个版本，表格就有 127 行了。 两张显卡各跑各的，任务放在一起看 两张卡速度不一样，我想让哪张卡先空出来，就能接着跑下一镜。于是给当前镜头加了两个生成按钮，点哪张卡就交给哪张卡，再把任务列表改成左右两栏。 拿图里这几条来说，左边工作站版在跑「洋巫师来船」，11 秒的镜头，抽了两次，每次 32 分多钟。右边 Max-Q 跑的是「为什么非要献掉一半」，14 秒的镜头，一条要一个多小时。两边做的是不同的戏，正好可以同时跑。 对我来说，最实用的是那几个小字「已完成 · 待查看」。同一镜连抽几次，回…",
+      "quality": 13,
+      "practical": 6,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
       "blocked": []
     },
     {
@@ -299,10 +539,7 @@
       "domain": "appinn.com",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "pass",
-        "reason": "内容符合实践性要求。"
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -324,13 +561,8 @@
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
-      "agent": {
-        "verdict": "fail",
-        "reason": "标签与内容不符，分类不对。"
-      },
-      "blocked": [
-        "模型复核不通过（标签与内容不符，分类不对。）"
-      ]
+      "agent": null,
+      "blocked": []
     },
     {
       "slug": "65fbca9d1795",
@@ -526,6 +758,28 @@
         "没有命中任何标签",
         "标题未翻译"
       ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "f029e6938326",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "category": "bench",
+      "subcategory": "benchmark",
+      "tags": [
+        "benchmark",
+        "free",
+        "local",
+        "tutorial"
+      ],
+      "bodyChars": 5820,
+      "excerpt": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了 林, 方舟 2026-12-31 11:41:23 来源： 量子位 林方舟 发自 凹非寺 量子位 | 公众号 QbitAI 现在具身智能圈最关注的「友商」，不是隔壁同行，而是OpenAI和Anthropic。 最近通用大模型的攻势一波接着一波，不少具身圈从业者陷入了深深的自我怀疑： 还要不要继续做具身模型？手头的工作会不会被通用模型吞噬？接下来到底该往哪儿走？ 但通用模型距离真正落地还有相当距离，最近具身行业其实也有不少振奋人心的成果，比如小米刚刚发布新一代具身基座模型 Xiaomi-Robotics-2 （以下简称XR-2） 。 前几天，GPT-Ada控制的双臂机器人从3D打印机里取花瓶，这段58秒的加速视频，实际耗时约 73分钟 ；小米团队用XR-2做了同样的实验，全程仅用 49秒。 具身模型的速度是通用模型的89倍。 据小米介绍，XR-2是国内首个 「开放场景、开放任务、开箱即用」 的具身基座模型，在开放场景测试的 200多个真实任务 中，都通过了零样本泛化验证。 更重要的是，XR-2展现了从实验走向真实世界的硬实力。 搭载该模型的机器人，在家庭场景 25分钟完成衣物整理全流程， 小米自研机器人在小米汽车超级工厂 连续20小时无干预叠料箱 ，特定新场景最快 1小时即可完成部署 。 长时稳定、足够快…",
+      "quality": 9,
+      "practical": 5,
+      "sourceName": "量子位",
+      "domain": "qbitai.com",
+      "hard": [],
+      "warnings": [],
       "agent": null,
       "blocked": []
     },
