@@ -1,6 +1,6 @@
 {
   "day": "2027-01-02",
-  "reviewedAt": "2027-01-01T18:26:26.122Z",
+  "reviewedAt": "2027-01-02T02:54:56.430Z",
   "reviewer": "cloudflare/@cf/meta/llama-3.1-70b-instruct",
   "note": "cloudflare/@cf/meta/llama-3.1-70b-instruct：复核 12 条，解析到 12 条判定",
   "rules": {
@@ -15,15 +15,14 @@
   },
   "passed": true,
   "reasons": [],
-  "total": 26,
+  "total": 31,
   "blocked": [
     "b0556d65fa1f",
     "f1c6cfb5c5a9",
-    "c218cb5e4584",
     "b7e9e89d193e",
     "560f3fe3e50a"
   ],
-  "survivors": 21,
+  "survivors": 27,
   "items": [
     {
       "slug": "acb9fe3f20bb",
@@ -45,7 +44,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容涉及 Scoped Error Repair Graph (SERG) 的介绍和应用。"
+        "reason": "文章介绍了一个新的方法来适应不同组织的规则和流程。"
       },
       "blocked": []
     },
@@ -68,10 +67,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "新闻转述，没有实测数据或步骤。"
+        "reason": "文章是新闻报道，没有提供任何实践性内容。"
       },
       "blocked": [
-        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+        "模型复核不通过（文章是新闻报道，没有提供任何实践性内容。）"
       ]
     },
     {
@@ -95,7 +94,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容涉及物理模拟器的演化和agent群体的应用。"
+        "reason": "文章提出了一个新的方法来进化物理模拟器。"
       },
       "blocked": []
     },
@@ -120,7 +119,7 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容涉及世界模型的预训练和标签免费预训练的方法。"
+        "reason": "文章介绍了一个新的世界模型，该模型可以在没有标签的情况下学习。"
       },
       "blocked": []
     },
@@ -143,7 +142,32 @@
       ],
       "agent": {
         "verdict": "pass",
-        "reason": "内容涉及混合语言模型的系统提示规则和状态的分析。"
+        "reason": "文章探讨了混合语言模型如何从其递归状态中读取系统提示规则。"
+      },
+      "blocked": []
+    },
+    {
+      "slug": "53d2ec1b667d",
+      "title": "五台 DGX 不养闲人：我们这套本地 AI 系统，是怎么自己“让座”的",
+      "category": "tools",
+      "subcategory": "interface",
+      "tags": [
+        "generate",
+        "agent",
+        "local",
+        "money"
+      ],
+      "bodyChars": 12243,
+      "excerpt": "在 YouTube 打开视频 副题：从 LLM Proxy、TP4/TP2 自动切换，到一次“能跑但划不来”的 KV Cache 共享实验 先说个可能有点丢人的事：2026 年 12 月 31 号，从凌晨两点到晚上十一点，我们这五台 DGX Spark 自己换了 29 次岗——27 次自动，2 次手动。早上还在四台机器上跑大模型，上午就把两台机器腾出来出视频；配音队列一长，它又切过去；任务一清空，它再切回来。 不是演示，也不是为了拍视频专门摆的阵。那天我们还在做 EP25 和 EP26：一集有 107 段配音、25 条数字人镜头、82 张画面要渲染；另一集有 102 段配音、29 条数字人镜头、73 张画面。选题、写稿、拆镜、写提示词、配音、出图、出视频，后面都有这五台机器在扛。 很多人一听“本地部署 AI”，脑子里还是那张图：一台顶配电脑，跑个模型，发个朋友圈，然后吃灰。我们这台集群恰好相反——它不是拿来证明“本地 AI 能跑”的，它是拿来干活的。所以这篇不准备只报喜：我们连一次失败的 KV Cache 共享实验、一次被硬盘 offload 坑惨的经历，也一起写进来。 对了，这次把整套系统也开源了： https://github.com/Keenni/dgx-spark-elastic-stack 。LLM Proxy、ComfyUI Proxy、ComfyUI MCP，还有那…",
+      "quality": 8,
+      "practical": 9,
+      "sourceName": "抡锤者 AI硬件",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": {
+        "verdict": "pass",
+        "reason": "文章分享了使用本地 AI 系统的实践经验和开源系统。"
       },
       "blocked": []
     },
@@ -168,10 +192,10 @@
       "warnings": [],
       "agent": {
         "verdict": "fail",
-        "reason": "新闻转述，没有实测数据或步骤。"
+        "reason": "内容是新闻转述，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+        "模型复核不通过（内容是新闻转述，没有实测数据或步骤。）"
       ]
     },
     {
@@ -193,12 +217,10 @@
       "hard": [],
       "warnings": [],
       "agent": {
-        "verdict": "fail",
-        "reason": "新闻转述，没有实测数据或步骤。"
+        "verdict": "pass",
+        "reason": ""
       },
-      "blocked": [
-        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
-      ]
+      "blocked": []
     },
     {
       "slug": "b7e9e89d193e",
@@ -221,10 +243,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "标签与内容明显不符或标签重复，内容与分类不符。"
+        "reason": "内容不符合分类，应该分类为 tools/resource。"
       },
       "blocked": [
-        "模型复核不通过（标签与内容明显不符或标签重复，内容与分类不符。）"
+        "模型复核不通过（内容不符合分类，应该分类为 tools/resource。）"
       ]
     },
     {
@@ -297,10 +319,10 @@
       ],
       "agent": {
         "verdict": "fail",
-        "reason": "新闻转述，没有实测数据或步骤。"
+        "reason": "内容是新闻转述，没有实测数据或步骤。"
       },
       "blocked": [
-        "模型复核不通过（新闻转述，没有实测数据或步骤。）"
+        "模型复核不通过（内容是新闻转述，没有实测数据或步骤。）"
       ]
     },
     {
@@ -321,10 +343,7 @@
       "warnings": [
         "标题未翻译"
       ],
-      "agent": {
-        "verdict": "pass",
-        "reason": ""
-      },
+      "agent": null,
       "blocked": []
     },
     {
@@ -438,6 +457,28 @@
       "blocked": []
     },
     {
+      "slug": "45d1749ffc91",
+      "title": "双 RTX PRO 6000 实测 MAGI-2｜30 秒 1080p 生成耗时 35 分 54 秒，低显存卡也能试玩",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "benchmark",
+        "generate",
+        "local",
+        "lowspec"
+      ],
+      "bodyChars": 6440,
+      "excerpt": "我用两张 RTX PRO 6000 Blackwell（各 96GB）测试了三套 MAGI-2 工作流。Workstation 负责计算，Max-Q 缓存权重。 我最后选了 PE 3.4。生成一条 30 秒 1080p 双人对白，用了 35 分 54 秒。 只有一张游戏卡，能不能玩？ 下面两项数据来自 ComfyUI 节点作者，供单卡玩家参考。 8～12GB 显存有低显存预设，建议从 640×352 短片开始。作者这组预设用 W4A8 测试，未验证 8GB 能完成本文的 30 秒 1080p 工作流。 RTX 4090 24GB 跑过 PE 3.4。作者用 1024×576、25 fps、5 秒短片测试，系统内存缓存上限设为 100 GB，BF16 模式采样峰值显存为 16.45 GiB。 单卡尝试时建议先用自动显存管理，从短片开始。我的双卡缓存参数只适用于这次工作站测试。 低显存预设 · 4090 实测与内存建议 这条片子用 896×512 起步，8 步 Exact 采样，再用 BF16 Refiner 精修到 1080p。最快的方案只省了 2 分 57 秒，但这个镜头里人物有拖影，背景还有很明显的镜面感。我做连续剧情，愿意多等这三分钟。 最让我意外的是人脸重影。 同一份 416p 采样结果，直接解码时两张脸都正常，精修到 720p 之后，脸居然像叠了两层。换成节点自带的训练比…",
+      "quality": 10,
+      "practical": 4,
+      "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "254b536df1f8",
       "title": "【实测】单路 X99 跑 DeepSeek 1214｜双 768K 合计与填充 3,182 tok/s，500K 代码解码 34.95 tok/s",
       "category": "hardware",
@@ -503,6 +544,27 @@
       "blocked": []
     },
     {
+      "slug": "bddca55bdeaf",
+      "title": "Strata v0.2.49 发布",
+      "category": "hardware",
+      "subcategory": "gpu",
+      "tags": [
+        "local"
+      ],
+      "bodyChars": 43976,
+      "excerpt": "Strata 0.2.49 Run powerful AI on your own computer. Chat, code and work with images, locally. Strata 0.2.49 (engine & Control 0.1.101 ) is our flagship Meta Muse-Glimmer 1.5 30B , Inkling-2-Mini , bulletproof in-app updater , and Desktop App release — rebuilding every Muse-Glimmer 1.5 , Inkling-2-Mini , Qwen4-35B-A3B , and Mistral 5 NemoChonk engine package across NVIDIA , AMD Radeon (verified ROCm 7.14.1 ), Intel Arc , and Apple Silicon , bringing Universal ALL-GPU Dynamic Elastic Vision to every card size, delivering up to 25.5× faster Intel Arc NVFP4 , 10.4× faster Pascal / 9.8× faster Vol…",
+      "quality": 6,
+      "practical": 1,
+      "sourceName": "GitHub 发布（ComfyUI / Strata 等）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
       "slug": "82e9eac8bcb1",
       "title": "【作品 + 全本地音乐管线拆解作业】原创摇滚《抡锤者》：把算力握在自己手里",
       "category": "local",
@@ -518,6 +580,49 @@
       "quality": 12,
       "practical": 6,
       "sourceName": "抡锤者 AI 音视频画图",
+      "domain": "lcz.me",
+      "hard": [],
+      "warnings": [],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "b232879c12ca",
+      "title": "youufis/SmartKBS",
+      "category": "local",
+      "subcategory": "weights",
+      "tags": [
+        "local",
+        "tutorial",
+        "money",
+        "hardware"
+      ],
+      "bodyChars": 52283,
+      "excerpt": "SmartKBS — 智慧教学平台 面向小学、初中、高中的 AI 智慧教学平台。 学科、年级、班级均由配置驱动，不限定任何一门学科。 一所学校部署一次， 教 · 学 · 练 · 评 · 管 五条主线跑在同一条数据链上：备课的资源、课堂的活动、课后的作业与考试，最终沉淀为同一个班的学情。 版本 9.5.0 ｜ 后端 FastAPI ｜ 前端 React 19 + TypeScript ｜ 许可证 AGPL-3.0 ｜ [English](README.en.md) [项目简介](#intro) · [演示环境](#demo) · [功能总览](#overview) · [快速开始](#quickstart) · [部署安装](#deployment) · [更新日志](#changelog) 能力地图 （每章代表能力节选，完整清单见[功能总览](#overview)） | 主线 | 代表能力 | | --- | --- | | 🏠 入口 · 首页与待办 | 双版式仪表盘 · 学生任务清单 · 课堂清单常驻 · 小K 向导 | | 🧑‍🏫 教 · 教学与资源 | 课程大纲 · AI 讲演 / 播客 · 互动课堂 · 智能题库 · 在线考试 · 智能组卷 · 网页与文件 · 本地文库 | | 🎓 学 · 学习与练习 | AI 对话 · AI 学伴 · 探索画布 · 同步练习 ·…",
+      "quality": 10,
+      "practical": 3,
+      "sourceName": "GitHub 检索（生态项目更新）",
+      "domain": "github.com",
+      "hard": [],
+      "warnings": [
+        "标题未翻译"
+      ],
+      "agent": null,
+      "blocked": []
+    },
+    {
+      "slug": "7a998366a2b2",
+      "title": "📡 AI日报 1/2 | Anthropic承认向Sift传数据、机器人厂商扎堆SPAC上市、Plaud录音遭泄露、AI代理攻击三小时破防",
+      "category": "money",
+      "subcategory": "client",
+      "tags": [
+        "money"
+      ],
+      "bodyChars": 704,
+      "excerpt": "AI 日报 · 2027-01-02 Anthropic 承认向第三方 Sift 发送 Claude 聊天标题与位置数据 Anthropic 表示「不应发送」这些数据，相关分享持续两年多，影响 2024 年 6 月至 2026 年 12 月所有套餐用户；此前已移除 Umber Finch / Glistening Summit 等设备信息模块。 — The Verge（2027-01-02 00:56 CST） TechCrunch：机器人企业扎堆借 SPAC 上市 2026 年有 6 家机器人相关创业公司通过 SPAC 合并上市，为 2021 年以来最多；Agility、Einride、Quantum Space 等在列，May Mobility、PlusAI、Ursa Major 等交易预计 2027 年完成。 — TechCrunch（2027-01-02 01:00 CST） Plaud AI 录音设备云存储遭入侵，录音、转写与 AI 摘要被访问 Plaud 称 12 月 15 日发现 AWS 云存储「有限部分」被未授权访问，受影响客户获 90 天会员补偿；公司称目前无证据表明数据被滥用。 — Engadget（2027-01-02 00:50 CST） Cyble 发布 2027 威胁预测：AI 代理攻击最快 3 小时拿到核心权限 报告称 2026 年 11 月全球追踪…",
+      "quality": 8,
+      "practical": 1,
+      "sourceName": "抡锤者 资讯",
       "domain": "lcz.me",
       "hard": [],
       "warnings": [],
