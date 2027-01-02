@@ -1,7 +1,7 @@
 {
   "id": "model-pricing",
   "kind": "openrouter-pricing",
-  "collectedAt": "2027-01-01T18:25:54.634Z",
+  "collectedAt": "2027-01-02T02:54:23.945Z",
   "upstream": {
     "label": "OpenRouter 模型目录 API",
     "url": "https://openrouter.ai/models"
@@ -129,16 +129,6 @@
           "completionPerMillion": 0,
           "free": true,
           "created": 1794009477
-        },
-        {
-          "name": "Meta: Llama 3.1 8B Instruct",
-          "id": "meta-llama/llama-3.1-8b-instruct",
-          "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
-          "context": 131072,
-          "promptPerMillion": 0.02,
-          "completionPerMillion": 0.04,
-          "free": false,
-          "created": 1721692800
         },
         {
           "name": "OpenAI: gpt-oss-20b (batch)",
@@ -311,6 +301,16 @@
           "created": 1794838706
         },
         {
+          "name": "DeepSeek: DeepSeek V4.1 Flash",
+          "id": "deepseek/deepseek-v4.1-flash",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+          "context": 1048576,
+          "promptPerMillion": 0.049999999999999996,
+          "completionPerMillion": 0.24,
+          "free": false,
+          "created": 1789021285
+        },
+        {
           "name": "DeepSeek: DeepSeek V4.1 Flash (batch)",
           "id": "deepseek/deepseek-v4.1-flash:batch",
           "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash:batch",
@@ -349,6 +349,16 @@
           "completionPerMillion": 0.33,
           "free": false,
           "created": 1727222400
+        },
+        {
+          "name": "Meta: Llama 3.1 8B Instruct",
+          "id": "meta-llama/llama-3.1-8b-instruct",
+          "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
+          "context": 131072,
+          "promptPerMillion": 0.049999999999999996,
+          "completionPerMillion": 0.08,
+          "free": false,
+          "created": 1721692800
         },
         {
           "name": "LiquidAI: LFM2.5-24B-A2B",
@@ -399,16 +409,6 @@
           "completionPerMillion": 0.24,
           "free": false,
           "created": 1733437363
-        },
-        {
-          "name": "Thinking Machines: Inkling 2 Mini (TEE)",
-          "id": "thinkingmachines/inkling-2-mini:tee",
-          "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
-          "context": 262144,
-          "promptPerMillion": 0.06,
-          "completionPerMillion": 0.24,
-          "free": false,
-          "created": 1795227585
         }
       ]
     }
@@ -421,8 +421,8 @@
     {
       "path": "https://openrouter.ai/api/v1/models",
       "url": "https://openrouter.ai/api/v1/models",
-      "sha256": "f83a1a2c39d18272851e28c4d791f6400aab07591d7260359cd6fe016c19c78b",
-      "bytes": 998563
+      "sha256": "0b68b91c3ba8174b14f6e93973a35678bf09f578b941e57d7cacef96e3e8789c",
+      "bytes": 999079
     }
   ]
 }
